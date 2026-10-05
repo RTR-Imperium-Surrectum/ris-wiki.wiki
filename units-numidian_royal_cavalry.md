@@ -17,17 +17,17 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 4 | `█████·····` 49% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,871 dn | `████████··` 81% |
-| Upkeep per turn | 1,156 dn | `█████████·` 94% |
+| Upkeep per turn | 1,156 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>

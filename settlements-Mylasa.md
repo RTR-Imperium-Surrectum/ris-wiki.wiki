@@ -1,6 +1,6 @@
 # Mylasa
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,7 +40,7 @@ The settlement of the region of **[Karia](/Tarnholm/ris-wiki/wiki/regions-Karia)
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_hoplites.png" alt="" width="41" height="56"> | [**Karian Hoplites**](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,595 | 584 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56"> | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,621 | 593 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56"> | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,622 | 594 |
 
 </div>
 
@@ -53,17 +53,17 @@ The settlement of the region of **[Karia](/Tarnholm/ris-wiki/wiki/regions-Karia)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,522 | 613 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,510 | 553 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,576 | 577 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 653 |
 
 </div>
 

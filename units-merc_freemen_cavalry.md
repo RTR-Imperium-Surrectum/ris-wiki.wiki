@@ -19,16 +19,16 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 80% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 835 dn | `████████··` 80% |
+| Upkeep per turn | 795 dn | `████████··` 77% |
 
 </div>
 
@@ -36,7 +36,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 10 |
+| Attack | 16 | 10 |
 | Charge bonus | 24 | 31 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

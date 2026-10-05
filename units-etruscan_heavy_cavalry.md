@@ -31,13 +31,13 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 12 | `██████····` 58% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,529 dn | `███████···` 72% |

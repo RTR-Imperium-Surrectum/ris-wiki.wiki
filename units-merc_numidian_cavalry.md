@@ -19,16 +19,16 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 21 | `████████··` 75% |
-| Defence | 22 | `██········` 24% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 21 | `████████··` 76% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 10 | `███·······` 30% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 672 dn | `██████····` 59% |
+| Upkeep per turn | 672 dn | `██████····` 60% |
 
 </div>
 
@@ -36,7 +36,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 21 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -60,6 +60,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
+| Modifier against mounts | horse +2 · chariot +2 · camel +2 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

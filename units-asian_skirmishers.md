@@ -16,18 +16,18 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 8 | `█·········` 2% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 811 dn | `█·········` 2% |
-| Upkeep per turn | 297 dn | `█·········` 8% |
+| Recruitment cost | 814 dn | `█·········` 2% |
+| Upkeep per turn | 298 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 3 |
+| Attack | 10 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · simple |
 | Damage | piercing | piercing |

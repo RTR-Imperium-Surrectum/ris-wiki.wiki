@@ -19,26 +19,24 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 23 | `████████··` 79% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 23 | `████████··` 80% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 12 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 797 dn | `████████··` 77% |
+| Upkeep per turn | 798 dn | `████████··` 78% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 11 against 10.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 11 |
+| Attack | 11 | 11 |
 | Charge bonus | 23 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

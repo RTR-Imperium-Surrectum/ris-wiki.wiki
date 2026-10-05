@@ -8,9 +8,9 @@ RIS 0.7 marks a major new release, reflecting over two years of research and har
 
 RIS greatly expands and revamps the whole base game:
 
-- A completely overhauled [map](world-map.html) with 1,305 [settlements](/Tarnholm/ris-wiki/wiki/regions).
+- A completely overhauled [map](https://tarnholm.github.io/ris-wiki/world-map.html) with 1,305 [settlements](/Tarnholm/ris-wiki/wiki/regions).
 - 230 playable [factions](/Tarnholm/ris-wiki/wiki/factions), many of which [remastered](/Tarnholm/ris-wiki/wiki/remastered) for v0.7.
-- 1,192 new [units](/Tarnholm/ris-wiki/wiki/units), many of which remastered for v0.7.
+- 1,218 new [units](/Tarnholm/ris-wiki/wiki/units), many of which remastered for v0.7.
 - 22 unique [cultures](/Tarnholm/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/Tarnholm/ris-wiki/wiki/religions), for more diverse governance and recruitment.
 - Revamped and expanded [building chains](/Tarnholm/ris-wiki/wiki/buildings), creating more unique and strategic settlements.
 
@@ -29,7 +29,7 @@ This wiki documents the new additions and the main systems found in RIS 0.7, for
 
 ## I'm new: where do I start?
 
-The [game guides](/Tarnholm/ris-wiki/wiki/guides) document the new systems, and our [community guides](community-guides.html) have everything you need to get started on the most popular campaigns.
+The [game guides](/Tarnholm/ris-wiki/wiki/guides) document the new systems, and our [community guides](https://tarnholm.github.io/ris-wiki/community-guides.html) have everything you need to get started on the most popular campaigns.
 
 Pointers for first time players:
 
@@ -41,15 +41,15 @@ Pointers for first time players:
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](/Tarnholm/ris-wiki/wiki/units): all 1,192 units, sortable by any stat
-- [Regions](/Tarnholm/ris-wiki/wiki/regions): all 1,305, sortable and searchable
-- [Factions](/Tarnholm/ris-wiki/wiki/factions): sortable by what each starts with
+- [Unit roster](https://tarnholm.github.io/ris-wiki/units-sortable.html): all 1,218 units, sortable by any stat
+- [Regions](https://tarnholm.github.io/ris-wiki/regions-sortable.html): all 1,305, sortable and searchable
+- [Factions](https://tarnholm.github.io/ris-wiki/factions-sortable.html): sortable by what each starts with
 
 ### The world
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, manpower, who holds it, what is built, what can be raised |
+| [**Regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Settlements by size, the land tags, and every region in a [sortable list](https://tarnholm.github.io/ris-wiki/regions-sortable.html). A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, manpower, who holds it, what is built, what can be raised |
 | [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 5 | The settlement size feature is a campaign progression mechanic where crossing specific population thresholds unlocks upgraded government buildings, which in turn allow you to construct higher-tier military and economic structures. |
 | [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | 42 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | **Region tags** | 10 | What a region's [terrain](/Tarnholm/ris-wiki/wiki/tags-terrain), [climate](/Tarnholm/ris-wiki/wiki/tags-climate), [water source](/Tarnholm/ris-wiki/wiki/tags-irrigation), [harbour](/Tarnholm/ris-wiki/wiki/tags-ports), [recruitment zones](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones), [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland) and [fertility](/Tarnholm/ris-wiki/wiki/tags-fertility) each decide |
@@ -70,7 +70,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,192 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,218 | Stats, cards, who can recruit each one and what they need to build first |
 | [**Buildings**](/Tarnholm/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team

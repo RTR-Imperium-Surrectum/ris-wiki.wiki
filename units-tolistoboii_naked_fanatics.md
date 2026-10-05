@@ -16,18 +16,18 @@ These men disdain the use of armour, preferring instead to place their lives in 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 17 | `█████████·` 90% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 31 | `█████████·` 93% |
 | Defence | 28 | `████······` 38% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,898 dn | `████······` 44% |
-| Upkeep per turn | 695 dn | `██████····` 64% |
+| Upkeep per turn | 660 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
 
 </div>

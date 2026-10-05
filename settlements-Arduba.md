@@ -1,6 +1,6 @@
 # Arduba
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,16 +38,16 @@ The settlement of the region of **[Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/daesitiates_cavalry.png" alt="" width="41" height="56"> | [**Daesitiates Cavalry**](/Tarnholm/ris-wiki/wiki/units-daesitiates_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,112 | 448 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/daesitiates_footmen.png" alt="" width="41" height="56"> | [**Daesitiates Footmen**](/Tarnholm/ris-wiki/wiki/units-daesitiates_footmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,812 | 663 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 614 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,899 | 59 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,553 | 568 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,021 | 374 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/daesitiates_cavalry.png" alt="" width="41" height="56"> | [**Daesitiates Cavalry**](/Tarnholm/ris-wiki/wiki/units-daesitiates_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,113 | 448 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/daesitiates_footmen.png" alt="" width="41" height="56"> | [**Daesitiates Footmen**](/Tarnholm/ris-wiki/wiki/units-daesitiates_footmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,815 | 664 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,503 | 605 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,680 | 615 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,901 | 59 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,554 | 569 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pannonian_warband.png" alt="" width="41" height="56"> | [**Northern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-pannonian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,025 | 375 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Northern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,638 | 600 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 806 | 295 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 
 </div>
 

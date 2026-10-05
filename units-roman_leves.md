@@ -26,18 +26,18 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 633 dn | `█·········` 0% |
-| Upkeep per turn | 232 dn | `█·········` 7% |
+| Recruitment cost | 636 dn | `█·········` 0% |
+| Upkeep per turn | 233 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,22 +46,22 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
-| Charge bonus | 1 | 3 |
+| Attack | 10 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 16 | — |
 | Armour | 1 | — |
-| Defence skill | 16 | — |
+| Defence skill | 15 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -69,7 +69,8 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -17,17 +17,17 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 39 | `███████···` 71% |
+| Defence | 39 | `███████···` 70% |
 |   · armour | 18 | `██████████` 97% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,637 dn | `██████████` 98% |
-| Upkeep per turn | 94 dn | `█·········` 6% |
+| Recruitment cost | 5,637 dn | `██████████` 99% |
+| Upkeep per turn | 94 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 </div>

@@ -1,6 +1,6 @@
 # Oiskos
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,17 +38,17 @@ The settlement of the region of **[Triballia](/Tarnholm/ris-wiki/wiki/regions-Tr
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_thracian_warband.png" alt="" width="41" height="56"> | [**Galato-Thracian Warband**](/Tarnholm/ris-wiki/wiki/units-galato_thracian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,587 | 581 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_thracian_warband.png" alt="" width="41" height="56"> | [**Galato-Thracian Warband**](/Tarnholm/ris-wiki/wiki/units-galato_thracian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,590 | 553 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,211 | 443 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Thracian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,349 | 543 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Thracian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,352 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard.png" alt="" width="41" height="56"> | [**Thracian Infantry Guard**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry_guard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,119 | 776 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="" width="41" height="56"> | [**Thracian Light Lancers**](/Tarnholm/ris-wiki/wiki/units-thracian_light_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,622 | 653 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_longspearmen.png" alt="" width="41" height="56"> | [**Thracian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-thracian_longspearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_noble_cavalry.png" alt="" width="41" height="56"> | [**Thracian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,946 | 1,186 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,029 | 377 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry.png" alt="" width="41" height="56"> | [**Thracian Rhomphaiophoroi**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,663 | 609 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,526 | 68 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_noble_cavalry.png" alt="" width="41" height="56"> | [**Thracian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,950 | 1,188 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,033 | 378 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry.png" alt="" width="41" height="56"> | [**Thracian Rhomphaiophoroi**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,666 | 610 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,529 | 68 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 933 | 341 |
 
 </div>
 

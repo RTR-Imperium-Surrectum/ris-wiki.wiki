@@ -16,18 +16,18 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 9 | `█████·····` 51% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,162 dn | `██████····` 56% |
-| Upkeep per turn | 791 dn | `████████··` 77% |
+| Recruitment cost | 2,165 dn | `██████····` 56% |
+| Upkeep per turn | 792 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 11 |
+| Attack | 17 | 11 |
 | Charge bonus | 13 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

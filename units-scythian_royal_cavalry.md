@@ -17,17 +17,17 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 30 | `████······` 43% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,550 dn | `█████████·` 90% |
-| Upkeep per turn | 1,429 dn | `██████████` 98% |
+| Recruitment cost | 3,567 dn | `█████████·` 90% |
+| Upkeep per turn | 1,364 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 10 |
+| Attack | 13 | 10 |
 | Charge bonus | 26 | 31 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

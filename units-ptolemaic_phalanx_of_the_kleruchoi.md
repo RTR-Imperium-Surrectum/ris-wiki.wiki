@@ -22,14 +22,14 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,000 dn | `█████·····` 50% |

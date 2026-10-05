@@ -26,18 +26,18 @@ Kestrosphendones appear on the copper coins of the Thessalian League around this
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,547 dn | `██········` 21% |
-| Upkeep per turn | 623 dn | `█████·····` 48% |
+| Recruitment cost | 1,571 dn | `██········` 22% |
+| Upkeep per turn | 632 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -46,12 +46,12 @@ Kestrosphendones appear on the copper coins of the Thessalian League around this
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 4 |
+| Attack | 15 | 4 |
 | Charge bonus | 4 | 4 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | kestros_dart | — |
-| Range | 100 | — |
+| Range | 110 | — |
 | Ammunition | 10 | — |
 
 ### Defence

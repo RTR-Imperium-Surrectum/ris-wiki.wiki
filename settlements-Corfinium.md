@@ -1,6 +1,6 @@
 # Corfinium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -32,10 +32,10 @@ The settlement of the region of **[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_cavalry.png" alt="" width="41" height="56"> | [**Sabellian Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabellian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,487 | 599 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_hunter.png" alt="" width="41" height="56"> | [**Sabellian Hunters**](/Tarnholm/ris-wiki/wiki/units-sabellian_hunter) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 742 | 272 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_slingers.png" alt="" width="41" height="56"> | [**Sabellian Slingers**](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,160 | 425 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_spearmen.png" alt="" width="41" height="56"> | [**Sabellian Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,480 | 542 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_cavalry.png" alt="" width="41" height="56"> | [**Sabellian Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabellian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,491 | 600 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_hunter.png" alt="" width="41" height="56"> | [**Sabellian Hunters**](/Tarnholm/ris-wiki/wiki/units-sabellian_hunter) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 744 | 272 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_slingers.png" alt="" width="41" height="56"> | [**Sabellian Slingers**](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,188 | 435 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_spearmen.png" alt="" width="41" height="56"> | [**Sabellian Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,483 | 543 |
 
 </div>
 
@@ -45,12 +45,12 @@ The settlement of the region of **[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,029 | 817 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 712 | 261 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,032 | 818 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 729 | 267 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,174 | 430 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 633 | 232 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 636 | 233 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,373 | 503 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
 
 </div>
 

@@ -27,17 +27,17 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 22 | `██········` 24% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,234 dn | `██████····` 58% |
-| Upkeep per turn | 899 dn | `█████████·` 85% |
+| Recruitment cost | 2,249 dn | `██████····` 59% |
+| Upkeep per turn | 860 dn | `████████··` 83% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 7 |
+| Attack | 12 | 7 |
 | Charge bonus | 19 | 26 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
@@ -70,7 +70,6 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

@@ -16,18 +16,18 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 32 | `█████·····` 50% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,631 dn | `███·······` 27% |
-| Upkeep per turn | 597 dn | `████······` 40% |
+| Recruitment cost | 1,632 dn | `███·······` 26% |
+| Upkeep per turn | 567 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 9 |
+| Attack | 16 | 9 |
 | Charge bonus | 10 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

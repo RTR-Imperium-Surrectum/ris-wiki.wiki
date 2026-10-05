@@ -17,16 +17,16 @@ Nobody expects the Alabandian Aspidophoroi.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 11 | `███████···` 65% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,871 dn | `████████··` 81% |
+| Recruitment cost | 2,874 dn | `████████··` 81% |
 | Upkeep per turn | 771 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
 
@@ -36,7 +36,7 @@ Nobody expects the Alabandian Aspidophoroi.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 10 |
+| Attack | 16 | 10 |
 | Charge bonus | 22 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

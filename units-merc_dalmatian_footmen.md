@@ -30,17 +30,17 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 16 | `███████···` 68% |
-| Defence | 36 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 16 | `███████···` 69% |
+| Defence | 36 | `██████····` 61% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 671 dn | `██████····` 59% |
+| Upkeep per turn | 672 dn | `██████····` 60% |
 
 </div>
 
@@ -48,7 +48,7 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 9 |
+| Attack | 16 | 9 |
 | Charge bonus | 16 | 18 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

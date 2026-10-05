@@ -24,14 +24,14 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
+| Men per unit | 40 | `███·······` 30% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 15 | `█████████·` 90% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,147 dn | `██████····` 55% |

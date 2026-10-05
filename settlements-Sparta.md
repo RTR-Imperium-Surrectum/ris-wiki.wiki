@@ -1,6 +1,6 @@
 # Sparta
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,13 +39,13 @@ The settlement of the region of **[Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lako
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helot_archers.png" alt="" width="41" height="56"> | [**Helot Archers**](/Tarnholm/ris-wiki/wiki/units-helot_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 399 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helot_javelinmen.png" alt="" width="41" height="56"> | [**Helot Javelinmen**](/Tarnholm/ris-wiki/wiki/units-helot_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helot_slingers.png" alt="" width="41" height="56"> | [**Helot Slingers**](/Tarnholm/ris-wiki/wiki/units-helot_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helot_javelinmen.png" alt="" width="41" height="56"> | [**Helot Javelinmen**](/Tarnholm/ris-wiki/wiki/units-helot_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/helot_slingers.png" alt="" width="41" height="56"> | [**Helot Slingers**](/Tarnholm/ris-wiki/wiki/units-helot_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perioikoi_hoplites.png" alt="" width="41" height="56"> | [**Perioikoi Hoplites**](/Tarnholm/ris-wiki/wiki/units-perioikoi_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,823 | 667 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_cavalry.png" alt="" width="41" height="56"> | [**Spartan Cavalry**](/Tarnholm/ris-wiki/wiki/units-spartan_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,491 | 600 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_general.png" alt="" width="41" height="56"> | [**Spartan General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-spartan_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 16,327 | 224 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_homoioi.png" alt="" width="41" height="56"> | [**Spartan Homoioi**](/Tarnholm/ris-wiki/wiki/units-spartan_homoioi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,770 | 1,014 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_krypteia.png" alt="" width="41" height="56"> | [**Spartan Krypteia**](/Tarnholm/ris-wiki/wiki/units-spartan_krypteia) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,786 | 654 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_krypteia.png" alt="" width="41" height="56"> | [**Spartan Krypteia**](/Tarnholm/ris-wiki/wiki/units-spartan_krypteia) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,789 | 655 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_skiritai.png" alt="" width="41" height="56"> | [**Spartan Skiritai**](/Tarnholm/ris-wiki/wiki/units-spartan_skiritai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,737 | 636 |
 
 </div>

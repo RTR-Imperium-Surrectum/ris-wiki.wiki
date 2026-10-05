@@ -29,17 +29,17 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 35 | `██████████` 96% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 20 | `█████·····` 49% |
+| Defence | 35 | `██████····` 57% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,691 dn | `████████··` 76% |
-| Upkeep per turn | 1,083 dn | `█████████·` 92% |
+| Recruitment cost | 2,691 dn | `████████··` 75% |
+| Upkeep per turn | 1,083 dn | `█████████·` 93% |
 | Turns to recruit | 4 |  |
 
 </div>

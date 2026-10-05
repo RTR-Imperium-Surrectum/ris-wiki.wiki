@@ -1,6 +1,6 @@
 # Tyndaris
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -37,12 +37,12 @@ The settlement of the region of **[Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-T
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 804 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,154 | 422 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,159 | 424 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,082 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,647 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,343 | 541 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,346 | 542 |
 
 </div>
 
@@ -52,9 +52,9 @@ The settlement of the region of **[Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-T
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,635 | 598 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_hoplites.png" alt="" width="41" height="56"> | [**Syracusan Hoplites**](/Tarnholm/ris-wiki/wiki/units-syracusan_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 941 | 344 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,636 | 599 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_hoplites.png" alt="" width="41" height="56"> | [**Syracusan Hoplites**](/Tarnholm/ris-wiki/wiki/units-syracusan_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_neaniskoi.png" alt="" width="41" height="56"> | [**Syracusan Neaniskoi**](/Tarnholm/ris-wiki/wiki/units-syracusan_neaniskoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,313 | 481 |
 
 </div>

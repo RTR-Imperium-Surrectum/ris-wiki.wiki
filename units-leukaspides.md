@@ -16,18 +16,18 @@ The Leukaspides ("White Shields") appear as the second corps of the Antigonid Ph
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 19 | `██████████` 97% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 19 | `█████████·` 92% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 24 | `███·······` 27% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,923 dn | `█████·····` 46% |
-| Upkeep per turn | 774 dn | `███████···` 74% |
+| Upkeep per turn | 774 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
 
 </div>

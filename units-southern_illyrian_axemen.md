@@ -24,18 +24,18 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 32 | `█████·····` 50% |
-|   · armour | 3 | `██········` 22% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,678 dn | `███·······` 31% |
-| Upkeep per turn | 614 dn | `█████·····` 47% |
+| Recruitment cost | 1,680 dn | `███·······` 31% |
+| Upkeep per turn | 615 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 15 | 9 |
 | Charge bonus | 13 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

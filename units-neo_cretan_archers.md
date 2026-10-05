@@ -28,17 +28,17 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
-|   · armour | 7 | `████······` 43% |
+|   · armour | 7 | `████······` 42% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,591 dn | `██········` 24% |
+| Recruitment cost | 1,591 dn | `██········` 23% |
 | Upkeep per turn | 582 dn | `████······` 36% |
 | Turns to recruit | 3 |  |
 
@@ -70,7 +70,6 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

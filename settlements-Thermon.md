@@ -1,6 +1,6 @@
 # Thermon
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,14 +38,14 @@ The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aito
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_cavalry.png" alt="" width="41" height="56"> | [**Aitolian Cavalry**](/Tarnholm/ris-wiki/wiki/units-aitolian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,444 | 984 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_cavalry.png" alt="" width="41" height="56"> | [**Aitolian Cavalry**](/Tarnholm/ris-wiki/wiki/units-aitolian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,447 | 985 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_epilektoi.png" alt="" width="41" height="56"> | [**Aitolian Epilektoi**](/Tarnholm/ris-wiki/wiki/units-aitolian_epilektoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,030 | 743 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_general.png" alt="" width="41" height="56"> | [**Aitolian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-aitolian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,683 | 71 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_general.png" alt="" width="41" height="56"> | [**Aitolian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-aitolian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,689 | 71 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_hoplites.png" alt="" width="41" height="56"> | [**Aitolian Hoplites**](/Tarnholm/ris-wiki/wiki/units-aitolian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,593 | 583 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_peltasts.png" alt="" width="41" height="56"> | [**Aitolian Peltasts**](/Tarnholm/ris-wiki/wiki/units-aitolian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,401 | 513 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_prodromoi.png" alt="" width="41" height="56"> | [**Aitolian Prodromoi**](/Tarnholm/ris-wiki/wiki/units-aitolian_prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,623 | 653 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_slingers.png" alt="" width="41" height="56"> | [**Aitolian Slingers**](/Tarnholm/ris-wiki/wiki/units-aitolian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,271 | 465 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thureophoroi.png" alt="" width="41" height="56"> | [**Aitolian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,572 | 575 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_peltasts.png" alt="" width="41" height="56"> | [**Aitolian Peltasts**](/Tarnholm/ris-wiki/wiki/units-aitolian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,407 | 515 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_prodromoi.png" alt="" width="41" height="56"> | [**Aitolian Prodromoi**](/Tarnholm/ris-wiki/wiki/units-aitolian_prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,626 | 655 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_slingers.png" alt="" width="41" height="56"> | [**Aitolian Slingers**](/Tarnholm/ris-wiki/wiki/units-aitolian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,302 | 477 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thureophoroi.png" alt="" width="41" height="56"> | [**Aitolian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 576 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 
 </div>
@@ -59,7 +59,7 @@ The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aito
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_aspidophoroi.png" alt="" width="41" height="56"> | [**Aitolian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,507 | 1,009 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thorakitai.png" alt="" width="41" height="56"> | [**Aitolian Thorakitai**](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,829 | 669 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thorakitai.png" alt="" width="41" height="56"> | [**Aitolian Thorakitai**](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,831 | 670 |
 
 </div>
 

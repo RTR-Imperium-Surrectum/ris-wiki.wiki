@@ -16,29 +16,27 @@ Rhodes was one of the major and most successful naval powers of the Hellenistic 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 9 | `█████·····` 51% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,908 dn | `█████·····` 45% |
-| Upkeep per turn | 698 dn | `██████····` 64% |
+| Recruitment cost | 1,909 dn | `█████·····` 45% |
+| Upkeep per turn | 699 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 12 against 11.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 12 |
+| Attack | 12 | 12 |
 | Charge bonus | 11 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

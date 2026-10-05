@@ -30,13 +30,13 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
@@ -72,7 +72,6 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

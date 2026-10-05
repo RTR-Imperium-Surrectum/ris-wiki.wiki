@@ -22,29 +22,29 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 80% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,522 dn | `███████···` 72% |
-| Upkeep per turn | 923 dn | `█████████·` 86% |
+| Recruitment cost | 2,526 dn | `███████···` 71% |
+| Upkeep per turn | 878 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 18 against 15.
+> Its **secondary** attack is the stronger one: 18 against 17.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 18 |
+| Attack | 17 | 18 |
 | Charge bonus | 24 | 30 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

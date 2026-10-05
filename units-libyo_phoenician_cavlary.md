@@ -17,17 +17,17 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 31 | `█████·····` 46% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,941 dn | `█████·····` 47% |
-| Upkeep per turn | 781 dn | `████████··` 75% |
+| Upkeep per turn | 781 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>

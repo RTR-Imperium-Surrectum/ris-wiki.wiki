@@ -1,6 +1,6 @@
 # Water sources
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 A region's water source. A river, lake, springs or oasis lets you build irrigated farming and
 the Large Colony; an aquifer feeds the qanat chain instead. Having any of them rules the

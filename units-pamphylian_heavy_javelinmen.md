@@ -26,17 +26,17 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 28 | `████······` 38% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 2 | `███·······` 26% |
+| Defence | 27 | `████······` 35% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,097 dn | `█·········` 6% |
+| Recruitment cost | 1,099 dn | `█·········` 6% |
 | Upkeep per turn | 402 dn | `██········` 15% |
 | Turns to recruit | 3 |  |
 
@@ -46,22 +46,22 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
-| Charge bonus | 2 | 5 |
+| Attack | 11 | 4 |
+| Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
+| Total | 27 | — |
 | Armour | 10 | — |
-| Defence skill | 16 | — |
+| Defence skill | 15 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -69,7 +69,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / -1 / 7 / -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

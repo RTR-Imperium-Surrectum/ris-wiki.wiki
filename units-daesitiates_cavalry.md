@@ -35,16 +35,16 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,112 dn | `█·········` 6% |
+| Recruitment cost | 1,113 dn | `█·········` 6% |
 | Upkeep per turn | 448 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
@@ -54,7 +54,7 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 8 |
+| Attack | 10 | 8 |
 | Charge bonus | 13 | 13 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

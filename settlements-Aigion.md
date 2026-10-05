@@ -1,6 +1,6 @@
 # Aigion
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,16 +39,16 @@ The settlement of the region of **[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achai
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi.png" alt="" width="41" height="56"> | [**Achaian Epilektoi**](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,068 | 757 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_epilektoi.png" alt="" width="41" height="56"> | [**Achaian Epilektoi**](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,071 | 758 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general.png" alt="" width="41" height="56"> | [**Achaian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-achaian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,734 | 71 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_hoplites.png" alt="" width="41" height="56"> | [**Achaian Hoplites**](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,823 | 667 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_peltast.png" alt="" width="41" height="56"> | [**Achaian Peltasts**](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,058 | 387 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_slingers.png" alt="" width="41" height="56"> | [**Achaian Slingers**](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,853 | 678 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_peltast.png" alt="" width="41" height="56"> | [**Achaian Peltasts**](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,062 | 389 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_slingers.png" alt="" width="41" height="56"> | [**Achaian Slingers**](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,899 | 695 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_xystophoroi.png" alt="" width="41" height="56"> | [**Achaian Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,773 | 714 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/foreign_thureophoroi.png" alt="" width="41" height="56"> | [**Foreign Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,666 | 610 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/foreign_thureophoroi.png" alt="" width="41" height="56"> | [**Foreign Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,668 | 610 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 
 </div>
 

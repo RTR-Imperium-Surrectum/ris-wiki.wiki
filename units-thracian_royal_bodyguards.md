@@ -17,16 +17,16 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 11 | `████······` 44% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 39 | `███████···` 71% |
+| Defence | 39 | `███████···` 70% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 15 | `█████████·` 90% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,526 dn | `█████████·` 94% |
+| Recruitment cost | 4,529 dn | `█████████·` 94% |
 | Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
@@ -36,7 +36,7 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 26 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

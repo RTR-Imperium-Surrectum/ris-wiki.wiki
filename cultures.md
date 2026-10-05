@@ -1,6 +1,6 @@
 # Cultures
 
-[← all factions](/Tarnholm/ris-wiki/wiki/factions) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all factions](/Tarnholm/ris-wiki/wiki/factions) · [regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Every faction belongs to a culture. On top of a faction's own roster, its culture decides some
 of the buildings it can put up and the units it can raise, and what its agents and forts cost.

@@ -16,14 +16,14 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 16 | `█·········` 7% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 16 | `█·········` 6% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 7 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,592 dn | `███████···` 73% |

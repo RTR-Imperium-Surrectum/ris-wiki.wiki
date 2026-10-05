@@ -31,13 +31,13 @@ During the wars of the 2nd century BC, Gortynian horsemen mainly fought as xysto
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 35 | `██████████` 96% |
-| Defence | 32 | `█████·····` 50% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 19 | `█████·····` 45% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,660 dn | `████████··` 75% |

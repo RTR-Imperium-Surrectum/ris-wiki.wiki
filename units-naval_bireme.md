@@ -17,11 +17,11 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 6 | `█·········` 5% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 7 | `█·········` 0% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

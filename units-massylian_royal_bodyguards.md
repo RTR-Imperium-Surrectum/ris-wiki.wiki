@@ -17,13 +17,13 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 33 | `██████████` 95% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 15 | `█████████·` 90% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 4,491 dn | `█████████·` 93% |

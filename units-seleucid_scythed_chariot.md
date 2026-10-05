@@ -53,13 +53,13 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 18 | `█·········` 7% |
-| Attack | 8 | `█·········` 11% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 57% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `█████·····` 45% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 5,468 dn | `██████████` 98% |
@@ -98,7 +98,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 |---|---|
 | Hit points | 1 · scythed chariot 8 |
 | Mount | scythed chariot |
-| Modifier against mounts | horse -35 · elephant -2 · chariot -36 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -8 / -5 / -8 / -5 |
 | Charge distance | 60 |
 | Formations | Square |

@@ -24,17 +24,17 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 25 | `███·······` 29% |
+| Defence | 25 | `███·······` 28% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 1,593 dn | `██········` 24% |
+| Recruitment cost | 1,594 dn | `██········` 23% |
 | Upkeep per turn | 583 dn | `████······` 36% |
 | Turns to recruit | 2 |  |
 
@@ -44,7 +44,7 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 9 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

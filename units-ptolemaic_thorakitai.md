@@ -28,18 +28,18 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,995 dn | `█████·····` 50% |
-| Upkeep per turn | 730 dn | `███████···` 70% |
+| Recruitment cost | 1,998 dn | `█████·····` 49% |
+| Upkeep per turn | 731 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -48,7 +48,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 11 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -62,17 +62,17 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 581 dn | `████······` 35% |
+| Upkeep per turn | 582 dn | `████······` 36% |
 
 </div>
 
@@ -80,7 +80,7 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 9 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

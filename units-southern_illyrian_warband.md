@@ -26,18 +26,18 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 30 | `████······` 43% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,553 dn | `██········` 21% |
-| Upkeep per turn | 568 dn | `███·······` 33% |
+| Recruitment cost | 1,554 dn | `██········` 21% |
+| Upkeep per turn | 569 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 6 |
+| Attack | 7 | 6 |
 | Charge bonus | 3 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

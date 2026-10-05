@@ -26,17 +26,17 @@ Despite their extensive military contributions, the Paeligni remained politicall
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 4 | `█████·····` 49% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 404 dn | `██········` 15% |
+| Upkeep per turn | 406 dn | `██········` 15% |
 
 </div>
 
@@ -44,7 +44,7 @@ Despite their extensive military contributions, the Paeligni remained politicall
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 7 |
+| Attack | 13 | 7 |
 | Charge bonus | 3 | 6 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

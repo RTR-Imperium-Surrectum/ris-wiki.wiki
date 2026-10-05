@@ -28,17 +28,17 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 7 | `█████████·` 92% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 845 dn | `████████··` 81% |
+| Upkeep per turn | 847 dn | `████████··` 82% |
 
 </div>
 
@@ -46,7 +46,7 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 12 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

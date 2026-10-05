@@ -18,18 +18,18 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,012 dn | `█·········` 5% |
-| Upkeep per turn | 370 dn | `█·········` 12% |
+| Recruitment cost | 1,017 dn | `█·········` 4% |
+| Upkeep per turn | 372 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -38,7 +38,7 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 11 | 4 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · simple |
 | Damage | piercing | piercing |

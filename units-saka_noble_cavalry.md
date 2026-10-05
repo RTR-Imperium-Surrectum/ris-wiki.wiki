@@ -17,17 +17,17 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 40 | `██████████` 99% |
-| Defence | 36 | `██████····` 62% |
+| Defence | 36 | `██████····` 61% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,564 dn | `█████████·` 90% |
-| Upkeep per turn | 1,435 dn | `██████████` 98% |
+| Upkeep per turn | 1,363 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>

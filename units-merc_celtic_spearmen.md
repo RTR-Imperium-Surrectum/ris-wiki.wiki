@@ -18,17 +18,17 @@ Celtic armies were formed from among nobles, warriors and commoners. The spearme
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 28 | `████······` 38% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 546 dn | `███·······` 26% |
+| Upkeep per turn | 519 dn | `██········` 23% |
 
 </div>
 

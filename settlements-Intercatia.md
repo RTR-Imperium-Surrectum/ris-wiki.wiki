@@ -1,6 +1,6 @@
 # Intercatia
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,11 +38,11 @@ The settlement of the region of **[Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,707 | 687 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,562 | 572 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,292 | 473 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,708 | 688 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,563 | 572 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,322 | 484 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/Tarnholm/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,481 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,506 | 551 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,507 | 552 |
 
 </div>
 

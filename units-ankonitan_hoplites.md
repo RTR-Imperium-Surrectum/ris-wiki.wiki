@@ -24,18 +24,18 @@ Before the Roman period, Ankon barely had any military capabilities. Nonetheless
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 10 | `██████····` 55% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,676 dn | `███·······` 30% |
-| Upkeep per turn | 613 dn | `█████·····` 46% |
+| Recruitment cost | 1,679 dn | `███·······` 31% |
+| Upkeep per turn | 615 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Before the Roman period, Ankon barely had any military capabilities. Nonetheless
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 14 | 9 |
 | Charge bonus | 11 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

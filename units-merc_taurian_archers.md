@@ -44,17 +44,17 @@ Therefore, the Taurian archers in RIS are armed with Scythian composite bows and
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 26 | `███·······` 32% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 473 dn | `██········` 19% |
+| Upkeep per turn | 449 dn | `██········` 17% |
 
 </div>
 
@@ -84,7 +84,7 @@ Therefore, the Taurian archers in RIS are armed with Scythian composite bows and
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -1,6 +1,6 @@
 # Cornus
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -41,19 +41,19 @@ The settlement of the region of **[Balaria](/Tarnholm/ris-wiki/wiki/regions-Bala
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,707 | 687 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,562 | 572 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallaecian_elite_infantry.png" alt="" width="41" height="56"> | [**Iberian Elite Infantry**](/Tarnholm/ris-wiki/wiki/units-gallaecian_elite_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,467 | 903 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,708 | 688 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,563 | 572 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallaecian_elite_infantry.png" alt="" width="41" height="56"> | [**Iberian Elite Infantry**](/Tarnholm/ris-wiki/wiki/units-gallaecian_elite_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,469 | 904 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtiberian_noble_bodyguards.png" alt="" width="41" height="56"> | [**Iberian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-celtiberian_noble_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,583 | 69 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_chosen_infantry.png" alt="" width="41" height="56"> | [**Iberian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-iberian_chosen_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,142 | 784 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_chosen_infantry.png" alt="" width="41" height="56"> | [**Iberian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-iberian_chosen_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,143 | 784 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtiberian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-celtiberian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,392 | 875 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers.png" alt="" width="41" height="56"> | [**Iberian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-iberian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,029 | 377 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,292 | 473 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers.png" alt="" width="41" height="56"> | [**Iberian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-iberian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,033 | 378 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,322 | 484 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/Tarnholm/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,481 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,506 | 551 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,507 | 552 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56"> | [**Sardinian Archers**](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,464 | 536 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Scutarii Cavalry**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,270 | 914 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_swordsmen.png" alt="" width="41" height="56"> | [**Scutarii Spearmen**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Scutarii Cavalry**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,271 | 914 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_swordsmen.png" alt="" width="41" height="56"> | [**Scutarii Spearmen**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 614 |
 
 </div>
 

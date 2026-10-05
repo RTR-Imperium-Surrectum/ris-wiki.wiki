@@ -26,17 +26,17 @@ Even though the Pontic kingdom reached its greatest extent and military capacity
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,019 dn | `█████·····` 50% |
+| Recruitment cost | 2,019 dn | `█████·····` 51% |
 | Upkeep per turn | 739 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
 

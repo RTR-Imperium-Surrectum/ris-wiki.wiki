@@ -29,17 +29,17 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 34 | `██████····` 55% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,107 dn | `█████·····` 54% |
-| Upkeep per turn | 848 dn | `████████··` 81% |
+| Upkeep per turn | 848 dn | `████████··` 82% |
 | Turns to recruit | 3 |  |
 
 </div>

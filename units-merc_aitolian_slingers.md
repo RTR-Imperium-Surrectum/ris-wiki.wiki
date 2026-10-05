@@ -30,17 +30,17 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 9 | `█·········` 3% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 465 dn | `██········` 18% |
+| Upkeep per turn | 477 dn | `██········` 18% |
 
 </div>
 
@@ -48,12 +48,12 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

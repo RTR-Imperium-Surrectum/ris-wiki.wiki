@@ -17,17 +17,17 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 37 | `██████████` 98% |
-| Defence | 39 | `███████···` 71% |
+| Defence | 39 | `███████···` 70% |
 |   · armour | 18 | `██████████` 97% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 5,326 dn | `██████████` 98% |
-| Upkeep per turn | 80 dn | `█·········` 5% |
+| Upkeep per turn | 76 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>

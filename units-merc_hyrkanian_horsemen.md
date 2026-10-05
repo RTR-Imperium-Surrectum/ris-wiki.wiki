@@ -19,16 +19,16 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 16 | `███████···` 68% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 4 | `█████·····` 49% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 551 dn | `███·······` 28% |
+| Upkeep per turn | 552 dn | `███·······` 29% |
 
 </div>
 
@@ -36,7 +36,7 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 16 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

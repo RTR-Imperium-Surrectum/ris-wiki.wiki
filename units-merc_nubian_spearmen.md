@@ -18,17 +18,17 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 28 | `████······` 38% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 546 dn | `███·······` 26% |
+| Upkeep per turn | 546 dn | `███·······` 28% |
 
 </div>
 

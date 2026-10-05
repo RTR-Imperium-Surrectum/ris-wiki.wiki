@@ -29,13 +29,13 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 19 | `█████·····` 45% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,117 dn | `█████·····` 54% |

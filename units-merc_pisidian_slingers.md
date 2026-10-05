@@ -18,18 +18,18 @@ The Pisidian Slingers are slingers.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,905 dn | `████······` 44% |
-| Upkeep per turn | 465 dn | `██········` 18% |
+| Recruitment cost | 1,950 dn | `█████·····` 47% |
+| Upkeep per turn | 476 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -38,12 +38,12 @@ The Pisidian Slingers are slingers.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

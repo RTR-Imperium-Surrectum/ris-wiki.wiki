@@ -16,18 +16,18 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 7 | `█████████·` 92% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,028 dn | `████████··` 83% |
-| Upkeep per turn | 1,108 dn | `█████████·` 93% |
+| Recruitment cost | 3,030 dn | `████████··` 84% |
+| Upkeep per turn | 1,109 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -36,7 +36,7 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 10 |
+| Attack | 19 | 10 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

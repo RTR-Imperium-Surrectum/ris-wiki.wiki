@@ -1,6 +1,6 @@
 # Fregellae
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,10 +36,10 @@ The settlement of the region of **[Latium Novum](/Tarnholm/ris-wiki/wiki/regions
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,029 | 817 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 712 | 261 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 633 | 232 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,032 | 818 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 729 | 267 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 636 | 233 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 809 | 296 |
 
 </div>
 

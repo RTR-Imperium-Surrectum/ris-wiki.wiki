@@ -24,18 +24,18 @@ While it is unclear in what style the Athamanian infantry fought, the military t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,263 dn | `█·········` 9% |
-| Upkeep per turn | 462 dn | `██········` 18% |
+| Recruitment cost | 1,268 dn | `█·········` 9% |
+| Upkeep per turn | 464 dn | `██········` 18% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -44,7 +44,7 @@ While it is unclear in what style the Athamanian infantry fought, the military t
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 6 |
+| Attack | 13 | 6 |
 | Charge bonus | 3 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

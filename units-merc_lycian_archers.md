@@ -34,17 +34,17 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 20 | `██········` 19% |
-|   · armour | 11 | `███████···` 65% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 478 dn | `██········` 20% |
+| Upkeep per turn | 478 dn | `██········` 19% |
 
 </div>
 
@@ -74,7 +74,6 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

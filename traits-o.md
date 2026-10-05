@@ -1160,9 +1160,9 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | public order from garrison above 10 · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has less than Governor's Palace · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · not under siege · 10% chance · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | public order from garrison above 14 · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has Governor's Palace · distance to the capital above 80 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · in his own faction's lands |
-| ending a turn in a settlement | loses 1 | 100% | public order from garrison below 11 · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has less than Governor's Palace · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · not under siege · 10% chance · public order from garrison above 10 |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has Governor's Palace · distance to the capital above 80 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · public order from garrison above 14 |
+| ending a turn in a settlement | loses 1 | 100% | has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · public order from garrison below 11 |
 | at the end of the character's turn | loses 1 | 100% | ended the turn outside a settlement · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) at level 1 |
 | at the end of the character's turn | loses 2 | 100% | ended the turn outside a settlement · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) at level 2 |
 

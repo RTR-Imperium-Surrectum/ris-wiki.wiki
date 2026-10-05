@@ -102,7 +102,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Happy
 | after a battle | +1 | 15% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · won the battle |
 | after a battle | +1 | 50% | is a general · in his own faction's lands · won the battle · has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · killed over 50% of the enemy (plus hidden conditions) |
 | after a battle | +1 | 20% | is a general · in his own faction's lands · won the battle · has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · killed over 50% of the enemy (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · taxes at High or above · in his own faction's lands · is not the faction leader |
+| ending a turn in a settlement | +1 | 3% | in his own faction's lands · has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · taxes at High or above · is not the faction leader |
 | on enslaving a captured city | +1 | 4% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · is not the faction leader |
 | on exterminating a captured city | +8 | 60% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · is not the faction leader (plus hidden conditions) |
 
@@ -231,7 +231,7 @@ Retinue whose arrival is tied to this trait: [Bematist](/Tarnholm/ris-wiki/wiki/
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
-| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | on coming of age | +3 | 8% | hidden conditions only |
 | at the end of the character's turn | +1 | 5% | ended the turn outside a settlement · over 80% of his movement left · in barbarian lands · 10% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | in enemy lands · under 20% of his movement left · Management 4 or more (plus hidden conditions) |
@@ -289,7 +289,7 @@ Retinue whose arrival is tied to this trait: [Strategist](/Tarnholm/ris-wiki/wik
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 4% | outside his own faction's lands · is a general · in enemy lands · 30% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
@@ -484,7 +484,7 @@ Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki
 | when offered for adoption as a man of the hour | +5 | 4% | has less than level 5 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 10% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
 | after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
@@ -529,8 +529,8 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses 1 | 100% | has [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) |
-| at the end of the character's turn | +1 | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · 40% chance · not besieging · of Roman culture · in enemy lands · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · of Roman culture · 40% chance · not besieging · in enemy lands · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · 40% chance · not besieging · of Roman culture · in enemy lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · of Roman culture · 40% chance · not besieging · in enemy lands |
 
 </details>
 
@@ -675,7 +675,7 @@ Appears on family members (generals, governors, leaders) · at most **1** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | does not have [Highly Educated](/Tarnholm/ris-wiki/wiki/traits-h#highly-educated) · does not have [Constant Cough](/Tarnholm/ris-wiki/wiki/traits-c#constant-cough) · does not have [Wise](/Tarnholm/ris-wiki/wiki/traits-w#wise) · is not the faction leader · does not have [Blessed](/Tarnholm/ris-wiki/wiki/traits-b#blessed) · does not have [Descendant of Herakles](/Tarnholm/ris-wiki/wiki/traits-d#descendant-of-herakles) · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · does not have [Highly Educated](/Tarnholm/ris-wiki/wiki/traits-h#highly-educated) · does not have [Constant Cough](/Tarnholm/ris-wiki/wiki/traits-c#constant-cough) · does not have [Wise](/Tarnholm/ris-wiki/wiki/traits-w#wise) · is not the faction leader · does not have [Blessed](/Tarnholm/ris-wiki/wiki/traits-b#blessed) · does not have [Descendant of Herakles](/Tarnholm/ris-wiki/wiki/traits-d#descendant-of-herakles) (plus hidden conditions) |
 
 </details>
 
@@ -695,7 +695,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses 1 | 100% | has [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) · treasury above 600 |
-| at the end of the character's turn | +1 | 5% | is a general · in enemy lands · treasury below 500 · does not have [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) · in his own faction's lands |
+| at the end of the character's turn | +1 | 5% | in his own faction's lands · is a general · in enemy lands · treasury below 500 · does not have [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) |
 
 </details>
 

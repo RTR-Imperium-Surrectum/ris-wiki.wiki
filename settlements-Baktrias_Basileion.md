@@ -1,6 +1,6 @@
 # Baktrias Basileion
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,15 +38,15 @@ The settlement of the region of **[Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_chalkaspides.png" alt="" width="41" height="56"> | [**Bactrian Chalkaspides**](/Tarnholm/ris-wiki/wiki/units-baktrian_chalkaspides) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,007 | 735 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general.png" alt="" width="41" height="56"> | [**Bactrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-baktrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,489 | 83 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_hoplites.png" alt="" width="41" height="56"> | [**Bactrian Hoplites**](/Tarnholm/ris-wiki/wiki/units-baktrian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,775 | 650 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bactrian_xystophoroi.png" alt="" width="41" height="56"> | [**Bactrian Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-bactrian_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,142 | 862 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 
 </div>
 

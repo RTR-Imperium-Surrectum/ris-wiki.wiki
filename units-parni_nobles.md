@@ -17,17 +17,17 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 32 | `█████·····` 50% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 18 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,916 dn | `█████████·` 91% |
-| Upkeep per turn | 1,577 dn | `██████████` 99% |
+| Recruitment cost | 3,933 dn | `█████████·` 92% |
+| Upkeep per turn | 1,583 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
+| Attack | 13 | 11 |
 | Charge bonus | 26 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

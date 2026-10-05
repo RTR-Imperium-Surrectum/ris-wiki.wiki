@@ -18,18 +18,18 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 18 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 47 | `█████████·` 92% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 32 | `██████████` 97% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,357 dn | `██████····` 63% |
-| Upkeep per turn | 863 dn | `████████··` 83% |
+| Recruitment cost | 2,360 dn | `██████····` 63% |
+| Upkeep per turn | 864 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -38,7 +38,7 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 10 |
+| Attack | 17 | 10 |
 | Charge bonus | 18 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

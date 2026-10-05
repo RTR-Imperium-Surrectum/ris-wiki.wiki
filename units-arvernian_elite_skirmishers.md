@@ -16,18 +16,18 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 4 | `█████·····` 49% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,300 dn | `█·········` 10% |
-| Upkeep per turn | 476 dn | `██········` 19% |
+| Recruitment cost | 1,305 dn | `█·········` 10% |
+| Upkeep per turn | 454 dn | `██········` 17% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 6 |
+| Attack | 13 | 6 |
 | Charge bonus | 7 | 7 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,6 +59,7 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 | | |
 |---|---|
 | Hit points | 1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

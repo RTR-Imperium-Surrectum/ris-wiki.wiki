@@ -1,6 +1,6 @@
 # Malaca
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,10 +39,10 @@ The settlement of the region of **[Malaka](/Tarnholm/ris-wiki/wiki/regions-Malak
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,707 | 687 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,562 | 572 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,292 | 473 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,506 | 551 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/Tarnholm/ris-wiki/wiki/units-caetrati_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,708 | 688 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/Tarnholm/ris-wiki/wiki/units-caetrati_swordsmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,563 | 572 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,322 | 484 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,507 | 552 |
 
 </div>
 
@@ -52,11 +52,11 @@ The settlement of the region of **[Malaka](/Tarnholm/ris-wiki/wiki/regions-Malak
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_light_infantry.png" alt="" width="41" height="56"> | [**Libyan Light Infantry**](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,622 | 594 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_skirmishers.png" alt="" width="41" height="56"> | [**Libyan Skirmishers**](/Tarnholm/ris-wiki/wiki/units-libyan_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,012 | 370 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_slingers.png" alt="" width="41" height="56"> | [**Libyan Slingers**](/Tarnholm/ris-wiki/wiki/units-libyan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 915 | 335 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_light_infantry.png" alt="" width="41" height="56"> | [**Libyan Light Infantry**](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,623 | 594 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_skirmishers.png" alt="" width="41" height="56"> | [**Libyan Skirmishers**](/Tarnholm/ris-wiki/wiki/units-libyan_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,017 | 372 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_slingers.png" alt="" width="41" height="56"> | [**Libyan Slingers**](/Tarnholm/ris-wiki/wiki/units-libyan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 936 | 343 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,326 | 485 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,669 | 672 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 672 |
 
 </div>
 

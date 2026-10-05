@@ -16,18 +16,18 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 14 | `█·········` 6% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 3 | `█·········` 0% |
 |   · shield | 8 | `██████████` 100% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,935 dn | `█████·····` 46% |
-| Upkeep per turn | 708 dn | `███████···` 67% |
+| Recruitment cost | 1,935 dn | `█████·····` 47% |
+| Upkeep per turn | 673 dn | `██████····` 61% |
 | Turns to recruit | 2 |  |
 
 </div>

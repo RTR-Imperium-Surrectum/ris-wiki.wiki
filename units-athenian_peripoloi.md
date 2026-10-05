@@ -16,17 +16,17 @@ To be added
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,270 dn | `█·········` 10% |
+| Recruitment cost | 1,271 dn | `█·········` 9% |
 | Upkeep per turn | 465 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
@@ -36,14 +36,13 @@ To be added
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 7 |
-| Charge bonus | 1 | 3 |
+| Attack | 8 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -59,8 +58,8 @@ To be added
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

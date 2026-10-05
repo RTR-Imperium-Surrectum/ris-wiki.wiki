@@ -16,14 +16,14 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 24 | `█·········` 8% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 24 | `█·········` 7% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 1 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 4,656 dn | `█████████·` 94% |
@@ -62,7 +62,6 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |---|---|
 | Hit points | 1 · elephant african 15 |
 | Mount | elephant african |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
 | Charge distance | 60 |
 | Formations | Square |

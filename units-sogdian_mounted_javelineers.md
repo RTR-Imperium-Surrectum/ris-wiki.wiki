@@ -17,17 +17,17 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 16 | `███████···` 68% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 20 | `██········` 19% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,409 dn | `█·········` 14% |
-| Upkeep per turn | 567 dn | `███·······` 32% |
+| Recruitment cost | 1,412 dn | `█·········` 14% |
+| Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 16 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

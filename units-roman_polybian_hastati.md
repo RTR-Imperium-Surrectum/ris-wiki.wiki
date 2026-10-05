@@ -26,17 +26,17 @@ The hastati’s most famous explicit battle appearance is probably that in the b
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 16 | `███████···` 68% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 9 | `█████·····` 51% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 16 | `███████···` 69% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,358 dn | `█·········` 12% |
+| Recruitment cost | 1,358 dn | `█·········` 11% |
 | Upkeep per turn | 497 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 

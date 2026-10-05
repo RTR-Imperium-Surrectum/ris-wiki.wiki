@@ -16,18 +16,18 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 33 | `██████████` 95% |
-| Defence | 43 | `████████··` 83% |
-|   · armour | 13 | `████████··` 76% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 13 | `████████··` 75% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,218 dn | `██████····` 58% |
-| Upkeep per turn | 812 dn | `████████··` 78% |
+| Recruitment cost | 2,218 dn | `██████····` 57% |
+| Upkeep per turn | 771 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
 
 </div>

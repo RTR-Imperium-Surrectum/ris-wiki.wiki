@@ -16,18 +16,18 @@ The protagonists of history.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 20 | `██········` 19% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 2,260 dn | `██████····` 59% |
-| Upkeep per turn | 552 dn | `███·······` 28% |
+| Recruitment cost | 2,262 dn | `██████····` 59% |
+| Upkeep per turn | 552 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The protagonists of history.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 6 |
+| Attack | 8 | 6 |
 | Charge bonus | 2 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

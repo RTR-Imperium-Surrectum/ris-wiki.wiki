@@ -14,27 +14,25 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 581 dn | `████······` 35% |
+| Upkeep per turn | 553 dn | `███·······` 30% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 13.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 15 |
+| Attack | 15 | 15 |
 | Charge bonus | 15 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

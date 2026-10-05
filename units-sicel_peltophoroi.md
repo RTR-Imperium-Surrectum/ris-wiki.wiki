@@ -24,18 +24,18 @@ This Sicel element is especially present on the selected shield designs, which h
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 3 | `████······` 38% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 4% |
-| Upkeep per turn | 343 dn | `█·········` 12% |
+| Recruitment cost | 941 dn | `█·········` 4% |
+| Upkeep per turn | 344 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ This Sicel element is especially present on the selected shield designs, which h
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
+| Attack | 11 | 6 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

@@ -1,6 +1,6 @@
 # Apameia-Syria
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -43,13 +43,13 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_indian_elephants.png" alt="" width="41" height="56"> | [**Mercenary Indian War Elephants**](/Tarnholm/ris-wiki/wiki/units-merc_indian_elephants) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 6,868 | 1,676 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides.png" alt="" width="41" height="56"> | [**Seleucid Argyraspides**](/Tarnholm/ris-wiki/wiki/units-argyraspides) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,383 | 872 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_chalkaspides.png" alt="" width="41" height="56"> | [**Seleucid Chalkaspides**](/Tarnholm/ris-wiki/wiki/units-seleucid_chalkaspides) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,007 | 735 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_general.png" alt="" width="41" height="56"> | [**Seleucid General's Bodyguard (Early)**](/Tarnholm/ris-wiki/wiki/units-seleucid_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,402 | 82 |
@@ -58,7 +58,7 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_armoured_elephants.png" alt="" width="41" height="56"> | [**Seleucid Indian War Elephants (Heavy)**](/Tarnholm/ris-wiki/wiki/units-seleucid_armoured_elephants) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,737 | 2,100 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_scythed_chariot.png" alt="" width="41" height="56"> | [**Seleucid Scythed Chariots**](/Tarnholm/ris-wiki/wiki/units-seleucid_scythed_chariot) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,468 | 2,001 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi.png" alt="" width="41" height="56"> | [**Seleucid Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,121 | 854 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 
 </div>
 
@@ -72,7 +72,7 @@ The settlement of the region of **[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apam
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed.png" alt="" width="41" height="56"> | [**Seleucid Argyraspides (Reform Swordsmen)**](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,668 | 976 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed.png" alt="" width="41" height="56"> | [**Seleucid Argyraspides (Reform Swordsmen)**](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,671 | 978 |
 
 </div>
 

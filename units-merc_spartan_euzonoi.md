@@ -18,17 +18,17 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 26 | `███·······` 32% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 9 | `███·······` 27% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 444 dn | `██········` 17% |
+| Upkeep per turn | 446 dn | `██········` 17% |
 
 </div>
 
@@ -36,7 +36,7 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 13 | 9 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

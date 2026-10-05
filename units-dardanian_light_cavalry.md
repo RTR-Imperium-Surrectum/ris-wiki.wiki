@@ -27,17 +27,17 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,269 dn | `█·········` 10% |
-| Upkeep per turn | 511 dn | `██········` 22% |
+| Recruitment cost | 1,272 dn | `█·········` 9% |
+| Upkeep per turn | 512 dn | `██········` 22% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
+| Attack | 10 | 6 |
 | Charge bonus | 13 | 20 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

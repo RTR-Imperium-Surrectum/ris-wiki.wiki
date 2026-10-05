@@ -18,8 +18,8 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
@@ -28,8 +28,8 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,244 dn | `█·········` 9% |
-| Upkeep per turn | 303 dn | `█·········` 10% |
+| Recruitment cost | 1,250 dn | `█·········` 9% |
+| Upkeep per turn | 290 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -38,7 +38,7 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 1 |
+| Attack | 9 | 1 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

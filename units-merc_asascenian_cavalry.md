@@ -15,13 +15,13 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 30 | `█████████·` 91% |
 | Defence | 30 | `████······` 43% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 12 | `██████····` 58% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 905 dn | `█████████·` 85% |

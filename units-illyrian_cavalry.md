@@ -27,17 +27,17 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,299 dn | `█·········` 10% |
-| Upkeep per turn | 523 dn | `██········` 23% |
+| Recruitment cost | 1,301 dn | `█·········` 10% |
+| Upkeep per turn | 524 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
+| Attack | 10 | 6 |
 | Charge bonus | 13 | 20 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

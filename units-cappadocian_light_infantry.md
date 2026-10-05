@@ -24,18 +24,18 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 29 | `████······` 40% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 1,595 dn | `██········` 24% |
-| Upkeep per turn | 584 dn | `████······` 36% |
+| Recruitment cost | 1,596 dn | `██········` 24% |
+| Upkeep per turn | 584 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 9 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -1,6 +1,6 @@
 # Nagara-Nysa
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,9 +40,9 @@ The settlement of the region of **[Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gour
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_sparabara.png" alt="" width="41" height="56"> | [**Persian Sparabara**](/Tarnholm/ris-wiki/wiki/units-persian_sparabara) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,634 | 598 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,534 | 561 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,535 | 562 |
 
 </div>
 
@@ -53,12 +53,12 @@ The settlement of the region of **[Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gour
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_archers.png" alt="" width="41" height="56"> | [**Indian Archers**](/Tarnholm/ris-wiki/wiki/units-indian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,006 | 368 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 703 | 257 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,310 | 479 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,356 | 546 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 894 | 327 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 705 | 258 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,311 | 480 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,359 | 547 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 897 | 328 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_spearmen.png" alt="" width="41" height="56"> | [**Indian Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,386 | 507 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,410 | 516 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,411 | 516 |
 
 </div>
 

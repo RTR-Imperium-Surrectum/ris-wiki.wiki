@@ -38,14 +38,14 @@ The historical overview has illustrated how significant the epibatai were in saf
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,127 dn | `██████····` 55% |
@@ -83,7 +83,6 @@ The historical overview has illustrated how significant the epibatai were in saf
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -2 · chariot -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -1,6 +1,6 @@
 # Mersovium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -35,12 +35,12 @@ The settlement of the region of **[Hermunduria](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,650 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 708 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_bodyguard.png" alt="" width="41" height="56"> | [**Suebian Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-suebian_bodyguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,917 | 74 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_freemen_cavalry.png" alt="" width="41" height="56"> | [**Suebian Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,177 | 876 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,651 | 574 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 673 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 833 | 290 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_bodyguard.png" alt="" width="41" height="56"> | [**Suebian Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-suebian_bodyguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,920 | 71 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_freemen_cavalry.png" alt="" width="41" height="56"> | [**Suebian Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,179 | 833 |
 
 </div>
 

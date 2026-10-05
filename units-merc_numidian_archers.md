@@ -18,8 +18,8 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
@@ -28,7 +28,7 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 485 dn | `██········` 20% |
+| Upkeep per turn | 485 dn | `██········` 19% |
 
 </div>
 
@@ -58,7 +58,6 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

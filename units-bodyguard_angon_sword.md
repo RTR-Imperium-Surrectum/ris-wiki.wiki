@@ -19,17 +19,17 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 4,924 dn | `██████████` 96% |
-| Upkeep per turn | 74 dn | `█·········` 3% |
+| Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
 </div>

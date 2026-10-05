@@ -31,13 +31,13 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 19 | `█████·····` 45% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,491 dn | `███████···` 70% |

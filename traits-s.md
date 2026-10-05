@@ -383,10 +383,10 @@ Appears on family members (generals, governors, leaders) · pulls against [Firm 
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has less than level 4 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · 10% chance · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 4 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · 10% chance |
 
 </details>
 
@@ -729,7 +729,7 @@ Appears on family members (generals, governors, leaders).
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses 1 | 100% | has [Seasick](/Tarnholm/ris-wiki/wiki/traits-s#seasick) · not at sea |
-| at the end of the character's turn | +1 | 20% | is a general · in his own faction's lands · does not have [Seasick](/Tarnholm/ris-wiki/wiki/traits-s#seasick) · at sea |
+| at the end of the character's turn | +1 | 20% | in his own faction's lands · is a general · does not have [Seasick](/Tarnholm/ris-wiki/wiki/traits-s#seasick) · at sea |
 
 </details>
 
@@ -2017,10 +2017,10 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is a general · in enemy lands · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · not at sea · in his own faction's lands |
-| at the end of the character's turn | +1 | 2% | ended the turn in an enemy's zone of control · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · not at sea · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | is a general · in enemy lands · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · not at sea · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | ended the turn in an enemy's zone of control · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender) · not at sea · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is a general · in enemy lands · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · not at sea |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · ended the turn in an enemy's zone of control · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · not at sea |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is a general · in enemy lands · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · not at sea |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · ended the turn in an enemy's zone of control · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender) · not at sea |
 | at the end of the character's turn | +1 | 2% | ended the turn in an enemy's zone of control · does not have [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · either has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) or has [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) or has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) or has [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) at level 2 or higher or has [Oblivious about Geography](/Tarnholm/ris-wiki/wiki/traits-o#oblivious-about-geography) at level 2 or higher or has [Poor Ambusher](/Tarnholm/ris-wiki/wiki/traits-p#poor-ambusher) or has [Poor Disciplinarian](/Tarnholm/ris-wiki/wiki/traits-p#poor-disciplinarian) · not at sea · in his own faction's lands |
 
 </details>
@@ -2252,7 +2252,7 @@ Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/an
 | on becoming a father | +1 | 5% | always |
 | on surviving an assassination attempt | +1 | 10% | always |
 | when a building completes in the governed city | +1 | 100% | the building completed is Pottery Kiln (Urban) or a higher level |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · in his own faction's lands · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance |
 | at the end of the character's turn | +1 | 5% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) · 45% chance |
 | at the end of the character's turn | +1 | 1% | has [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) · has less than level 3 of [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) |
 | at the end of the character's turn | +1 | 1% | has [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) |
@@ -2278,8 +2278,8 @@ Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/an
 | when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Leontinoi is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 | when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Leontinoi is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 | when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Leontinoi is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 2% | has [Army Morale: Very High](/Tarnholm/ris-wiki/wiki/traits-a#army-morale-very-high) at level 6 or higher · ended the turn outside a settlement · in his own faction's lands |
-| at the end of the character's turn | +1 | 2% | has [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · in his own faction's lands |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · has [Army Morale: Very High](/Tarnholm/ris-wiki/wiki/traits-a#army-morale-very-high) at level 6 or higher · ended the turn outside a settlement |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · has [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) |
 | after a battle | +1 | 5% | has [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · did not win the battle · in his own faction's lands |
 | ending a turn in a settlement | +1 | 2% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 3 or higher · over 85% of his movement left · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) (plus hidden conditions) |
 | on marriage | +1 | 20% | of Thracian culture · does not have [Bigamous](/Tarnholm/ris-wiki/wiki/traits-b#bigamous) (plus hidden conditions) |
@@ -2663,8 +2663,8 @@ Appears on family members (generals, governors, leaders) · at most **1** charac
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses 1 | 100% | has [Stalled by Weather](/Tarnholm/ris-wiki/wiki/traits-s#stalled-by-weather) |
-| at the end of the character's turn | +1 | 100% | has [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn) · does not have [Stalled by Weather](/Tarnholm/ris-wiki/wiki/traits-s#stalled-by-weather) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · does not have [Misguided by Local Guides](/Tarnholm/ris-wiki/wiki/traits-m#misguided-by-local-guides) · 5% chance · not besieging · in enemy lands · in barbarian lands · in his own faction's lands |
-| at the end of the character's turn | +1 | 100% | has [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · does not have [Stalled by Weather](/Tarnholm/ris-wiki/wiki/traits-s#stalled-by-weather) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · does not have [Misguided by Local Guides](/Tarnholm/ris-wiki/wiki/traits-m#misguided-by-local-guides) · 5% chance · not besieging · in enemy lands · in barbarian lands · in his own faction's lands |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · has [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn) · does not have [Stalled by Weather](/Tarnholm/ris-wiki/wiki/traits-s#stalled-by-weather) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · does not have [Misguided by Local Guides](/Tarnholm/ris-wiki/wiki/traits-m#misguided-by-local-guides) · 5% chance · not besieging · in enemy lands · in barbarian lands |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · has [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · does not have [Stalled by Weather](/Tarnholm/ris-wiki/wiki/traits-s#stalled-by-weather) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · does not have [Misguided by Local Guides](/Tarnholm/ris-wiki/wiki/traits-m#misguided-by-local-guides) · 5% chance · not besieging · in enemy lands · in barbarian lands |
 
 </details>
 
@@ -2762,7 +2762,7 @@ Appears on family members (generals, governors, leaders) · **8** levels. Once i
 | on enslaving a captured city | +1 | 60% | is a general · has less than level 6 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
 | on exterminating a captured city | +2 | 100% | is a general · has less than level 6 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
 | on exterminating a captured city | +1 | 75% | is a general · has less than level 6 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
-| at the end of the character's turn | +1 | 100% | is a general · has less than level 5 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) · outside his own faction's lands |
+| at the end of the character's turn | +1 | 100% | outside his own faction's lands · is a general · has less than level 5 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
 | on devastating land | +1 | 50% | has [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider) at level 2 or higher · has less than level 5 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
 | on devastating land | +1 | 20% | has [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider) at level 2 or higher · has less than level 5 of [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) |
 
@@ -2952,7 +2952,7 @@ Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/
 | on coming of age | +1 | 4% | of Caucasian culture |
 | when the governed city riots | +1 | 5% | not of Roman culture |
 | when the governed city rebels | +1 | 5% | not of Roman culture |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | at the end of the character's turn | +1 | 1% | has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) |
 
 </details>
@@ -3018,7 +3018,7 @@ Retinue whose arrival is tied to this trait: [Priest of Epona](/Tarnholm/ris-wik
 | on coming of age | +1 | 3% | hidden conditions only |
 | on coming of age | +1 | 4% | hidden conditions only |
 | at the end of the character's turn | +1 | 1% | has [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) · has less than level 3 of [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) |
-| at the end of the character's turn | +1 | 1% | 10% chance · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | has [Mercenary Connections](/Tarnholm/ris-wiki/wiki/traits-m#mercenary-connections) at level 3 or higher · has less than level 4 of [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture · 5% chance |
 
 </details>
@@ -3056,10 +3056,10 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | public order from garrison above 10 · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has less than Governor's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | public order from garrison above 14 · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has Governor's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | public order from garrison above 16 · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has Pro-Consul's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · in his own faction's lands |
-| ending a turn in a settlement | loses 1 | 100% | public order from garrison below 11 · has [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has less than Governor's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · public order from garrison above 10 |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has Governor's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · public order from garrison above 14 |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 2 of [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · the settlement has Pro-Consul's Palace · distance to the capital above 100 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · public order from garrison above 16 |
+| ending a turn in a settlement | loses 1 | 100% | has [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) · public order from garrison below 11 |
 | at the end of the character's turn | loses 1 | 100% | ended the turn outside a settlement · has [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) at level 1 |
 | at the end of the character's turn | loses 2 | 100% | ended the turn outside a settlement · has [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) at level 2 |
 
@@ -3355,11 +3355,11 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · in his own faction's lands · 10% chance · has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has at most level 1 of [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) |
-| at the end of the character's turn | +1 | 2% | does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · in his own faction's lands · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
-| at the end of the character's turn | +1 | 2% | does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · in his own faction's lands · has [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls) |
-| at the end of the character's turn | +1 | 2% | does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · in his own faction's lands · has [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) at level 2 or higher |
-| at the end of the character's turn | +1 | 2% | does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · in his own faction's lands · has [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) at level 2 or higher |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · 10% chance · has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · has at most level 2 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · has at most level 2 of [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) · has at most level 1 of [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · has [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls) |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · has [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) at level 2 or higher |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · does not have [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) · besieging a settlement · has [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) at level 2 or higher |
 
 </details>
 

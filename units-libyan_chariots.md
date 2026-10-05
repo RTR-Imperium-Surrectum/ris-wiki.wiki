@@ -17,17 +17,17 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
-| Attack | 8 | `█·········` 11% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,111 dn | `█████·····` 54% |
-| Upkeep per turn | 773 dn | `███████···` 74% |
+| Upkeep per turn | 773 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -62,7 +62,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 |---|---|
 | Hit points | 1 · libyan chariot 4 |
 | Mount | libyan chariot |
-| Modifier against mounts | horse -35 · elephant -1 · chariot -35 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
 | Charge distance | 60 |
 | Formations | Square |

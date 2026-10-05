@@ -17,11 +17,11 @@ A quinquireme is a powerful, but lumbering, warship intended for fleet actions. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

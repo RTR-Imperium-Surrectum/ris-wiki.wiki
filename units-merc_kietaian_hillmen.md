@@ -32,18 +32,18 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,932 dn | `█████·····` 46% |
-| Upkeep per turn | 471 dn | `██········` 19% |
+| Recruitment cost | 1,977 dn | `█████·····` 49% |
+| Upkeep per turn | 482 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,12 +52,12 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 6 |
+| Attack | 7 | 6 |
 | Charge bonus | 1 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

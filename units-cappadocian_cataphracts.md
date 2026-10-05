@@ -27,16 +27,16 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 39 | `██████████` 99% |
-| Defence | 36 | `██████····` 62% |
+| Defence | 36 | `██████····` 61% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,061 dn | `█████████·` 85% |
+| Recruitment cost | 3,061 dn | `█████████·` 86% |
 | Upkeep per turn | 1,232 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 

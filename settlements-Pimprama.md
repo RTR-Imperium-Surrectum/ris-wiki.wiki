@@ -1,6 +1,6 @@
 # Pimprama
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,12 +40,12 @@ The settlement of the region of **[Adraistaia](/Tarnholm/ris-wiki/wiki/regions-A
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_archers.png" alt="" width="41" height="56"> | [**Indian Archers**](/Tarnholm/ris-wiki/wiki/units-indian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,006 | 368 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 703 | 257 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,310 | 479 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,356 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 894 | 327 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 705 | 258 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,311 | 480 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,359 | 547 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 897 | 328 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_spearmen.png" alt="" width="41" height="56"> | [**Indian Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,386 | 507 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,410 | 516 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,411 | 516 |
 
 </div>
 

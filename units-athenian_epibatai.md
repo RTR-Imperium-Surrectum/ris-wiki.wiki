@@ -16,29 +16,27 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Defence | 34 | `██████····` 55% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,739 dn | `███·······` 33% |
-| Upkeep per turn | 636 dn | `█████·····` 50% |
+| Recruitment cost | 1,741 dn | `███·······` 34% |
+| Upkeep per turn | 637 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 11 against 10.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 11 |
+| Attack | 11 | 11 |
 | Charge bonus | 10 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

@@ -34,14 +34,14 @@ Over time, the Kyrenaika alternated between being a Ptolemaic province, an indep
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 10 | `██████····` 55% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,470 dn | `███████···` 68% |

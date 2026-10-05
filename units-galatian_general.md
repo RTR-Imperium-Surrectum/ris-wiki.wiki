@@ -17,17 +17,17 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 31 | `█████████·` 93% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 4,802 dn | `██████████` 95% |
-| Upkeep per turn | 72 dn | `█·········` 3% |
+| Upkeep per turn | 69 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
 </div>

@@ -30,18 +30,18 @@ Superior organisation, superior defences, and superior experience in naval siege
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,939 dn | `█████·····` 47% |
-| Upkeep per turn | 710 dn | `███████···` 67% |
+| Recruitment cost | 1,940 dn | `█████·····` 47% |
+| Upkeep per turn | 710 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -50,7 +50,7 @@ Superior organisation, superior defences, and superior experience in naval siege
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 11 |
+| Attack | 12 | 11 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -1,6 +1,6 @@
 # Kremnoi
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,15 +36,15 @@ The settlement of the region of **[Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazy
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general.png" alt="" width="41" height="56"> | [**Armoured Sarmatian General**](/Tarnholm/ris-wiki/wiki/units-armoured_sarmatian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,258 | 79 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="" width="41" height="56"> | [**Sarmatian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-roxolanian_nobles) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,410 | 1,373 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_chosen_archers.png" alt="" width="41" height="56"> | [**Sarmatian Chosen Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_chosen_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,854 | 679 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers.png" alt="" width="41" height="56"> | [**Sarmatian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,755 | 707 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers.png" alt="" width="41" height="56"> | [**Sarmatian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,514 | 1,415 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/siracenian_noble_archers.png" alt="" width="41" height="56"> | [**Siracenian Cavalry**](/Tarnholm/ris-wiki/wiki/units-siracenian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,209 | 1,292 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 522 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56"> | [**Steppe Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,106 | 848 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armoured_sarmatian_general.png" alt="" width="41" height="56"> | [**Armoured Sarmatian General**](/Tarnholm/ris-wiki/wiki/units-armoured_sarmatian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,258 | 75 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="" width="41" height="56"> | [**Sarmatian Cataphracts**](/Tarnholm/ris-wiki/wiki/units-roxolanian_nobles) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,410 | 1,304 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_chosen_archers.png" alt="" width="41" height="56"> | [**Sarmatian Chosen Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_chosen_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,854 | 645 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_horse_archers.png" alt="" width="41" height="56"> | [**Sarmatian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,769 | 677 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_noble_archers.png" alt="" width="41" height="56"> | [**Sarmatian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,530 | 1,350 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/siracenian_noble_archers.png" alt="" width="41" height="56"> | [**Siracenian Cavalry**](/Tarnholm/ris-wiki/wiki/units-siracenian_noble_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,225 | 1,233 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 495 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 522 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56"> | [**Steppe Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,108 | 806 |
 
 </div>
 

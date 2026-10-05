@@ -26,18 +26,18 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,668 dn | `███·······` 30% |
-| Upkeep per turn | 610 dn | `█████·····` 45% |
+| Recruitment cost | 1,670 dn | `███·······` 30% |
+| Upkeep per turn | 611 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 7 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -17,17 +17,17 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 1 | `███·······` 25% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 1 | `██········` 24% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 2,509 dn | `███████···` 71% |
-| Upkeep per turn | 1,010 dn | `█████████·` 89% |
+| Recruitment cost | 2,526 dn | `███████···` 71% |
+| Upkeep per turn | 966 dn | `█████████·` 86% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
+| Attack | 13 | 11 |
 | Charge bonus | 22 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

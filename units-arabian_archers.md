@@ -16,17 +16,17 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 20 | `██········` 19% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,549 dn | `██········` 21% |
+| Recruitment cost | 1,549 dn | `██········` 20% |
 | Upkeep per turn | 567 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 
@@ -58,7 +58,7 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -30,17 +30,17 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 435 dn | `██········` 17% |
+| Upkeep per turn | 437 dn | `██········` 16% |
 
 </div>
 
@@ -48,7 +48,7 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 8 |
+| Attack | 13 | 8 |
 | Charge bonus | 4 | 6 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

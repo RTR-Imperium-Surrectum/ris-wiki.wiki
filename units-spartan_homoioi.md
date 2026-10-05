@@ -18,14 +18,14 @@ These world-famous Spartan Hoplites are armed with a big round aspis shield, mea
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 18 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 58 | `██████████` 100% |
-|   · armour | 11 | `███████···` 65% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 40 | `██████████` 100% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,770 dn | `████████··` 78% |

@@ -16,18 +16,18 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 19 | `██████████` 97% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 20 | `██████████` 98% |
 | Charge bonus | 25 | `████████··` 82% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 3 | `████······` 38% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,467 dn | `███████···` 68% |
-| Upkeep per turn | 903 dn | `█████████·` 85% |
+| Recruitment cost | 2,469 dn | `███████···` 68% |
+| Upkeep per turn | 904 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 19 | 16 |
+| Attack | 20 | 16 |
 | Charge bonus | 25 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

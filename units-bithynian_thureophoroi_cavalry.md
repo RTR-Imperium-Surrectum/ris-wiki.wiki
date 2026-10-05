@@ -33,17 +33,17 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 21 | `████████··` 75% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 21 | `████████··` 76% |
 | Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,635 dn | `███·······` 27% |
-| Upkeep per turn | 658 dn | `██████····` 55% |
+| Recruitment cost | 1,638 dn | `███·······` 27% |
+| Upkeep per turn | 659 dn | `██████····` 56% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,7 +52,7 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 21 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

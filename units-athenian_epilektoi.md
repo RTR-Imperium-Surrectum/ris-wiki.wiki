@@ -16,14 +16,14 @@ The Epilektoi were small in number (possibly only 1000 men), but permanently kep
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 51 | `██████████` 95% |
-|   · armour | 12 | `███████···` 71% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 32 | `██████████` 97% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,149 dn | `██████····` 55% |

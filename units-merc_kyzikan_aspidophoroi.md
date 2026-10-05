@@ -33,17 +33,17 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 24 | `████████··` 80% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 3,129 dn | `█████████·` 86% |
-| Upkeep per turn | 840 dn | `████████··` 80% |
+| Recruitment cost | 3,134 dn | `█████████·` 87% |
+| Upkeep per turn | 841 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -52,7 +52,7 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 24 | 29 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

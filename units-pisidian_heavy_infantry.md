@@ -14,18 +14,18 @@ If you see this: Run!
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 12 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,970 dn | `█████·····` 48% |
-| Upkeep per turn | 721 dn | `███████···` 69% |
+| Recruitment cost | 1,973 dn | `█████·····` 48% |
+| Upkeep per turn | 722 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -34,7 +34,7 @@ If you see this: Run!
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
+| Attack | 16 | 14 |
 | Charge bonus | 12 | 18 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

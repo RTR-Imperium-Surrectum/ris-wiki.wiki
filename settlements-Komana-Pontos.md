@@ -1,6 +1,6 @@
 # Komana-Pontos
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,12 +40,12 @@ The settlement of the region of **[Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/re
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_archers.png" alt="" width="41" height="56"> | [**Cappadocian Archers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,143 | 418 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,948 | 784 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 817 | 299 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 821 | 300 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen.png" alt="" width="41" height="56"> | [**Cappadocian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,486 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,604 | 646 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,595 | 584 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,356 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 913 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,596 | 584 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,359 | 547 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 935 | 342 |
 
 </div>
 

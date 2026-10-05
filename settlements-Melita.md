@@ -1,6 +1,6 @@
 # Melita
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -37,12 +37,12 @@ The settlement of the region of **[Melitene](/Tarnholm/ris-wiki/wiki/regions-Mel
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_archers.png" alt="" width="41" height="56"> | [**Cappadocian Archers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,143 | 418 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,948 | 784 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 817 | 299 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 821 | 300 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen.png" alt="" width="41" height="56"> | [**Cappadocian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,486 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,604 | 646 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,595 | 584 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,356 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 913 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,596 | 584 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,359 | 547 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 935 | 342 |
 
 </div>
 
@@ -52,13 +52,13 @@ The settlement of the region of **[Melitene](/Tarnholm/ris-wiki/wiki/regions-Mel
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 
 </div>
 

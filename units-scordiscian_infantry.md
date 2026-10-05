@@ -16,29 +16,27 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 16 | `███████···` 68% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,602 dn | `██········` 24% |
-| Upkeep per turn | 586 dn | `████······` 37% |
+| Recruitment cost | 1,604 dn | `██········` 24% |
+| Upkeep per turn | 558 dn | `███·······` 31% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 13.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 15 |
+| Attack | 15 | 15 |
 | Charge bonus | 16 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

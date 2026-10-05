@@ -15,11 +15,11 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 7 | `█·········` 9% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 7 | `█·········` 0% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

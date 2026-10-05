@@ -1,6 +1,6 @@
 # Augila
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,11 +38,11 @@ The settlement of the region of **[Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Na
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massylian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Massylian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-massylian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,491 | 68 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,326 | 485 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,669 | 672 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56"> | [**Numidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,170 | 428 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56"> | [**Numidian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,606 | 588 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 672 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56"> | [**Numidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,175 | 430 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56"> | [**Numidian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,608 | 589 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56"> | [**Numidian Royal Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,871 | 1,156 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,276 | 467 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,306 | 478 |
 
 </div>
 

@@ -30,18 +30,18 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,046 dn | `█·········` 5% |
-| Upkeep per turn | 383 dn | `█·········` 14% |
+| Recruitment cost | 1,050 dn | `█·········` 5% |
+| Upkeep per turn | 384 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 9 |
+| Attack | 11 | 9 |
 | Charge bonus | 2 | 8 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

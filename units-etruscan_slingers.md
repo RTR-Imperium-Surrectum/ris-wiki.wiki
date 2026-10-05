@@ -32,18 +32,18 @@ Throughout the Middle Roman Republic (300–100 BC), Etruscan city-states bound 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,160 dn | `█·········` 7% |
-| Upkeep per turn | 425 dn | `██········` 16% |
+| Recruitment cost | 1,188 dn | `█·········` 7% |
+| Upkeep per turn | 435 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,12 +52,12 @@ Throughout the Middle Roman Republic (300–100 BC), Etruscan city-states bound 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

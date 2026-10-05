@@ -24,18 +24,18 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 58% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,340 dn | `██████····` 63% |
-| Upkeep per turn | 856 dn | `████████··` 83% |
+| Recruitment cost | 2,344 dn | `██████····` 63% |
+| Upkeep per turn | 858 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -44,7 +44,7 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 12 |
+| Attack | 17 | 12 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -16,8 +16,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 8 | `█████·····` 47% |
@@ -26,8 +26,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,365 dn | `█·········` 12% |
-| Upkeep per turn | 550 dn | `███·······` 28% |
+| Recruitment cost | 1,366 dn | `█·········` 12% |
+| Upkeep per turn | 550 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,14 +36,13 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 7 |
-| Charge bonus | 1 | 3 |
+| Attack | 8 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -59,8 +58,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

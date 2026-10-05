@@ -16,18 +16,18 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 9 | `███·······` 27% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,770 dn | `███·······` 34% |
-| Upkeep per turn | 648 dn | `█████·····` 52% |
+| Recruitment cost | 1,808 dn | `████······` 38% |
+| Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,12 +36,12 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 4 |
+| Attack | 8 | 4 |
 | Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
-| Projectile | stone | — |
-| Range | 160 | — |
+| Projectile | lead_bullet | — |
+| Range | 170 | — |
 | Ammunition | 25 | — |
 | Properties | Armour-piercing (counts only half the target's armour) | — |
 

@@ -16,17 +16,17 @@ These excellent archers come originally from Syria which has been famous for its
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 24 | `███·······` 27% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,815 dn | `████······` 38% |
+| Recruitment cost | 1,815 dn | `████······` 39% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 4 |  |
 
@@ -58,7 +58,6 @@ These excellent archers come originally from Syria which has been famous for its
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

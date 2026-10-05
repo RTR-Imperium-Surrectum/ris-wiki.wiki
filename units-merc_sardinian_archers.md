@@ -18,17 +18,17 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
-| Charge bonus | 6 | `███·······` 29% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 5 | `████······` 36% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
+| Charge bonus | 6 | `███·······` 28% |
+| Defence | 34 | `██████····` 55% |
+|   · armour | 5 | `████······` 35% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 9 | `███·······` 27% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 536 dn | `██········` 24% |
+| Upkeep per turn | 536 dn | `███·······` 25% |
 
 </div>
 
@@ -60,7 +60,6 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

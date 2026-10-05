@@ -16,18 +16,18 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 80% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 11 | `███████···` 65% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,558 dn | `███████···` 72% |
-| Upkeep per turn | 936 dn | `█████████·` 86% |
+| Recruitment cost | 2,561 dn | `███████···` 72% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 14 |
+| Attack | 17 | 14 |
 | Charge bonus | 24 | 36 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

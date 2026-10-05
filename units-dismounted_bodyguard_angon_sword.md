@@ -19,28 +19,26 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 16 | `███████···` 68% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 14,613 dn | `██████████` 100% |
-| Upkeep per turn | 201 dn | `█·········` 6% |
+| Recruitment cost | 14,623 dn | `██████████` 100% |
+| Upkeep per turn | 191 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 19 against 18.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 19 |
+| Attack | 19 | 19 |
 | Charge bonus | 16 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

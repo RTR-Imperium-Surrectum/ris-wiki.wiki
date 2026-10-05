@@ -1,6 +1,6 @@
 # Trybaktra
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,9 +39,9 @@ The settlement of the region of **[Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56"> | [**Saka Horse Archers**](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,841 | 741 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 522 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56"> | [**Saka Horse Archers**](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,854 | 709 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 495 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 522 |
 
 </div>
 

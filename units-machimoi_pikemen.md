@@ -28,14 +28,14 @@ Though the machimoi are still obscure in sources and documents at the start of t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 9 | `███·······` 27% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,575 dn | `██········` 22% |

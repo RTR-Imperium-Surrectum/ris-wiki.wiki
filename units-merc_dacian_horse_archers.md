@@ -19,16 +19,16 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 800 dn | `████████··` 77% |
+| Upkeep per turn | 765 dn | `███████···` 74% |
 
 </div>
 
@@ -36,7 +36,7 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 8 |
+| Attack | 11 | 8 |
 | Charge bonus | 19 | 24 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

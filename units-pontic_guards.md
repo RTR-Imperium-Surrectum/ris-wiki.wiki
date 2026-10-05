@@ -26,14 +26,14 @@ Hoplites will have been a feature of earlier Pontic armies ever since the first 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,100 dn | `█████·····` 53% |

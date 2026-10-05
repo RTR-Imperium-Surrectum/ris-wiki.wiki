@@ -16,18 +16,18 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 15 | `█·········` 8% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,635 dn | `███·······` 27% |
-| Upkeep per turn | 598 dn | `████······` 40% |
+| Recruitment cost | 1,635 dn | `███·······` 26% |
+| Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -58,7 +58,6 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

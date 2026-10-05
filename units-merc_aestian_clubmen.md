@@ -18,17 +18,17 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 559 dn | `███·······` 30% |
+| Upkeep per turn | 531 dn | `██········` 24% |
 
 </div>
 

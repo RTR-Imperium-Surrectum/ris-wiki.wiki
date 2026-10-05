@@ -26,18 +26,18 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 6 | `████······` 39% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,518 dn | `███████···` 71% |
-| Upkeep per turn | 615 dn | `█████·····` 47% |
+| Upkeep per turn | 615 dn | `█████·····` 46% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -68,7 +68,6 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

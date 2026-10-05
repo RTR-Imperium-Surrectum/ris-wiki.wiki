@@ -16,18 +16,18 @@ These young men make up for their lack of experience with their enthusiasm and l
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 27 | `████······` 35% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,527 dn | `██········` 19% |
-| Upkeep per turn | 559 dn | `███·······` 30% |
+| Recruitment cost | 1,530 dn | `██········` 19% |
+| Upkeep per turn | 560 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ These young men make up for their lack of experience with their enthusiasm and l
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
+| Attack | 12 | 7 |
 | Charge bonus | 2 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

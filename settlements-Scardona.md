@@ -1,6 +1,6 @@
 # Scardona
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,14 +39,14 @@ The settlement of the region of **[Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_marines.png" alt="" width="41" height="56"> | [**Liburnian Marines**](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,787 | 654 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_pirates.png" alt="" width="41" height="56"> | [**Liburnian Pirates**](/Tarnholm/ris-wiki/wiki/units-liburnian_pirates) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 806 | 295 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 614 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_cavalry.png" alt="" width="41" height="56"> | [**Southern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,299 | 523 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,553 | 568 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,503 | 605 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_marines.png" alt="" width="41" height="56"> | [**Liburnian Marines**](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,789 | 655 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_pirates.png" alt="" width="41" height="56"> | [**Liburnian Pirates**](/Tarnholm/ris-wiki/wiki/units-liburnian_pirates) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,681 | 615 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,680 | 615 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_cavalry.png" alt="" width="41" height="56"> | [**Southern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,301 | 524 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,554 | 569 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,659 | 607 |
 
 </div>

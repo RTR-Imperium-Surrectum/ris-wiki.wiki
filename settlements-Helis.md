@@ -1,6 +1,6 @@
 # Helis
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,11 +38,11 @@ The settlement of the region of **[Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regi
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Dacian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,611 | 649 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56"> | [**Getic Archers**](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,430 | 523 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56"> | [**Getic Light Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56"> | [**Getic Peltasts**](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,028 | 376 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56"> | [**Getic Slingers**](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Dacian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,614 | 617 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56"> | [**Getic Archers**](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,430 | 497 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56"> | [**Getic Light Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 564 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56"> | [**Getic Peltasts**](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,032 | 359 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56"> | [**Getic Slingers**](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
 
 </div>
 

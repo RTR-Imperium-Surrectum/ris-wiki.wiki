@@ -22,18 +22,18 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 3 | `████······` 38% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 2,254 dn | `██████····` 59% |
-| Upkeep per turn | 825 dn | `████████··` 79% |
+| Recruitment cost | 2,258 dn | `██████····` 59% |
+| Upkeep per turn | 826 dn | `████████··` 80% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -42,7 +42,7 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 12 |
+| Attack | 17 | 12 |
 | Charge bonus | 15 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

@@ -32,17 +32,17 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 31 | `█████·····` 46% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 2 | `███·······` 26% |
+| Defence | 29 | `████······` 40% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,236 dn | `█·········` 9% |
+| Recruitment cost | 1,234 dn | `█·········` 8% |
 | Upkeep per turn | 452 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
@@ -52,22 +52,22 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 7 |
-| Charge bonus | 3 | 6 |
+| Attack | 13 | 5 |
+| Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
+| Total | 29 | — |
 | Armour | 5 | — |
-| Defence skill | 24 | — |
+| Defence skill | 22 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -75,7 +75,8 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

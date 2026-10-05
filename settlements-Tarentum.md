@@ -1,6 +1,6 @@
 # Tarentum
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -42,17 +42,17 @@ The settlement of the region of **[Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi.png" alt="" width="41" height="56"> | [**Deuteroi**](/Tarnholm/ris-wiki/wiki/units-deuteroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,652 | 605 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,154 | 422 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,159 | 424 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_general.png" alt="" width="41" height="56"> | [**Greek General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-greek_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,803 | 73 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/italiote_epibatai.png" alt="" width="41" height="56"> | [**Italiote Epibatai**](/Tarnholm/ris-wiki/wiki/units-italiote_epibatai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,790 | 655 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/italiote_hoplites.png" alt="" width="41" height="56"> | [**Italiote Hoplites**](/Tarnholm/ris-wiki/wiki/units-italiote_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="" width="41" height="56"> | [**Tarantine Cavalry**](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,980 | 797 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/italiote_epibatai.png" alt="" width="41" height="56"> | [**Italiote Epibatai**](/Tarnholm/ris-wiki/wiki/units-italiote_epibatai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,792 | 656 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/italiote_hoplites.png" alt="" width="41" height="56"> | [**Italiote Hoplites**](/Tarnholm/ris-wiki/wiki/units-italiote_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="" width="41" height="56"> | [**Tarantine Cavalry**](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,982 | 798 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
 </div>

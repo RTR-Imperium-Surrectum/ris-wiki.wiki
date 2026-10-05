@@ -18,18 +18,18 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 6 | `█████████·` 91% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 6 | `█████████·` 89% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,209 dn | `██████····` 57% |
-| Upkeep per turn | 808 dn | `████████··` 78% |
+| Recruitment cost | 2,211 dn | `██████····` 57% |
+| Upkeep per turn | 809 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -38,7 +38,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 12 |
+| Attack | 13 | 12 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

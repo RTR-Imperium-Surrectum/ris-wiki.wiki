@@ -17,16 +17,16 @@ Pisidian Cavalry.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 18 | `████······` 39% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,966 dn | `████████··` 82% |
+| Recruitment cost | 2,966 dn | `████████··` 83% |
 | Upkeep per turn | 796 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 

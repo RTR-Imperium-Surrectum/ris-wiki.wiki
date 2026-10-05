@@ -27,17 +27,17 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 40 | `██████████` 99% |
-| Defence | 38 | `███████···` 69% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 39% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,360 dn | `█████████·` 89% |
-| Upkeep per turn | 1,353 dn | `██████████` 97% |
+| Upkeep per turn | 1,353 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>

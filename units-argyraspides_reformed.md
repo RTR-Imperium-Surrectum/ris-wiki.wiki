@@ -22,18 +22,18 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,668 dn | `████████··` 75% |
-| Upkeep per turn | 976 dn | `█████████·` 87% |
+| Recruitment cost | 2,671 dn | `████████··` 75% |
+| Upkeep per turn | 978 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -42,7 +42,7 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

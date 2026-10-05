@@ -27,13 +27,13 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 8 | `█·········` 11% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 21 | `██········` 22% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 10 | `███·······` 30% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 637 dn | `█████·····` 50% |

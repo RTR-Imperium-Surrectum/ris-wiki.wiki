@@ -12,18 +12,18 @@
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 15% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 18 | `██········` 16% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,526 dn | `██········` 19% |
-| Upkeep per turn | 559 dn | `███·······` 30% |
+| Recruitment cost | 1,526 dn | `██········` 18% |
+| Upkeep per turn | 559 dn | `███·······` 31% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -55,7 +55,6 @@
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

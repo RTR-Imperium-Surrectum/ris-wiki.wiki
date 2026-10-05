@@ -1,6 +1,6 @@
 # Settlement sizes
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 Every settlement in RIS is one of **5** sizes. Its size decides three
 things: what it can build, what it can raise, and how large it is allowed to grow before

@@ -26,18 +26,18 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 12 | `██████····` 58% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,938 dn | `█████·····` 47% |
-| Upkeep per turn | 709 dn | `███████···` 67% |
+| Recruitment cost | 1,939 dn | `█████·····` 47% |
+| Upkeep per turn | 710 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -46,7 +46,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 11 |
+| Attack | 12 | 11 |
 | Charge bonus | 11 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

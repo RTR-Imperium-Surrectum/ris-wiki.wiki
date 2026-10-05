@@ -15,10 +15,10 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 35 | `██████████` 96% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 12 | `███████···` 71% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
@@ -71,7 +71,7 @@
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

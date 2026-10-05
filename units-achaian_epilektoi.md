@@ -26,18 +26,18 @@ At least by 217 BC, then, the federal army had 3,000 foot soldiers designated as
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,068 dn | `█████·····` 52% |
-| Upkeep per turn | 757 dn | `███████···` 73% |
+| Recruitment cost | 2,071 dn | `█████·····` 52% |
+| Upkeep per turn | 758 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -46,7 +46,7 @@ At least by 217 BC, then, the federal army had 3,000 foot soldiers designated as
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 13 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

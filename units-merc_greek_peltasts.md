@@ -18,17 +18,17 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 384 dn | `█·········` 14% |
+| Upkeep per turn | 386 dn | `█·········` 14% |
 
 </div>
 
@@ -36,14 +36,14 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 8 |
-| Charge bonus | 2 | 4 |
+| Attack | 11 | 5 |
+| Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -59,7 +59,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

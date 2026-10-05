@@ -17,17 +17,17 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 23 | `████████··` 79% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 23 | `████████··` 80% |
 | Defence | 27 | `████······` 35% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 12 | `██████····` 58% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,106 dn | `█████·····` 54% |
-| Upkeep per turn | 848 dn | `████████··` 81% |
+| Recruitment cost | 2,108 dn | `█████·····` 54% |
+| Upkeep per turn | 806 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 23 | 30 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

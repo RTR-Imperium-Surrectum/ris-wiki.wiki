@@ -17,17 +17,17 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 35 | `██████····` 57% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 17 | `████······` 36% |
+|   · defence skill | 17 | `████······` 35% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,714 dn | `█████████·` 90% |
-| Upkeep per turn | 1,495 dn | `██████████` 99% |
+| Recruitment cost | 3,726 dn | `█████████·` 91% |
+| Upkeep per turn | 1,500 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 9 |
+| Attack | 12 | 9 |
 | Charge bonus | 27 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
@@ -77,7 +76,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Who can recruit it

@@ -28,14 +28,14 @@ No detailed description of the equipment of Elian Hoplites survives, but one can
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 16 | `███████···` 68% |
-| Defence | 49 | `█████████·` 93% |
-|   · armour | 11 | `███████···` 65% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 16 | `███████···` 69% |
+| Defence | 49 | `█████████·` 94% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 760 dn | `███████···` 73% |

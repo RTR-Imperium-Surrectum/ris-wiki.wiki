@@ -27,17 +27,17 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,365 dn | `██████····` 64% |
-| Upkeep per turn | 952 dn | `█████████·` 87% |
+| Recruitment cost | 2,365 dn | `██████····` 63% |
+| Upkeep per turn | 952 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 
 </div>

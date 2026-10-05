@@ -28,17 +28,17 @@ This would explain why the Achaians used smaller Thureoi than other Greek states
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,666 dn | `███·······` 30% |
+| Recruitment cost | 1,668 dn | `███·······` 30% |
 | Upkeep per turn | 610 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
@@ -48,7 +48,7 @@ This would explain why the Achaians used smaller Thureoi than other Greek states
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 7 | 9 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

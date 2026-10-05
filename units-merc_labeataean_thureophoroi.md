@@ -28,18 +28,18 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 3 | `██········` 22% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,774 dn | `████████··` 78% |
-| Upkeep per turn | 677 dn | `██████····` 61% |
+| Recruitment cost | 2,778 dn | `████████··` 78% |
+| Upkeep per turn | 678 dn | `██████····` 62% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -48,7 +48,7 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 12 |
+| Attack | 16 | 12 |
 | Charge bonus | 11 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

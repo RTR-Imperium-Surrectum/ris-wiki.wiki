@@ -32,18 +32,18 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 19 | `█████·····` 45% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 11 | `████······` 40% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,692 dn | `███·······` 32% |
-| Upkeep per turn | 619 dn | `█████·····` 48% |
+| Recruitment cost | 1,694 dn | `███·······` 32% |
+| Upkeep per turn | 620 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,7 +52,7 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 10 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

@@ -27,17 +27,17 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,356 dn | `█·········` 12% |
-| Upkeep per turn | 546 dn | `███·······` 26% |
+| Recruitment cost | 1,359 dn | `█·········` 11% |
+| Upkeep per turn | 547 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
+| Attack | 10 | 6 |
 | Charge bonus | 15 | 21 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

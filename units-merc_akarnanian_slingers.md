@@ -30,17 +30,17 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 9 | `███·······` 27% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 677 dn | `██████····` 61% |
+| Upkeep per turn | 694 dn | `███████···` 65% |
 
 </div>
 
@@ -48,12 +48,12 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 4 |
+| Attack | 9 | 4 |
 | Charge bonus | 4 | 4 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

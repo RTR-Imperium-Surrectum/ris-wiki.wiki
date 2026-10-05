@@ -1,8 +1,8 @@
-# Brittonic Heavy Spearmen
+# Brittonic Naked Warriors
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen_info.png" alt="Brittonic Heavy Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="Brittonic Heavy Spearmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen_info.png" alt="Brittonic Naked Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="Brittonic Naked Warriors unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
@@ -16,18 +16,18 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 17 | `█████████·` 90% |
-| Charge bonus | 32 | `█████████·` 94% |
-| Defence | 31 | `█████·····` 46% |
-|   · armour | 5 | `████······` 36% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 31 | `█████████·` 93% |
+| Defence | 28 | `████······` 38% |
+|   · armour | 2 | `█·········` 13% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,959 dn | `█████·····` 48% |
-| Upkeep per turn | 717 dn | `███████···` 68% |
+| Recruitment cost | 1,905 dn | `████······` 44% |
+| Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | — |
-| Charge bonus | 32 | — |
+| Charge bonus | 31 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 | Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
@@ -46,8 +46,8 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 5 | — |
+| Total | 28 | — |
+| Armour | 2 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
 
@@ -67,7 +67,7 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.97 |
+| Collision mass per man (1.0 is normal) | 0.91 |
 | Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
 | Default ranks | 5 |
 

@@ -19,17 +19,17 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
-| Attack | 16 | `█████████·` 89% |
-| Charge bonus | 27 | `████████··` 84% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 53 | `██████████` 99% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 34 | `██████████` 98% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 13,750 dn | `██████████` 100% |
-| Upkeep per turn | 189 dn | `█·········` 6% |
+| Upkeep per turn | 179 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
 
 </div>

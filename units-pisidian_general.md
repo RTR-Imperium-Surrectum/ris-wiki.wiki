@@ -17,13 +17,13 @@ These men are Pisidians in general
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 83% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 4,476 dn | `█████████·` 93% |

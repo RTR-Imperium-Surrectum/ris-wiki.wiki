@@ -1,6 +1,6 @@
 # Pelousion
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,8 +40,8 @@ The settlement of the region of **[Pelousiake](/Tarnholm/ris-wiki/wiki/regions-P
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56"> | [**Egyptian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,552 | 568 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_skirmishers.png" alt="" width="41" height="56"> | [**Egyptian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-egyptian_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 789 | 289 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_slingers.png" alt="" width="41" height="56"> | [**Egyptian Slingers**](/Tarnholm/ris-wiki/wiki/units-egyptian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 890 | 326 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_skirmishers.png" alt="" width="41" height="56"> | [**Egyptian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-egyptian_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 792 | 290 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_slingers.png" alt="" width="41" height="56"> | [**Egyptian Slingers**](/Tarnholm/ris-wiki/wiki/units-egyptian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 911 | 333 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,510 | 553 |
 
 </div>
@@ -52,10 +52,10 @@ The settlement of the region of **[Pelousiake](/Tarnholm/ris-wiki/wiki/regions-P
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,522 | 613 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,576 | 577 |
 

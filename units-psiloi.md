@@ -16,8 +16,8 @@ Akontistai were recruited from both the poorer, hilly areas of Greece, the poore
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
@@ -26,8 +26,8 @@ Akontistai were recruited from both the poorer, hilly areas of Greece, the poore
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 804 dn | `█·········` 1% |
-| Upkeep per turn | 294 dn | `█·········` 8% |
+| Recruitment cost | 807 dn | `█·········` 1% |
+| Upkeep per turn | 295 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Akontistai were recruited from both the poorer, hilly areas of Greece, the poore
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 3 |
+| Attack | 10 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · simple |
 | Damage | piercing | piercing |

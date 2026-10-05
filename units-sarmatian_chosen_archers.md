@@ -16,18 +16,18 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,854 dn | `████······` 42% |
-| Upkeep per turn | 679 dn | `██████····` 62% |
+| Upkeep per turn | 645 dn | `█████·····` 51% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -58,7 +58,6 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

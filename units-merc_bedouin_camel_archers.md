@@ -15,11 +15,11 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 7 | `█·········` 9% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 22 | `██········` 24% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 17 | `████······` 36% |
+| Defence | 22 | `██········` 23% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 17 | `████······` 35% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -57,7 +57,6 @@
 |---|---|
 | Hit points | 1 |
 | Mount | camel |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 5 / -4 / 4 |
 | Charge distance | 40 |
 | Formations | Square |

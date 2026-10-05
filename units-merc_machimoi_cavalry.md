@@ -29,16 +29,16 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 21 | `██········` 22% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 12 | `█·········` 10% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 21 | `██········` 21% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 588 dn | `████······` 37% |
+| Upkeep per turn | 589 dn | `████······` 38% |
 
 </div>
 
@@ -46,7 +46,7 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 14 | 19 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

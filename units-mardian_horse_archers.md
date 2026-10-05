@@ -17,17 +17,17 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,661 dn | `███·······` 29% |
-| Upkeep per turn | 669 dn | `██████····` 58% |
+| Recruitment cost | 1,672 dn | `███·······` 30% |
+| Upkeep per turn | 639 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 15 | 15 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

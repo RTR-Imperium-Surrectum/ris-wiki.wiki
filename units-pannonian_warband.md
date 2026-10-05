@@ -28,18 +28,18 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 18 | `██········` 15% |
+| Defence | 18 | `██········` 16% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 4 | `█████·····` 49% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,021 dn | `█·········` 5% |
-| Upkeep per turn | 374 dn | `█·········` 13% |
+| Recruitment cost | 1,025 dn | `█·········` 5% |
+| Upkeep per turn | 375 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,7 +48,7 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 4 |
+| Attack | 12 | 4 |
 | Charge bonus | 3 | 5 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

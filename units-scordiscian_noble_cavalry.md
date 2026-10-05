@@ -17,17 +17,17 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,892 dn | `████······` 43% |
-| Upkeep per turn | 762 dn | `███████···` 74% |
+| Recruitment cost | 1,894 dn | `████······` 43% |
+| Upkeep per turn | 724 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 22 | 28 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

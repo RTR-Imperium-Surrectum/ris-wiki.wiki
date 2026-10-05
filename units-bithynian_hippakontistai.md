@@ -27,17 +27,17 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 18 | `██········` 15% |
+| Defence | 18 | `██········` 16% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,360 dn | `█·········` 12% |
-| Upkeep per turn | 548 dn | `███·······` 27% |
+| Recruitment cost | 1,363 dn | `█·········` 12% |
+| Upkeep per turn | 549 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 15 | 15 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

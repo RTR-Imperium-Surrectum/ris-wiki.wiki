@@ -24,8 +24,8 @@ Finally, it is worth addressing the equipment used by Greek archers. Powerful co
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
@@ -66,7 +66,6 @@ Finally, it is worth addressing the equipment used by Greek archers. Powerful co
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

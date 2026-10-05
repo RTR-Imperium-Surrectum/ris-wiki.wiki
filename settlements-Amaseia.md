@@ -1,6 +1,6 @@
 # Amaseia
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -43,12 +43,12 @@ The settlement of the region of **[Pontos](/Tarnholm/ris-wiki/wiki/regions-Ponto
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_archers.png" alt="" width="41" height="56"> | [**Cappadocian Archers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,143 | 418 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,948 | 784 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="" width="41" height="56"> | [**Cappadocian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,513 | 68 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 817 | 299 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_javelinmen.png" alt="" width="41" height="56"> | [**Cappadocian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 821 | 300 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_levy_spearmen.png" alt="" width="41" height="56"> | [**Cappadocian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-cappadocian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,604 | 646 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,595 | 584 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,356 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_light_infantry.png" alt="" width="41" height="56"> | [**Cappadocian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,596 | 584 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,359 | 547 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 935 | 342 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_scythed_chariots.png" alt="" width="41" height="56"> | [**Pontic Scythed Chariots**](/Tarnholm/ris-wiki/wiki/units-pontic_scythed_chariots) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,474 | 2,003 |
 
 </div>

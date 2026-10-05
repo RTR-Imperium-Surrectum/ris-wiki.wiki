@@ -1,6 +1,6 @@
 # Sugambrium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -37,13 +37,13 @@ The settlement of the region of **[Sugambria](/Tarnholm/ris-wiki/wiki/regions-Su
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="" width="41" height="56"> | [**Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,676 | 71 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="" width="41" height="56"> | [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,074 | 835 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,650 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 708 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sugambrian_wolf_warriors.png" alt="" width="41" height="56"> | [**Sugambrian Wolf Warriors**](/Tarnholm/ris-wiki/wiki/units-sugambrian_wolf_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,982 | 725 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="" width="41" height="56"> | [**Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,679 | 67 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="" width="41" height="56"> | [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,078 | 795 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,651 | 574 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 673 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 833 | 290 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sugambrian_wolf_warriors.png" alt="" width="41" height="56"> | [**Sugambrian Wolf Warriors**](/Tarnholm/ris-wiki/wiki/units-sugambrian_wolf_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,982 | 689 |
 
 </div>
 

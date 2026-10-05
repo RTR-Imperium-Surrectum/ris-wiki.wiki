@@ -38,18 +38,18 @@ The establishment of municipia initiated a period of rapid economic growth and a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 6 | `████······` 39% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,085 dn | `█████·····` 53% |
-| Upkeep per turn | 763 dn | `███████···` 74% |
+| Recruitment cost | 2,088 dn | `█████·····` 53% |
+| Upkeep per turn | 764 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -58,7 +58,7 @@ The establishment of municipia initiated a period of rapid economic growth and a
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 13 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

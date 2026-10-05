@@ -26,13 +26,13 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 18 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 53 | `██████████` 99% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 37 | `██████████` 99% |
-|   · shield | 7 | `█████████·` 92% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |

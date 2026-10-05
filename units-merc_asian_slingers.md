@@ -18,17 +18,17 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 8 | `█·········` 2% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 335 dn | `█·········` 11% |
+| Upkeep per turn | 343 dn | `█·········` 11% |
 
 </div>
 
@@ -36,12 +36,12 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
+| Attack | 6 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

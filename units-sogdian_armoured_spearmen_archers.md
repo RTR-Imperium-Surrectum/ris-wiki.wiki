@@ -16,18 +16,18 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 17 | `████······` 36% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 17 | `████······` 35% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,837 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 59% |
+| Upkeep per turn | 672 dn | `██████····` 60% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -58,7 +58,7 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

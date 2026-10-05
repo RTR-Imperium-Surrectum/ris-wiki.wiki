@@ -19,16 +19,16 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 57% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,237 dn | `██████████` 96% |
+| Upkeep per turn | 1,175 dn | `██████████` 95% |
 
 </div>
 

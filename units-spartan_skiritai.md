@@ -16,14 +16,14 @@ The Skiritai were Arcadian Perioikoi from a small strip of land called Skiritis 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 32 | `█████·····` 50% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,737 dn | `███·······` 33% |

@@ -18,18 +18,18 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 38 | `███████···` 69% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,912 dn | `█████·····` 46% |
-| Upkeep per turn | 700 dn | `███████···` 66% |
+| Recruitment cost | 1,915 dn | `█████·····` 46% |
+| Upkeep per turn | 701 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -38,7 +38,7 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 12 |
+| Attack | 16 | 12 |
 | Charge bonus | 10 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

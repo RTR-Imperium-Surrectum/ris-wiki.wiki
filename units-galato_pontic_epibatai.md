@@ -28,34 +28,34 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
-| Charge bonus | 16 | `███████···` 68% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 10 | `███·······` 30% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
+| Charge bonus | 16 | `███████···` 69% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,819 dn | `████······` 39% |
-| Upkeep per turn | 666 dn | `██████····` 57% |
+| Recruitment cost | 1,831 dn | `████······` 39% |
+| Upkeep per turn | 637 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 6.
+> Its **secondary** attack is the stronger one: 15 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 15 |
+| Attack | 7 | 15 |
 | Charge bonus | 16 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |
-| Range | 130 | — |
+| Range | 150 | — |
 | Ammunition | 27 | — |
 
 ### Defence

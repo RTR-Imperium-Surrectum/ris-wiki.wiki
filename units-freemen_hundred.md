@@ -16,18 +16,18 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 34 | `██████····` 55% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,650 dn | `███·······` 28% |
-| Upkeep per turn | 604 dn | `████······` 43% |
+| Recruitment cost | 1,651 dn | `███·······` 28% |
+| Upkeep per turn | 574 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 7 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

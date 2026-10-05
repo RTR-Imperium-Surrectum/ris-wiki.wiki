@@ -18,17 +18,17 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 9 | `███·······` 27% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,652 dn | `███·······` 29% |
+| Recruitment cost | 1,652 dn | `███·······` 28% |
 | Upkeep per turn | 605 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 

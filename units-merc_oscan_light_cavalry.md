@@ -15,16 +15,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 14 | `██████····` 59% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 14 | `██████····` 60% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 581 dn | `████······` 35% |
+| Upkeep per turn | 583 dn | `████······` 36% |
 
 </div>
 
@@ -32,7 +32,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 14 | 19 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

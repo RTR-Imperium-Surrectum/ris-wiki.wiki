@@ -19,16 +19,16 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 1 | `███·······` 25% |
-| Morale | 10 | `███·······` 30% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 1 | `██········` 24% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 687 dn | `██████····` 63% |
+| Upkeep per turn | 688 dn | `██████····` 64% |
 
 </div>
 
@@ -36,7 +36,7 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 9 |
+| Attack | 10 | 9 |
 | Charge bonus | 22 | 28 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

@@ -42,18 +42,18 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,625 dn | `███·······` 26% |
-| Upkeep per turn | 595 dn | `████······` 39% |
+| Recruitment cost | 1,628 dn | `███·······` 26% |
+| Upkeep per turn | 596 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -62,7 +62,7 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 11 |
+| Attack | 15 | 11 |
 | Charge bonus | 8 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

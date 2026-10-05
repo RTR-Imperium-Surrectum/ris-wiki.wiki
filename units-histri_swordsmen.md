@@ -40,29 +40,27 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 34 | `██████····` 56% |
+| Defence | 34 | `██████····` 55% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,835 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 59% |
+| Recruitment cost | 1,838 dn | `████······` 41% |
+| Upkeep per turn | 673 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 14.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 15 |
+| Attack | 16 | 15 |
 | Charge bonus | 15 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

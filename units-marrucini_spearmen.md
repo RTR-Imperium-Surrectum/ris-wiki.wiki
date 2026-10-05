@@ -30,18 +30,18 @@ With the end of the Social War, the Marrucini were increasingly romanized, with 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 6 | `████······` 39% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,682 dn | `███·······` 32% |
-| Upkeep per turn | 616 dn | `█████·····` 47% |
+| Recruitment cost | 1,685 dn | `███·······` 31% |
+| Upkeep per turn | 617 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ With the end of the Social War, the Marrucini were increasingly romanized, with 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 13 |
+| Attack | 16 | 13 |
 | Charge bonus | 10 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

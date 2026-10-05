@@ -26,18 +26,18 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 22 | `██········` 24% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 22 | `██········` 23% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,658 dn | `███·······` 29% |
-| Upkeep per turn | 607 dn | `████······` 44% |
+| Recruitment cost | 1,658 dn | `███·······` 28% |
+| Upkeep per turn | 607 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -68,7 +68,6 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

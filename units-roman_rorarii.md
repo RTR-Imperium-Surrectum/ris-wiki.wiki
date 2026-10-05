@@ -30,18 +30,18 @@ There have also been attempts to connect the infantry types of the manipular bat
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 21 | `██········` 22% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 804 dn | `█·········` 1% |
-| Upkeep per turn | 294 dn | `█·········` 8% |
+| Recruitment cost | 809 dn | `█·········` 1% |
+| Upkeep per turn | 296 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,22 +50,22 @@ There have also been attempts to connect the infantry types of the manipular bat
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
-| Charge bonus | 3 | 5 |
+| Attack | 11 | 5 |
+| Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 21 | — |
+| Total | 20 | — |
 | Armour | 1 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -73,7 +73,8 @@ There have also been attempts to connect the infantry types of the manipular bat
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/smyrnaian_ephebes_info.png" alt="Smyrnaian Ephebes info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/smyrnaian_ephebes.png" alt="Smyrnaian Ephebes unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -28,18 +28,18 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,554 dn | `██········` 22% |
-| Upkeep per turn | 569 dn | `███·······` 33% |
+| Recruitment cost | 1,555 dn | `██········` 21% |
+| Upkeep per turn | 569 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,14 +48,14 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
-| Charge bonus | 2 | 4 |
+| Attack | 12 | 4 |
+| Charge bonus | 2 | 2 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -71,7 +71,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -42,18 +42,18 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,436 dn | `█·········` 14% |
-| Upkeep per turn | 526 dn | `██········` 23% |
+| Upkeep per turn | 526 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -85,7 +85,6 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

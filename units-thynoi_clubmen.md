@@ -24,18 +24,18 @@ Though it is only a relatively short passage in the source, it shows how dangero
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 22 | `██········` 24% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,519 dn | `██········` 18% |
-| Upkeep per turn | 556 dn | `███·······` 29% |
+| Recruitment cost | 1,520 dn | `██········` 18% |
+| Upkeep per turn | 556 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Though it is only a relatively short passage in the source, it shows how dangero
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 5 |
+| Attack | 7 | 5 |
 | Charge bonus | 3 | 7 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | blunt |

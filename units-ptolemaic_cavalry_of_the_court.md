@@ -25,13 +25,13 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 33 | `██████████` 95% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `██████····` 64% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 5,018 dn | `██████████` 97% |

@@ -26,18 +26,18 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 21 | `██········` 22% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 20 | `█████·····` 49% |
+|   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,488 dn | `██········` 17% |
-| Upkeep per turn | 545 dn | `███·······` 26% |
+| Recruitment cost | 1,489 dn | `██········` 16% |
+| Upkeep per turn | 545 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 3 |
+| Attack | 8 | 3 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · blade | melee · simple |
 | Damage | piercing | piercing |

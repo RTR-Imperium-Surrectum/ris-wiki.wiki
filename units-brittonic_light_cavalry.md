@@ -17,17 +17,17 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 22 | `██········` 24% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 10 | `███·······` 30% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,570 dn | `██········` 22% |
-| Upkeep per turn | 632 dn | `█████·····` 49% |
+| Recruitment cost | 1,574 dn | `██········` 22% |
+| Upkeep per turn | 602 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 8 |
+| Attack | 10 | 8 |
 | Charge bonus | 19 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

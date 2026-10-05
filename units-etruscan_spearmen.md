@@ -24,17 +24,17 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 26 | `███·······` 32% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,393 dn | `█·········` 13% |
+| Recruitment cost | 1,394 dn | `█·········` 13% |
 | Upkeep per turn | 510 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 
@@ -44,7 +44,7 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 7 |
+| Attack | 8 | 7 |
 | Charge bonus | 2 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

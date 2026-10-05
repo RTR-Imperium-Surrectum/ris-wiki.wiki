@@ -13,28 +13,26 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 23 | `████████··` 79% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 23 | `████████··` 80% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,856 dn | `████······` 42% |
-| Upkeep per turn | 747 dn | `███████···` 73% |
+| Recruitment cost | 1,857 dn | `████······` 42% |
+| Upkeep per turn | 748 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 12 against 11.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 12 |
+| Attack | 12 | 12 |
 | Charge bonus | 23 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

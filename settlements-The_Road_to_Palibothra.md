@@ -1,6 +1,6 @@
 # The Road to Palibothra
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -44,18 +44,18 @@ The settlement of the region of **[The Road to Palibothra](/Tarnholm/ris-wiki/wi
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_archers.png" alt="" width="41" height="56"> | [**Indian Archers**](/Tarnholm/ris-wiki/wiki/units-indian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,006 | 368 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_cavalry.png" alt="" width="41" height="56"> | [**Indian Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,833 | 738 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_cavalry.png" alt="" width="41" height="56"> | [**Indian Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,834 | 738 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_elite_guard.png" alt="" width="41" height="56"> | [**Indian Elite Guard**](/Tarnholm/ris-wiki/wiki/units-indian_elite_guard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,943 | 711 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_general.png" alt="" width="41" height="56"> | [**Indian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-indian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,263 | 64 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_heavy_infantry.png" alt="" width="41" height="56"> | [**Indian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-indian_heavy_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,609 | 589 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 703 | 257 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_heavy_infantry.png" alt="" width="41" height="56"> | [**Indian Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-indian_heavy_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,612 | 590 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_javelinmen.png" alt="" width="41" height="56"> | [**Indian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-indian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 705 | 258 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_lancers.png" alt="" width="41" height="56"> | [**Indian Lancers**](/Tarnholm/ris-wiki/wiki/units-indian_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,194 | 883 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,310 | 479 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,356 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_levy_spearmen.png" alt="" width="41" height="56"> | [**Indian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,311 | 480 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_light_cavalry.png" alt="" width="41" height="56"> | [**Indian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-indian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,359 | 547 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_longbowmen.png" alt="" width="41" height="56"> | [**Indian Longbowmen**](/Tarnholm/ris-wiki/wiki/units-indian_longbowmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,526 | 559 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 894 | 327 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_peltasts.png" alt="" width="41" height="56"> | [**Indian Peltasts**](/Tarnholm/ris-wiki/wiki/units-indian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 897 | 328 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_spearmen.png" alt="" width="41" height="56"> | [**Indian Spearmen**](/Tarnholm/ris-wiki/wiki/units-indian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,386 | 507 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,410 | 516 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/indian_swordsmen.png" alt="" width="41" height="56"> | [**Indian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-indian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,411 | 516 |
 
 </div>
 

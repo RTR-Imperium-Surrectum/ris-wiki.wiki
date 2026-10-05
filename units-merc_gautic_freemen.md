@@ -18,17 +18,17 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 651 dn | `█████·····` 52% |
+| Upkeep per turn | 622 dn | `█████·····` 48% |
 
 </div>
 
@@ -45,9 +45,9 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
+| Total | 37 | — |
 | Armour | 3 | — |
-| Defence skill | 28 | — |
+| Defence skill | 29 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

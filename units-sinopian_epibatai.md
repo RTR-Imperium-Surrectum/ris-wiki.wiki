@@ -34,34 +34,34 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC, despit
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,853 dn | `████······` 41% |
-| Upkeep per turn | 678 dn | `██████····` 61% |
+| Recruitment cost | 1,866 dn | `████······` 42% |
+| Upkeep per turn | 683 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 10 |
+| Attack | 7 | 10 |
 | Charge bonus | 10 | 11 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 130 | — |
+| Range | 150 | — |
 | Ammunition | 27 | — |
 
 ### Defence

@@ -16,18 +16,18 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,425 dn | `█·········` 14% |
-| Upkeep per turn | 522 dn | `██········` 23% |
+| Upkeep per turn | 495 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -58,7 +58,6 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

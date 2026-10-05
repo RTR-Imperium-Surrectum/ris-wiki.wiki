@@ -1,6 +1,6 @@
 # Chorasmia
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,13 +39,13 @@ The settlement of the region of **[Chorasmene](/Tarnholm/ris-wiki/wiki/regions-C
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_noble_cavalry.png" alt="" width="41" height="56"> | [**Saka Cataphracts**](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,564 | 1,435 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="" width="41" height="56"> | [**Saka General**](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,326 | 80 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56"> | [**Saka Horse Archers**](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,841 | 741 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="" width="41" height="56"> | [**Saka Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,509 | 1,010 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 522 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56"> | [**Steppe Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,106 | 848 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_noble_cavalry.png" alt="" width="41" height="56"> | [**Saka Cataphracts**](/Tarnholm/ris-wiki/wiki/units-saka_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,564 | 1,363 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="" width="41" height="56"> | [**Saka General**](/Tarnholm/ris-wiki/wiki/units-elite_saka_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,326 | 76 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/saka_horse_archers.png" alt="" width="41" height="56"> | [**Saka Horse Archers**](/Tarnholm/ris-wiki/wiki/units-saka_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,854 | 709 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="" width="41" height="56"> | [**Saka Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-roxolanian_lancers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,526 | 966 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 495 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 522 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56"> | [**Steppe Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,108 | 806 |
 
 </div>
 

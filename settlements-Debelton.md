@@ -1,6 +1,6 @@
 # Debelton
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,11 +38,11 @@ The settlement of the region of **[Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/r
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_archers.png" alt="" width="41" height="56"> | [**Thracian Archers**](/Tarnholm/ris-wiki/wiki/units-thracian_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,211 | 443 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Thracian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,349 | 543 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Thracian Hippakontistai**](/Tarnholm/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,352 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="" width="41" height="56"> | [**Thracian Light Lancers**](/Tarnholm/ris-wiki/wiki/units-thracian_light_lancers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,622 | 653 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_longspearmen.png" alt="" width="41" height="56"> | [**Thracian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-thracian_longspearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,500 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,029 | 377 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 912 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,033 | 378 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 933 | 341 |
 
 </div>
 
@@ -52,13 +52,13 @@ The settlement of the region of **[Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/r
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,571 | 632 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,567 | 574 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 399 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 816 | 299 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,569 | 546 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 379 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 819 | 285 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,537 | 534 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
 
 </div>
 

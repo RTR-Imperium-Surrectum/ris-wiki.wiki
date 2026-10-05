@@ -19,16 +19,16 @@ Even if the sources do not quite specify from which social group these cavalryme
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 80% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 9 | `█████·····` 51% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 81% |
+| Defence | 35 | `██████····` 57% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Upkeep per turn | 876 dn | `████████··` 84% |
+| Upkeep per turn | 833 dn | `████████··` 80% |
 
 </div>
 
@@ -36,7 +36,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 24 | 31 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

@@ -28,18 +28,18 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 7 | `█·········` 1% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 917 dn | `█·········` 4% |
-| Upkeep per turn | 336 dn | `█·········` 12% |
+| Recruitment cost | 939 dn | `█·········` 4% |
+| Upkeep per turn | 344 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,12 +48,12 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
+| Attack | 6 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

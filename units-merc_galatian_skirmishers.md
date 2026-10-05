@@ -18,17 +18,17 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 4 | `█████·····` 49% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 299 dn | `█·········` 9% |
+| Upkeep per turn | 285 dn | `█·········` 7% |
 
 </div>
 
@@ -36,7 +36,7 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 4 |
+| Attack | 10 | 4 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,6 +59,7 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 | | |
 |---|---|
 | Hit points | 1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

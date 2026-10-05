@@ -29,17 +29,17 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 20 | `██········` 19% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,907 dn | `████████··` 81% |
-| Upkeep per turn | 780 dn | `████████··` 75% |
+| Recruitment cost | 2,926 dn | `████████··` 82% |
+| Upkeep per turn | 746 dn | `███████···` 73% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,7 +48,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
+| Attack | 11 | 6 |
 | Charge bonus | 15 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
@@ -72,7 +72,6 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

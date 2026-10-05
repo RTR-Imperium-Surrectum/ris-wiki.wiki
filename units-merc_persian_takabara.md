@@ -18,17 +18,17 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 22 | `██········` 24% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+| Defence | 22 | `██········` 23% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 561 dn | `███·······` 31% |
+| Upkeep per turn | 562 dn | `███·······` 31% |
 
 </div>
 
@@ -36,7 +36,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 4 |
+| Attack | 8 | 4 |
 | Charge bonus | 2 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

@@ -24,18 +24,18 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,619 dn | `███·······` 25% |
-| Upkeep per turn | 593 dn | `████······` 38% |
+| Upkeep per turn | 593 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>

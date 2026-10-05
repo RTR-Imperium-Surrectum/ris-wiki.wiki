@@ -16,18 +16,18 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 4 | `█████·····` 49% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,028 dn | `█·········` 5% |
-| Upkeep per turn | 376 dn | `█·········` 13% |
+| Recruitment cost | 1,032 dn | `█·········` 5% |
+| Upkeep per turn | 359 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 11 | 4 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · archery | melee · simple |
 | Damage | piercing | piercing |

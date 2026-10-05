@@ -26,14 +26,14 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 14 | `██████····` 59% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 14 | `██████····` 60% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Recruitment cost | 1,174 dn | `█·········` 7% |

@@ -16,18 +16,18 @@ These spearmen are very Pisidian.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,541 dn | `██········` 20% |
-| Upkeep per turn | 564 dn | `███·······` 31% |
+| Recruitment cost | 1,542 dn | `██········` 19% |
+| Upkeep per turn | 564 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ These spearmen are very Pisidian.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 5 |
+| Attack | 8 | 5 |
 | Charge bonus | 1 | 3 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

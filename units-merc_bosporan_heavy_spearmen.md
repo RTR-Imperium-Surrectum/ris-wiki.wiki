@@ -30,13 +30,13 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 57 | `██████████` 100% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 34 | `██████████` 98% |
-|   · shield | 7 | `█████████·` 92% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |

@@ -18,32 +18,32 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 658 dn | `██████····` 55% |
+| Upkeep per turn | 672 dn | `██████····` 60% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 9 against 7.
+> Its **secondary** attack is the stronger one: 9 against 8.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 9 |
+| Attack | 8 | 9 |
 | Charge bonus | 8 | 10 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
-| Projectile | stone | — |
-| Range | 160 | — |
+| Projectile | lead_bullet | — |
+| Range | 170 | — |
 | Ammunition | 25 | — |
 | Properties | Armour-piercing (counts only half the target's armour) | — |
 

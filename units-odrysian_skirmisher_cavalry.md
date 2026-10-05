@@ -23,17 +23,17 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,340 dn | `█·········` 11% |
-| Upkeep per turn | 539 dn | `██········` 24% |
+| Recruitment cost | 1,342 dn | `█·········` 11% |
+| Upkeep per turn | 540 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -42,7 +42,7 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 15 | 15 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

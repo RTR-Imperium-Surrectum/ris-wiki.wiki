@@ -28,17 +28,17 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 434 dn | `██········` 17% |
+| Upkeep per turn | 437 dn | `██········` 16% |
 
 </div>
 
@@ -46,22 +46,22 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 7 |
-| Charge bonus | 3 | 6 |
+| Attack | 13 | 5 |
+| Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 24 | — |
+| Total | 23 | — |
 | Armour | 2 | — |
-| Defence skill | 20 | — |
+| Defence skill | 19 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -69,7 +69,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

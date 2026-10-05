@@ -17,28 +17,26 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 83% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,038 dn | `█████████·` 85% |
-| Upkeep per turn | 1,223 dn | `██████████` 96% |
+| Recruitment cost | 3,039 dn | `█████████·` 85% |
+| Upkeep per turn | 1,162 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 12 against 11.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 12 |
+| Attack | 12 | 12 |
 | Charge bonus | 29 | 35 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

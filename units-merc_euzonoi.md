@@ -18,17 +18,17 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 5 | `██████····` 58% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 422 dn | `██········` 16% |
+| Upkeep per turn | 424 dn | `██········` 15% |
 
 </div>
 
@@ -36,7 +36,7 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 8 |
+| Attack | 13 | 8 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

@@ -16,34 +16,32 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,292 dn | `█·········` 10% |
-| Upkeep per turn | 473 dn | `██········` 19% |
+| Recruitment cost | 1,322 dn | `█·········` 11% |
+| Upkeep per turn | 484 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 7 against 6.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 7 |
+| Attack | 7 | 7 |
 | Charge bonus | 2 | 4 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

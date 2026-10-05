@@ -28,18 +28,18 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 20 | `██········` 19% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 2 | `███·······` 26% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,373 dn | `█·········` 13% |
-| Upkeep per turn | 503 dn | `██········` 21% |
+| Recruitment cost | 1,373 dn | `█·········` 12% |
+| Upkeep per turn | 503 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -70,7 +70,6 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

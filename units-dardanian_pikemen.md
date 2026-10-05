@@ -26,17 +26,17 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 19 | `██████████` 97% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 19 | `█████████·` 92% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 19 | `██········` 17% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,815 dn | `████······` 38% |
+| Recruitment cost | 1,815 dn | `████······` 39% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
 

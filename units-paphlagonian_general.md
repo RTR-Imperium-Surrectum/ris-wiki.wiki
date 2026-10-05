@@ -19,16 +19,16 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 15 | `█████████·` 90% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,333 dn | `█████████·` 88% |
+| Recruitment cost | 3,341 dn | `█████████·` 89% |
 | Upkeep per turn | 50 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
@@ -38,7 +38,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 10 |
+| Attack | 17 | 10 |
 | Charge bonus | 22 | 28 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

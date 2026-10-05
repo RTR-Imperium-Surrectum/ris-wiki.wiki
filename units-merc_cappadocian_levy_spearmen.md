@@ -28,18 +28,18 @@ This reliance upon forced rural levies persisted under the Ariarathid dynasty an
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 26 | `███·······` 32% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 2,229 dn | `██████····` 58% |
-| Upkeep per turn | 544 dn | `███·······` 25% |
+| Upkeep per turn | 544 dn | `███·······` 27% |
 | Turns to recruit | 2 |  |
 
 </div>

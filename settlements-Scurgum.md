@@ -1,6 +1,6 @@
 # Scurgum
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,13 +38,13 @@ The settlement of the region of **[Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regi
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bastarnian_infantry.png" alt="" width="41" height="56"> | [**Bastarnian Infantry**](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 559 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bastarnian_swordsmen.png" alt="" width="41" height="56"> | [**Bastarnian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,916 | 701 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="" width="41" height="56"> | [**Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,676 | 71 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="" width="41" height="56"> | [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,074 | 835 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,650 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 708 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bastarnian_infantry.png" alt="" width="41" height="56"> | [**Bastarnian Infantry**](/Tarnholm/ris-wiki/wiki/units-bastarnian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 531 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bastarnian_swordsmen.png" alt="" width="41" height="56"> | [**Bastarnian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-bastarnian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,916 | 666 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="" width="41" height="56"> | [**Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,679 | 67 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="" width="41" height="56"> | [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,078 | 795 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,651 | 574 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 673 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 833 | 290 |
 
 </div>
 

@@ -17,10 +17,10 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 38 | `███████···` 69% |
-|   · armour | 15 | `████████··` 83% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |

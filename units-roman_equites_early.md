@@ -31,17 +31,17 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 18 | `███████···` 71% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 10 | `███·······` 30% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,029 dn | `█████·····` 51% |
-| Upkeep per turn | 817 dn | `████████··` 79% |
+| Recruitment cost | 2,032 dn | `█████·····` 51% |
+| Upkeep per turn | 818 dn | `████████··` 80% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 15 | 9 |
 | Charge bonus | 18 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

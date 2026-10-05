@@ -19,16 +19,16 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 21 | `████████··` 75% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 21 | `████████··` 76% |
 | Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 652 dn | `█████·····` 53% |
+| Upkeep per turn | 653 dn | `█████·····` 53% |
 
 </div>
 
@@ -36,7 +36,7 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 21 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

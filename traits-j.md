@@ -147,7 +147,7 @@ Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/Tarnholm
 | ending a turn in a settlement | +1 | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 10% | always |
 | when a brother is adopted | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | on enslaving a captured city | +1 | 5% | always |
 | on exterminating a captured city | +1 | 5% | always |
 | at the end of the character's turn | +1 | 1% | has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) |

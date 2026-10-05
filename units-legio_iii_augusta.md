@@ -16,17 +16,17 @@ Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Aug
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 47 | `█████████·` 92% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 13 | `███████···` 71% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,832 dn | `████······` 39% |
+| Recruitment cost | 1,833 dn | `████······` 40% |
 | Upkeep per turn | 671 dn | `██████····` 59% |
 | Turns to recruit | 16 |  |
 
@@ -36,7 +36,7 @@ Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Aug
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 12 |
+| Attack | 19 | 12 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

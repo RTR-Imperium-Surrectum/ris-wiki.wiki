@@ -31,16 +31,16 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 23 | `████████··` 79% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 23 | `████████··` 80% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,086 dn | `█████████·` 92% |
+| Upkeep per turn | 1,038 dn | `█████████·` 90% |
 
 </div>
 
@@ -48,7 +48,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 13 | 9 |
 | Charge bonus | 23 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -71,7 +71,6 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

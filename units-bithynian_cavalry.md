@@ -27,16 +27,16 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 24 | `████████··` 80% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,029 dn | `█████·····` 51% |
+| Recruitment cost | 2,030 dn | `█████·····` 51% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
 
@@ -46,7 +46,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 24 | 28 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

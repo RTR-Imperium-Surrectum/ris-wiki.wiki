@@ -37,17 +37,17 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 11 | `███████···` 65% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,773 dn | `███·······` 34% |
-| Upkeep per turn | 714 dn | `███████···` 67% |
+| Recruitment cost | 1,776 dn | `████······` 35% |
+| Upkeep per turn | 715 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -56,7 +56,7 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 22 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

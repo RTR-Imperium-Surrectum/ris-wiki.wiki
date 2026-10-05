@@ -18,27 +18,27 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 21 | `██········` 22% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 563 dn | `███·······` 31% |
+| Upkeep per turn | 535 dn | `███·······` 25% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 9 against 6.
+> Its **secondary** attack is the stronger one: 9 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 9 |
+| Attack | 7 | 9 |
 | Charge bonus | 4 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

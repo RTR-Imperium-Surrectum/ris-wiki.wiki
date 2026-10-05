@@ -29,13 +29,13 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Defence | 38 | `███████···` 69% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,244 dn | `█████████·` 88% |
@@ -73,7 +73,6 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |

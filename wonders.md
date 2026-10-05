@@ -1,6 +1,6 @@
 # The Seven Wonders
 
-[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions)
+[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [regions and settlements](/Tarnholm/ris-wiki/wiki/regions)
 
 ## The Great Pyramid and Sphinx of Giza
 

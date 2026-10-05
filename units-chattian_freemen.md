@@ -16,18 +16,18 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 32 | `██████████` 97% |
-|   · shield | 6 | `█████████·` 91% |
+|   · shield | 6 | `█████████·` 89% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,884 dn | `████······` 43% |
-| Upkeep per turn | 690 dn | `██████····` 63% |
+| Recruitment cost | 1,886 dn | `████······` 43% |
+| Upkeep per turn | 656 dn | `█████·····` 54% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 13 | 9 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

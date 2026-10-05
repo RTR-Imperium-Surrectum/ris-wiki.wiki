@@ -1,6 +1,6 @@
 # Gangra
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,14 +36,14 @@ The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/masdyenian_infantry.png" alt="" width="41" height="56"> | [**Masdyenian Infantry**](/Tarnholm/ris-wiki/wiki/units-masdyenian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,938 | 709 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_general.png" alt="" width="41" height="56"> | [**Paphlagonian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,333 | 50 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_javelinmen.png" alt="" width="41" height="56"> | [**Paphlagonian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 817 | 299 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/masdyenian_infantry.png" alt="" width="41" height="56"> | [**Masdyenian Infantry**](/Tarnholm/ris-wiki/wiki/units-masdyenian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,939 | 710 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_general.png" alt="" width="41" height="56"> | [**Paphlagonian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,341 | 50 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_javelinmen.png" alt="" width="41" height="56"> | [**Paphlagonian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 821 | 300 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_levy_spearmen.png" alt="" width="41" height="56"> | [**Paphlagonian Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_levy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,604 | 646 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_infantry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,187 | 434 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,795 | 723 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_slingers.png" alt="" width="41" height="56"> | [**Paphlagonian Slingers**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_light_infantry.png" alt="" width="41" height="56"> | [**Paphlagonian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,193 | 437 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,796 | 723 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_slingers.png" alt="" width="41" height="56"> | [**Paphlagonian Slingers**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 935 | 342 |
 
 </div>
 

@@ -31,13 +31,13 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 42 | `██████████` 100% |
-| Defence | 41 | `████████··` 77% |
+| Defence | 41 | `████████··` 76% |
 |   · armour | 20 | `██████████` 99% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 5,824 dn | `██████████` 99% |

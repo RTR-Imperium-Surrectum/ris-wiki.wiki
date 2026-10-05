@@ -42,18 +42,18 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 52 | `██████████` 98% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,910 dn | `█████·····` 45% |
-| Upkeep per turn | 699 dn | `███████···` 65% |
+| Recruitment cost | 1,912 dn | `█████·····` 46% |
+| Upkeep per turn | 700 dn | `███████···` 67% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -62,7 +62,7 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 13 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

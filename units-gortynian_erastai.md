@@ -28,17 +28,17 @@ Since the members of the agela trained while hunting, we have designed them as a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 2 | `███·······` 26% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,388 dn | `█·········` 13% |
+| Recruitment cost | 1,389 dn | `█·········` 12% |
 | Upkeep per turn | 508 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 
@@ -48,14 +48,13 @@ Since the members of the agela trained while hunting, we have designed them as a
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
-| Charge bonus | 1 | 3 |
+| Attack | 9 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -71,8 +70,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

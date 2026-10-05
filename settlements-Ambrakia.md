@@ -1,6 +1,6 @@
 # Ambrakia
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -44,21 +44,21 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ambrakiote_phalangites.png" alt="" width="41" height="56"> | [**Ambrakiote Phalangites**](/Tarnholm/ris-wiki/wiki/units-ambrakiote_phalangites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,014 | 737 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athamanian_peltasts.png" alt="" width="41" height="56"> | [**Athamanian Peltasts**](/Tarnholm/ris-wiki/wiki/units-athamanian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,263 | 462 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/athamanian_peltasts.png" alt="" width="41" height="56"> | [**Athamanian Peltasts**](/Tarnholm/ris-wiki/wiki/units-athamanian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,268 | 464 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chaonian_agema.png" alt="" width="41" height="56"> | [**Chaonian Agema**](/Tarnholm/ris-wiki/wiki/units-chaonian_agema) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,298 | 841 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/deuteroi.png" alt="" width="41" height="56"> | [**Deuteroi**](/Tarnholm/ris-wiki/wiki/units-deuteroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,652 | 605 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_general.png" alt="" width="41" height="56"> | [**Epirote General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-epirote_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,217 | 79 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_pezhetairoi.png" alt="" width="41" height="56"> | [**Epirote Pezhetairoi**](/Tarnholm/ris-wiki/wiki/units-epirote_pezhetairoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,383 | 872 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epirote_phalangites.png" alt="" width="41" height="56"> | [**Epirote Phalangites**](/Tarnholm/ris-wiki/wiki/units-epirote_phalangites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,843 | 675 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,154 | 422 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,159 | 424 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/molossian_agema.png" alt="" width="41" height="56"> | [**Molossian Agema**](/Tarnholm/ris-wiki/wiki/units-molossian_agema) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,964 | 1,193 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 
 </div>
 
@@ -72,7 +72,7 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,004 | 807 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,007 | 808 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
 </div>

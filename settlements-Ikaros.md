@@ -1,6 +1,6 @@
 # Ikaros
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,12 +39,12 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/Tarnholm/ris-wiki/wiki/units-persian_foot_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,154 | 422 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,480 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 811 | 297 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/Tarnholm/ris-wiki/wiki/units-mardian_horse_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,661 | 669 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,409 | 567 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 814 | 298 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/Tarnholm/ris-wiki/wiki/units-mardian_horse_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,672 | 639 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,412 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,670 | 611 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,534 | 561 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,535 | 562 |
 
 </div>
 

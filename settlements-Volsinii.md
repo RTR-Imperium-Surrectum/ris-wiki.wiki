@@ -1,6 +1,6 @@
 # Volsinii
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,13 +40,13 @@ The settlement of the region of **[Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzn
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_elite_swordsmen.png" alt="" width="41" height="56"> | [**Etruscan Elite Swordsmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_elite_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,094 | 766 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_general.png" alt="" width="41" height="56"> | [**Etruscan General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-etruscan_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,826 | 73 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_heavy_cavalry.png" alt="" width="41" height="56"> | [**Etruscan Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-etruscan_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,529 | 1,018 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_hoplite.png" alt="" width="41" height="56"> | [**Etruscan Hoplites**](/Tarnholm/ris-wiki/wiki/units-etruscan_hoplite) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,835 | 672 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_javelinmen.png" alt="" width="41" height="56"> | [**Etruscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 733 | 268 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_hoplite.png" alt="" width="41" height="56"> | [**Etruscan Hoplites**](/Tarnholm/ris-wiki/wiki/units-etruscan_hoplite) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,837 | 672 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_javelinmen.png" alt="" width="41" height="56"> | [**Etruscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 736 | 269 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_lancer_cavalry.png" alt="" width="41" height="56"> | [**Etruscan Lancer Cavalry**](/Tarnholm/ris-wiki/wiki/units-etruscan_lancer_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,117 | 852 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_light_swordsmen.png" alt="" width="41" height="56"> | [**Etruscan Light Swordsmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_light_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,452 | 531 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_slingers.png" alt="" width="41" height="56"> | [**Etruscan Slingers**](/Tarnholm/ris-wiki/wiki/units-etruscan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,160 | 425 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_spearmen.png" alt="" width="41" height="56"> | [**Etruscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,393 | 510 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_thureophoroi.png" alt="" width="41" height="56"> | [**Etruscan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-etruscan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,717 | 628 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_slingers.png" alt="" width="41" height="56"> | [**Etruscan Slingers**](/Tarnholm/ris-wiki/wiki/units-etruscan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,188 | 435 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_spearmen.png" alt="" width="41" height="56"> | [**Etruscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_thureophoroi.png" alt="" width="41" height="56"> | [**Etruscan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-etruscan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,720 | 630 |
 
 </div>
 

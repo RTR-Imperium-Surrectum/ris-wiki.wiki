@@ -17,11 +17,11 @@ Large boats are battle-worthy craft, with crews large enough to fight boarding a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 8 | `█·········` 11% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 8 | `█·········` 0% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

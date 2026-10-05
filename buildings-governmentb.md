@@ -170,8 +170,8 @@ The advantages are the balance between low cost and income, and access to both s
 - Bosporan Hoplites
 - Bosporan Thureophoroi
 - Brittonic Chariots
-- Brittonic Heavy Spearmen
 - Brittonic Light Cavalry
+- Brittonic Naked Warriors
 - Brittonic Skirmishers
 - Brittonic Slingers
 - Brittonic Spearmen

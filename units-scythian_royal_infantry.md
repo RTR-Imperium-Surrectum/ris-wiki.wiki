@@ -16,18 +16,18 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 27 | `████······` 35% |
-|   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 18 | `████······` 39% |
+| Defence | 26 | `███·······` 32% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 17 | `████······` 35% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,923 dn | `█████·····` 46% |
-| Upkeep per turn | 704 dn | `███████···` 66% |
+| Recruitment cost | 1,922 dn | `█████·····` 46% |
+| Upkeep per turn | 668 dn | `██████····` 59% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,22 +36,21 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 7 |
-| Charge bonus | 5 | 7 |
+| Attack | 12 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
+| Total | 26 | — |
 | Armour | 9 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -59,8 +58,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

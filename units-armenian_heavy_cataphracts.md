@@ -17,11 +17,11 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 41 | `██████████` 100% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 19 | `██████████` 98% |
-|   · defence skill | 18 | `████······` 39% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 19 | `██████████` 99% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

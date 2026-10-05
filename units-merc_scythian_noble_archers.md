@@ -19,16 +19,16 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 30 | `████······` 43% |
 |   · armour | 17 | `██████████` 96% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,415 dn | `██████████` 98% |
+| Upkeep per turn | 1,350 dn | `██████████` 97% |
 
 </div>
 
@@ -36,7 +36,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
+| Attack | 13 | 11 |
 | Charge bonus | 26 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
@@ -77,7 +76,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Where to hire it

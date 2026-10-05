@@ -36,17 +36,17 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
-|   · shield | 2 | `███·······` 26% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 298 dn | `█·········` 8% |
+| Upkeep per turn | 299 dn | `█·········` 9% |
 
 </div>
 
@@ -54,22 +54,22 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
-| Charge bonus | 1 | 3 |
+| Attack | 10 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 16 | — |
 | Armour | 1 | — |
-| Defence skill | 14 | — |
+| Defence skill | 13 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -77,7 +77,8 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

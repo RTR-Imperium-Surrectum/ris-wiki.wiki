@@ -1,6 +1,6 @@
 # Selge
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -42,10 +42,10 @@ The settlement of the region of **[Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_general.png" alt="" width="41" height="56"> | [**Greek General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-greek_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,803 | 73 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_heavy_javelinmen.png" alt="" width="41" height="56"> | [**Pamphylian Heavy Javelinmen**](/Tarnholm/ris-wiki/wiki/units-pamphylian_heavy_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,097 | 402 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_javelinmen.png" alt="" width="41" height="56"> | [**Pisidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,046 | 383 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/selgian_slingers.png" alt="" width="41" height="56"> | [**Selgian Slingers**](/Tarnholm/ris-wiki/wiki/units-selgian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,845 | 675 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_heavy_javelinmen.png" alt="" width="41" height="56"> | [**Pamphylian Heavy Javelinmen**](/Tarnholm/ris-wiki/wiki/units-pamphylian_heavy_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,099 | 402 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_javelinmen.png" alt="" width="41" height="56"> | [**Pisidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/selgian_slingers.png" alt="" width="41" height="56"> | [**Selgian Slingers**](/Tarnholm/ris-wiki/wiki/units-selgian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,890 | 692 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
 </div>

@@ -18,17 +18,17 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 647 dn | `█████·····` 52% |
+| Upkeep per turn | 648 dn | `█████·····` 52% |
 
 </div>
 
@@ -36,7 +36,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 15 | 9 |
 | Charge bonus | 8 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

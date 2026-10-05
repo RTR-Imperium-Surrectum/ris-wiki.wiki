@@ -29,16 +29,16 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 39 | `███████···` 71% |
+| Defence | 39 | `███████···` 70% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 4 | `█████·····` 49% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,186 dn | `██████████` 95% |
+| Upkeep per turn | 1,188 dn | `██████████` 96% |
 
 </div>
 
@@ -46,7 +46,7 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 29 | 34 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

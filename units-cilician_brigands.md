@@ -32,18 +32,18 @@ Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,506 dn | `██········` 18% |
-| Upkeep per turn | 551 dn | `███·······` 28% |
+| Recruitment cost | 1,506 dn | `██········` 17% |
+| Upkeep per turn | 551 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 </div>

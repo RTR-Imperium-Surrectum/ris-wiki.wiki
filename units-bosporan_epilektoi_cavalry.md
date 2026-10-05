@@ -27,17 +27,17 @@ Without shields, these riders would have relied on their armour for protection. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 83% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 4,569 dn | `█████████·` 94% |
-| Upkeep per turn | 69 dn | `█·········` 2% |
+| Upkeep per turn | 66 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>

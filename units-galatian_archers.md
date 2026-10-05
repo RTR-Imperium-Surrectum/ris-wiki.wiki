@@ -16,18 +16,18 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,090 dn | `█·········` 6% |
-| Upkeep per turn | 399 dn | `██········` 15% |
+| Upkeep per turn | 379 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -58,7 +58,7 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -36,17 +36,17 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 628 dn | `█████·····` 48% |
+| Upkeep per turn | 630 dn | `█████·····` 49% |
 
 </div>
 
@@ -54,7 +54,7 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 12 |
+| Attack | 16 | 12 |
 | Charge bonus | 8 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

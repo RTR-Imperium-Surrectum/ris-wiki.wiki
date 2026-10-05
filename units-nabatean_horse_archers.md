@@ -17,7 +17,7 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
@@ -26,8 +26,8 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,650 dn | `███·······` 28% |
-| Upkeep per turn | 664 dn | `██████····` 57% |
+| Recruitment cost | 1,661 dn | `███·······` 28% |
+| Upkeep per turn | 669 dn | `██████····` 59% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 15 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

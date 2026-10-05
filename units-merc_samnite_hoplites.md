@@ -18,18 +18,18 @@ Samnite warriors were fast moving and accomplished ambushers, yet were also capa
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 9 | `█████·····` 51% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Recruitment cost | 2,430 dn | `███████···` 67% |
-| Upkeep per turn | 593 dn | `████······` 38% |
+| Upkeep per turn | 593 dn | `████······` 39% |
 | Turns to recruit | 3 |  |
 
 </div>

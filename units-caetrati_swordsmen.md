@@ -16,18 +16,18 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 17 | `█████████·` 90% |
-| Charge bonus | 16 | `███████···` 68% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 18 | `█████████·` 91% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 1 | `███·······` 25% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 1 | `██········` 24% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,562 dn | `██········` 22% |
-| Upkeep per turn | 572 dn | `███·······` 34% |
+| Recruitment cost | 1,563 dn | `██········` 21% |
+| Upkeep per turn | 572 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 17 | 13 |
+| Attack | 18 | 13 |
 | Charge bonus | 16 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

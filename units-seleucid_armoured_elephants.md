@@ -34,14 +34,14 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 24 | `█·········` 8% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 24 | `█·········` 7% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 1 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 5,737 dn | `██████████` 99% |
@@ -80,7 +80,6 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 |---|---|
 | Hit points | 1 · elephant indian 15 |
 | Mount | elephant indian |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
 | Charge distance | 60 |
 | Formations | Square |

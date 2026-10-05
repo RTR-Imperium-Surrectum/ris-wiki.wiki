@@ -17,7 +17,7 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
@@ -26,8 +26,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,649 dn | `███·······` 28% |
-| Upkeep per turn | 664 dn | `██████····` 57% |
+| Recruitment cost | 1,663 dn | `███·······` 29% |
+| Upkeep per turn | 670 dn | `██████····` 59% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
+| Attack | 11 | 7 |
 | Charge bonus | 15 | 15 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

@@ -42,18 +42,18 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 9 | `█·········` 3% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 823 dn | `█·········` 2% |
-| Upkeep per turn | 301 dn | `█·········` 10% |
+| Recruitment cost | 826 dn | `█·········` 2% |
+| Upkeep per turn | 287 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -62,7 +62,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 4 |
+| Attack | 10 | 4 |
 | Charge bonus | 1 | 9 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

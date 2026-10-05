@@ -16,12 +16,12 @@ A mob of people angry at the incompetence of the powers that be, and seeking to 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 6 | `█·········` 0% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 2 | `█·········` 0% |
 | Discipline | Low | |

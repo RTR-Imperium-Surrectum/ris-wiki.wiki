@@ -30,18 +30,18 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 43 | `████████··` 83% |
+| Defence | 43 | `████████··` 84% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,181 dn | `██████····` 56% |
-| Upkeep per turn | 798 dn | `████████··` 77% |
+| Recruitment cost | 2,185 dn | `██████····` 56% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -50,7 +50,7 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 11 |
+| Attack | 17 | 11 |
 | Charge bonus | 10 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

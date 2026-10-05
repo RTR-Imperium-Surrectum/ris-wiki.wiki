@@ -34,17 +34,17 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 6 | `████······` 39% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 571 dn | `███·······` 34% |
+| Upkeep per turn | 544 dn | `███·······` 27% |
 
 </div>
 
@@ -52,7 +52,7 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
+| Attack | 12 | 6 |
 | Charge bonus | 2 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

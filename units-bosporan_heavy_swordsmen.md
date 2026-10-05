@@ -36,13 +36,13 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 14 | `██████····` 59% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 14 | `██████····` 60% |
 | Defence | 52 | `██████████` 98% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 7 | `█████████·` 92% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |

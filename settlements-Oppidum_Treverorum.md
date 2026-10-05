@@ -1,6 +1,6 @@
 # Oppidum Treverorum
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -37,15 +37,15 @@ The settlement of the region of **[Treveria Orientalis](/Tarnholm/ris-wiki/wiki/
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry.png" alt="" width="41" height="56"> | [**Belgic Infantry**](/Tarnholm/ris-wiki/wiki/units-belgic_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,597 | 585 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 399 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,571 | 632 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 816 | 299 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,567 | 574 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,602 | 586 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,538 | 563 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_infantry.png" alt="" width="41" height="56"> | [**Belgic Infantry**](/Tarnholm/ris-wiki/wiki/units-belgic_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,597 | 555 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 379 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,574 | 602 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 819 | 285 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,569 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,604 | 558 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,539 | 535 |
 
 </div>
 

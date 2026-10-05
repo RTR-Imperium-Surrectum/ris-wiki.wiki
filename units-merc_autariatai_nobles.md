@@ -32,17 +32,17 @@ Despite having already been subjugated for some time, there is further evidence 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 18 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 7 | `████······` 43% |
+|   · armour | 7 | `████······` 42% |
 |   · defence skill | 38 | `██████████` 99% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 838 dn | `████████··` 80% |
+| Upkeep per turn | 839 dn | `████████··` 80% |
 
 </div>
 
@@ -50,7 +50,7 @@ Despite having already been subjugated for some time, there is further evidence 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 18 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

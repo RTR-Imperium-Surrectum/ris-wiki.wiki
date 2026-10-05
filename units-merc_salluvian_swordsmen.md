@@ -18,27 +18,25 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 20 | `███████···` 74% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 722 dn | `███████···` 69% |
+| Upkeep per turn | 687 dn | `██████····` 64% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 14.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 16 |
+| Attack | 16 | 16 |
 | Charge bonus | 20 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

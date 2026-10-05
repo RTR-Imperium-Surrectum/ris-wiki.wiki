@@ -97,7 +97,7 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | when offered for adoption | +6 | 15% | always |
 | on coming of age | +6 | 4% | always |
 | at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
@@ -537,8 +537,8 @@ Retinue whose arrival is tied to this trait: [Leech](/Tarnholm/ris-wiki/wiki/anc
 | on coming of age | +1 | 10% | his father has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · his father has at most level 4 of [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) |
 | on coming of age | +1 | 15% | his father has [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm) |
 | on coming of age | +1 | 5% | his father has [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · in his own faction's lands · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance |
-| ending a turn in a settlement | +1 | 1% | has [Nostalgic Governor](/Tarnholm/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · in his own faction's lands · 10% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Nostalgic Governor](/Tarnholm/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · 10% chance |
 | at the end of the character's turn | +1 | 1% | has [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) |
 | at the end of the character's turn | +1 | 1% | has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) |
 
@@ -577,7 +577,7 @@ Retinue whose arrival is tied to this trait: [Master Hunter](/Tarnholm/ris-wiki/
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 5% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
 | after a battle | +1 | 5% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
 | after a battle | +1 | 100% | was the attacker · won the battle · a successful ambush |
@@ -886,7 +886,7 @@ Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/Tarnholm/ri
 | ending a turn in a settlement | +1 | 1% | treasury above 105,000 · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | treasury above 150,000 · has less than level 2 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance · in his own faction's lands (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance (plus hidden conditions) |
 | on holding games | +1 | 1% | not of Roman culture |
 | on holding games | +1 | 1% | has less than level 3 of [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
 | ending a turn in a settlement | +1 | 1% | has less than level 2 of [Seduced by Campanian Luxuries](/Tarnholm/ris-wiki/wiki/traits-s#seduced-by-campanian-luxuries) · has less than level 2 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · does not have [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not belong to Capua · in Capua |

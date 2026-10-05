@@ -16,18 +16,18 @@ These Celto-Ligurians are a formidable force. Hailing from Massalia and the land
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,333 dn | `██████····` 62% |
-| Upkeep per turn | 854 dn | `████████··` 82% |
+| Upkeep per turn | 811 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>

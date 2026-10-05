@@ -26,18 +26,18 @@ Separation from the Hellenistic homelands would also mean a quickly diminished i
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 12 | `███████···` 71% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,212 dn | `██████····` 57% |
-| Upkeep per turn | 810 dn | `████████··` 78% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>

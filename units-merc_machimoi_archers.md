@@ -28,17 +28,17 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 553 dn | `███·······` 29% |
+| Upkeep per turn | 553 dn | `███·······` 30% |
 
 </div>
 
@@ -68,7 +68,6 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

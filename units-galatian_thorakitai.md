@@ -16,29 +16,27 @@ The Galatian Thorakitai are heavily armoured infantry, recruited from the Galati
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 25 | `████████··` 82% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 58% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,217 dn | `██████····` 57% |
-| Upkeep per turn | 811 dn | `████████··` 78% |
+| Recruitment cost | 2,220 dn | `██████····` 57% |
+| Upkeep per turn | 772 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 15.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 16 |
+| Attack | 17 | 16 |
 | Charge bonus | 25 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

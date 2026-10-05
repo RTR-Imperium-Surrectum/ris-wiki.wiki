@@ -16,18 +16,18 @@ Numidian Slingers were highly skilled missile troops but were at a huge disadvan
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,276 dn | `█·········` 10% |
-| Upkeep per turn | 467 dn | `██········` 19% |
+| Recruitment cost | 1,306 dn | `█·········` 10% |
+| Upkeep per turn | 478 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,12 +36,12 @@ Numidian Slingers were highly skilled missile troops but were at a huge disadvan
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

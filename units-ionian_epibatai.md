@@ -28,34 +28,34 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 10 | `██████····` 55% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,986 dn | `█████·····` 49% |
-| Upkeep per turn | 727 dn | `███████···` 69% |
+| Recruitment cost | 1,999 dn | `█████·····` 50% |
+| Upkeep per turn | 732 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 10 |
+| Attack | 7 | 10 |
 | Charge bonus | 10 | 12 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 130 | — |
+| Range | 150 | — |
 | Ammunition | 27 | — |
 
 ### Defence

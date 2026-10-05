@@ -17,11 +17,11 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 38 | `███████···` 69% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 39% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

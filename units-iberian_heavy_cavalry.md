@@ -17,16 +17,16 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 24 | `████████··` 80% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,270 dn | `██████····` 59% |
+| Recruitment cost | 2,271 dn | `██████····` 59% |
 | Upkeep per turn | 914 dn | `█████████·` 85% |
 | Turns to recruit | 3 |  |
 
@@ -36,7 +36,7 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 12 |
+| Attack | 19 | 12 |
 | Charge bonus | 24 | 31 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

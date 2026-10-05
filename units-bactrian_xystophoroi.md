@@ -27,13 +27,13 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 19 | `█████·····` 45% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,142 dn | `██████····` 55% |

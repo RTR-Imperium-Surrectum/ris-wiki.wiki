@@ -1,6 +1,6 @@
 # Sarsina
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -41,12 +41,12 @@ The settlement of the region of **[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sas
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_general.png" alt="" width="41" height="56"> | [**Umbrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-umbrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,745 | 72 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,489 | 1,002 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,546 | 566 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_hoplites.png" alt="" width="41" height="56"> | [**Umbrian Hoplites**](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,835 | 672 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,461 | 588 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,393 | 510 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_skirmishers.png" alt="" width="41" height="56"> | [**Umbrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 732 | 268 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_swordsmen.png" alt="" width="41" height="56"> | [**Umbrian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,476 | 540 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_heavy_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,548 | 567 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_hoplites.png" alt="" width="41" height="56"> | [**Umbrian Hoplites**](/Tarnholm/ris-wiki/wiki/units-umbrian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,837 | 672 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_cavalry.png" alt="" width="41" height="56"> | [**Umbrian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,464 | 589 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_skirmishers.png" alt="" width="41" height="56"> | [**Umbrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 735 | 269 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_swordsmen.png" alt="" width="41" height="56"> | [**Umbrian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,470 | 538 |
 
 </div>
 

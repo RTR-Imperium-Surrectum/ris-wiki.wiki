@@ -28,18 +28,18 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,672 dn | `███·······` 30% |
-| Upkeep per turn | 612 dn | `█████·····` 46% |
+| Upkeep per turn | 612 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
 </div>

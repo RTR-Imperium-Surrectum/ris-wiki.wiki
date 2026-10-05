@@ -17,17 +17,17 @@ A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It ha
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
-| Attack | 6 | `█·········` 5% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 9 | `█████·····` 51% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 7 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,797 dn | `████······` 37% |
-| Upkeep per turn | 658 dn | `██████····` 55% |
+| Upkeep per turn | 658 dn | `██████····` 56% |
 | Turns to recruit | 2 |  |
 
 </div>

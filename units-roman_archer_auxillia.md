@@ -18,13 +18,13 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 1 | `███·······` 25% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 1 | `██········` 24% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
@@ -60,7 +60,6 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

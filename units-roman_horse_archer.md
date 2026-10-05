@@ -17,17 +17,17 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 15 | `████████··` 83% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,285 dn | `█████████·` 88% |
-| Upkeep per turn | 1,323 dn | `██████████` 97% |
+| Recruitment cost | 3,300 dn | `█████████·` 88% |
+| Upkeep per turn | 1,329 dn | `██████████` 97% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 8 |
+| Attack | 11 | 8 |
 | Charge bonus | 20 | 24 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

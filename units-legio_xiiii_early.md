@@ -1,0 +1,81 @@
+# Legio XIIII
+
+[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Stats
+
+<div class="nodeal">
+
+| | | Rank in roster |
+|---|---:|---|
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 6 | `█████████·` 89% |
+| Morale | 13 | `███████···` 70% |
+| Discipline | Normal | |
+| Training | Highly trained | |
+| Recruitment cost | 1,664 dn | `███·······` 29% |
+| Upkeep per turn | 609 dn | `████······` 44% |
+| Turns to recruit | 3 |  |
+
+</div>
+
+### Weapons
+
+| | Primary | Secondary |
+|---|---|---|
+| Attack | 14 | 13 |
+| Charge bonus | 13 | 14 |
+| Type | thrown · blade | melee · blade |
+| Damage | piercing | piercing |
+| Projectile | pilum_early | — |
+| Range | 40 | — |
+| Ammunition | 2 | — |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
+
+### Defence
+
+| | Primary | Secondary |
+|---|---|---|
+| Total | 40 | — |
+| Armour | 13 | — |
+| Defence skill | 21 | — |
+| Shield | 6 | — |
+
+### Condition and terrain
+
+| | |
+|---|---|
+| Hit points | 1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Charge distance | 30 |
+| Formations | Square · Testudo |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.27 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
+
+
+**In battle:** Can sap · Very good stamina
+
+
+## Who can recruit it
+
+This unit cannot be recruited from any building.
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

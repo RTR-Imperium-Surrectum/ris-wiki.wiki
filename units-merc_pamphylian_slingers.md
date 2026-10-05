@@ -26,17 +26,17 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 12 | `█·········` 10% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 498 dn | `██········` 20% |
+| Upkeep per turn | 509 dn | `██········` 21% |
 
 </div>
 
@@ -44,12 +44,12 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 5 |
+| Attack | 7 | 5 |
 | Charge bonus | 1 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

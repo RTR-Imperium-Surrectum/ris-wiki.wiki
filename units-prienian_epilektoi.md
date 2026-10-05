@@ -28,14 +28,14 @@ Professional warriors are always better than volunteers, not only because they c
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 16 | `███████···` 68% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 12 | `███████···` 71% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,123 dn | `██████····` 55% |

@@ -18,18 +18,18 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 16 | `█████████·` 89% |
-| Charge bonus | 14 | `██████····` 59% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 14 | `██████····` 60% |
 | Defence | 44 | `█████████·` 85% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,239 dn | `██████····` 58% |
-| Upkeep per turn | 819 dn | `████████··` 79% |
+| Upkeep per turn | 779 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>

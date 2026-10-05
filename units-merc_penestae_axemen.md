@@ -28,17 +28,17 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 24 | `████████··` 80% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 3 | `██········` 22% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 24 | `████████··` 81% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 607 dn | `████······` 44% |
+| Upkeep per turn | 607 dn | `████······` 43% |
 
 </div>
 

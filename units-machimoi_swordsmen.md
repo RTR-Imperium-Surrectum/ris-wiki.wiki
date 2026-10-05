@@ -28,14 +28,14 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 11 | `████······` 40% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,756 dn | `███·······` 34% |

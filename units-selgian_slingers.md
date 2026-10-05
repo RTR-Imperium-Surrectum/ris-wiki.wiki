@@ -34,18 +34,18 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,845 dn | `████······` 41% |
-| Upkeep per turn | 675 dn | `██████····` 60% |
+| Recruitment cost | 1,890 dn | `████······` 43% |
+| Upkeep per turn | 692 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -54,12 +54,12 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 4 |
+| Attack | 9 | 4 |
 | Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

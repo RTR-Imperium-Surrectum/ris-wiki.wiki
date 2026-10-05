@@ -19,16 +19,16 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 13 | `█·········` 14% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 714 dn | `███████···` 67% |
+| Upkeep per turn | 684 dn | `██████····` 63% |
 
 </div>
 
@@ -36,7 +36,7 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 9 |
+| Attack | 11 | 9 |
 | Charge bonus | 15 | 15 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
@@ -59,7 +59,6 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

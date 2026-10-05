@@ -30,18 +30,18 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,034 dn | `█·········` 5% |
-| Upkeep per turn | 378 dn | `█·········` 13% |
+| Recruitment cost | 1,038 dn | `█·········` 5% |
+| Upkeep per turn | 380 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
+| Attack | 11 | 7 |
 | Charge bonus | 2 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

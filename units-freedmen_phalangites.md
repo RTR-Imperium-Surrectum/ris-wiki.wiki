@@ -18,18 +18,18 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 19 | `██········` 17% |
-|   · armour | 6 | `████······` 39% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,486 dn | `██········` 16% |
-| Upkeep per turn | 544 dn | `███·······` 25% |
+| Upkeep per turn | 544 dn | `███·······` 27% |
 | Turns to recruit | 2 |  |
 
 </div>

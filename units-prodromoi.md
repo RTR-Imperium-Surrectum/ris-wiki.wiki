@@ -17,17 +17,17 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,343 dn | `█·········` 11% |
-| Upkeep per turn | 541 dn | `███·······` 25% |
+| Recruitment cost | 1,346 dn | `█·········` 11% |
+| Upkeep per turn | 542 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 10 | 7 |
 | Charge bonus | 15 | 19 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

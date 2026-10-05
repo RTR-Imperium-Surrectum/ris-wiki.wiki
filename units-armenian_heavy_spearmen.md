@@ -16,18 +16,18 @@ Armenian heavy spearmen are effective in most situations, and if deployed correc
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 51 | `██████████` 95% |
-|   · armour | 15 | `████████··` 83% |
+|   · armour | 15 | `████████··` 82% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 7 | `█████████·` 92% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,500 dn | `███████···` 71% |
-| Upkeep per turn | 915 dn | `█████████·` 86% |
+| Recruitment cost | 2,500 dn | `███████···` 70% |
+| Upkeep per turn | 915 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>

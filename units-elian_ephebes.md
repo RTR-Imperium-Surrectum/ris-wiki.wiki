@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elian_ephebes_info.png" alt="Elian Ephebes info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elian_ephebes.png" alt="Elian Ephebes unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -32,18 +32,18 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 27 | `████······` 35% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,527 dn | `██········` 19% |
-| Upkeep per turn | 559 dn | `███·······` 30% |
+| Recruitment cost | 1,529 dn | `██········` 19% |
+| Upkeep per turn | 560 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,14 +52,14 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
-| Charge bonus | 2 | 4 |
+| Attack | 12 | 4 |
+| Charge bonus | 2 | 2 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -75,7 +75,8 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

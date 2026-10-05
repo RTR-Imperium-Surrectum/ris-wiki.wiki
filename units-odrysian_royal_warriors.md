@@ -16,29 +16,27 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 17 | `███████···` 71% |
-| Defence | 42 | `████████··` 81% |
-|   · armour | 13 | `████████··` 76% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+| Defence | 42 | `████████··` 80% |
+|   · armour | 13 | `████████··` 75% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,483 dn | `███████···` 69% |
-| Upkeep per turn | 909 dn | `█████████·` 85% |
+| Recruitment cost | 2,487 dn | `███████···` 69% |
+| Upkeep per turn | 910 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 15.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 16 |
+| Attack | 17 | 16 |
 | Charge bonus | 17 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

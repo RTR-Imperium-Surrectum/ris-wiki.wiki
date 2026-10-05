@@ -16,29 +16,29 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,564 dn | `██········` 22% |
-| Upkeep per turn | 572 dn | `███·······` 34% |
+| Recruitment cost | 1,565 dn | `██········` 22% |
+| Upkeep per turn | 544 dn | `███·······` 27% |
 | Turns to recruit | 2 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 9.
+> Its **secondary** attack is the stronger one: 15 against 10.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 15 |
+| Attack | 10 | 15 |
 | Charge bonus | 15 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

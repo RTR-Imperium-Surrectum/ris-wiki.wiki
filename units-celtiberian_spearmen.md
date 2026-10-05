@@ -16,14 +16,14 @@ These men are Celtic natives of Iberia who can also be recruited to support Cart
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 21 | `████████··` 75% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 21 | `████████··` 76% |
 | Defence | 50 | `█████████·` 94% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,392 dn | `███████···` 65% |

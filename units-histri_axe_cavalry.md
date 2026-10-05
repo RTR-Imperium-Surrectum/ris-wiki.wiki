@@ -27,17 +27,17 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 18 | `███████···` 71% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,482 dn | `██········` 16% |
-| Upkeep per turn | 597 dn | `████······` 40% |
+| Recruitment cost | 1,485 dn | `██········` 16% |
+| Upkeep per turn | 598 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
+| Attack | 10 | 6 |
 | Charge bonus | 18 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

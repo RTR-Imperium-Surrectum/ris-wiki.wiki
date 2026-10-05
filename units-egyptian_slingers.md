@@ -22,18 +22,18 @@ The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 15 | `█·········` 8% |
-|   · armour | 6 | `████······` 39% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 890 dn | `█·········` 3% |
-| Upkeep per turn | 326 dn | `█·········` 10% |
+| Recruitment cost | 911 dn | `█·········` 3% |
+| Upkeep per turn | 333 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -42,12 +42,12 @@ The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
+| Attack | 6 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

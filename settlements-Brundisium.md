@@ -1,6 +1,6 @@
 # Brundisium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -42,12 +42,12 @@ The settlement of the region of **[Calabria](/Tarnholm/ris-wiki/wiki/regions-Cal
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_general.png" alt="" width="41" height="56"> | [**Messapian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-messapian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,853 | 73 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Messapian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,544 | 1,024 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_hoplite.png" alt="" width="41" height="56"> | [**Messapian Hoplite**](/Tarnholm/ris-wiki/wiki/units-messapian_hoplite) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_javelinmen.png" alt="" width="41" height="56"> | [**Messapian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-messapian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 741 | 271 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_javelinmen.png" alt="" width="41" height="56"> | [**Messapian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-messapian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 744 | 272 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_lancer_cavalry.png" alt="" width="41" height="56"> | [**Messapian Lancer Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_lancer_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,102 | 846 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_cavalry.png" alt="" width="41" height="56"> | [**Messapian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,736 | 699 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_spearmen.png" alt="" width="41" height="56"> | [**Messapian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-messapian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,393 | 510 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Messapian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,478 | 595 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_thureophoroi.png" alt="" width="41" height="56"> | [**Messapian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-messapian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,587 | 581 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_cavalry.png" alt="" width="41" height="56"> | [**Messapian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,737 | 699 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_spearmen.png" alt="" width="41" height="56"> | [**Messapian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-messapian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Messapian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,481 | 596 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_thureophoroi.png" alt="" width="41" height="56"> | [**Messapian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-messapian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,590 | 582 |
 
 </div>
 

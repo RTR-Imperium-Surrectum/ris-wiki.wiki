@@ -30,18 +30,18 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 9 | `█████·····` 51% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,150 dn | `██████····` 56% |
-| Upkeep per turn | 787 dn | `████████··` 76% |
+| Upkeep per turn | 748 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -72,7 +72,7 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -2 · chariot -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

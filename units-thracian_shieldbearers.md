@@ -26,18 +26,18 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 16 | `███████···` 68% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 30 | `████······` 43% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,984 dn | `█████·····` 49% |
-| Upkeep per turn | 726 dn | `███████···` 69% |
+| Upkeep per turn | 726 dn | `███████···` 70% |
 | Turns to recruit | 2 |  |
 
 </div>

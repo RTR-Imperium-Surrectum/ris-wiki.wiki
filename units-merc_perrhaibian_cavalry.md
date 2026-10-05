@@ -27,16 +27,16 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 20 | `███████···` 74% |
-| Defence | 18 | `██········` 15% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 10 | `███·······` 30% |
+| Defence | 18 | `██········` 16% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 635 dn | `█████·····` 50% |
+| Upkeep per turn | 637 dn | `█████·····` 50% |
 
 </div>
 
@@ -44,7 +44,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 9 |
+| Attack | 10 | 9 |
 | Charge bonus | 20 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

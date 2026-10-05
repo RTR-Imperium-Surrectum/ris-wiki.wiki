@@ -18,17 +18,17 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 19 | `██████████` 97% |
-| Charge bonus | 16 | `███████···` 68% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 16 | `███████···` 69% |
 | Defence | 28 | `████······` 38% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 1 | `███·······` 25% |
-| Morale | 10 | `███·······` 30% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 1 | `██········` 24% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 651 dn | `█████·····` 52% |
+| Upkeep per turn | 650 dn | `█████·····` 53% |
 
 </div>
 
@@ -36,11 +36,11 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 19 | 13 |
+| Attack | 15 | 13 |
 | Charge bonus | 16 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
-| Projectile | falarica | — |
+| Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
 | Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |

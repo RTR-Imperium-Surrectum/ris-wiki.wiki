@@ -16,18 +16,18 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 11 | `████······` 39% |
-| Defence | 38 | `███████···` 69% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 11 | `████······` 38% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,786 dn | `████······` 35% |
-| Upkeep per turn | 654 dn | `█████·····` 53% |
+| Recruitment cost | 1,789 dn | `████······` 35% |
+| Upkeep per turn | 655 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 15 | 10 |
 | Charge bonus | 11 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

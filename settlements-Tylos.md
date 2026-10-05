@@ -1,6 +1,6 @@
 # Tylos
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,12 +39,12 @@ The settlement of the region of **[Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos)
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/Tarnholm/ris-wiki/wiki/units-arab_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,150 | 421 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/Tarnholm/ris-wiki/wiki/units-arab_camel_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,552 | 625 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,601 | 586 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/Tarnholm/ris-wiki/wiki/units-arab_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,602 | 586 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_levy_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,499 | 549 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 809 | 296 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 920 | 337 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/Tarnholm/ris-wiki/wiki/units-arab_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 812 | 297 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/Tarnholm/ris-wiki/wiki/units-arab_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 942 | 345 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,648 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,515 | 554 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,516 | 555 |
 
 </div>
 
@@ -56,12 +56,12 @@ The settlement of the region of **[Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos)
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/Tarnholm/ris-wiki/wiki/units-persian_foot_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,154 | 422 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,480 | 542 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 811 | 297 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/Tarnholm/ris-wiki/wiki/units-mardian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,661 | 669 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,409 | 567 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 814 | 298 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/Tarnholm/ris-wiki/wiki/units-mardian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,672 | 639 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,412 | 568 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 611 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,534 | 561 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
 
 </div>
 

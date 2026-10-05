@@ -30,17 +30,17 @@ Finally, Mysian mercenaries were also hired by the Antigonid kings, as is implie
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 9 | `█·········` 3% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 298 dn | `█·········` 8% |
+| Upkeep per turn | 299 dn | `█·········` 9% |
 
 </div>
 
@@ -48,7 +48,7 @@ Finally, Mysian mercenaries were also hired by the Antigonid kings, as is implie
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 5 |
+| Attack | 10 | 5 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

@@ -1,6 +1,6 @@
 # Ankyra
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -34,16 +34,16 @@ The settlement of the region of **[Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regio
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,571 | 632 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,567 | 574 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,090 | 399 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 816 | 299 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,535 | 562 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,493 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,574 | 602 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,569 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/Tarnholm/ris-wiki/wiki/units-galatian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,090 | 379 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_skirmishers.png" alt="" width="41" height="56"> | [**Galatian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-galatian_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 819 | 285 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/Tarnholm/ris-wiki/wiki/units-galatian_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 937 | 326 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,537 | 534 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,493 | 519 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_cavalry.png" alt="" width="41" height="56"> | [**Phrygian Cavalry**](/Tarnholm/ris-wiki/wiki/units-phrygian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,582 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_javelinmen.png" alt="" width="41" height="56"> | [**Phrygian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 817 | 299 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_slingers.png" alt="" width="41" height="56"> | [**Phrygian Slingers**](/Tarnholm/ris-wiki/wiki/units-phrygian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 917 | 336 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_javelinmen.png" alt="" width="41" height="56"> | [**Phrygian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_javelinmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 821 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_slingers.png" alt="" width="41" height="56"> | [**Phrygian Slingers**](/Tarnholm/ris-wiki/wiki/units-phrygian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 939 | 344 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_spearmen.png" alt="" width="41" height="56"> | [**Phrygian Spearmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,486 | 544 |
 
 </div>

@@ -19,16 +19,16 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 33 | `█████·····` 53% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 33 | `█████·····` 52% |
 |   · armour | 17 | `██████████` 96% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,375 dn | `██████████` 97% |
+| Upkeep per turn | 1,381 dn | `██████████` 98% |
 
 </div>
 
@@ -36,7 +36,7 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 27 | 32 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
@@ -77,7 +76,7 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Where to hire it

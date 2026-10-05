@@ -17,17 +17,17 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 32 | `█████·····` 50% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,223 dn | `█████████·` 87% |
-| Upkeep per turn | 1,298 dn | `██████████` 97% |
+| Recruitment cost | 3,235 dn | `█████████·` 88% |
+| Upkeep per turn | 1,302 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 26 | 32 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,7 +59,6 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
@@ -77,7 +76,7 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Who can recruit it

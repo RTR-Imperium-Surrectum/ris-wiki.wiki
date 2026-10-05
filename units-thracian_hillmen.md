@@ -24,18 +24,18 @@ Thus, these Thracian Hillmen can be recruited by both the Maidoi and the Denthel
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 18 | `██········` 15% |
+| Defence | 18 | `██········` 16% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,466 dn | `██········` 15% |
-| Upkeep per turn | 537 dn | `██········` 24% |
+| Upkeep per turn | 537 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>

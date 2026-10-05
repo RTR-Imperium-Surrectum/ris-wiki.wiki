@@ -1,6 +1,6 @@
 # Castrum Trinobantium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,16 +39,16 @@ The settlement of the region of **[Trinobantia](/Tarnholm/ris-wiki/wiki/regions-
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_ambacti.png" alt="" width="41" height="56"> | [**Brittonic Ambacti**](/Tarnholm/ris-wiki/wiki/units-brittonic_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,216 | 811 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_ambacti.png" alt="" width="41" height="56"> | [**Brittonic Ambacti**](/Tarnholm/ris-wiki/wiki/units-brittonic_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,219 | 772 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots.png" alt="" width="41" height="56"> | [**Brittonic Chariots**](/Tarnholm/ris-wiki/wiki/units-brittonic_chariots) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,406 | 881 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_bodyguards.png" alt="" width="41" height="56"> | [**Brittonic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-brittonic_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 11,910 | 163 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_bodyguards.png" alt="" width="41" height="56"> | [**Brittonic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-brittonic_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 11,928 | 156 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="" width="41" height="56"> | [**Brittonic Heavy Chariots**](/Tarnholm/ris-wiki/wiki/units-brittonic_heavy_chariots) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 7,226 | 793 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,959 | 717 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="" width="41" height="56"> | [**Brittonic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-brittonic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,570 | 632 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56"> | [**Brittonic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-brittonic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,032 | 378 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56"> | [**Brittonic Slingers**](/Tarnholm/ris-wiki/wiki/units-brittonic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,274 | 466 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56"> | [**Brittonic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="" width="41" height="56"> | [**Brittonic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-brittonic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Naked Warriors**](/Tarnholm/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,905 | 662 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56"> | [**Brittonic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-brittonic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,036 | 360 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56"> | [**Brittonic Slingers**](/Tarnholm/ris-wiki/wiki/units-brittonic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,304 | 453 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56"> | [**Brittonic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,537 | 534 |
 
 </div>
 

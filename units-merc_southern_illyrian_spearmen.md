@@ -28,17 +28,17 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 3 | `██········` 22% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 607 dn | `████······` 44% |
+| Upkeep per turn | 607 dn | `████······` 43% |
 
 </div>
 

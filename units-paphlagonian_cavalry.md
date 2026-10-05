@@ -31,16 +31,16 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 22 | `██········` 24% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,795 dn | `████······` 37% |
+| Recruitment cost | 1,796 dn | `████······` 37% |
 | Upkeep per turn | 723 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
 
@@ -50,7 +50,7 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 13 | 9 |
 | Charge bonus | 22 | 28 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

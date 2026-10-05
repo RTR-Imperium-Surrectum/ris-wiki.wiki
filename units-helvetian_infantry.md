@@ -16,18 +16,18 @@ In 107 BC, influenced by reports of gold and plunder available in southern Gaul 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 24 | `████████··` 80% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
+| Charge bonus | 24 | `████████··` 81% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 13 | `████████··` 76% |
+|   · armour | 13 | `████████··` 75% |
 |   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,271 dn | `██████····` 60% |
-| Upkeep per turn | 831 dn | `████████··` 79% |
+| Recruitment cost | 2,271 dn | `██████····` 59% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>

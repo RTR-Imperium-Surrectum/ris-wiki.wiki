@@ -39,16 +39,16 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 32 | `█████·····` 50% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,361 dn | `██████····` 64% |
+| Recruitment cost | 2,361 dn | `██████····` 63% |
 | Upkeep per turn | 951 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 

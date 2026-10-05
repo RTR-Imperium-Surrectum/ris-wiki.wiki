@@ -24,14 +24,14 @@ While the coins of Lyttos commonly depict a boar (e.g. BMC 15 = Sear Greek 3241 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 10 | `███·······` 30% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,808 dn | `████······` 38% |
@@ -66,7 +66,6 @@ While the coins of Lyttos commonly depict a boar (e.g. BMC 15 = Sear Greek 3241 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

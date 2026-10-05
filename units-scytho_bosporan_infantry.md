@@ -26,18 +26,18 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 7 | `████······` 43% |
+| Defence | 35 | `██████····` 57% |
+|   · armour | 7 | `████······` 42% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,655 dn | `███·······` 29% |
-| Upkeep per turn | 606 dn | `████······` 43% |
+| Recruitment cost | 1,655 dn | `███·······` 28% |
+| Upkeep per turn | 575 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>

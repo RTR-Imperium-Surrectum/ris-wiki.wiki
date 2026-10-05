@@ -26,18 +26,18 @@ The lack of detail in this passage can be attributed to Diodoros using an Antigo
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 6 | `████······` 39% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 789 dn | `█·········` 1% |
-| Upkeep per turn | 289 dn | `█·········` 8% |
+| Recruitment cost | 792 dn | `█·········` 1% |
+| Upkeep per turn | 290 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -46,7 +46,7 @@ The lack of detail in this passage can be attributed to Diodoros using an Antigo
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 3 |
+| Attack | 10 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · simple |
 | Damage | piercing | piercing |

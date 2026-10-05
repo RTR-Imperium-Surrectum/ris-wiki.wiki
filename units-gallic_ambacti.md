@@ -16,18 +16,18 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 17 | `█████████·` 90% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,280 dn | `██████····` 60% |
-| Upkeep per turn | 834 dn | `████████··` 79% |
+| Upkeep per turn | 793 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>

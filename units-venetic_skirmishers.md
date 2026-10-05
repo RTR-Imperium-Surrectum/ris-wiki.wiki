@@ -16,18 +16,18 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 15% |
+| Defence | 18 | `██········` 16% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
-|   · shield | 3 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,029 dn | `█·········` 5% |
-| Upkeep per turn | 377 dn | `█·········` 13% |
+| Recruitment cost | 1,033 dn | `█·········` 5% |
+| Upkeep per turn | 359 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 5 |
+| Attack | 11 | 5 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,6 +59,7 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 | | |
 |---|---|
 | Hit points | 1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

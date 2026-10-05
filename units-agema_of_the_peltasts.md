@@ -16,14 +16,14 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
+| Men per unit | 60 | `█████████·` 87% |
 | Attack | 22 | `██████████` 99% |
-| Charge bonus | 6 | `███·······` 29% |
+| Charge bonus | 6 | `███·······` 28% |
 | Defence | 31 | `█████·····` 46% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 13 | `███████···` 71% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,486 dn | `███████···` 69% |

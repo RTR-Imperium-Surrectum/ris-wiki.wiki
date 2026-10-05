@@ -1,6 +1,6 @@
 # Cimbrium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,17 +36,17 @@ The settlement of the region of **[Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimb
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 399 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,888 | 760 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Celtic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gallic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,864 | 73 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="" width="41" height="56"> | [**Celtic Heavy Swordsmen**](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,280 | 834 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,571 | 632 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,019 | 1,215 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,567 | 574 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,602 | 586 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cimbrian_naked_spearmen.png" alt="" width="41" height="56"> | [**Cimbrian Naked Spearmen**](/Tarnholm/ris-wiki/wiki/units-cimbrian_naked_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,913 | 700 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 379 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,889 | 722 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Celtic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gallic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,864 | 70 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="" width="41" height="56"> | [**Celtic Heavy Swordsmen**](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,280 | 793 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,019 | 1,155 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,569 | 546 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,604 | 558 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cimbrian_naked_spearmen.png" alt="" width="41" height="56"> | [**Cimbrian Naked Spearmen**](/Tarnholm/ris-wiki/wiki/units-cimbrian_naked_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,913 | 665 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 833 | 290 |
 
 </div>
 

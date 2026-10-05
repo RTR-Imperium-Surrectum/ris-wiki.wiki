@@ -17,11 +17,11 @@ These vessels are seaworthy, but small, craft capable of carrying a small cargo 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 6 | `█·········` 5% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 6 | `█·········` 0% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 5 | `█·········` 1% |
+|   · defence skill | 5 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

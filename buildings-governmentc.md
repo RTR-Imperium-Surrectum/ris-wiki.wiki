@@ -234,8 +234,8 @@ The advantages are the unlocking the full economic potential of the region and r
 - Brittonic Chariots
 - Brittonic General's Bodyguard
 - Brittonic Heavy Chariots
-- Brittonic Heavy Spearmen
 - Brittonic Light Cavalry
+- Brittonic Naked Warriors
 - Brittonic Skirmishers
 - Brittonic Slingers
 - Brittonic Spearmen

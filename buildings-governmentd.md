@@ -222,8 +222,8 @@ This form of government is only available in specific regions per factions, othe
 - Brittonic Chariots
 - Brittonic General's Bodyguard
 - Brittonic Heavy Chariots
-- Brittonic Heavy Spearmen
 - Brittonic Light Cavalry
+- Brittonic Naked Warriors
 - Brittonic Skirmishers
 - Brittonic Slingers
 - Brittonic Spearmen

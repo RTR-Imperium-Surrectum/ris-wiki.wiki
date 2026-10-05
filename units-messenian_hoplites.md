@@ -28,14 +28,14 @@ Throughout the 3rd and 2nd centuries BC, Messene remained at the centre of Pelop
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 43 | `████████··` 83% |
-|   · armour | 12 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,708 dn | `███·······` 32% |

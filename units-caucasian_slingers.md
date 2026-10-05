@@ -16,18 +16,18 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,302 dn | `█·········` 11% |
-| Upkeep per turn | 477 dn | `██········` 19% |
+| Recruitment cost | 1,332 dn | `█·········` 11% |
+| Upkeep per turn | 488 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,12 +36,12 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

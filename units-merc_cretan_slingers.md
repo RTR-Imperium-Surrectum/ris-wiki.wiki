@@ -30,17 +30,17 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 448 dn | `██········` 17% |
+| Upkeep per turn | 456 dn | `██········` 18% |
 
 </div>
 
@@ -48,12 +48,12 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 3 |
+| Attack | 6 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
-| Projectile | stone | — |
-| Range | 160 | — |
+| Projectile | lead_bullet | — |
+| Range | 170 | — |
 | Ammunition | 25 | — |
 | Properties | Armour-piercing (counts only half the target's armour) | — |
 

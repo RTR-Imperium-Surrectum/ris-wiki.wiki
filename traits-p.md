@@ -1118,8 +1118,8 @@ Appears on family members (generals, governors, leaders) · at most **5** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 5% | has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) at level 2 or higher · not of Greek culture · not of Western Hellenistic culture · not of Eastern Hellenistic culture · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · public order from law 10 or more · does not have [Philellenos](/Tarnholm/ris-wiki/wiki/traits-p#philellenos) |
-| ending a turn in a settlement | +1 | 5% | has [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) at level 2 or higher · not of Greek culture · not of Western Hellenistic culture · not of Eastern Hellenistic culture · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · public order from law 10 or more · does not have [Philellenos](/Tarnholm/ris-wiki/wiki/traits-p#philellenos) |
+| ending a turn in a settlement | +1 | 5% | has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) at level 2 or higher · not of Greek culture · not of Western Hellenistic culture · not of Eastern Hellenistic culture · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · does not have [Philellenos](/Tarnholm/ris-wiki/wiki/traits-p#philellenos) · public order from law 10 or more |
+| ending a turn in a settlement | +1 | 5% | has [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) at level 2 or higher · not of Greek culture · not of Western Hellenistic culture · not of Eastern Hellenistic culture · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · does not have [Philellenos](/Tarnholm/ris-wiki/wiki/traits-p#philellenos) · public order from law 10 or more |
 
 </details>
 
@@ -1256,7 +1256,7 @@ Appears on family members (generals, governors, leaders) · at most **3** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | is a general · belongs to Cappadocia · ended the turn in a settlement · public order from law 10 or more · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher · Influence 3 or more · does not have [Philopatris](/Tarnholm/ris-wiki/wiki/traits-p#philopatris) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | is a general · belongs to Cappadocia · ended the turn in a settlement · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher · Influence 3 or more · does not have [Philopatris](/Tarnholm/ris-wiki/wiki/traits-p#philopatris) · public order from law 10 or more (plus hidden conditions) |
 
 </details>
 
@@ -2309,7 +2309,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | on coming of age | +8 | 3% | of Greek culture · has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · 40% chance · has [Poor Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-cavalry-commander) · has less than level 3 of [Poor Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-cavalry-commander) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · of Greek culture · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has less than level 2 of [Good Patron](/Tarnholm/ris-wiki/wiki/traits-g#good-patron) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) at level 2 or higher · has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) at level 2 or higher · has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) |
 | ending a turn in a settlement | +1 | 1% | has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) (plus hidden conditions) |
 
 </details>
@@ -2355,7 +2355,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | ending a turn in a settlement | +1 | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · Command below 3 · does not have [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) · has less than level 4 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · 10% chance |
 | at the end of the character's turn | +1 | 1% | has [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) at level 2 or higher · Command below 5 |
 | on enslaving a captured city | +1 | 10% | always |
-| at the end of the character's turn | +1 | 1% | not in enemy lands · ended the turn outside a settlement · 10% chance · in his own faction's lands · over 90% of his movement left (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · not in enemy lands · ended the turn outside a settlement · 10% chance · over 90% of his movement left (plus hidden conditions) |
 | at the end of the character's turn | +1 | 10% | has [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) |
 
 </details>
@@ -2403,7 +2403,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | on coming of age | +2 | 5% | of Phoenician culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
 | on coming of age | +3 | 30% | of Phoenician culture · has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · 40% chance · has [Poor Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-infantry-commander) · has less than level 3 of [Poor Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-infantry-commander) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) at level 2 or higher · has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) at level 2 or higher · has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) |
 | ending a turn in a settlement | +1 | 1% | has less than level 4 of [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) (plus hidden conditions) |
 | when offered for adoption | +2 | 15% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
 | when offered for adoption as a man of the hour | +2 | 15% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
@@ -3144,7 +3144,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · in his own faction's lands · 30% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · 30% chance |
 | at the end of the character's turn | +1 | 1% | has [Restless Sleeper](/Tarnholm/ris-wiki/wiki/traits-r#restless-sleeper) · has less than level 4 of [Preoccupied](/Tarnholm/ris-wiki/wiki/traits-p#preoccupied) · 10% chance |
 | at the end of the character's turn | +1 | 1% | has less than level 4 of [Preoccupied](/Tarnholm/ris-wiki/wiki/traits-p#preoccupied) · does not have [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · 10% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | has less than level 4 of [Preoccupied](/Tarnholm/ris-wiki/wiki/traits-p#preoccupied) · does not have [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has [Absent-Minded](/Tarnholm/ris-wiki/wiki/traits-a#absent-minded) · 10% chance (plus hidden conditions) |
@@ -4449,7 +4449,7 @@ Appears on every character, agents included.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | is a general · does not have [Professional Besieger](/Tarnholm/ris-wiki/wiki/traits-p#professional-besieger) · outside his own faction's lands |
+| at the start of the character's turn | +1 | 100% | outside his own faction's lands · is a general · does not have [Professional Besieger](/Tarnholm/ris-wiki/wiki/traits-p#professional-besieger) |
 
 </details>
 
@@ -4525,8 +4525,8 @@ Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Ta
 | when offered for adoption as a man of the hour | +2 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 30% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
-| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 10% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 25% | was the defender · is a general · won the battle · the outcome was clear · a field battle · with the "gradual trait loss" setting on · has [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender) |
 | after a battle | +1 | 50% | is a general · won the battle · with the "gradual trait loss" setting off |
 | after a battle | +1 | 15% | is a general · won the battle · with the "gradual trait loss" setting off |
@@ -5313,7 +5313,7 @@ Appears on family members (generals, governors, leaders) · **5** levels · pull
 | on coming of age | +2 | 6% | always |
 | at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · over 80% of his movement left · in barbarian lands · 10% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · in barbarian lands · 10% chance · has less than level 3 of [Resourceful](/Tarnholm/ris-wiki/wiki/traits-r#resourceful) · does not have [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · does not have [Poor Disciplinarian](/Tarnholm/ris-wiki/wiki/traits-p#poor-disciplinarian) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | ended the turn in an enemy's zone of control · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · ended the turn in an enemy's zone of control |
 | when the general routs in battle | +1 | 10% | is a general · in his own faction's lands |
 | after a battle | +1 | 1% | did not fight in person · in his own faction's lands · has less than level 2 of [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) |
 | on withdrawing before battle | +1 | 1% | was the attacker |
@@ -5324,10 +5324,10 @@ Appears on family members (generals, governors, leaders) · **5** levels · pull
 | at the end of the character's turn | +1 | 1% | has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) at level 3 or higher · has less than level 3 of [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · 10% chance |
 | at the end of the character's turn | +1 | 3% | belongs to Carthage · has less than level 5 of [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · has less than level 5 of [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) |
 | after a battle | +1 | 10% | has [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · did not win the battle · in his own faction's lands |
-| at the start of the character's turn | +1 | 1% | is a general · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands · in his own faction's lands |
-| at the start of the character's turn | +1 | 1% | has [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands · in his own faction's lands |
-| at the start of the character's turn | +1 | 1% | has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) at level 2 or higher · has less than level 4 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands · in his own faction's lands |
-| at the start of the character's turn | +1 | 1% | has [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) at level 2 or higher · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands · in his own faction's lands |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · is a general · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · has [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) at level 2 or higher · has less than level 4 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · has [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) at level 2 or higher · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · Command below 4 · 10% chance · does not have [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · does not have [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · in enemy lands |
 | at the start of the character's turn | +1 | 1% | has [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker) at level 2 or higher · has less than level 2 of [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) · has less than level 2 of [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · does not have [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · 10% chance · has less than level 5 of [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · in enemy lands |
 | at the start of the character's turn | +1 | 1% | has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) at level 2 or higher · has less than level 2 of [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) · has less than level 2 of [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · does not have [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger) · does not have [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander) · 10% chance · has less than level 5 of [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander) · in enemy lands |
 
@@ -5552,7 +5552,7 @@ Retinue whose arrival is tied to this trait: [Corrupt Lawyer](/Tarnholm/ris-wiki
 | when the governed city rebels | +1 | 5% | of Roman culture |
 | when the governed city riots | +1 | 5% | not of Roman culture |
 | when the governed city rebels | +1 | 2% | not of Roman culture |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | on enslaving a captured city | +1 | 6% | always |
 | at the end of the character's turn | +1 | 1% | has [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) |
 | at the end of the character's turn | +1 | 1% | 10% chance (plus hidden conditions) |

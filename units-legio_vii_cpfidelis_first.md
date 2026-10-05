@@ -16,18 +16,18 @@ Legio VII Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 7 | `█████████·` 92% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,845 dn | `████████··` 79% |
-| Upkeep per turn | 1,041 dn | `█████████·` 90% |
+| Recruitment cost | 2,847 dn | `████████··` 80% |
+| Upkeep per turn | 1,042 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -36,7 +36,7 @@ Legio VII Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 12 |
+| Attack | 19 | 12 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

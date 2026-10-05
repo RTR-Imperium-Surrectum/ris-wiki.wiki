@@ -18,18 +18,18 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 14 | `████████··` 79% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,170 dn | `█████████·` 87% |
-| Upkeep per turn | 773 dn | `███████···` 74% |
+| Recruitment cost | 3,174 dn | `█████████·` 87% |
+| Upkeep per turn | 774 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -38,7 +38,7 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 12 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

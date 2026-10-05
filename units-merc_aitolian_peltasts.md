@@ -32,17 +32,17 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 21 | `██········` 22% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 10 | `███·······` 30% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 513 dn | `██········` 23% |
+| Upkeep per turn | 515 dn | `██········` 23% |
 
 </div>
 
@@ -50,7 +50,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 10 |
+| Attack | 14 | 10 |
 | Charge bonus | 5 | 7 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

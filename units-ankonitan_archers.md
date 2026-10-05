@@ -24,17 +24,17 @@ In its early phase, the Greek citizens of Ankon could perhaps have armed themsel
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,447 dn | `██········` 15% |
+| Recruitment cost | 1,447 dn | `█·········` 14% |
 | Upkeep per turn | 530 dn | `██········` 24% |
 | Turns to recruit | 3 |  |
 
@@ -66,7 +66,6 @@ In its early phase, the Greek citizens of Ankon could perhaps have armed themsel
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

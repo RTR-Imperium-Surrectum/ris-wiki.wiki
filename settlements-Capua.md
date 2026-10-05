@@ -1,6 +1,6 @@
 # Capua
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -42,14 +42,14 @@ The settlement of the region of **[Campania](/Tarnholm/ris-wiki/wiki/regions-Cam
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/Tarnholm/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,083 | 839 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/Tarnholm/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,084 | 839 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_general.png" alt="" width="41" height="56"> | [**Campanian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-campanian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,818 | 73 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Campanian Heavy Cavalry**](/Tarnholm/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,559 | 1,030 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_hoplites.png" alt="" width="41" height="56"> | [**Campanian Hoplites**](/Tarnholm/ris-wiki/wiki/units-campanian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_javelinmen.png" alt="" width="41" height="56"> | [**Campanian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-campanian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 941 | 344 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_thureophoroi.png" alt="" width="41" height="56"> | [**Campanian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-campanian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,546 | 566 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,444 | 581 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_javelinmen.png" alt="" width="41" height="56"> | [**Campanian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-campanian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 945 | 346 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/campanian_thureophoroi.png" alt="" width="41" height="56"> | [**Campanian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-campanian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,447 | 583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,396 | 511 |
 
 </div>
 

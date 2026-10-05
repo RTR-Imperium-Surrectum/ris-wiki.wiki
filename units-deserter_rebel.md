@@ -16,18 +16,18 @@ These men are Legionaries who have grown sick of life in Rome's legions and dese
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 18 | `█████████·` 91% |
-| Charge bonus | 13 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 19 | `█████████·` 92% |
+| Charge bonus | 13 | `█████·····` 52% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 13 | `███████···` 71% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,793 dn | `████······` 37% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 1,795 dn | `████······` 37% |
+| Upkeep per turn | 657 dn | `██████····` 55% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -36,7 +36,7 @@ These men are Legionaries who have grown sick of life in Rome's legions and dese
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 12 |
+| Attack | 19 | 12 |
 | Charge bonus | 13 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

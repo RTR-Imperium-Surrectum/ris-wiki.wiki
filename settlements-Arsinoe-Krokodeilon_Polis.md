@@ -1,6 +1,6 @@
 # Arsinoe-Krokodeilon Polis
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -42,11 +42,11 @@ The settlement of the region of **[Arsinoites-Aphroditopolites Nomoi](/Tarnholm/
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56"> | [**Egyptian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,552 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kasai_cataphracts.png" alt="" width="41" height="56"> | [**Kasai Cataphracts**](/Tarnholm/ris-wiki/wiki/units-kasai_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,365 | 952 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,522 | 613 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,510 | 553 |
@@ -57,7 +57,7 @@ The settlement of the region of **[Arsinoites-Aphroditopolites Nomoi](/Tarnholm/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_phalanx_of_the_kleruchoi.png" alt="" width="41" height="56"> | [**Ptolemaic Klerouchoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_phalanx_of_the_kleruchoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,000 | 732 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,576 | 577 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_xystophoroi_katoikoi.png" alt="" width="41" height="56"> | [**Ptolemaic Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,121 | 854 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/therapeia_infantry.png" alt="" width="41" height="56"> | [**Therapeia Infantry**](/Tarnholm/ris-wiki/wiki/units-therapeia_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,340 | 856 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/therapeia_infantry.png" alt="" width="41" height="56"> | [**Therapeia Infantry**](/Tarnholm/ris-wiki/wiki/units-therapeia_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,344 | 858 |
 
 </div>
 
@@ -82,7 +82,7 @@ The settlement of the region of **[Arsinoites-Aphroditopolites Nomoi](/Tarnholm/
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,460 | 588 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,463 | 589 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_swordsmen.png" alt="" width="41" height="56"> | [**Machimoi Swordsmen**](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,756 | 643 |
 
 </div>

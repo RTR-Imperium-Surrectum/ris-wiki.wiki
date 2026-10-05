@@ -38,18 +38,18 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 7 | `█·········` 9% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 19 | `█████·····` 45% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 7 | `█·········` 11% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,399 dn | `█·········` 14% |
-| Upkeep per turn | 512 dn | `██········` 23% |
+| Recruitment cost | 1,399 dn | `█·········` 13% |
+| Upkeep per turn | 512 dn | `██········` 22% |
 | Turns to recruit | 2 |  |
 
 </div>

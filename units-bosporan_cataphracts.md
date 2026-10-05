@@ -33,17 +33,17 @@ While most of the horses on the illustrations have very little or no body armour
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 39 | `██████████` 99% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 19 | `██████████` 98% |
-|   · defence skill | 16 | `███·······` 29% |
+| Defence | 35 | `██████····` 57% |
+|   · armour | 19 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,328 dn | `█████████·` 88% |
-| Upkeep per turn | 1,340 dn | `██████████` 97% |
+| Upkeep per turn | 1,273 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>

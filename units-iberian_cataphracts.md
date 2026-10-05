@@ -15,11 +15,11 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 31 | `█████████·` 92% |
-| Defence | 34 | `██████····` 56% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 31 | `█████████·` 93% |
+| Defence | 34 | `██████····` 55% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 18 | `████······` 39% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

@@ -29,13 +29,13 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 6 | `████······` 39% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 750 dn | `███████···` 73% |
@@ -46,7 +46,7 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 9 |
+| Attack | 11 | 9 |
 | Charge bonus | 22 | 29 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |

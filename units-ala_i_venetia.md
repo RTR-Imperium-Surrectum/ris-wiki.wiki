@@ -17,13 +17,13 @@ With the end of the Asturian Cantabrian Wars there was movement to integrate the
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `██████····` 64% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,604 dn | `███████···` 73% |

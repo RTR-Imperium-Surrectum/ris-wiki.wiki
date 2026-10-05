@@ -18,17 +18,17 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 17 | `█████████·` 90% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 31 | `█████████·` 93% |
 | Defence | 28 | `████······` 38% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 697 dn | `██████····` 64% |
+| Upkeep per turn | 662 dn | `██████····` 56% |
 
 </div>
 

@@ -17,28 +17,28 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 6 | `████······` 39% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 11,910 dn | `██████████` 99% |
-| Upkeep per turn | 163 dn | `█·········` 6% |
+| Recruitment cost | 11,928 dn | `██████████` 100% |
+| Upkeep per turn | 156 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 19 against 15.
+> Its **secondary** attack is the stronger one: 19 against 17.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 19 |
+| Attack | 17 | 19 |
 | Charge bonus | 22 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

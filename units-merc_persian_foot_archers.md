@@ -18,8 +18,8 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 4 | `███·······` 33% |
@@ -28,7 +28,7 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 422 dn | `██········` 16% |
+| Upkeep per turn | 422 dn | `██········` 15% |
 
 </div>
 
@@ -58,7 +58,6 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

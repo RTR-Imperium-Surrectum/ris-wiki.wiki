@@ -24,17 +24,17 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 26 | `███·······` 32% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 593 dn | `████······` 38% |
+| Upkeep per turn | 594 dn | `████······` 39% |
 
 </div>
 
@@ -42,7 +42,7 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 8 |
+| Attack | 11 | 8 |
 | Charge bonus | 10 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

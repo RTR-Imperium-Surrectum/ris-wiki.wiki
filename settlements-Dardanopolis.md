@@ -1,6 +1,6 @@
 # Dardanopolis
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,14 +36,14 @@ The settlement of the region of **[Dardania](/Tarnholm/ris-wiki/wiki/regions-Dar
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_light_cavalry.png" alt="" width="41" height="56"> | [**Dardanian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-dardanian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,269 | 511 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_light_cavalry.png" alt="" width="41" height="56"> | [**Dardanian Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-dardanian_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,272 | 512 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_noble_spearmen.png" alt="" width="41" height="56"> | [**Dardanian Noble Spearmen**](/Tarnholm/ris-wiki/wiki/units-dardanian_noble_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,400 | 878 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_spearmen.png" alt="" width="41" height="56"> | [**Dardanian Spearmen**](/Tarnholm/ris-wiki/wiki/units-dardanian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,650 | 604 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 806 | 295 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 614 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,680 | 615 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warlords_bodyguard.png" alt="" width="41" height="56"> | [**Southern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-illyrian_warlords_bodyguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,016 | 61 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,020 | 373 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,024 | 375 |
 
 </div>
 

@@ -28,17 +28,17 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 14 | `██████····` 59% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 14 | `██████····` 60% |
 | Defence | 29 | `████······` 40% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 586 dn | `████······` 37% |
+| Upkeep per turn | 587 dn | `████······` 37% |
 
 </div>
 
@@ -46,7 +46,7 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 8 |
+| Attack | 15 | 8 |
 | Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · simple |
 | Damage | piercing | piercing |

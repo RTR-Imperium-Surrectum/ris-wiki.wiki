@@ -22,18 +22,18 @@ The Greek influence in Bactria remained strong until at least the late second ce
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 10 | `██████····` 55% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,775 dn | `████······` 35% |
-| Upkeep per turn | 650 dn | `█████·····` 52% |
+| Upkeep per turn | 650 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 </div>

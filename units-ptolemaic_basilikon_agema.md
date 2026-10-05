@@ -24,18 +24,18 @@ In the late 2nd and in the 1st century BC, the Agema fades from the papyrologica
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 43% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
+| Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 35 | `██████████` 98% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 35 | `██████████` 99% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,539 dn | `███████···` 72% |
-| Upkeep per turn | 929 dn | `█████████·` 86% |
+| Upkeep per turn | 929 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>

@@ -283,7 +283,7 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 or higher · does not have [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 or higher · does not have [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher |
 
 </details>
 
@@ -341,7 +341,7 @@ Appears on admirals · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is an admiral · belongs to Carthage · does not have [Hired Slaves](/Tarnholm/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Hired Slaves](/Tarnholm/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 |
 | at the end of the character's turn | loses 1 | 100% | is an admiral · belongs to Carthage |
 
 </details>
@@ -375,8 +375,8 @@ Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm
 | when the admiral is appointed | +4 | 40% | is an admiral · belongs to Carthage · in his own faction's lands |
 | after a battle | +1 | 100% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
 | after a battle | +1 | 50% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | is an admiral · belongs to Carthage · has less than level 3 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · in his own faction's lands |
-| at the end of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · has less than level 3 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) |
 
 </details>
 
@@ -750,12 +750,12 @@ Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cann
 | when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
 | when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
 | when selected | +1 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
-| at the end of the character's turn | loses 1 | 100% | under 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · in his own faction's lands |
-| at the end of the character's turn | loses 1 | 50% | under 40% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · in his own faction's lands |
-| at the end of the character's turn | loses 1 | 20% | under 50% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher · outside his own faction's lands |
-| at the end of the character's turn | +1 | 40% | is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · outside his own faction's lands |
-| at the end of the character's turn | loses 1 | 40% | has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) · in his own faction's lands |
-| at the end of the character's turn | loses 1 | 20% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 · in his own faction's lands |
+| at the end of the character's turn | loses 1 | 100% | in his own faction's lands · under 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
+| at the end of the character's turn | loses 1 | 50% | in his own faction's lands · under 40% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
+| at the end of the character's turn | loses 1 | 20% | outside his own faction's lands · under 50% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher |
+| at the end of the character's turn | +1 | 40% | outside his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | loses 1 | 40% | in his own faction's lands · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | loses 1 | 20% | in his own faction's lands · is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 |
 | when the admiral is appointed | +6 | 100% | is an admiral |
 | when the admiral is appointed | +1 | 75% | is an admiral |
 | when the admiral is appointed | +1 | 20% | is an admiral |
@@ -866,7 +866,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | after a battle | +1 | 30% | is an admiral · did not win the battle · belongs to Carthage |
-| at the end of the character's turn | +1 | 100% | is an admiral · has [Public Mourning In Carthage](/Tarnholm/ris-wiki/wiki/traits-admirals#public-mourning-in-carthage) · belongs to Carthage · in his own faction's lands |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · has [Public Mourning In Carthage](/Tarnholm/ris-wiki/wiki/traits-admirals#public-mourning-in-carthage) · belongs to Carthage |
 
 </details>
 
@@ -935,7 +935,7 @@ Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnh
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · has less than level 2 of [Rushes Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#rushes-deployment) · has less than level 4 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · has less than level 2 of [Rushes Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#rushes-deployment) · has less than level 4 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) |
 | when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
@@ -1045,7 +1045,7 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · has less than level 3 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · in his own faction's lands |
+| at the end of the character's turn | +1 | 10% | in his own faction's lands · is an admiral · has less than level 3 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
 | at the end of the character's turn | +1 | 50% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
 | after a battle | +1 | 100% | is an admiral · did not win the battle · battle odds above 1.2 (his strength against the enemy's) |
 
@@ -1081,8 +1081,8 @@ Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnhol
 | after a battle | +1 | 50% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
 | after a battle | +1 | 30% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
 | after a battle | +2 | 100% | is an admiral · won the battle · has [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · belongs to Carthage · in his own faction's lands |
-| at the end of the character's turn | +1 | 25% | is an admiral · belongs to Carthage · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · in his own faction's lands |
-| at the end of the character's turn | +1 | 50% | is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · in his own faction's lands |
+| at the end of the character's turn | +1 | 25% | in his own faction's lands · is an admiral · belongs to Carthage · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| at the end of the character's turn | +1 | 50% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) |
 
 </details>
 
@@ -1102,8 +1102,8 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | loses 1 | 100% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
-| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 4 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 3 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 3 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
 
 </details>
 
@@ -1232,7 +1232,7 @@ Appears on admirals · at most **2** characters may hold it.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 100% | is an admiral · has [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
-| at the end of the character's turn | +1 | 1% | is an admiral · does not have [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · does not have [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 |
 
 </details>
 

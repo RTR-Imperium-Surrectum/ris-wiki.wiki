@@ -1,6 +1,6 @@
 # Gortyna
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,13 +39,13 @@ The settlement of the region of **[Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gor
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers.png" alt="" width="41" height="56"> | [**Cretan Slingers**](/Tarnholm/ris-wiki/wiki/units-cretan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,223 | 448 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_erastai.png" alt="" width="41" height="56"> | [**Gortynian Agelai**](/Tarnholm/ris-wiki/wiki/units-gortynian_erastai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,388 | 508 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers.png" alt="" width="41" height="56"> | [**Cretan Slingers**](/Tarnholm/ris-wiki/wiki/units-cretan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,247 | 456 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_erastai.png" alt="" width="41" height="56"> | [**Gortynian Agelai**](/Tarnholm/ris-wiki/wiki/units-gortynian_erastai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,389 | 508 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_archers.png" alt="" width="41" height="56"> | [**Gortynian Archers**](/Tarnholm/ris-wiki/wiki/units-gortynian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,808 | 662 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_hoplites.png" alt="" width="41" height="56"> | [**Gortynian Hoplites**](/Tarnholm/ris-wiki/wiki/units-gortynian_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,677 | 614 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 
 </div>
 
@@ -57,10 +57,10 @@ The settlement of the region of **[Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gor
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_aspidophoroi.png" alt="" width="41" height="56"> | [**Gortynian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,086 | 840 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_general.png" alt="" width="41" height="56"> | [**Gortynian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gortynian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,750 | 72 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_aspidophoroi.png" alt="" width="41" height="56"> | [**Gortynian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,089 | 841 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_general.png" alt="" width="41" height="56"> | [**Gortynian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gortynian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,753 | 72 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_general_late.png" alt="" width="41" height="56"> | [**Gortynian General's Bodyguard (Late)**](/Tarnholm/ris-wiki/wiki/units-gortynian_general_late) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,952 | 75 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_hippeis.png" alt="" width="41" height="56"> | [**Gortynian Hippeis**](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,773 | 714 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_hippeis.png" alt="" width="41" height="56"> | [**Gortynian Hippeis**](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,776 | 715 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_hippeis_late.png" alt="" width="41" height="56"> | [**Gortynian Hippeis (Late)**](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis_late) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,660 | 1,071 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gortynian_thureophoroi.png" alt="" width="41" height="56"> | [**Gortynian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-gortynian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,853 | 678 |
 

@@ -291,7 +291,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | after a battle | +1 | 10% | was the defender · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered) |
 | after a battle | +1 | 10% | is a general · did not win the battle · the outcome was crushing · his army is over 60% infantry · with the "gradual trait loss" setting off |
 | after a battle | +1 | 10% | is a general · did not win the battle · his army is over 60% infantry · with the "gradual trait loss" setting on · does not have [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) |
-| ending a turn in a settlement | +1 | 1% | has [Nostalgic Governor](/Tarnholm/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · in his own faction's lands · 10% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Nostalgic Governor](/Tarnholm/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · 10% chance |
 | on exterminating a captured city | +1 | 50% | is a general · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) |
 | on exterminating a captured city | +1 | 20% | is a general · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) |
 | at the end of the character's turn | +1 | 5% | is a general · has [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · does not have [Outstanding Speaker](/Tarnholm/ris-wiki/wiki/traits-o#outstanding-speaker) (plus hidden conditions) |
@@ -315,7 +315,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | at the end of the character's turn | +1 | 15% | has [Shameless Despoiler](/Tarnholm/ris-wiki/wiki/traits-s#shameless-despoiler) |
 | at the end of the character's turn | +1 | 2% | has [Skilled Tax Collector](/Tarnholm/ris-wiki/wiki/traits-s#skilled-tax-collector) at level 3 or higher · 10% chance |
 | at the end of the character's turn | +1 | 1% | is a general · 10% chance · Command below 4 (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) at level 2 or higher · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · has [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) at level 2 or higher |
 | at the end of the character's turn | +5 | 100% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 5 or higher · is not the faction leader · from turn 14 on |
 
 </details>
@@ -591,7 +591,7 @@ Retinue whose arrival is tied to this trait: [Honest Man](/Tarnholm/ris-wiki/wik
 | on coming of age | +1 | 10% | his father has [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) |
 | on coming of age | +1 | 10% | always |
 | on refusing a bribe | +1 | 10% | always |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 10 or more · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 10 or more |
 | at the end of the character's turn | +1 | 1% | has [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) |
 | at the end of the character's turn | +1 | 5% | does not have [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) · 5% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 10% | has [Prudent Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#prudent-despoiler) |
@@ -754,7 +754,7 @@ Appears on family members (generals, governors, leaders) · never on 11 of the c
 |---|---|---:|---|
 | when selected | +1 | 100% | is a general · does not have [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) · in barbarian lands · in enemy lands · not at sea · in his own faction's lands |
 | when selected | loses 1 | 100% | has [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) · not in barbarian lands |
-| at the end of the character's turn | +1 | 100% | is a general · ended the turn outside a settlement · in his own faction's lands · does not have [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) · in barbarian lands · in enemy lands |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is a general · ended the turn outside a settlement · does not have [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) · in barbarian lands · in enemy lands |
 | ending a turn in a settlement | loses 1 | 100% | has [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) |
 | on capturing a settlement | loses 1 | 100% | has [In Barbarian Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-barbarian-lands) |
 
@@ -778,7 +778,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Under
 | when selected | +1 | 100% | is a general · does not have [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · not under siege · not in enemy lands · not at sea · in his own faction's lands |
 | when selected | loses 1 | 100% | has [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · in enemy lands |
 | when selected | loses 1 | 100% | has [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · under siege |
-| at the end of the character's turn | +1 | 100% | is a general · in his own faction's lands · does not have [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · not under siege · not at sea · not in enemy lands · does not have [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is a general · does not have [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · not under siege · not at sea · not in enemy lands · does not have [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) |
 | at the end of the character's turn | loses 1 | 100% | has [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · in enemy lands |
 | at the end of the character's turn | loses 1 | 100% | has [In Friendly Lands](/Tarnholm/ris-wiki/wiki/traits-i#in-friendly-lands) · at sea |
 
@@ -1023,7 +1023,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | when the general routs in battle | +1 | 1% | is a general · outside his own faction's lands |
 | on withdrawing before battle | +1 | 3% | was the attacker |
 | at the end of the character's turn | +1 | 1% | 5% chance · over 90% of his movement left (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | 10% chance · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -1112,7 +1112,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | when the general routs in battle | +1 | 1% | is a general · in his own faction's lands |
 | when the general routs in battle | +1 | 1% | is a general · outside his own faction's lands |
 | at the end of the character's turn | +1 | 1% | 5% chance · over 90% of his movement left (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | 10% chance · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -1221,10 +1221,10 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | on coming of age | +5 | 15% | does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · has [Heir to his Father's Legacy](/Tarnholm/ris-wiki/wiki/traits-h#heir-to-his-father-s-legacy) (plus hidden conditions) |
 | on coming of age | +5 | 10% | does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · has [Disappointment to his Father's Legacy](/Tarnholm/ris-wiki/wiki/traits-d#disappointment-to-his-father-s-legacy) (plus hidden conditions) |
 | when offered for adoption | +5 | 2% | of Greek culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · the settlement has Governor's House · 10% chance · has less than level 2 of [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) · has less than level 2 of [Annoying Intellect](/Tarnholm/ris-wiki/wiki/traits-a#annoying-intellect) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · in his own faction's lands (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · over 90% of his movement left · the settlement has Governor's House · 10% chance · has less than level 2 of [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) · has less than level 2 of [Annoying Intellect](/Tarnholm/ris-wiki/wiki/traits-a#annoying-intellect) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | over 90% of his movement left · 10% chance · has less than level 2 of [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · Management below 6 · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · has [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) at level 3 or higher · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · in his own faction's lands (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · over 90% of his movement left · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · Management below 6 (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · over 90% of his movement left · has [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) at level 3 or higher · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | is a general · has less than level 2 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) at level 2 or higher · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | is a general · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 3 or higher · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | is a general · has [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) (plus hidden conditions) |
@@ -1311,7 +1311,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | at the end of the character's turn | +1 | 1% | is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · Command below 4 · has less than level 4 of [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · 10% chance |
 | when the general routs in battle | +1 | 10% | is a general · in his own faction's lands |
 | when the general routs in battle | +1 | 5% | is a general · outside his own faction's lands |
-| at the end of the character's turn | +1 | 1% | 10% chance · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · 10% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 10% | has [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) |
 
 </details>
@@ -1358,7 +1358,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | ending a turn in a settlement | +1 | 1% | over 90% of his movement left · 10% chance · has less than level 2 of [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) · has less than level 4 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 5% | has [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) at level 2 or higher · Command below 5 |
 | at the end of the character's turn | +1 | 5% | has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · has less than level 3 of [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) |
-| at the end of the character's turn | +1 | 5% | 10% chance · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | in his own faction's lands · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -1525,7 +1525,7 @@ Retinue whose arrival is tied to this trait: [Enslaved Noble](/Tarnholm/ris-wiki
 | when a brother is adopted | +1 | 3% | always |
 | when the governed city riots | +1 | 5% | not of Roman culture |
 | when the governed city rebels | +1 | 5% | not of Roman culture |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | on enslaving a captured city | +1 | 15% | always |
 | on exterminating a captured city | +1 | 20% | always |
 | at the end of the character's turn | +1 | 1% | has [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) |

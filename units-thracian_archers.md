@@ -20,8 +20,8 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 8 | `█·········` 0% |
 |   · armour | 1 | `█·········` 0% |
@@ -30,7 +30,7 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,211 dn | `█·········` 8% |
+| Recruitment cost | 1,211 dn | `█·········` 7% |
 | Upkeep per turn | 443 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
@@ -62,7 +62,6 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

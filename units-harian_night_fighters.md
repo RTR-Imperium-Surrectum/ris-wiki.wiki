@@ -16,18 +16,18 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 40% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,631 dn | `███·······` 27% |
-| Upkeep per turn | 597 dn | `████······` 40% |
+| Recruitment cost | 1,633 dn | `███·······` 26% |
+| Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 12 |
+| Attack | 15 | 12 |
 | Charge bonus | 10 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

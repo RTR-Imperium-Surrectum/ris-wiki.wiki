@@ -28,14 +28,14 @@ The best warriors of Boiotia are a flexible infantry force that protects the fla
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 54 | `██████████` 99% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 37 | `██████████` 99% |
-|   · shield | 7 | `█████████·` 92% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 7 | `█████████·` 91% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,319 dn | `██████····` 61% |

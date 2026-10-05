@@ -27,16 +27,16 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `████████··` 83% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 25 | `████████··` 82% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 13 | `████████··` 76% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 13 | `████████··` 75% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 97% |
+| Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,683 dn | `██████████` 95% |
+| Recruitment cost | 4,689 dn | `██████████` 95% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
@@ -46,7 +46,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 25 | 29 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

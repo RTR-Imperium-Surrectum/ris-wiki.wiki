@@ -1,6 +1,6 @@
 # Venedium
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,7 +38,7 @@ The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Vene
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 559 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 531 |
 
 </div>
 

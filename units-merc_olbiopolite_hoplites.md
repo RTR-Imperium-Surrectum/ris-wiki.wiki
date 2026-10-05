@@ -28,14 +28,14 @@ The existing evidence led us to design the following equipment for the Olbiopoli
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 6 | `████······` 39% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,326 dn | `██████····` 62% |

@@ -1,6 +1,6 @@
 # Mikra Primis
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -37,8 +37,8 @@ The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedem
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/Tarnholm/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,580 | 578 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 816 | 299 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,341 | 540 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/Tarnholm/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 819 | 300 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,344 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
 
 </div>

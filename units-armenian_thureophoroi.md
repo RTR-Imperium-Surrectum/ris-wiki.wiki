@@ -16,18 +16,18 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 39 | `███████···` 71% |
-|   · armour | 15 | `████████··` 83% |
-|   · defence skill | 19 | `█████·····` 45% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 15 | `████████··` 82% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,869 dn | `████······` 43% |
-| Upkeep per turn | 684 dn | `██████····` 63% |
+| Recruitment cost | 1,871 dn | `████······` 43% |
+| Upkeep per turn | 685 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,7 +36,7 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 15 | 9 |
 | Charge bonus | 10 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

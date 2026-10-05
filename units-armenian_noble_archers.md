@@ -16,18 +16,18 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 11 | `████······` 44% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 10 | `███·······` 30% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,799 dn | `████······` 37% |
-| Upkeep per turn | 658 dn | `██████····` 55% |
+| Recruitment cost | 1,799 dn | `████······` 38% |
+| Upkeep per turn | 658 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -58,7 +58,6 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -32,18 +32,18 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 12 | `█████·····` 53% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 14 | `███████···` 65% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 34 | `██████····` 55% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,525 dn | `██········` 19% |
-| Upkeep per turn | 558 dn | `███·······` 29% |
+| Recruitment cost | 1,527 dn | `██········` 18% |
+| Upkeep per turn | 559 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,7 +52,7 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 14 | 9 |
 | Charge bonus | 10 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

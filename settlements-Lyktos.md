@@ -1,6 +1,6 @@
 # Lyktos
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -38,16 +38,16 @@ The settlement of the region of **[Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lytto
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kretan_hoplites.png" alt="" width="41" height="56"> | [**Cretan Hoplites**](/Tarnholm/ris-wiki/wiki/units-kretan_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,859 | 680 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers.png" alt="" width="41" height="56"> | [**Cretan Slingers**](/Tarnholm/ris-wiki/wiki/units-cretan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,223 | 448 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,050 | 384 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_erastai.png" alt="" width="41" height="56"> | [**Lyttian Agelai**](/Tarnholm/ris-wiki/wiki/units-lyttian_erastai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,388 | 508 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cretan_slingers.png" alt="" width="41" height="56"> | [**Cretan Slingers**](/Tarnholm/ris-wiki/wiki/units-cretan_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,247 | 456 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_erastai.png" alt="" width="41" height="56"> | [**Lyttian Agelai**](/Tarnholm/ris-wiki/wiki/units-lyttian_erastai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,389 | 508 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_archers.png" alt="" width="41" height="56"> | [**Lyttian Archers**](/Tarnholm/ris-wiki/wiki/units-lyttian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,808 | 662 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_general.png" alt="" width="41" height="56"> | [**Lyttian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-lyttian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,908 | 74 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_hetairoi.png" alt="" width="41" height="56"> | [**Lyttian Hetairoi**](/Tarnholm/ris-wiki/wiki/units-lyttian_hetairoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,067 | 1,235 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_general.png" alt="" width="41" height="56"> | [**Lyttian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-lyttian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,914 | 74 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lyttian_hetairoi.png" alt="" width="41" height="56"> | [**Lyttian Hetairoi**](/Tarnholm/ris-wiki/wiki/units-lyttian_hetairoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,071 | 1,236 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
 </div>

@@ -22,18 +22,18 @@ Despite the popular impression that all Cretans fought as archers, there is ther
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 42 | `████████··` 81% |
-|   · armour | 11 | `███████···` 65% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 14 | `██████····` 60% |
+| Defence | 42 | `████████··` 80% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,677 dn | `███·······` 31% |
-| Upkeep per turn | 614 dn | `█████·····` 47% |
+| Recruitment cost | 1,677 dn | `███·······` 30% |
+| Upkeep per turn | 614 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>

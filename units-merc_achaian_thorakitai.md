@@ -18,18 +18,18 @@ The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 43 | `████████··` 83% |
-|   · armour | 12 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 16 | `████████··` 80% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,048 dn | `█████████·` 85% |
-| Upkeep per turn | 744 dn | `███████···` 72% |
+| Recruitment cost | 3,052 dn | `█████████·` 85% |
+| Upkeep per turn | 745 dn | `███████···` 72% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -38,7 +38,7 @@ The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 11 |
+| Attack | 16 | 11 |
 | Charge bonus | 12 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

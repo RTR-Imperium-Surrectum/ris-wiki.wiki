@@ -30,18 +30,18 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
-| Charge bonus | 18 | `███████···` 71% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 10 | `██████····` 55% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,778 dn | `████······` 35% |
-| Upkeep per turn | 651 dn | `█████·····` 52% |
+| Upkeep per turn | 651 dn | `█████·····` 53% |
 | Turns to recruit | 4 |  |
 
 </div>

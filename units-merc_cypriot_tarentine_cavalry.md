@@ -31,16 +31,16 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 23 | `████████··` 79% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 23 | `████████··` 80% |
 | Defence | 20 | `██········` 19% |
-|   · armour | 3 | `██········` 22% |
-|   · defence skill | 12 | `█·········` 10% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 12 | `██████····` 58% |
+|   · armour | 3 | `██········` 21% |
+|   · defence skill | 12 | `█·········` 9% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 700 dn | `███████···` 66% |
+| Upkeep per turn | 701 dn | `███████···` 67% |
 
 </div>
 
@@ -48,7 +48,7 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 23 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

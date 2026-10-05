@@ -22,18 +22,18 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 24 | `███·······` 27% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 16 | `███·······` 29% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,313 dn | `█·········` 11% |
-| Upkeep per turn | 481 dn | `██········` 20% |
+| Recruitment cost | 1,313 dn | `█·········` 10% |
+| Upkeep per turn | 481 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -42,14 +42,13 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 7 |
-| Charge bonus | 1 | 3 |
+| Attack | 8 | 4 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -65,8 +64,8 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -32,8 +32,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 9 | `█·········` 1% |
 |   · armour | 1 | `█·········` 0% |
@@ -42,8 +42,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 913 dn | `█·········` 3% |
-| Upkeep per turn | 334 dn | `█·········` 10% |
+| Recruitment cost | 935 dn | `█·········` 3% |
+| Upkeep per turn | 342 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,12 +52,12 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
+| Attack | 6 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

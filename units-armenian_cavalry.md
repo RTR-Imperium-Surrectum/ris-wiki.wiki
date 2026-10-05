@@ -17,13 +17,13 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Defence | 25 | `███·······` 29% |
+| Defence | 25 | `███·······` 28% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 49% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 20 | `█████·····` 48% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,958 dn | `█████·····` 48% |

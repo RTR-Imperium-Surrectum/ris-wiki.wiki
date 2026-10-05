@@ -19,11 +19,11 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 10 | `███·······` 27% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 38 | `███████···` 69% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 20 | `█████·····` 49% |
+|   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

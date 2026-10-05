@@ -28,8 +28,8 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 8 | `█·········` 11% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 9 | `█·········` 1% |
 |   · armour | 1 | `█·········` 0% |
@@ -38,7 +38,7 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,143 dn | `█·········` 7% |
+| Recruitment cost | 1,143 dn | `█·········` 6% |
 | Upkeep per turn | 418 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
 
@@ -70,7 +70,6 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

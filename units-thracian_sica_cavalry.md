@@ -25,17 +25,17 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 72% |
+| Attack | 16 | `████████··` 80% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 27 | `████······` 35% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 16 | `███·······` 29% |
-|   · shield | 4 | `█████·····` 49% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 4 | `█████·····` 48% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,785 dn | `████······` 35% |
-| Upkeep per turn | 719 dn | `███████···` 68% |
+| Recruitment cost | 1,788 dn | `████······` 35% |
+| Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -44,7 +44,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 8 |
+| Attack | 16 | 8 |
 | Charge bonus | 22 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

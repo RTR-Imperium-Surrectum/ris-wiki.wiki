@@ -17,13 +17,13 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
-| Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 5 | `████······` 36% |
+| Attack | 15 | `███████···` 72% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 5 | `████······` 35% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 7,226 dn | `██████████` 99% |
@@ -34,11 +34,11 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 27 against 14.
+> Its **secondary** attack is the stronger one: 27 against 15.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 27 |
+| Attack | 15 | 27 |
 | Charge bonus | 12 | 43 |
 | Type | thrown · blade | melee · other |
 | Damage | piercing | blunt |

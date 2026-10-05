@@ -28,18 +28,18 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 15 | `████████··` 83% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 17 | `█████████·` 87% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 51 | `██████████` 95% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 35 | `██████████` 98% |
-|   · shield | 4 | `█████·····` 49% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 35 | `██████████` 99% |
+|   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,469 dn | `███████···` 68% |
-| Upkeep per turn | 904 dn | `█████████·` 85% |
+| Recruitment cost | 2,473 dn | `███████···` 69% |
+| Upkeep per turn | 905 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -48,7 +48,7 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 13 |
+| Attack | 17 | 13 |
 | Charge bonus | 10 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

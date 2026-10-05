@@ -46,18 +46,18 @@ There is no doubt that Koans, Knidians, Rhodians or Carians, Doric and Ionian Gr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 13 | `█████·····` 53% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 10 | `███·······` 30% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
+| Charge bonus | 13 | `█████·····` 52% |
+| Defence | 37 | `██████····` 64% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,392 dn | `███████···` 65% |
-| Upkeep per turn | 584 dn | `████······` 36% |
+| Upkeep per turn | 584 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>

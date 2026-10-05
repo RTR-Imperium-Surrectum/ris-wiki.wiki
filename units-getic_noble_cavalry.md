@@ -17,17 +17,17 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 53% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 18 | `██████████` 97% |
-|   · defence skill | 19 | `█████·····` 45% |
+| Attack | 12 | `█████·····` 48% |
+| Charge bonus | 31 | `█████████·` 93% |
+| Defence | 36 | `██████····` 61% |
+|   · armour | 17 | `██████████` 96% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,558 dn | `███████···` 72% |
-| Upkeep per turn | 1,030 dn | `█████████·` 90% |
+| Recruitment cost | 2,467 dn | `███████···` 68% |
+| Upkeep per turn | 944 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 14 |
-| Charge bonus | 33 | 28 |
+| Charge bonus | 31 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 18 | — |
+| Total | 36 | — |
+| Armour | 17 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
 

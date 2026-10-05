@@ -32,17 +32,17 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 16 | `█·········` 10% |
-|   · armour | 5 | `████······` 36% |
+|   · armour | 5 | `████······` 35% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 528 dn | `██········` 23% |
+| Upkeep per turn | 502 dn | `██········` 20% |
 
 </div>
 
@@ -73,7 +73,6 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

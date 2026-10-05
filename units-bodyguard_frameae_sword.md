@@ -17,28 +17,26 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 16 | `█████████·` 89% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 41 | `████████··` 76% |
+|   · armour | 12 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,676 dn | `█████████·` 94% |
-| Upkeep per turn | 71 dn | `█·········` 2% |
+| Recruitment cost | 4,679 dn | `██████████` 95% |
+| Upkeep per turn | 67 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 17 against 16.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 17 |
+| Attack | 17 | 17 |
 | Charge bonus | 27 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

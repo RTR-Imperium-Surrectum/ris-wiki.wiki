@@ -32,18 +32,18 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 38 | `███████···` 69% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,686 dn | `████████··` 75% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 2,691 dn | `████████··` 75% |
+| Upkeep per turn | 657 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,7 +52,7 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 12 |
+| Attack | 15 | 12 |
 | Charge bonus | 9 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

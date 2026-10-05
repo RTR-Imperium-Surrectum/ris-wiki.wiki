@@ -18,17 +18,17 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 19 | `██████████` 97% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 19 | `█████████·` 92% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 23 | `███·······` 25% |
-|   · armour | 7 | `████······` 43% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 3 | `████······` 38% |
-| Morale | 11 | `████······` 40% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 13 | `█·········` 13% |
+|   · shield | 3 | `████······` 37% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,955 dn | `█████·····` 47% |
+| Recruitment cost | 1,955 dn | `█████·····` 48% |
 | Upkeep per turn | 716 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
 

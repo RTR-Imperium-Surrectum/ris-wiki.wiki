@@ -16,18 +16,18 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 19 | `██████████` 97% |
-| Charge bonus | 23 | `████████··` 79% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 10 | `██████····` 55% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 20 | `██████████` 98% |
+| Charge bonus | 23 | `████████··` 80% |
+| Defence | 40 | `███████···` 74% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 13 | `███████···` 71% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,142 dn | `██████····` 55% |
-| Upkeep per turn | 784 dn | `████████··` 75% |
+| Recruitment cost | 2,143 dn | `██████····` 55% |
+| Upkeep per turn | 784 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 19 | 15 |
+| Attack | 20 | 15 |
 | Charge bonus | 23 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

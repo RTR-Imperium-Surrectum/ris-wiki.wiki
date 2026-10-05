@@ -22,18 +22,18 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 29 | `████······` 40% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,560 dn | `██········` 22% |
-| Upkeep per turn | 571 dn | `███·······` 34% |
+| Recruitment cost | 1,560 dn | `██········` 21% |
+| Upkeep per turn | 542 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -64,7 +64,7 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
+| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

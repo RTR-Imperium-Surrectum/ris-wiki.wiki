@@ -27,13 +27,13 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 62% |
-| Charge bonus | 31 | `█████████·` 92% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 14 | `████████··` 79% |
+| Attack | 13 | `██████····` 57% |
+| Charge bonus | 31 | `█████████·` 93% |
+| Defence | 35 | `██████····` 57% |
+|   · armour | 14 | `████████··` 78% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 15 | `█████████·` 90% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,899 dn | `████████··` 81% |

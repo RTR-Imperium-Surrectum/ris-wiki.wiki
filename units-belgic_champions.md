@@ -20,18 +20,18 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 13 | `██████····` 62% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 13 | `██████····` 57% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,462 dn | `███████···` 68% |
-| Upkeep per turn | 901 dn | `█████████·` 85% |
+| Upkeep per turn | 856 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 
 </div>

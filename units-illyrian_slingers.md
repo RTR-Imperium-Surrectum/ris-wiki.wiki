@@ -24,8 +24,8 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 5 | `█·········` 0% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
@@ -34,8 +34,8 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 916 dn | `█·········` 3% |
-| Upkeep per turn | 335 dn | `█·········` 11% |
+| Recruitment cost | 937 dn | `█·········` 3% |
+| Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,12 +44,12 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 5 | 2 |
+| Attack | 6 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

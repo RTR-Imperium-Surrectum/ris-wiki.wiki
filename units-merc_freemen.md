@@ -18,17 +18,17 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 14 | `███████···` 72% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 15 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 3 | `██········` 22% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 613 dn | `█████·····` 46% |
+| Upkeep per turn | 583 dn | `████······` 36% |
 
 </div>
 
@@ -36,7 +36,7 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 12 |
+| Attack | 15 | 12 |
 | Charge bonus | 10 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

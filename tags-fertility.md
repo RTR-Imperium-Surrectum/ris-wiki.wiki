@@ -1,6 +1,6 @@
 # Fertility
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 How rich a region's farmland is, on a scale of 1 to 14: the Fertility row on a region page.
 It describes the land but does not speed up population growth in RIS: the growth the game

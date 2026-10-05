@@ -1,6 +1,6 @@
 # Bovianum
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -36,14 +36,14 @@ The settlement of the region of **[Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/r
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_cavalry.png" alt="" width="41" height="56"> | [**Oscan Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,991 | 802 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general.png" alt="" width="41" height="56"> | [**Oscan General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-oscan_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,506 | 68 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_javelinmen.png" alt="" width="41" height="56"> | [**Oscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-oscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 744 | 272 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,444 | 581 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_axemen.png" alt="" width="41" height="56"> | [**Samnite Axemen**](/Tarnholm/ris-wiki/wiki/units-samnite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_cavalry.png" alt="" width="41" height="56"> | [**Oscan Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,992 | 802 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general.png" alt="" width="41" height="56"> | [**Oscan General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-oscan_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,510 | 68 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_javelinmen.png" alt="" width="41" height="56"> | [**Oscan Javelinmen**](/Tarnholm/ris-wiki/wiki/units-oscan_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 747 | 273 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,447 | 583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,396 | 511 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_axemen.png" alt="" width="41" height="56"> | [**Samnite Axemen**](/Tarnholm/ris-wiki/wiki/units-samnite_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_hoplites.png" alt="" width="41" height="56"> | [**Samnite Hoplites**](/Tarnholm/ris-wiki/wiki/units-samnite_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_thureophoroi.png" alt="" width="41" height="56"> | [**Samnite Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-samnite_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,546 | 566 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_thureophoroi.png" alt="" width="41" height="56"> | [**Samnite Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-samnite_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
 
 </div>
 

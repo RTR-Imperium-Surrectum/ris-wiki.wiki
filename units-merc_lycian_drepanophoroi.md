@@ -30,17 +30,17 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 43% |
-| Defence | 25 | `███·······` 29% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 12 | `████······` 42% |
+| Defence | 25 | `███·······` 28% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 39% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 11 | `████······` 40% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 572 dn | `███·······` 34% |
+| Upkeep per turn | 572 dn | `████······` 35% |
 
 </div>
 

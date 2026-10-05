@@ -16,18 +16,18 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 2 | `███·······` 26% |
-| Morale | 7 | `█·········` 11% |
+|   · shield | 2 | `███·······` 25% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,274 dn | `█·········` 10% |
-| Upkeep per turn | 466 dn | `██········` 19% |
+| Recruitment cost | 1,304 dn | `█·········` 10% |
+| Upkeep per turn | 453 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,12 +36,12 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 6 | 3 |
+| Attack | 7 | 3 |
 | Charge bonus | 2 | 2 |
 | Type | missile · archery | melee · simple |
 | Damage | blunt | piercing |
 | Projectile | stone | — |
-| Range | 140 | — |
+| Range | 150 | — |
 | Ammunition | 35 | — |
 
 ### Defence

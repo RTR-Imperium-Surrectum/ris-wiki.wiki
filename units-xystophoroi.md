@@ -19,17 +19,17 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
-| Charge bonus | 27 | `████████··` 84% |
-| Defence | 32 | `█████·····` 50% |
-|   · armour | 14 | `████████··` 79% |
-|   · defence skill | 18 | `████······` 39% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 14 | `████████··` 78% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 12 | `██████····` 58% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,107 dn | `█████·····` 54% |
-| Upkeep per turn | 848 dn | `████████··` 81% |
+| Upkeep per turn | 848 dn | `████████··` 82% |
 | Turns to recruit | 3 |  |
 
 </div>

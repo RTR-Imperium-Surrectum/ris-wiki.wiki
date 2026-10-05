@@ -29,13 +29,13 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `██████····` 64% |
 |   · armour | 17 | `██████████` 96% |
-|   · defence skill | 20 | `█████·····` 49% |
+|   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 13 | `███████···` 71% |
+| Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,731 dn | `████████··` 76% |

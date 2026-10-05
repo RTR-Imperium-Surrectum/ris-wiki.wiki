@@ -16,18 +16,18 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 9 | `█·········` 14% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 9 | `█·········` 13% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 25 | `███·······` 29% |
+| Defence | 25 | `███·······` 28% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 15 | `██········` 24% |
-|   · shield | 2 | `███·······` 26% |
+|   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,508 dn | `██········` 18% |
-| Upkeep per turn | 552 dn | `███·······` 28% |
+| Recruitment cost | 1,508 dn | `██········` 17% |
+| Upkeep per turn | 552 dn | `███·······` 29% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -58,7 +58,6 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

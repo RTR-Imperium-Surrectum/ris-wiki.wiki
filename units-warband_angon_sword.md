@@ -18,18 +18,18 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 31% |
-| Attack | 18 | `█████████·` 91% |
+| Men per unit | 40 | `███·······` 30% |
+| Attack | 19 | `█████████·` 92% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 43 | `████████··` 83% |
-|   · armour | 12 | `███████···` 71% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 12 | `███████···` 69% |
 |   · defence skill | 26 | `████████··` 78% |
-|   · shield | 5 | `██████····` 58% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,377 dn | `██████····` 64% |
-| Upkeep per turn | 870 dn | `████████··` 83% |
+| Recruitment cost | 2,378 dn | `██████····` 64% |
+| Upkeep per turn | 827 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -38,7 +38,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 18 | 17 |
+| Attack | 19 | 17 |
 | Charge bonus | 15 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

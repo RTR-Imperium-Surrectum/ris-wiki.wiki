@@ -1,6 +1,6 @@
 # Buridava
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -39,17 +39,17 @@ The settlement of the region of **[Buridavensia](/Tarnholm/ris-wiki/wiki/regions
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers.png" alt="" width="41" height="56"> | [**Dacian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-dacian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,987 | 800 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Dacian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,611 | 649 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56"> | [**Getic Archers**](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,430 | 523 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_elite_falxmen.png" alt="" width="41" height="56"> | [**Getic Elite Falxmen**](/Tarnholm/ris-wiki/wiki/units-getic_elite_falxmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,558 | 936 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen.png" alt="" width="41" height="56"> | [**Getic Falxmen**](/Tarnholm/ris-wiki/wiki/units-getic_falxmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,998 | 731 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry.png" alt="" width="41" height="56"> | [**Getic Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,841 | 674 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56"> | [**Getic Light Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 593 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_noble_cavalry.png" alt="" width="41" height="56"> | [**Getic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-getic_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,558 | 1,030 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56"> | [**Getic Peltasts**](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,028 | 376 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Getic Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-getic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,159 | 78 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56"> | [**Getic Slingers**](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers.png" alt="" width="41" height="56"> | [**Dacian Horse Archers**](/Tarnholm/ris-wiki/wiki/units-dacian_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,999 | 765 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Dacian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,614 | 617 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56"> | [**Getic Archers**](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,430 | 497 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_elite_falxmen.png" alt="" width="41" height="56"> | [**Getic Elite Falxmen**](/Tarnholm/ris-wiki/wiki/units-getic_elite_falxmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,561 | 890 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen.png" alt="" width="41" height="56"> | [**Getic Falxmen**](/Tarnholm/ris-wiki/wiki/units-getic_falxmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,998 | 695 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry.png" alt="" width="41" height="56"> | [**Getic Heavy Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,841 | 640 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56"> | [**Getic Light Infantry**](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,621 | 564 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_noble_cavalry.png" alt="" width="41" height="56"> | [**Getic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-getic_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,467 | 944 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56"> | [**Getic Peltasts**](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,032 | 359 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Getic Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-getic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,159 | 74 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56"> | [**Getic Slingers**](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
 
 </div>
 

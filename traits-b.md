@@ -69,19 +69,19 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | when the governed city rebels | +1 | 5% | not of Roman culture |
 | when the governed city riots | +1 | 10% | taxes above Low |
 | when the governed city rebels | +1 | 25% | taxes above Low |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 100,000 · taxes above High · 5% chance · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | has [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism) · 5% chance · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | has [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle) · 5% chance · in his own faction's lands |
-| ending a turn in a settlement | +1 | 1% | has [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist) · 5% chance · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 100,000 · taxes above High · 5% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism) · 5% chance · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle) · 5% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist) · 5% chance |
 | ending a turn in a settlement | +1 | 2% | over 85% of his movement left · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) · not of Germanic culture · not of Celtiberian culture · not of Gallic culture (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | over 85% of his movement left · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 4 of [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) · has [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) · of Gallic, Dacian, Brittonic, Germanic or Celtiberian culture (plus hidden conditions) |
 | at the end of the character's turn | +1 | 10% | has [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) |
 | ending a turn in a settlement | +1 | 4% | over 75% of his movement left · has [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) · does not have [Homesick Administrator](/Tarnholm/ris-wiki/wiki/traits-h#homesick-administrator) · public order from law 4 or less |
-| ending a turn in a settlement | +1 | 1% | is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · in his own faction's lands (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 5% | has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · taxes at High or above · has [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · does not have [Civil Disturbance](/Tarnholm/ris-wiki/wiki/traits-c#civil-disturbance) · public order from law 3 or less · 11% chance · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · is a general · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) at level 2 or higher · has [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) at level 2 or higher · does not have [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | in his own faction's lands · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · taxes at High or above · has [Scandalous Supervisor](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-supervisor) · does not have [Civil Disturbance](/Tarnholm/ris-wiki/wiki/traits-c#civil-disturbance) · 11% chance · public order from law 3 or less |
 
 </details>
 
@@ -146,9 +146,9 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | at the end of the character's turn | +1 | 1% | has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) at level 4 or higher · has less than level 3 of [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) |
 | at the end of the character's turn | +1 | 10% | has [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) · treasury above 600 |
 | after a battle | +1 | 15% | has [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · did not win the battle · in his own faction's lands |
-| at the end of the character's turn | +1 | 3% | has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 2 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 3 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · in his own faction's lands (plus hidden conditions) |
-| at the end of the character's turn | +1 | 3% | has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 1 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 4 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · in his own faction's lands (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty) at level 2 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 4 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · in his own faction's lands (plus hidden conditions) |
+| at the end of the character's turn | +1 | 3% | in his own faction's lands · has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 2 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 3 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 3% | in his own faction's lands · has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 1 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 4 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · has [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty) at level 2 · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · has less than level 4 of [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) (plus hidden conditions) |
 
 </details>
 
@@ -211,9 +211,9 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) · has less than level 2 of [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · ended the turn outside a settlement · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | ended the turn in an enemy's zone of control · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | ended the turn in an enemy's zone of control · has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) · in his own faction's lands |
+| at the end of the character's turn | +1 | 2% | in his own faction's lands · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) · has less than level 2 of [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) · does not have [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) · does not have [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound) · ended the turn outside a settlement |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · ended the turn in an enemy's zone of control · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · ended the turn in an enemy's zone of control · has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) · does not have [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) |
 
 </details>
 
@@ -532,7 +532,7 @@ Retinue whose arrival is tied to this trait: [Demetrius of Pharos](/Tarnholm/ris
 | on coming of age | +1 | 20% | his father has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) |
 | on coming of age | +1 | 20% | his father has [Strict](/Tarnholm/ris-wiki/wiki/traits-s#strict) |
 | on coming of age | +1 | 80% | his father has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 10 or more · 11% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 10 or more |
 | at the end of the character's turn | +1 | 2% | has [No Enemies](/Tarnholm/ris-wiki/wiki/traits-n#no-enemies) |
 | at the end of the character's turn | +1 | 1% | has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) |
 | at the end of the character's turn | +1 | 1% | has [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) |
@@ -576,9 +576,9 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 1% | does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · does not have [Gate Keeper](/Tarnholm/ris-wiki/wiki/traits-g#gate-keeper) · has less than level 3 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · under siege · 10% chance · in his own faction's lands (plus hidden conditions) |
-| at the start of the character's turn | +1 | 1% | does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · has less than level 3 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · under siege · in his own faction's lands |
-| at the start of the character's turn | +1 | 3% | does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · has [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · under siege · in his own faction's lands |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · does not have [Gate Keeper](/Tarnholm/ris-wiki/wiki/traits-g#gate-keeper) · has less than level 3 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · under siege · 10% chance (plus hidden conditions) |
+| at the start of the character's turn | +1 | 1% | in his own faction's lands · does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · has less than level 3 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · under siege |
+| at the start of the character's turn | +1 | 3% | in his own faction's lands · does not have [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) · has [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · under siege |
 
 </details>
 

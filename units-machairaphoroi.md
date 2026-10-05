@@ -26,17 +26,17 @@ The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 88% |
-| Attack | 6 | `█·········` 5% |
+| Men per unit | 60 | `█████████·` 87% |
+| Attack | 6 | `█·········` 3% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 33 | `█████·····` 53% |
-|   · armour | 11 | `███████···` 65% |
-|   · defence skill | 17 | `████······` 36% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 7 | `█·········` 11% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 17 | `████······` 35% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,576 dn | `██········` 23% |
+| Recruitment cost | 1,576 dn | `██········` 22% |
 | Upkeep per turn | 577 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 

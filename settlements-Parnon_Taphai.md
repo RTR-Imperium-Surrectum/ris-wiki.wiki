@@ -1,6 +1,6 @@
 # Parnon Taphai
 
-[← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 <div class="fhead">
 
@@ -40,18 +40,18 @@ The settlement of the region of **[Parnia](/Tarnholm/ris-wiki/wiki/regions-Parni
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,480 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 811 | 297 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 814 | 298 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hyrkanian_foot_archers.png" alt="" width="41" height="56"> | [**Hyrkanian Foot Archers**](/Tarnholm/ris-wiki/wiki/units-hyrkanian_foot_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,522 | 557 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hyrkanian_horsemen.png" alt="" width="41" height="56"> | [**Hyrkanian Horsemen**](/Tarnholm/ris-wiki/wiki/units-hyrkanian_horsemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,368 | 551 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/hyrkanian_horsemen.png" alt="" width="41" height="56"> | [**Hyrkanian Horsemen**](/Tarnholm/ris-wiki/wiki/units-hyrkanian_horsemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,371 | 552 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_cataphracts.png" alt="" width="41" height="56"> | [**Parni Cataphracts**](/Tarnholm/ris-wiki/wiki/units-parni_cataphracts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,106 | 1,250 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_noble_cavalry.png" alt="" width="41" height="56"> | [**Parni General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-parni_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,112 | 77 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_horse_archers.png" alt="" width="41" height="56"> | [**Parni Horse Archers**](/Tarnholm/ris-wiki/wiki/units-parni_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,649 | 664 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles.png" alt="" width="41" height="56"> | [**Parni Nobles**](/Tarnholm/ris-wiki/wiki/units-parni_nobles) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,916 | 1,577 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry.png" alt="" width="41" height="56"> | [**Persian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-persian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,223 | 1,298 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_horse_archers.png" alt="" width="41" height="56"> | [**Parni Horse Archers**](/Tarnholm/ris-wiki/wiki/units-parni_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,663 | 670 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/parni_nobles.png" alt="" width="41" height="56"> | [**Parni Nobles**](/Tarnholm/ris-wiki/wiki/units-parni_nobles) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,933 | 1,583 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry.png" alt="" width="41" height="56"> | [**Persian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-persian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,235 | 1,302 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_sparabara.png" alt="" width="41" height="56"> | [**Persian Sparabara**](/Tarnholm/ris-wiki/wiki/units-persian_sparabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,634 | 598 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arian_spearmen_archers.png" alt="" width="41" height="56"> | [**Persian Spearmen-Archers**](/Tarnholm/ris-wiki/wiki/units-arian_spearmen_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,542 | 564 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,534 | 561 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
 
 </div>
 

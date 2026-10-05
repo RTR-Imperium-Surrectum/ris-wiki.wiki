@@ -17,17 +17,17 @@ A Celtic royal surrounds himself with fierce warriors as a personal guard. These
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 53% |
+| Attack | 12 | `█████·····` 48% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 25 | `███████···` 74% |
-|   · shield | 5 | `██████····` 58% |
-| Morale | 15 | `█████████·` 90% |
+|   · shield | 5 | `██████····` 57% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 4,864 dn | `██████████` 96% |
-| Upkeep per turn | 73 dn | `█·········` 3% |
+| Upkeep per turn | 70 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
 </div>

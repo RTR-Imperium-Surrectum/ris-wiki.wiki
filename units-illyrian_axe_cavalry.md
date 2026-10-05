@@ -25,17 +25,17 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 9 | `█·········` 14% |
-| Charge bonus | 18 | `███████···` 71% |
+| Attack | 10 | `██········` 19% |
+| Charge bonus | 18 | `███████···` 72% |
 | Defence | 17 | `█·········` 13% |
-|   · armour | 3 | `██········` 22% |
+|   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 9 | `███·······` 27% |
+| Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,500 dn | `██········` 17% |
-| Upkeep per turn | 604 dn | `████······` 43% |
+| Recruitment cost | 1,503 dn | `██········` 17% |
+| Upkeep per turn | 605 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 6 |
+| Attack | 10 | 6 |
 | Charge bonus | 18 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
