@@ -2,9 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo-wide.png" alt="Rome: Total Realism, Imperium Surrectum" width="560" height="168" style="display:block;float:none;margin:.4rem auto 1.4rem;max-width:100%;height:auto">
 
-**RTR: Imperium Surrectum** is a total overhaul mod for Rome: Total War Remastered with a focus on historical accuracy alongside fun and challenging gameplay.
-
-RIS 0.7 marks a major new release, reflecting over two years of research and hard work to refine and expand the mod.
+**RTR: Imperium Surrectum** is a total overhaul mod for Rome: Total War Remastered with a focus on historical accuracy alongside fun and challenging gameplay. RIS 0.7 marks a major new release, reflecting over two years of research and hard work to refine and expand the mod.
 
 RIS greatly expands and revamps the whole base game:
 
@@ -23,7 +21,11 @@ On top of this, RIS 0.7 adds major new systems for:
 
 These changes ensure a far richer campaign, with a scale and diversity that far surpasses the original game.
 
-Alongside the main campaign, RIS also includes two other new and unique campaigns: 4 Romans, bringing the RIS feel to the vanilla Four Roman factions, and a classic/lite map for those looking for quicker and more decisive campaigns, each with their own mod folders.
+The main RIS experience has two separate campaigns, one for a unified Roman faction and one with four Roman factions and senate missions closer to the vanilla set-up. 
+
+The new release also launches a new RIS Light campaign, with 600 settlements and a half-sized map for quicker and more decisive campaigns. 
+
+Each of the campaigns has its own mod folders.
 
 This wiki documents the new additions and the main systems found in RIS 0.7, for the main campaign.
 
