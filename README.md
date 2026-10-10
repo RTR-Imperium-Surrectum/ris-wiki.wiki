@@ -23,7 +23,7 @@ These changes ensure a far richer campaign, with a scale and diversity that far 
 
 The main RIS experience has two separate campaigns, one for a unified Roman faction and one with four Roman factions and senate missions closer to the vanilla set-up. 
 
-The new release also launches a new RIS Light campaign with 600 settlements and a half-sized map for quicker and more decisive campaigns. This also features a 1Roman or 4Roman campaign.
+The new release also launches a new RIS Light campaign with similar depth and mechanics but a smaller scale. 600 settlements and a half-sized map make for quicker and more decisive campaigns. The Light campaign also features a 1Roman or 4Roman campaign.
 
 Each of the campaigns has its own mod folders.
 
