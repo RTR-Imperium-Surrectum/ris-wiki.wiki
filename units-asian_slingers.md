@@ -1,8 +1,8 @@
 # Asian Slingers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers_info.png" alt="Asian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="Asian Slingers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_slingers_info.png" alt="Asian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_slingers.png" alt="Asian Slingers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
@@ -83,7 +83,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 A core roster unit for 18 factions, each able to raise it anywhere they hold the right building:
 
-[Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) · [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) · [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) · [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) · [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) · [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean) · [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) · [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) · [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) · [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) · [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) · [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) · [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) · [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre)
+[Albanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-albanians) · [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) · [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) · [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni) · [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
 
 Any faction holding one of the provinces below can field it.
 
@@ -92,19 +92,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · not [Caucasian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian) · not [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Pamphylian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · not [Cilician area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) · not [Cappadocian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cappadocian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Asian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) · not [Caucasian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#caucasian) · not [Greek area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Galatian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) · not [Phrygian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Pamphylian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · not [Cilician area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cilician) · not [Cappadocian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cappadocian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Asian Slingers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+![Where Asian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
+| [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,16 +1,16 @@
 # Cibalae
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Breucia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Breucia.webp)
+![Map of Breucia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Breucia.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+The settlement of the region of **[Breucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breucia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 4
+**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 4
 
 </div>
 
@@ -20,10 +20,10 @@ The settlement of the region of **[Breucia](/Tarnholm/ris-wiki/wiki/regions-Breu
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__farms.png" alt="" width="64"> | [Wetland Pastoralism (adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="64"> | [Agroforestry](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-agroforestry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__farms.png" alt="" width="64"> | [Wetland Pastoralism (adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism) | [**Reedland Pasturing (Adaptive husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="64"> | [Agroforestry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry) | [**Orchards (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry) |
 
 ## What can be recruited here
 

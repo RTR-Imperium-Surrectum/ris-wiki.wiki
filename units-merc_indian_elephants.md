@@ -1,8 +1,8 @@
 # Mercenary Indian War Elephants
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_indian_elephants_info.png" alt="Mercenary Indian War Elephants info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_indian_elephants.png" alt="Mercenary Indian War Elephants unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_indian_elephants_info.png" alt="Mercenary Indian War Elephants info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_indian_elephants.png" alt="Mercenary Indian War Elephants unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -101,18 +101,18 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **3 regions**, at **7,890 dn** to hire and **4 experience**.
 
-**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+**Mercenary pools:** [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Baktra Zariaspa](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleucia_merc_center)
 
-![Where Mercenary Indian War Elephants can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-32aa27ece61e.webp)
+![Where Mercenary Indian War Elephants can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-32aa27ece61e.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>
 
-[Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
+[Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baktriane) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria)
 
 </details>
 
@@ -120,15 +120,15 @@ Every pool offering it is restricted. Only these factions can hire it:
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) · [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
 
 </details>
 

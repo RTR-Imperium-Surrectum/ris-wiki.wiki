@@ -1,6 +1,6 @@
 # Colonies
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 2 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,14 +12,14 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 8 | town | Large Colony | Homeland at Homeland or above |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_2.png" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 8 | town | Large Colony | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_2.png" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
 
 Costs in denarii, build time in turns.
 
 ## Small Colony
 
-![Small Colony](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__colony_1.png)
+![Small Colony](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__colony_1.png)
 
 **A small Latin colony to gain a cultural, military and economic foothold.**
 
@@ -42,8 +42,8 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- [Not Homeland region](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -54,8 +54,8 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), or the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's terrain is [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains), or the region's climate is [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine) or [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic)
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid), the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#aquifer) and the region's terrain is not [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -64,47 +64,47 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 <details>
 <summary>Show the 41 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2 to +8
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2 to +8
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2 to +8
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2 to +8
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2 to +8
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2 to +8
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2 to +8
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2 to +8
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2 to +8
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2 to +8
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2 to +8
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2 to +8
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2 to +8
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2 to +8
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2 to +8
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2 to +8
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2 to +8
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2 to +8
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2 to +8
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2 to +8
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2 to +8
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2 to +8
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2 to +8
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2 to +8
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2 to +8
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2 to +8
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2 to +8
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2 to +8
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2 to +8
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2 to +8
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2 to +8
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2 to +8
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2 to +8
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2 to +8
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2 to +8
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2 to +8
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2 to +8
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2 to +8
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2 to +8
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2 to +8
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2 to +8
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2 to +8
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +2 to +8
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +2 to +8
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +2 to +8
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +2 to +8
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +2 to +8
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +2 to +8
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +2 to +8
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +2 to +8
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +2 to +8
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2 to +8
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2 to +8
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2 to +8
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2 to +8
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2 to +8
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +2 to +8
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +2 to +8
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +2 to +8
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +2 to +8
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +2 to +8
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +2 to +8
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +2 to +8
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +2 to +8
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +2 to +8
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +2 to +8
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +2 to +8
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +2 to +8
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +2 to +8
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +2 to +8
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +2 to +8
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +2 to +8
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +2 to +8
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +2 to +8
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +2 to +8
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +2 to +8
 
 </details>
 
@@ -112,7 +112,7 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 
 ## Large Colony
 
-![Large Colony](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__colony_2.png)
+![Large Colony](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__colony_2.png)
 
 **A major colony of Roman veterans that solidifies our grip on these lands, our people are here to stay.**
 
@@ -132,7 +132,7 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd), the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) and the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid); or the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [Not Homeland region](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd), the region's terrain is not [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains) and the region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine) or [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid); or the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
@@ -145,47 +145,47 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 <details>
 <summary>Show the 41 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4 to +16
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +4 to +16
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4 to +16
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4 to +16
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +4 to +16
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +4 to +16
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4 to +16
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +4 to +16
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +4 to +16
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +4 to +16
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +4 to +16
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +4 to +16
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +4 to +16
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +4 to +16
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4 to +16
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +4 to +16
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4 to +16
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +4 to +16
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +4 to +16
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +4 to +16
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +4 to +16
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +4 to +16
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4 to +16
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +4 to +16
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4 to +16
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +4 to +16
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +4 to +16
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +4 to +16
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +4 to +16
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4 to +16
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +10 to +16
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4 to +16
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +4 to +16
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +4 to +16
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +4 to +16
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +4 to +16
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +4 to +16
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +4 to +16
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +4 to +16
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +4 to +16
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +4 to +16
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +4 to +16
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +4 to +16
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +4 to +16
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +4 to +16
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +4 to +16
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +4 to +16
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +4 to +16
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +4 to +16
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +4 to +16
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +4 to +16
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +4 to +16
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +4 to +16
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +4 to +16
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +4 to +16
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +4 to +16
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +4 to +16
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +4 to +16
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +4 to +16
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +4 to +16
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +4 to +16
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +4 to +16
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +4 to +16
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +4 to +16
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +4 to +16
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +4 to +16
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +4 to +16
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +4 to +16
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +4 to +16
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +10 to +16
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +4 to +16
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +4 to +16
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +4 to +16
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +4 to +16
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +4 to +16
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +4 to +16
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +4 to +16
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +4 to +16
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +4 to +16
 
 </details>
 
@@ -197,9 +197,9 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Land Giver](/Tarnholm/ris-wiki/wiki/traits-l#land-giver) | Small Colony | +1 | 100% |
-| [Land Giver](/Tarnholm/ris-wiki/wiki/traits-l#land-giver) | Large Colony | +1 | 25–100% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Colony | +1 | 100% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Large Colony | +1, +2 | 20–100% |
+| [Land Giver](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#land-giver) | Small Colony | +1 | 100% |
+| [Land Giver](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#land-giver) | Large Colony | +1 | 25–100% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Colony | +1 | 100% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Large Colony | +1, +2 | 20–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

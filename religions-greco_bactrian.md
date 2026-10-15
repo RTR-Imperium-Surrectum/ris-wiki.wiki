@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Greco-Bactrian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Greco-Bactrian
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Hellenic group. Held in **18** of 1,305 regions · its people live in **20** · the state belief of **1** faction
 
@@ -17,14 +17,14 @@ Part of the Hellenic group. Held in **18** of 1,305 regions · its people live i
 <details>
 <summary>Majority: 2 regions</summary>
 
-[Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane)
+[Anatolike Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Baktriane)
 
 </details>
 
 <details>
 <summary>Minority: 16 regions</summary>
 
-[Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane)
+[Anatolike Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Anatolike Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Ano Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Baktriane) · [Aspasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assakenia) · [Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baktriane) · [Darapsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Darapsia) · [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) · [Hesperos Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Kapisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kapisene) · [Kyreschata](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxos) · [Paropamisadai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paropamisadai) · [Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdiane)
 
 </details>
 
@@ -37,30 +37,30 @@ Part of the Hellenic group. Held in **18** of 1,305 regions · its people live i
 
 | Region | Share |
 |---|---:|
-| [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) | 60% |
-| [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) | 60% |
-| [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) | 40% |
-| [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) | 30% |
-| [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) | 30% |
-| [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) | 30% |
-| [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) | 25% |
-| [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) | 20% |
-| [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) | 20% |
-| [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) | 15% |
-| [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) | 15% |
-| [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) | 15% |
-| [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) | 15% |
-| [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) | 15% |
-| [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) | 10% |
-| [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) | 10% |
-| [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) | 10% |
-| [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai) | 10% |
-| [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) | 5% |
-| [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) | 5% |
+| [Anatolike Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Baktriane) | 60% |
+| [Boreia Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Baktriane) | 60% |
+| [Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baktriane) | 40% |
+| [Darapsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Darapsia) | 30% |
+| [Oxeiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxeiane) | 30% |
+| [Oxos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxos) | 30% |
+| [Aspasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspasia) | 25% |
+| [Hesperos Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Assakenia) | 20% |
+| [Mardyenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mardyenia) | 20% |
+| [Ano Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Baktriane) | 15% |
+| [Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assakenia) | 15% |
+| [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) | 15% |
+| [Kapisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kapisene) | 15% |
+| [Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdiane) | 15% |
+| [Anatolike Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Assakenia) | 10% |
+| [Anatolike Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chorasmene) | 10% |
+| [Kyreschata](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyreschata) | 10% |
+| [Paropamisadai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paropamisadai) | 10% |
+| [Anatolike Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Sogdiane) | 5% |
+| [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia) | 5% |
 
 </details>
 
-In **2** regions its people live but do not hold the belief: [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane).
+In **2** regions its people live but do not hold the belief: [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia), [Anatolike Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Sogdiane).
 
 ## Who follows it
 
@@ -68,7 +68,7 @@ In **2** regions its people live but do not hold the belief: [Gouraia](/Tarnholm
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bactria.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 12 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/bactria.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 12 |
 
 ## What builds it
 
@@ -76,20 +76,20 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
 These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Greco-Bactrian belief +16 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Greco-Bactrian belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Greco-Bactrian belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Greco-Bactrian belief +8 |
 
 ### Other buildings that spread it
 
@@ -97,15 +97,15 @@ These also add the belief, depending on who owns the settlement, what government
 
 | Where | Amounts |
 |---|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +2, +3, +5 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
-| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +2, +3, +5 |
+| [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
+| [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
+| [**Amber Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
 ## What it unlocks
 
@@ -113,6 +113,6 @@ _**Nothing.** No building and no unit depends on a belief. Nor does any belief c
 
 ## Its group
 
-The **Hellenic** group holds **12** beliefs. The others are <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek).
+The **Hellenic** group holds **12** beliefs. The others are <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cypriot Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cypriot_greek), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian_greek).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

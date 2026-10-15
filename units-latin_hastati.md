@@ -1,12 +1,12 @@
 # Latin Hastati
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_hastati_info.png" alt="Latin Hastati info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_hastati.png" alt="Latin Hastati unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/latin_hastati_info.png" alt="Latin Hastati info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/latin_hastati.png" alt="Latin Hastati unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Becomes a newer unit with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms)
+**Reforms:** No longer recruitable after [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_, [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) · Becomes a newer unit with [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms)
 
 ## Stats
 
@@ -89,16 +89,16 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Latin Hastati can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
+![Where Latin Hastati can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Latin](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
+| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

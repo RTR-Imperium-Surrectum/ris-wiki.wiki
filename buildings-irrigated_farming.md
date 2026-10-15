@@ -1,6 +1,6 @@
 # Irrigated Farming (crops)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,17 +12,17 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="56"> | Irrigation Ditches (Crops) | 1,500 | 4 | town | Basin Irrigation (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="56"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__canal_network.png" alt="" width="56"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="56"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_estates.png" alt="" width="56"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="56"> | Irrigation Ditches (Crops) | 1,500 | 4 | town | Basin Irrigation (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="56"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__canal_network.png" alt="" width="56"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="56"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_estates.png" alt="" width="56"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Irrigation Ditches (Crops)
 
-![Irrigation Ditches (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__irrigation_ditches.png)
+![Irrigation Ditches (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__irrigation_ditches.png)
 
 **Simple ditches irrigate farmland, enabling basic cultivation**
 
@@ -59,11 +59,11 @@ Tier 1: mountains, karst terrain
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- The region's terrain is not [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate) or [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental)
+- The region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
@@ -73,16 +73,16 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- From tier 2 onwards this line will gain +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- From tier 2 onwards this line will gain +1 farming due to resource: grain, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 
 </details>
 
 ## Basin Irrigation (Crops)
 
-![Basin Irrigation (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__basin_irrigation.png)
+![Basin Irrigation (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__basin_irrigation.png)
 
 **Using basins to flood and fertilize fields boosts crop yields**
 
@@ -119,11 +119,11 @@ Tier 1: mountains, karst terrain
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- The region's terrain is not [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains) or [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate) or [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental)
+- The region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
@@ -132,18 +132,18 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +4 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Additional +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +3 farming level, only when the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- +4 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Additional +1 farming due to resource: grain, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 
 </details>
 
 ## Canal Network (Crops)
 
-![Canal Network (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__canal_network.png)
+![Canal Network (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__canal_network.png)
 
 **A large canal network enables large-scale agriculture**
 
@@ -180,11 +180,11 @@ Tier 1: mountains, karst terrain
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe), [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- The region's terrain is not [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#steppe), [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) or [Small islands and rocky coast](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate) or [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental)
+- The region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
@@ -193,17 +193,17 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +5 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +6 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +5 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 
 </details>
 
 ## Irrigation Aqueducts (Crops)
 
-![Irrigation Aqueducts (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__irrigation_aquaducts.png)
+![Irrigation Aqueducts (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__irrigation_aquaducts.png)
 
 **Irrigation aqueducts support burgeoning estates**
 
@@ -240,12 +240,12 @@ Tier 1: mountains, karst terrain
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe), [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
+- The region's terrain is not [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#steppe), [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert), [Small islands and rocky coast](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate) or [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental)
+- The region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia), [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia), [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians), [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush), [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu), [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor), [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians), [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene), [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene), [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo), [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta), [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) or [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
@@ -254,19 +254,19 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +7 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +8 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- +5 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +7 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +8 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- +5 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Irrigated Great Estates (Crops)
 
-![Irrigated Great Estates (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__great_estates.png)
+![Irrigated Great Estates (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__great_estates.png)
 
 **Vast, slave-worked estates that are highly productive but cause social unrest**
 
@@ -302,12 +302,12 @@ Tier 1: mountains, karst terrain
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe), [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
+- The region's terrain is not [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands), [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains), [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain), [Steppe](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#steppe), [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert), [Small islands and rocky coast](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast), [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Plateau](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#plateau)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate) or [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental)
+- The region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river), [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs), [Lake](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia), [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia), [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians), [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush), [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu), [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor), [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians), [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene), [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene), [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo), [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta), [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) or [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
@@ -317,14 +317,14 @@ Tier 1: mountains, karst terrain
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +9 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +10 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +2 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- -5 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +9 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +10 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- -5 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -334,26 +334,26 @@ Tier 1: mountains, karst terrain
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Irrigation Ditches (Crops) or above | +1 | 30% |
-| [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) | Irrigation Ditches (Crops) or above | +2, +3 | 20–80% |
-| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Irrigation Ditches (Crops) or above | +1 | 100% |
-| [Investing in the Countryside](/Tarnholm/ris-wiki/wiki/traits-i#investing-in-the-countryside) | Irrigation Ditches (Crops) or above | +1 | 100% |
-| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Basin Irrigation (Crops) or above | +1 | 10% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Irrigation Ditches (Crops) or above | +1 | 30% |
+| [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) | Irrigation Ditches (Crops) or above | +2, +3 | 20–80% |
+| [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) | Irrigation Ditches (Crops) or above | +1 | 100% |
+| [Investing in the Countryside](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#investing-in-the-countryside) | Irrigation Ditches (Crops) or above | +1 | 100% |
+| [Publicani - Minority Share Tax Farmer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Basin Irrigation (Crops) or above | +1 | 10% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Basin Irrigation (Crops) or above | 1% |
-| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Ditches (Crops) or above | 2% |
-| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Canal Network (Crops) or above | 1% |
-| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Aqueducts (Crops) or above | 2% |
-| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Irrigation Ditches (Crops) or above | 4% |
-| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Basin Irrigation (Crops) or above | 2% |
-| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Irrigation Ditches (Crops) or above | 2% |
-| [Pious Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-plutocrat) | Irrigation Ditches (Crops) or above | 1% |
-| [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
-| [Priestess of Tanit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
-| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Basin Irrigation (Crops) or above | 1% |
+| [Agricultural Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Basin Irrigation (Crops) or above | 1% |
+| [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Ditches (Crops) or above | 2% |
+| [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist) | Canal Network (Crops) or above | 1% |
+| [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Aqueducts (Crops) or above | 2% |
+| [Brewer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brewer) | Irrigation Ditches (Crops) or above | 4% |
+| [Gardener](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gardener) | Basin Irrigation (Crops) or above | 2% |
+| [Overseer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#overseer) | Irrigation Ditches (Crops) or above | 2% |
+| [Pious Plutocrat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pious-plutocrat) | Irrigation Ditches (Crops) or above | 1% |
+| [Priest of Cybele](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
+| [Priestess of Tanit](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
+| [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Basin Irrigation (Crops) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

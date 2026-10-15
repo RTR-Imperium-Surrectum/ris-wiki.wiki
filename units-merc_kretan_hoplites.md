@@ -1,8 +1,8 @@
 # Mercenary Cretan Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kretan_hoplites_info.png" alt="Mercenary Cretan Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kretan_hoplites.png" alt="Mercenary Cretan Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_kretan_hoplites_info.png" alt="Mercenary Cretan Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_kretan_hoplites.png" alt="Mercenary Cretan Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,18 +96,18 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **17 regions**, at **3,414–3,824 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center)
+**Mercenary pools:** [Aegean Islands](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aegean_islands) · [Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-crete) · [Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gytheion_merc_center)
 
-![Where Mercenary Cretan Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0df42d2d5f10.webp)
+![Where Mercenary Cretan Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0df42d2d5f10.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta).
+Some pools additionally restrict it to [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta).
 
 <details>
 <summary>The 17 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
+[Anatolike Kyklades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Apteraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apteraia) · [Dytike Kyklades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Kyklades) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ida) · [Itania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Itania) · [Kalliste](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kalliste) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) · [Lemnos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lemnos) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rithymna) · [Skyros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skyros)
 
 </details>
 

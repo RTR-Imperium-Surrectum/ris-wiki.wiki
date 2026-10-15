@@ -1,8 +1,8 @@
 # Cilician General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cilician_general_info.png" alt="Cilician General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cilician_general.png" alt="Cilician General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cilician_general_info.png" alt="Cilician General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cilician_general.png" alt="Cilician General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 6
 
@@ -86,15 +86,15 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+[Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

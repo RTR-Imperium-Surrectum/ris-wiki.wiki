@@ -2,7 +2,7 @@
 
 _2022-02-16 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943534006228623410-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943534006228623410-rtris-small-separator-small-wide.webp)
 
 "One could not find a political system and principle so favourable to equality and freedom of speech, in a word so sincerely democratic, as that of the Achaian League. Owing to this, while some of the Peloponnesians chose to join it of their own free will, it won many others by persuasion and argument." 
 – Polybios of Megalopolis
@@ -40,19 +40,19 @@ Hi everyone!
 Today we will be taking a look at another of our new Greek factions: the Achaian League!
 Situated in the northern strip of land of the Peloponnese, this one province minor faction is another of the more difficult ones to play as. But we do believe it provides an extremely enjoyable campaign!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943535889332715530-symbol128-achaea.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943535889332715530-symbol128-achaea.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943535889332715530-standard-achaea.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943535889332715530-standard-achaea.webp)
 
 You are leading the Achaian League, a federation of city states on the Northern Peloponnese. In the past, the Achaians have stayed neutral, but remained weak - the time to expand has come. Athens and Sparta, backed up by the Ptolemies, are preparing a war against Macedon. If you join them, Corinth should be your main target, and it would greatly increase the income of the League. However, don't trust the Spartans who are harbouring ambitions for the Peloponnese, and be wary of the greedy Aitolians to the North.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943536961887535146-map2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943536961887535146-map2.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943536961887535146-advisors5.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943536961887535146-advisors5.webp)
 
 And there you have it, another faction revealed. Let us know if you Sparta fanboys will give this one a shot as well in the a channel.
 Historically speaking, this is the time of the Achaian League, after all ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/943537827772252200-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943537827772252200-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

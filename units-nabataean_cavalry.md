@@ -1,8 +1,8 @@
 # Nabataean Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry_info.png" alt="Nabataean Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry.png" alt="Nabataean Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_cavalry_info.png" alt="Nabataean Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_cavalry.png" alt="Nabataean Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
@@ -80,16 +80,16 @@
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) · [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) · [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) · [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud)
+[Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) · [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) · [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) · [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

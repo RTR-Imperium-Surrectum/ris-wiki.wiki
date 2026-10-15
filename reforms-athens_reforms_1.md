@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
 
 </div>
 
-**Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+**Who gets it:** [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens)
 
 > Strategoi: Honourable Archontes and Demos of Athens, we, the strategoi, propose to equip some of our soldiers with the oval Thureos shield.
 > 
@@ -20,7 +20,7 @@
 
 ## How to get it
 
-It fires when at least 10 settlements are held by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens).
+It fires when at least 10 settlements are held by [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens).
 
 The game checks this at the end of every round.
 
@@ -30,6 +30,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
+| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

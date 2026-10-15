@@ -14,27 +14,27 @@ Its autonomy was only restored by the Romans in 70 BC, and in 63 BC, Mithridats 
 
 Sinop(e) on its peninsula today:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142822902073393252-1280px-sinop-overview-2009.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142822902073393252-1280px-sinop-overview-2009.webp)
 
 A statue of Diogenes the cynic (from kynos = dog) in Sinop - Diogenes was born in Sinope in the 4th century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142822982503374930-1024px-diogenes-statue-in-sinop-bg1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142822982503374930-1024px-diogenes-statue-in-sinop-bg1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823063579271179-sinope.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823063579271179-sinope.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823167673507913-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823167673507913-image.webp)
 
 Sinopian Archers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823266730397736-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823266730397736-image.webp)
 
 Sinopian Epibatai
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823361156747356-20230818200721-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823361156747356-20230818200721-1.webp)
 
 Sinopian Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823440282308629-20230818193834-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823440282308629-20230818193834-1.webp)
 
 We have come to our very last faction, **TRAPEZOUS**. Located on the southeastern shores of the Black Sea, Trapezous was deemed far away from refined Greek civilisation and  thus often seen as an outpost in the remote Barbaricum. It was founded by Milesian traders who directly sailed from Sinope, either in the 8th or the 7th century BC. With a hinterland rich in wooden resources, tar and pitch and with connections to the local Colchian peoples, Trapezous soon became an important harbour. At the same time, the steep mountains which closely hugged the coast restricted the chora (territory) of the Polis and isolated it from the rest of Anatolia, and terrible winter storms rendered the port virtually useless during the cold half of the year. Despite these disadvantages of the site, the inaccessibility from many sides also meant that Trapezous was safe from most land and seaborne attacks and it could thus preserve its independence for centuries.
 
@@ -44,14 +44,14 @@ Trapezous retained its independence until the end of the 2nd century BC, when Mi
 
 Bronze Statue of Hermes, Trapezous, 2nd century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823662702039090-hermes-trabzon-museum.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823662702039090-hermes-trabzon-museum.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823736467271864-trapezus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823736467271864-trapezus.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142823813608906812-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142823813608906812-image.webp)
 
 This concludes our Minor Greek Dev Diary Series, and to round out the previews, be on the look out for the last Greek Unit preview coming out today by Red Zed at 4PM BST! Thank you all so much for following and supporting us, we are extremely excited to present you with 060 and we hope you have enjoyed learning about the Greek World the past few days! Next week, we will give you a taste of what we will be showcasing with our brand new Thracians & Anatolians!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142824346239373352-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142824346239373352-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

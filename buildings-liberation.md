@@ -1,13 +1,13 @@
 # Government (liberation)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A single-level building: there is nothing to upgrade it into.
 
 
 ## Abandon Settlement
 
-![Abandon Settlement](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__liberation.png)
+![Abandon Settlement](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__liberation.png)
 
 **A choice has been made to grant the citizens of this settlement full autonomy!**
 
@@ -31,7 +31,7 @@ By constructing this building, your garrison will withdraw from this settlement 
 
 - Only one government building allowed
 - This settlement is not your capital
-- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Not Homeland region](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 No direct effects.
 
@@ -43,7 +43,7 @@ No direct effects.
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Liberator](/Tarnholm/ris-wiki/wiki/traits-l#liberator) | Abandon Settlement | +1 | 100% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Abandon Settlement | +2 | 80% |
+| [Liberator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liberator) | Abandon Settlement | +1 | 100% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Abandon Settlement | +2 | 80% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

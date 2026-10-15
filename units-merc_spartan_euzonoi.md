@@ -1,8 +1,8 @@
 # Mercenary Spartan Euzonoi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_spartan_euzonoi_info.png" alt="Mercenary Spartan Euzonoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_spartan_euzonoi.png" alt="Mercenary Spartan Euzonoi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_spartan_euzonoi_info.png" alt="Mercenary Spartan Euzonoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_spartan_euzonoi.png" alt="Mercenary Spartan Euzonoi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **3,482 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia)
+**Mercenary pool:** [Laconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-laconia)
 
-![Where Mercenary Spartan Euzonoi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-dbb632d5edb6.webp)
+![Where Mercenary Spartan Euzonoi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dbb632d5edb6.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) · [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) · [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia)
+[Brasiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brasiai) · [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kythera) · [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia)
 
 </details>
 

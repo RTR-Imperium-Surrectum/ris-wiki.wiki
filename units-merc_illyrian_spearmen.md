@@ -1,8 +1,8 @@
 # Mercenary Illyrian Epilektoi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen_info.png" alt="Mercenary Illyrian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_illyrian_spearmen.png" alt="Mercenary Illyrian Epilektoi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_spearmen_info.png" alt="Mercenary Illyrian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_spearmen.png" alt="Mercenary Illyrian Epilektoi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,18 +85,18 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **20 regions**, at **5,190–5,788 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [South Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-south_illyria)
+**Mercenary pools:** [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center) · [South Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-south_illyria)
 
-![Where Mercenary Illyrian Epilektoi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-77c251555ff9.webp)
+![Where Mercenary Illyrian Epilektoi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-77c251555ff9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos).
 
 <details>
 <summary>The 20 regions where this unit appears in a mercenary pool</summary>
 
-[Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) · [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) · [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Byllionia-Amantia](/Tarnholm/ris-wiki/wiki/regions-Byllionia-Amantia) · [Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Dassaretia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia) · [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) · [Kaouia](/Tarnholm/ris-wiki/wiki/regions-Kaouia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Olkinia](/Tarnholm/ris-wiki/wiki/regions-Olkinia) · [Orestike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Orestike_Dassaretia) · [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia) · [Penestia](/Tarnholm/ris-wiki/wiki/regions-Penestia) · [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
+[Akrokeraunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akrokeraunia) · [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia) · [Atintania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atintania) · [Basilike Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia) · [Byllionia-Amantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Byllionia-Amantia) · [Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dassaretia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Epidamnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epidamnia) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Gylakeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gylakeia) · [Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Illyria) · [Kaouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaouia) · [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Olkinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olkinia) · [Orestike Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestike_Dassaretia) · [Parthinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthinia) · [Penestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Penestia) · [Taulantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taulantia)
 
 </details>
 

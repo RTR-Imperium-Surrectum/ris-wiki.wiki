@@ -1,8 +1,8 @@
 # Mercenary Armenian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_cavalry_info.png" alt="Mercenary Armenian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_cavalry.png" alt="Mercenary Armenian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_cavalry_info.png" alt="Mercenary Armenian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_cavalry.png" alt="Mercenary Armenian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **13 regions**, at **4,618 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Armenia](/Tarnholm/ris-wiki/wiki/mercenaries-armenia)
+**Mercenary pool:** [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-armenia)
 
-![Where Mercenary Armenian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d02c49031d96.webp)
+![Where Mercenary Armenian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d02c49031d96.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 13 regions where this unit appears in a mercenary pool</summary>
 
-[Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
+[Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis) · [Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakasene) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sophene) · [Taronitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taronitis)
 
 </details>
 

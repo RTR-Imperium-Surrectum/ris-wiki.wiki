@@ -1,12 +1,12 @@
 # Galato-Pontic Epibatai
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_pontic_epibatai_info.png" alt="Galato-Pontic Epibatai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_pontic_epibatai.png" alt="Galato-Pontic Epibatai unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galato_pontic_epibatai_info.png" alt="Galato-Pontic Epibatai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galato_pontic_epibatai.png" alt="Galato-Pontic Epibatai unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1)
+**Reforms:** Unlocked by [Adoption of the Thureos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_1)
 
 ## Description
 
@@ -97,16 +97,16 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+[Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) · [Adoption of the Thureos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thureos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thureos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_1) |
 
 </details>
 

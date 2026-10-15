@@ -1,6 +1,6 @@
 # Garrison
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison.png" alt="" width="56"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="56"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="56"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison.png" alt="" width="56"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="56"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="56"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
 
 Costs in denarii, build time in turns.
 
 ## Local Garrisons
 
-![Local Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison.png)
+![Local Garrisons](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__garrison.png)
 
 **Garrisons improve public order and ensure the safe movement of goods and legions across the province.**
 
@@ -41,8 +41,8 @@ A conquered land is never truly pacified until Rome’s will is firmly establish
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
 
 **What it does**
 
@@ -59,7 +59,7 @@ A conquered land is never truly pacified until Rome’s will is firmly establish
 
 ## Waystations and Garrisons
 
-![Waystations and Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison_1.png)
+![Waystations and Garrisons](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__garrison_1.png)
 
 **Fortified waystations improve security, suppress unrest, and ensure safe passage for merchants and messengers.**
 
@@ -78,10 +78,10 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
-- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
-- [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
+- [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
+- [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 
 **What it does**
 
@@ -90,9 +90,9 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +5 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +4 public order (law), only when the region's terrain is not [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- +5 public order (law), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -106,7 +106,7 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 
 ## Permanent Military Garrisons
 
-![Permanent Military Garrisons](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__garrison_2.png)
+![Permanent Military Garrisons](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__garrison_2.png)
 
 **A permanent Roman garrison stands ready to enforce order, suppress rebellion, and guard the province.**
 
@@ -124,10 +124,10 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)
-- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
-- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
-- [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)
+- No level of [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
+- [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
+- [Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 
 **What it does**
 
@@ -136,9 +136,9 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +6 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +7 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +6 public order (law), only when the region's terrain is not [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- +7 public order (law), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -156,13 +156,13 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Local Garrisons or above | +1 | 40% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Permanent Military Garrisons | +2 | 50% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Local Garrisons or above | +1 | 40% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Permanent Military Garrisons | +2 | 50% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Garrison Commander](/Tarnholm/ris-wiki/wiki/ancillaries-g#garrison-commander) | Local Garrisons or above | 1% |
+| [Garrison Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#garrison-commander) | Local Garrisons or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

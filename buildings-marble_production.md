@@ -1,6 +1,6 @@
 # Marble Extraction
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_1.png" alt="" width="56"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_2.png" alt="" width="56"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__marble_supply.png" alt="" width="56"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_1.png" alt="" width="56"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_2.png" alt="" width="56"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_supply.png" alt="" width="56"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Marble Pit (Industry)
 
-![Marble Pit (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__marble_1.png)
+![Marble Pit (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__marble_1.png)
 
 **A small quarry is producing marble for local construction.**
 
@@ -41,9 +41,9 @@ It may not be glamorous, but those columns won’t build themselves.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
+- The region has [Marble](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-marble)
 - Only one heavy industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -57,14 +57,14 @@ It may not be glamorous, but those columns won’t build themselves.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +3 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +3 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Marble Quarry (Industry)
 
-![Marble Quarry (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__marble_2.png)
+![Marble Quarry (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__marble_2.png)
 
 **The marble quarry has expanded, supplying the region with high-quality stone.**
 
@@ -85,9 +85,9 @@ This quarry may look rugged, but it produces a beauty rivaled only by the gods.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- The region has [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- The region has [Marble](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-marble)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -101,14 +101,14 @@ This quarry may look rugged, but it produces a beauty rivaled only by the gods.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +6 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +6 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Marble Exports (Industry)
 
-![Marble Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__marble_supply.png)
+![Marble Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__marble_supply.png)
 
 **Marble is now being exported on a grand scale, renowned for its quality and beauty.**
 
@@ -130,12 +130,12 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
-- The region has [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
-- No [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
+- The region has [Marble](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-marble)
+- No [Marble Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -150,8 +150,8 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -161,7 +161,7 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Enjoys Luxury](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-luxury) | Marble Exports (Industry) | +1 | 40% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Marble Pit (Industry) or above | +1 | 25–100% |
+| [Enjoys Luxury](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#enjoys-luxury) | Marble Exports (Industry) | +1 | 40% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Marble Pit (Industry) or above | +1 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,16 +1,16 @@
 # Petnelissos
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Petnelissos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Petnelissos.webp)
+![Map of Petnelissos and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Petnelissos.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Pednelissos](/Tarnholm/ris-wiki/wiki/settlements-Pednelissos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+**Its settlement is [Pednelissos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pednelissos)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Olives, Sheep
+**People:** [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) 90%, [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Olives, Sheep
 
 </div>
 
@@ -20,20 +20,20 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/Tarnholm/ris-wiki/wiki/goods-sheep) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 90%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% |
-| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
-| Terrain | [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) |
-| Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) 90%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 10% |
+| Fertility | [**4** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-4) |
+| Terrain | [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain) |
+| Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
+| Water source | [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (1)</summary>
@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Pisidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pisidian), [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
 
 </details>
 
@@ -50,14 +50,14 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Petnelissos can raise these 2 units here. A faction with one of them on its own roster raises it that way instead.
 
-**[Pisidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pisidian)** (2 units)
+**[Pisidian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian)** (2 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_javelinmen) | [Pisidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_javelinmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_thureophoroi) | [Pisidian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_thureophoroi) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

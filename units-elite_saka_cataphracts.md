@@ -1,8 +1,8 @@
 # Saka General
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts_info.png" alt="Saka General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="Saka General unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/elite_saka_cataphracts_info.png" alt="Saka General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/elite_saka_cataphracts.png" alt="Saka General unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
@@ -80,15 +80,15 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) · [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) · [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha) · [Saka](/Tarnholm/ris-wiki/wiki/factions-saka)
+[Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi) · [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) · [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) · [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Knossian Hippeis (Late)
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_knossian_hippeis_late_info.png" alt="Mercenary Knossian Hippeis (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_knossian_hippeis_late.png" alt="Mercenary Knossian Hippeis (Late) unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_knossian_hippeis_late_info.png" alt="Mercenary Knossian Hippeis (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_knossian_hippeis_late.png" alt="Mercenary Knossian Hippeis (Late) unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -101,18 +101,18 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **6,656–7,408 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+**Mercenary pools:** [Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-crete) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pergamon_merc_center)
 
-![Where Mercenary Knossian Hippeis (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-98765a463643.webp)
+![Where Mercenary Knossian Hippeis (Late) can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-98765a463643.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).
+Some pools additionally restrict it to [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon).
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna)
+[Apteraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apteraia) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ida) · [Itania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Itania) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rithymna)
 
 </details>
 

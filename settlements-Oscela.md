@@ -1,16 +1,16 @@
 # Oscela
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Lepontia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lepontia.webp)
+![Map of Lepontia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Lepontia.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Lepontia](/Tarnholm/ris-wiki/wiki/regions-Lepontia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+The settlement of the region of **[Lepontia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lepontia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,100 · **Buildings:** 6
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,100 · **Buildings:** 6
 
 </div>
 
@@ -20,12 +20,12 @@ The settlement of the region of **[Lepontia](/Tarnholm/ris-wiki/wiki/regions-Lep
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="64"> | [Highland Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="64"> | [Stone Quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Quarry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="64"> | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_1.png" alt="" width="64"> | [Stone Quarry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Quarry (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) |
 
 ## What can be recruited here
 

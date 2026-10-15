@@ -2,7 +2,7 @@
 
 _2022-02-19 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944680582611337317-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944680582611337317-rtris-small-separator-small-wide.webp)
 
 "In all recorded history, the Aitolians never became the subject of any other people, but throughout all time remained undevastated, both because of the ruggedness of their country and their training in warfare." 
 – Ephoros of Kyme
@@ -31,19 +31,19 @@ Hear ye, hear ye!
 We are back in ancient Greece with this Dev Diary, presenting the cool kids on the block -- the Aitolian League!
 This region of Greece had until this time period been seen by the other Greeks as a backwater, a homeland of peoples half-Greek, if not barbarian ... But as the other states of the peninsula are embroiled in everlasting wars, the Aitolian boar will wreak havoc once more ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944682635291144242-symbol128-aetolia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944682635291144242-symbol128-aetolia.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944682635291144242-standard-aetolia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944682635291144242-standard-aetolia.webp)
 
 We are the Aitolians. We don't fear no one and will carry war to the enemy. To the South, the pesky Achaians are an easy enough target, but greater riches await in Athens or Boiotia. For now, your relations to the latter are friendly, but this may change in the future - the same is true of the Epirotes to the West. Macedon wants to tighten its grip over Greece and you may choose to challenge them. You have defeated the Galatians, now it is time to go and take your prize.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944683534226981004-20220219113915-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944683534226981004-20220219113915-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944683534226981004-20220219120113-12.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944683534226981004-20220219120113-12.webp)
 
 This is it folks - only one faction left to be revealed! 
 I hope you have enjoyed this Dev Diary and that you are prepared for the next couple of them, as we still have some things we want to show you before the upcoming release of the 0.4.0 patch!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944684373985357844-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944684373985357844-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

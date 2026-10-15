@@ -1,10 +1,10 @@
 # RIS 0.3.1
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.3.0](/Tarnholm/ris-wiki/wiki/changelog-0.3.0) · newer: [0.3.2](/Tarnholm/ris-wiki/wiki/changelog-0.3.2)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.3.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.3.0) · newer: [0.3.2](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.3.2)
 
 ## What's Changed (v. 0.3.1)
 
-- Fixed [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) dying very early.
+- Fixed [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) dying very early.
 - All single member family trees are married now.
 - Faction leader portraits on selection screen updated.
 - Invisible Iberian skirmishers texture fixed.

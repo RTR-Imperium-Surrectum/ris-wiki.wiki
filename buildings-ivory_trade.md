@@ -1,6 +1,6 @@
 # Ivory Trade
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="56"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="56"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="56"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="56"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="56"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="56"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Elephant Hunters (Rural)
 
-![Elephant Hunters (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__ivory_1.png)
+![Elephant Hunters (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__ivory_1.png)
 
 **Where courage meets colossal tusks, bringing back ivory and a hint of legend.**
 
@@ -41,10 +41,10 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,7 +52,7 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 
 ## Ivory Workshop (Rural)
 
-![Ivory Workshop (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__ivory_2.png)
+![Ivory Workshop (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__ivory_2.png)
 
 **Turning tusks into treasures for those who live to impress, or at least try.**
 
@@ -71,9 +71,9 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -81,7 +81,7 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 
 ## Ivory Trader (Rural)
 
-![Ivory Trader (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__ivory_3.png)
+![Ivory Trader (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__ivory_3.png)
 
 **A trading house of rare wonders, where ivory is weighed by tusk, price, and ego alike.**
 
@@ -99,9 +99,9 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -113,8 +113,8 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Elephant Hunters (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Elephant Hunters (Rural) or above | +1 | 80% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Elephant Hunters (Rural) or above | +1 | 25–100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Elephant Hunters (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Elephant Hunters (Rural) or above | +1 | 80% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Elephant Hunters (Rural) or above | +1 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

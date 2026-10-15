@@ -1,6 +1,6 @@
 # Mercenary Latin Cohort
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 

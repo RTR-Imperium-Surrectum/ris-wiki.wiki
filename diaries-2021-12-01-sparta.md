@@ -2,7 +2,7 @@
 
 _2021-12-01 · Tarnholm_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/915697792318591016-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/915697792318591016-unknown.webp)
 
 "Stranger, tell the Spartans that here we lie, obedient to their laws." – (Epigram at Thermopylai)
 
@@ -37,13 +37,13 @@ Sparta has a few unique features:
 
 We hope you enjoy the challenge!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/915698207269470228-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/915698207269470228-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/915698207470813204-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/915698207470813204-2.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/915698224705175552-captain-portrait-sparta.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/915698224705175552-captain-portrait-sparta.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/915698224705175552-sparta.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/915698224705175552-sparta.webp)
 
 Once again we have some new icons and banners, unique campaign models as and some special traits. There are also plenty of new descriptions. Here is one of them:
 

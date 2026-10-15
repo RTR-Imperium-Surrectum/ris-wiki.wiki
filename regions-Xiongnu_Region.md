@@ -1,16 +1,16 @@
 # Xiongnu Region
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Xiongnu Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Xiongnu_Region.webp)
+![Map of Xiongnu Region and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Xiongnu_Region.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Xiongnu Settlement](/Tarnholm/ris-wiki/wiki/settlements-Xiongnu_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+**Its settlement is [Xiongnu Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Xiongnu_Settlement)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100%
+**People:** [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) 100%
 
 </div>
 
@@ -26,6 +26,6 @@ _No trade goods are placed inside this region._
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) 100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

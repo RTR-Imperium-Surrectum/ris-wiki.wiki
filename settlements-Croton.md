@@ -1,16 +1,16 @@
 # Croton
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Kroton and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kroton.webp)
+![Map of Kroton and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Kroton.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
+The settlement of the region of **[Kroton](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kroton)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 5
+**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 5
 
 </div>
 
@@ -20,11 +20,11 @@ The settlement of the region of **[Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroto
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov1.png" alt="" width="64"> | [Government (dependency)](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__port.png" alt="" width="64"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov1.png" alt="" width="64"> | [Government (dependency)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
 
 ## What can be recruited here
 
@@ -36,8 +36,8 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 </div>
 
@@ -45,7 +45,7 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

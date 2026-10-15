@@ -1,6 +1,6 @@
 # Admiral traits
 
-[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **56** traits that appear only on admirals: sea-sense, victory experience, the state of
 the fleet's supplies and pay. A fleet's character is its admiral; ships carry no
@@ -8,7 +8,7 @@ traits of their own.
 
 ### "Close Call" Expert
 
-Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
+Appears on admirals · pulls against [Master of Retreat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
 
 **Effects:** -1 Troop Morale
 
@@ -27,7 +27,7 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 
 ### Boarding Enthusiast
 
-Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
+Appears on admirals · pulls against [Master of Retreat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
 
 **Effects:** +1 Attack, -1 Defence
 
@@ -57,10 +57,10 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
-| when selected | loses 1 | 100% | has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
+| when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
 
 </details>
 
@@ -79,10 +79,10 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
-| when selected | loses 1 | 100% | has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
+| after a battle | +1 | 15% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
+| when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
 
 </details>
 
@@ -101,10 +101,10 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
-| when selected | loses 1 | 100% | has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
-| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| after a battle | +1 | 7% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| when selected | loses 1 | 100% | has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 7% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
 
 </details>
 
@@ -121,7 +121,7 @@ Appears on admirals · never on 21 of the cultures.
 <details>
 <summary>Cultures that never receive it (21)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -130,7 +130,7 @@ Appears on admirals · never on 21 of the cultures.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | is an admiral · won the battle · battle odds above 0.9 (his strength against the enemy's) · does not have [Corona Navalis](/Tarnholm/ris-wiki/wiki/traits-admirals#corona-navalis) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 15% | is an admiral · won the battle · battle odds above 0.9 (his strength against the enemy's) · does not have [Corona Navalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#corona-navalis) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -157,7 +157,7 @@ Appears on admirals.
 
 ### Drunken Admiral
 
-Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/traits-admirals#salt-in-blood) · at most **1** character may hold it.
+Appears on admirals · pulls against [Salt in Blood](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#salt-in-blood) · at most **1** character may hold it.
 
 **Effects:** -1 Command, -1 Line of Sight
 
@@ -176,7 +176,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 
 ### Dyslexic Cartographer
 
-Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/traits-admirals#lover-of-luxury), [Master of Retreat](/Tarnholm/ris-wiki/wiki/traits-admirals#master-of-retreat), [Scourge of the Seas](/Tarnholm/ris-wiki/wiki/traits-admirals#scourge-of-the-seas) · at most **1** character may hold it.
+Appears on admirals · pulls against [Lover of Luxury](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#lover-of-luxury), [Master of Retreat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#master-of-retreat), [Scourge of the Seas](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#scourge-of-the-seas) · at most **1** character may hold it.
 
 **Effects:** -3 Movement Points, -1 Line of Sight
 
@@ -206,8 +206,8 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 20% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 · does not have [Emergency Repairs Needed](/Tarnholm/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
-| when selected | +1 | 100% | is an admiral · has [Emergency Repairs Needed](/Tarnholm/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
+| at the start of the character's turn | +1 | 20% | is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 · does not have [Emergency Repairs Needed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
+| when selected | +1 | 100% | is an admiral · has [Emergency Repairs Needed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
 
 </details>
 
@@ -272,7 +272,7 @@ Appears on admirals · at most **1** character may hold it.
 
 ### Good at Deployment
 
-Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#rushes-deployment).
+Appears on admirals · pulls against [Rushes Deployment](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rushes-deployment).
 
 **Effects:** +1 Attack, +2 Line of Sight
 
@@ -283,7 +283,7 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 or higher · does not have [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 or higher · does not have [Good at Deployment](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-at-deployment) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher |
 
 </details>
 
@@ -291,7 +291,7 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 
 ### Good Sailor
 
-Appears on admirals · **5** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness). Once it reaches **Nautical Expert** it cannot drop back.
+Appears on admirals · **5** levels · pulls against [Seasickness](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#seasickness). Once it reaches **Nautical Expert** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -341,7 +341,7 @@ Appears on admirals · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Hired Slaves](/Tarnholm/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Hired Slaves](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 |
 | at the end of the character's turn | loses 1 | 100% | is an admiral · belongs to Carthage |
 
 </details>
@@ -350,7 +350,7 @@ Appears on admirals · at most **2** characters may hold it.
 
 ### Insecure Admiral
 
-Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position).
+Appears on admirals · **2** levels · pulls against [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -375,8 +375,8 @@ Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm
 | when the admiral is appointed | +4 | 40% | is an admiral · belongs to Carthage · in his own faction's lands |
 | after a battle | +1 | 100% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
 | after a battle | +1 | 50% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · has less than level 3 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) |
-| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · has less than level 3 of [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position) |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#insecure-admiral) |
 
 </details>
 
@@ -413,16 +413,16 @@ Appears on admirals · **6** levels.
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Crew Specialist](/Tarnholm/ris-wiki/wiki/ancillaries-c#crew-specialist), [Naval Blockade Expert](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-blockade-expert), [Naval Infantry Officer](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator-navigator2), [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog), [Phoenician Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-shipwright), [Rhodian Cartographer](/Tarnholm/ris-wiki/wiki/ancillaries-r#rhodian-cartographer), [Seamaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#seamaster), [Syracusan Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#syracusan-shipwright), [Trusted First Mate](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusted-first-mate).
+Retinue whose arrival is tied to this trait: [Crew Specialist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#crew-specialist), [Naval Blockade Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#naval-blockade-expert), [Naval Infantry Officer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator-navigator2), [Old Seadog](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#old-seadog), [Phoenician Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-shipwright), [Rhodian Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#rhodian-cartographer), [Seamaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#seamaster), [Syracusan Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#syracusan-shipwright), [Trusted First Mate](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#trusted-first-mate).
 
 <details>
 <summary>How it is gained: at the start of the character's turn, when the admiral is appointed, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 100% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
 | when the admiral is appointed | +1 | 100% | is an admiral |
-| after a battle | +1 | 100% | is an admiral · has less than level 5 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · won the battle |
+| after a battle | +1 | 100% | is an admiral · has less than level 5 of [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) · won the battle |
 
 </details>
 
@@ -430,7 +430,7 @@ Retinue whose arrival is tied to this trait: [Crew Specialist](/Tarnholm/ris-wik
 
 ### Lover of Luxury
 
-Appears on admirals · pulls against [Tight Purse](/Tarnholm/ris-wiki/wiki/traits-admirals#tight-purse) · at most **1** character may hold it.
+Appears on admirals · pulls against [Tight Purse](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#tight-purse) · at most **1** character may hold it.
 
 **Effects:** -2 Movement Points
 
@@ -461,7 +461,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Massalia · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -469,7 +469,7 @@ Appears on admirals.
 
 ### Master of Retreat
 
-Appears on admirals · pulls against ["Close Call" Expert](/Tarnholm/ris-wiki/wiki/traits-admirals#close-call-expert), [Overconfident Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#overconfident-admiral), [Scourge of the Seas](/Tarnholm/ris-wiki/wiki/traits-admirals#scourge-of-the-seas) · at most **1** character may hold it.
+Appears on admirals · pulls against ["Close Call" Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#close-call-expert), [Overconfident Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#overconfident-admiral), [Scourge of the Seas](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#scourge-of-the-seas) · at most **1** character may hold it.
 
 **Effects:** -1 Attack, +1 Defence
 
@@ -537,7 +537,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Athens · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Athenians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-athenians) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Athens · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Athenians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-athenians) |
 
 </details>
 
@@ -556,7 +556,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Carthage · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Carthaginian fleet](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-carthaginian-fleet) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Carthage · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Carthaginian fleet](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-carthaginian-fleet) |
 
 </details>
 
@@ -575,7 +575,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Chrysaorian League · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Chrysaorians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-chrysaorians) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Chrysaorian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Chrysaorians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-chrysaorians) |
 
 </details>
 
@@ -594,7 +594,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Lycian League · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Lycians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-lycians) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Lycian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Lycians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-lycians) |
 
 </details>
 
@@ -613,7 +613,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Antigonid Kingdom · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Makedonians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-makedonians) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Antigonid Kingdom · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Makedonians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-makedonians) |
 
 </details>
 
@@ -632,7 +632,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Ptolemaic Empire · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-ptolemaics) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Ptolemaic Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Ptolemaics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-ptolemaics) |
 
 </details>
 
@@ -651,7 +651,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Rhodes · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Rhodians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-rhodians) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Rhodes · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Rhodians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-rhodians) |
 
 </details>
 
@@ -670,7 +670,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Seleucid Empire · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Seleukids](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-seleukids) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Seleucid Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Seleukids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-seleukids) |
 
 </details>
 
@@ -689,7 +689,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Syracuse · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-syracusans) |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Syracuse · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Syracusans](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-syracusans) |
 
 </details>
 
@@ -731,31 +731,31 @@ Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cann
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +5 | 100% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the start of the character's turn | +1 | 50% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the start of the character's turn | +1 | 25% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | +4 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
-| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
-| when selected | +5 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| when selected | +3 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
-| when selected | +1 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
-| at the end of the character's turn | loses 1 | 100% | in his own faction's lands · under 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
-| at the end of the character's turn | loses 1 | 50% | in his own faction's lands · under 40% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
-| at the end of the character's turn | loses 1 | 20% | outside his own faction's lands · under 50% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher |
-| at the end of the character's turn | +1 | 40% | outside his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | loses 1 | 40% | in his own faction's lands · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
-| at the end of the character's turn | loses 1 | 20% | in his own faction's lands · is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 |
+| at the start of the character's turn | +5 | 100% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 50% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 25% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | +4 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
+| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
+| when selected | +5 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| when selected | +3 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
+| when selected | +1 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
+| at the end of the character's turn | loses 1 | 100% | in his own faction's lands · under 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
+| at the end of the character's turn | loses 1 | 50% | in his own faction's lands · under 40% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
+| at the end of the character's turn | loses 1 | 20% | outside his own faction's lands · under 50% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher |
+| at the end of the character's turn | +1 | 40% | outside his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | loses 1 | 40% | in his own faction's lands · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | loses 1 | 20% | in his own faction's lands · is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 |
 | when the admiral is appointed | +6 | 100% | is an admiral |
 | when the admiral is appointed | +1 | 75% | is an admiral |
 | when the admiral is appointed | +1 | 20% | is an admiral |
@@ -766,7 +766,7 @@ Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cann
 
 ### Overconfident Admiral
 
-Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
+Appears on admirals · pulls against [Master of Retreat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#master-of-retreat) · at most **1** character may hold it.
 
 **Effects:** +1 Troop Morale
 
@@ -816,7 +816,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Carthage · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -846,7 +846,7 @@ Appears on admirals · **2** levels.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | is an admiral · won the battle · the target faction is Free Peoples · has less than level 2 of [Pirate Hunter](/Tarnholm/ris-wiki/wiki/traits-admirals#pirate-hunter) |
+| after a battle | +1 | 100% | is an admiral · won the battle · the target faction is Free Peoples · has less than level 2 of [Pirate Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#pirate-hunter) |
 
 </details>
 
@@ -866,7 +866,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | after a battle | +1 | 30% | is an admiral · did not win the battle · belongs to Carthage |
-| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · has [Public Mourning In Carthage](/Tarnholm/ris-wiki/wiki/traits-admirals#public-mourning-in-carthage) · belongs to Carthage |
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · is an admiral · has [Public Mourning In Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#public-mourning-in-carthage) · belongs to Carthage |
 
 </details>
 
@@ -874,7 +874,7 @@ Appears on admirals.
 
 ### Reluctant Swimmer
 
-Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/traits-admirals#salt-in-blood) · at most **1** character may hold it.
+Appears on admirals · pulls against [Salt in Blood](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#salt-in-blood) · at most **1** character may hold it.
 
 **Effects:** -1 Troop Morale, +1 Command
 
@@ -905,7 +905,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Rhodes · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -913,7 +913,7 @@ Appears on admirals.
 
 ### Rushes Deployment
 
-Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment).
+Appears on admirals · **2** levels · pulls against [Good at Deployment](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-at-deployment).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -935,7 +935,7 @@ Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnh
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · has less than level 2 of [Rushes Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#rushes-deployment) · has less than level 4 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) · has less than level 2 of [Rushes Deployment](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rushes-deployment) · has less than level 4 of [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) |
 | when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
@@ -944,7 +944,7 @@ Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnh
 
 ### Salt in Blood
 
-Appears on admirals · pulls against [Seasick Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#seasick-admiral) · at most **2** characters may hold it.
+Appears on admirals · pulls against [Seasick Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#seasick-admiral) · at most **2** characters may hold it.
 
 **Effects:** +1 Command, +4 Movement Points
 
@@ -982,7 +982,7 @@ Appears on admirals · at most **1** character may hold it.
 
 ### Scourge of the Seas
 
-Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/traits-admirals#lover-of-luxury), [Master of Retreat](/Tarnholm/ris-wiki/wiki/traits-admirals#master-of-retreat), [Dyslexic Cartographer](/Tarnholm/ris-wiki/wiki/traits-admirals#dyslexic-cartographer) · at most **1** character may hold it.
+Appears on admirals · pulls against [Lover of Luxury](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#lover-of-luxury), [Master of Retreat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#master-of-retreat), [Dyslexic Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#dyslexic-cartographer) · at most **1** character may hold it.
 
 **Effects:** +1 Attack
 
@@ -1001,7 +1001,7 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 
 ### Seasick Admiral
 
-Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/traits-admirals#salt-in-blood), [Drunken Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#drunken-admiral) · at most **1** character may hold it.
+Appears on admirals · pulls against [Salt in Blood](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#salt-in-blood), [Drunken Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#drunken-admiral) · at most **1** character may hold it.
 
 **Effects:** -1 Command
 
@@ -1020,7 +1020,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 
 ### Seasickness
 
-Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor).
+Appears on admirals · **3** levels · pulls against [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1045,8 +1045,8 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | in his own faction's lands · is an admiral · has less than level 3 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | +1 | 50% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | +1 | 10% | in his own faction's lands · is an admiral · has less than level 3 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | +1 | 50% | is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
 | after a battle | +1 | 100% | is an admiral · did not win the battle · battle odds above 1.2 (his strength against the enemy's) |
 
 </details>
@@ -1055,7 +1055,7 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 
 ### Secure Position
 
-Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral).
+Appears on admirals · **2** levels · pulls against [Insecure Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#insecure-admiral).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1078,11 +1078,11 @@ Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnhol
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +2 | 100% | is an admiral · belongs to Carthage · in his own faction's lands |
-| after a battle | +1 | 50% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
-| after a battle | +1 | 30% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
-| after a battle | +2 | 100% | is an admiral · won the battle · has [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · belongs to Carthage · in his own faction's lands |
-| at the end of the character's turn | +1 | 25% | in his own faction's lands · is an admiral · belongs to Carthage · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
-| at the end of the character's turn | +1 | 50% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) |
+| after a battle | +1 | 50% | is an admiral · won the battle · has [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
+| after a battle | +1 | 30% | is an admiral · won the battle · has [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
+| after a battle | +2 | 100% | is an admiral · won the battle · has [Insecure Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#insecure-admiral) · belongs to Carthage · in his own faction's lands |
+| at the end of the character's turn | +1 | 25% | in his own faction's lands · is an admiral · belongs to Carthage · has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| at the end of the character's turn | +1 | 50% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Secure Position](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#insecure-admiral) |
 
 </details>
 
@@ -1101,9 +1101,9 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 3 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 3 of [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
 
 </details>
 
@@ -1111,7 +1111,7 @@ Appears on admirals.
 
 ### Skilled Navigator
 
-Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness) · at most **3** characters may hold it.
+Appears on admirals · **3** levels · pulls against [Seasickness](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#seasickness) · at most **3** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1136,7 +1136,7 @@ Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 2% | is an admiral · won the battle · battle odds below 2.25 (his strength against the enemy's) · has less than level 3 of [Skilled Navigator](/Tarnholm/ris-wiki/wiki/traits-admirals#skilled-navigator) · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) at level 3 or higher · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture |
+| after a battle | +1 | 2% | is an admiral · won the battle · battle odds below 2.25 (his strength against the enemy's) · has less than level 3 of [Skilled Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#skilled-navigator) · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) at level 3 or higher · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture |
 
 </details>
 
@@ -1182,7 +1182,7 @@ Appears on admirals · at most **1** character may hold it.
 
 ### Tight Purse
 
-Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/traits-admirals#lover-of-luxury) · at most **1** character may hold it.
+Appears on admirals · pulls against [Lover of Luxury](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#lover-of-luxury) · at most **1** character may hold it.
 
 **Effects:** -1 Troop Morale
 
@@ -1231,8 +1231,8 @@ Appears on admirals · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is an admiral · has [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
-| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · does not have [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 |
+| at the end of the character's turn | +1 | 100% | is an admiral · has [Unpaid Crew](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
+| at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · does not have [Unpaid Crew](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 |
 
 </details>
 
@@ -1270,7 +1270,7 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 1% | is an admiral · won the battle · does not have [Wears an Eye Patch](/Tarnholm/ris-wiki/wiki/traits-admirals#wears-an-eye-patch) |
+| after a battle | +1 | 1% | is an admiral · won the battle · does not have [Wears an Eye Patch](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#wears-an-eye-patch) |
 
 </details>
 

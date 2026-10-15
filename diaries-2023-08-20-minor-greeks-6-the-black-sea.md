@@ -2,7 +2,7 @@
 
 _2023-08-20 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142674804617515109-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142674804617515109-unknown.webp)
 
 Welcome back to another RIS dev diary. Today, we will pick up where we left off last time: With the Milesian colonies on the **BLACK SEA**. On the western coast of the sea, Odessos (now Varna, Bulgaria) and Apollonia Pontike (now Sozopol, Bulgaria) were set up as Milesian bases around 600 BC. They would later join together with the foundations of other factions we have already previewed: Mesambria or Mesembria (Nesebar, Bulgaria) was a Byzantine apoikia (possibly with the participation of either Megara or Chalkedon) and Kallatis (Mangalia, Romania) was a colony of Herakleia Pontike. In the third century BC, the emporion Tomis also became a Polis, and together they formed the so called **PONTIC PENTAPOLIS**.
 
@@ -15,25 +15,25 @@ Though the local economy recovered rapidly, the military weakness of the Pentapo
 
 Medusa on a coin of Apollonia Pontike, 4th century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675145543139418-drachme-d2527apollonia-pontica-repr25c325a9sentant-la-m25c32.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675145543139418-drachme-d2527apollonia-pontica-repr25c325a9sentant-la-m25c32.webp)
 
 The fortifications of Mesambria today
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675187188387951-nessebar-festungsmauern.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675187188387951-nessebar-festungsmauern.webp)
 
 Statue of Ovid in front of the National History Museum in Constanța (Romania), ancient Tomis
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675230779768852-1920px-statue-of-ovid-and-national-history-museum-in-constan.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675230779768852-1920px-statue-of-ovid-and-national-history-museum-in-constan.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675616433455228-pentapolis.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675616433455228-pentapolis.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675679197007892-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675679197007892-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675749946535976-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675749946535976-image.webp)
 
 Tomian Epilektoi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142675818288529468-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675818288529468-image.webp)
 
 Our second faction in the Black Sea preview has by now already been mentioned: **ISTROS ** or Istrie was named after the ancient Greek word for the Danube, as it was located just south of the river's mouth. If you have paid attention to the last DD, you will easily guess who founded the town - the damn Milesians, once again, most likely in the late 7th century BC, just before they added Odessos and Apollonia Pontike further South. It was established as an emporion for the trade with the Getai, and served as a sanctuary of Apollo from early on. After only two or three generations, Istros became one of the most affluent trade cities on the Black Sea coast, importing and exporting products to places as far as Miletos, Rhodes, Samos, Corinth or Athens. Though it was conquered by Dareios I in 512 BC, an Athenian force freed it during the Greco-Persian Wars and Istros fell under Athenian influence. During the 5th century, the urban settlement was significantly expanded and impressive public buildings start to appear in Istros. The beginning of silver coinage during this period attests Istros' extraordinary wealth. But all the glittering silver, the beautiful edifices, the Athenian pottery and the Corinthian jewellery attracted jealous neighbours. Istros and its coastal possessions were first threatened by the mighty Odrysian kings of Thrace, then by the regional Scythian kings in Scythia Minor. But both groups of Barbarian monarchies suffered catastrophic defeats at the hands of Philip II of Macedon in the mid 4th century BC, relieving Istros of the danger for the near future. When Lysimachos subjugated the cities of the later Pontic Pentapolis, Istros also accepted his position, but seems to have been able to preserve most of its autonomy, including possession of the harbours of Orgame and Istrianon Limen.
 
@@ -41,21 +41,21 @@ After the death of Lysimachos in 280 BC, Istrian independence was fully restored
 
 The coinage of Istros under Lysimachos, depicting two male heads, either representing the Dioskouroi, the two branches of the Danube or the rising and the setting sun. Reverse: A sea eagle grasping a dolphin
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676044478939167-21603q00.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676044478939167-21603q00.webp)
 
 The ruins of Istros, aerial view
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676165564309636-1280px-situl-arheologic-25e22580259ecetatea-histria25e225802.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676165564309636-1280px-situl-arheologic-25e22580259ecetatea-histria25e225802.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676262259785891-histria.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676262259785891-histria.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676324964642846-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676324964642846-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676398868279366-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676398868279366-image.webp)
 
 Istrian Archers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142676554447585320-20230817231221-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142676554447585320-20230817231221-1.webp)
 
 Moving further to the east, our third faction today is **OLBIA** on the north coast of the Black Sea. A short question to see if you paid attention so far - who founded Olbia... ? ..... YAS! You are right! 100 points! It was, of course, our smug and pretentious Milesians. At some point in the early 6th century BC, Milesians scouts reached the point where the Borysthenes and Hypanis rivers meet - the modern Dnieper and Southern Bug. Here, they set up a small settlement that was called Borysthenes after the river, but soon acquired the second name Olbia. After only a few decades, it had become a wealthy and large Polis, and - again we have said this many times before already, my dear students - almost inevitably, it was attacked by its neighbours. The Scythians devasted the territory of the Olbiopolites and seem to have erected a protectorate: Skyles, the son of Ariapithes, king of the royal Scythians, and of a woman from Istros (see above), ruled both Scythian and Greek territory, but was eventually killed by his brother Oktamasades.
 
@@ -65,7 +65,7 @@ This may have been one reason why Alexander the Great soon cast covetous eyes on
 
 Olbian coins in the form of dolphins, 5th to 4th centuries BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677067691995237-sarmatia252c-olbia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677067691995237-sarmatia252c-olbia.webp)
 
 In 270 BC and at the start of the RIS campaign, Olbia is a prospering Polis that controls the North Pontic trade. It is allied with the Greek cities of the Western Pontos as well as with Sinope and Chersonesos, and it retains good relations with the Bosporan Empire. At this time, conflict with the Scythians and Sarmatians returned, but Olbia mostly kept them in check during the 3rd century BC. At the end of the century, a greater threat arose, however: Olbiopolite scouts reported that the Scythians and Sarmatians were in turmoil, and soon they appeared at the walls of Olbia, asking for protection. Greek farmers also fled from the countryside and the smaller ports to find safety behind the city's massive fortifications. What had happened? A terrible army from the West had appeared, sweeping everything before it. Inscriptions from Olbia call these enemies "Galatians". Were they really Celts from the Balkans that had made their way to these distant shores? Or did they originate further north, in Bohemia or Poland? Finally, it is possible that they are to be identified with the Bastarnae, the first Germanic people we know of. In any case, the scene was set for Protogenos of Olbia. Apparently the richest man in town, he simply paid off the 'Barbarians' and also convinced the neighbouring nomads to ride back to their traditional grazing grounds. Olbia was saved, and Protogenos gained great influence, possibly resulting in him obtaining a permanent position in government.
 
@@ -73,23 +73,23 @@ Olbia thus remained the leading power in southern Scythia for a few more decades
 
 The ruins of Olbia today
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677256687341658-1-115-1620x1080.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677256687341658-1-115-1620x1080.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677348664229908-olbia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677348664229908-olbia.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677406725984388-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677406725984388-image.webp)
 
 Olbiopolite Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677524195840031-20230817232620-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677524195840031-20230817232620-1.webp)
 
 Olbiopolite Archers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677599542317166-20230817233339-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677599542317166-20230817233339-1.webp)
 
 Mixhellenic Archers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142677685278089246-20230817234740-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142677685278089246-20230817234740-1.webp)
 
 Faction numero quattro for the day is **CHERSONESOS**. Confusingly, Chersonesos is not to be identified with modern Cherson in Ukraine, but with modern Sevastopol, because some bootlicker renamed it Σεβαστούπολις/Sebastoupolis, "city of Augustus", in Roman times. Confusingly, Chersonesos is not to be identified with modern Cherson in Ukraine, but with modern Sevastopol, because some bootlicker renamed it Σεβαστούπολις/Sebastoupolis, "city of Augustus" ... oh wait, that seemingly happened in the 18th century, referring to Catherine the Great, not Augustus. Confused? So am I. So let's start from the beginning: Milesian merchants (who else) probably set up a small trade station here in the 6th century BC, but it took until the 5th century BC for people from Herakleia Pontike (them again, yup) to found an actual city. They defeated the native Taurians and immediately added two sub-colonies, Kerkinitis and Kalos Limen ("Beautiful harbour").  Thus equipped with a large territory, Chersonesos (literally: "peninsula") prospered economically, and soon began to mint its own coins, but it was often prone to raids and invasions by its neighbours. In the 4th century BC, the rulers of the Bosporan Empire to the east invaded its territory and were only stopped by an expeditionary force sent by the tyrants of Herakleia. In the early 3rd century BC, thanks to such raids, the city found itself in financial crisis, but it was saved by the loan of a wealthy citizen called Apollonios. Apollonios and his family were given privileged seats in the theater, and a statue of the man was erected on a public place.
 
@@ -97,22 +97,22 @@ Chersonesos has good relations with Pontos and the Siraces and is allied to Olbi
 
 The ruins of Chersonesos, with modern Sevastopol in the background
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142678020373610597-ruinen252c-chersones.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142678020373610597-ruinen252c-chersones.webp)
 
 Coin of Chersonesos Taurike from the late 4th century BC, depicting Pan on the obverse and a griffon on the reverse
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142678129115144313-image00155.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142678129115144313-image00155.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142679648115884172-chersonesus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142679648115884172-chersonesus.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142679716441100358-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142679716441100358-image.webp)
 
 Chersonesian Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142679827850203246-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142679827850203246-image.webp)
 
 This concludes our dev diary to start your Sunday, be on the look out for the new Greek AoR Pt.2 Video from Red Zed today, as well as our final DD on the new Greeks!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142680125800972349-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142680125800972349-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

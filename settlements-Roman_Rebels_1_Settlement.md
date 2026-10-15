@@ -1,16 +1,16 @@
 # Roman Rebels 1 Settlement
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Roman Rebels 1 Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Roman_Rebels_1_Region.webp)
+![Map of Roman Rebels 1 Region and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Roman_Rebels_1_Region.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Roman Rebels 1 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roman_Rebels_1_Region)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 400 · **Buildings:** 2
+**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 400 · **Buildings:** 2
 
 </div>
 
@@ -20,8 +20,8 @@ The settlement of the region of **[Roman Rebels 1 Region](/Tarnholm/ris-wiki/wik
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="64"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_1.png" alt="" width="64"> | [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) | [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 ## What can be recruited here
 
@@ -33,12 +33,12 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,032 | 818 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/Tarnholm/ris-wiki/wiki/units-roman_funditores) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 729 | 267 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,174 | 430 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 636 | 233 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,373 | 503 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_equites_early.png" alt="" width="41" height="56"> | [**Equites (Early)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_equites_early) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,032 | 818 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_funditores.png" alt="" width="41" height="56"> | [**Funditores**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_funditores) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 729 | 267 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_hastati_early.png" alt="" width="41" height="56"> | [**Hastati (Early)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_hastati_early) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,174 | 430 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_leves) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 636 | 233 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_principes_early) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,373 | 503 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 809 | 296 |
 
 </div>
 

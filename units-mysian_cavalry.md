@@ -1,12 +1,12 @@
 # Mysian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mysian_cavalry_info.png" alt="Mysian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mysian_cavalry.png" alt="Mysian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/mysian_cavalry_info.png" alt="Mysian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/mysian_cavalry.png" alt="Mysian Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2)
+**Reforms:** Unlocked by [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2), [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2)
 
 ## Description
 
@@ -84,7 +84,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
+[Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon)
 
 Any faction holding one of the provinces below can field it.
 
@@ -93,19 +93,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · [Mysian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#mysian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_2) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2) · [Mysian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#mysian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Mysian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#mysian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Mysian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#mysian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Mysian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3a7775291040.webp)
+![Where Mysian Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3a7775291040.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Mysian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#mysian) | 6 |
+| [Mysian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#mysian) | 6 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

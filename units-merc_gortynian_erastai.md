@@ -1,8 +1,8 @@
 # Mercenary Gortynian Agelai
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gortynian_erastai_info.png" alt="Mercenary Gortynian Agelai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gortynian_erastai.png" alt="Mercenary Gortynian Agelai unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gortynian_erastai_info.png" alt="Mercenary Gortynian Agelai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gortynian_erastai.png" alt="Mercenary Gortynian Agelai unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ Since the members of the agela trained while hunting, we have designed them as a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **3,787 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete)
+**Mercenary pool:** [Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-crete)
 
-![Where Mercenary Gortynian Agelai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
+![Where Mercenary Gortynian Agelai can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna)
+[Apteraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apteraia) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ida) · [Itania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Itania) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rithymna)
 
 </details>
 

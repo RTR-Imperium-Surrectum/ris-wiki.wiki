@@ -1,8 +1,8 @@
 # Thracian Light Lancers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers_info.png" alt="Thracian Light Lancers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_light_lancers.png" alt="Thracian Light Lancers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_light_lancers_info.png" alt="Thracian Light Lancers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_light_lancers.png" alt="Thracian Light Lancers unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
@@ -82,7 +82,7 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 
 A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
 
-[Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) · [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) · [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+[Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) · [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) · [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi) · [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) · [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi)
 
 Any faction holding one of the provinces below can field it.
 
@@ -91,19 +91,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Thracian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) · not [Paionian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paionian) · not [Kabylean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kabylean) · not [Galatian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galatian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Thracian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian) · not [Paionian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paionian) · not [Kabylean area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#kabylean) · not [Galatian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Thracian Light Lancers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
+![Where Thracian Light Lancers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
+| [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

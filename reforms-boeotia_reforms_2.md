@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Boiotian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+![Boiotian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/boeotia_reform_2.png)
 
 </div>
 
-**Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
+**Who gets it:** [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia)
 
 > Thebans: Why have we met today, Boiotian friends?
 > 
@@ -30,7 +30,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -40,18 +40,18 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
 
 **Units already in your armies are converted:**
 
 | Before | After |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

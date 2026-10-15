@@ -31,11 +31,11 @@ Pergamon starts with just one city and plenty of neighbours that looks jealously
 
 New banners and faction symbols are ofc included, as well as a nice little trait.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912979678917197844-captain-portrait-pergamon.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912979678917197844-captain-portrait-pergamon.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912979678917197844-pergamon.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912979678917197844-pergamon.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912979678917197844-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912979678917197844-2.webp)
 
 So there we have it, Pergamon, our latest addition to our map which now features 19 playable factions. 
 As always we hope you all enjoyed this developer diary. Hope to see you soon.

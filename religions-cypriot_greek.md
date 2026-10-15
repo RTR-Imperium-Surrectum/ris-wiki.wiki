@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Cypriot Greek
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/cypriot_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Cypriot Greek
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Hellenic group. Held in **5** of 1,305 regions · its people live in **5** · the state belief of **0** factions
 
@@ -17,14 +17,14 @@ Part of the Hellenic group. Held in **5** of 1,305 regions · its people live in
 <details>
 <summary>Majority: 4 regions</summary>
 
-[Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina)
+[Aipeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amathousia) · [Paphia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphia) · [Salamina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salamina)
 
 </details>
 
 <details>
 <summary>Minority: 1 region</summary>
 
-[Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy)
+[Kitiy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kitiy)
 
 </details>
 
@@ -34,11 +34,11 @@ Part of the Hellenic group. Held in **5** of 1,305 regions · its people live in
 
 | Region | Share |
 |---|---:|
-| [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) | 90% |
-| [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) | 85% |
-| [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina) | 85% |
-| [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) | 60% |
-| [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) | 30% |
+| [Aipeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aipeia) | 90% |
+| [Paphia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphia) | 85% |
+| [Salamina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salamina) | 85% |
+| [Amathousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amathousia) | 60% |
+| [Kitiy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kitiy) | 30% |
 
 
 
@@ -52,10 +52,10 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
 
 
 
@@ -69,6 +69,6 @@ _**Nothing.** No building and no unit depends on a belief. Nor does any belief c
 
 ## Its group
 
-The **Hellenic** group holds **12** beliefs. The others are <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek).
+The **Hellenic** group holds **12** beliefs. The others are <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indo_greek), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/pamphylian_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian_greek).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

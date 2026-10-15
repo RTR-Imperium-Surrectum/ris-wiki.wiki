@@ -1,8 +1,8 @@
 # Mercenary Agrianian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_archers_info.png" alt="Mercenary Agrianian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_archers.png" alt="Mercenary Agrianian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_agrianian_archers_info.png" alt="Mercenary Agrianian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_agrianian_archers.png" alt="Mercenary Agrianian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -90,18 +90,18 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **10 regions**, at **4,740–5,286 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Ankyra](/Tarnholm/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis)
+**Mercenary pools:** [Ankyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleucia_merc_center) · [Seleukis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleukis)
 
-![Where Mercenary Agrianian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d6173a6052b7.webp)
+![Where Mercenary Agrianian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d6173a6052b7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Belos](/Tarnholm/ris-wiki/wiki/regions-Belos) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) · [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
+[Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Belos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Belos) · [Dolicheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dolicheia) · [Khalab](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khalab) · [Kyrrhestike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria)
 
 </details>
 

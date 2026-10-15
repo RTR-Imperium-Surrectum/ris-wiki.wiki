@@ -1,12 +1,12 @@
 # Achaian General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general_info.png" alt="Achaian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_general.png" alt="Achaian General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/achaian_general_info.png" alt="Achaian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/achaian_general.png" alt="Achaian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
-**Reforms:** No longer recruitable after [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · Becomes a newer unit with [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+**Reforms:** No longer recruitable after [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · Becomes a newer unit with [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1)
 
 ## Description
 
@@ -94,15 +94,15 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+[Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) |
 
 </details>
 

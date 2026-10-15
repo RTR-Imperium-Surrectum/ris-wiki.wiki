@@ -1,12 +1,12 @@
 # Megalopolitan Chalkaspides
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/megalopolitan_chalkaspides_info.png" alt="Megalopolitan Chalkaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/megalopolitan_chalkaspides.png" alt="Megalopolitan Chalkaspides unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/megalopolitan_chalkaspides_info.png" alt="Megalopolitan Chalkaspides info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/megalopolitan_chalkaspides.png" alt="Megalopolitan Chalkaspides unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
-**Reforms:** Unlocked by [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
+**Reforms:** Unlocked by [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1)
 
 ## Description
 
@@ -95,7 +95,7 @@ The Achaian League, however, was unlike most other ancient states, and went as f
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+[Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis)
 
 A further 1 faction can raise it in the provinces below.
 
@@ -104,21 +104,21 @@ A further 1 faction can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Megalopolitan Chalkaspides can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d61f54fb23f9.webp)
+![Where Megalopolitan Chalkaspides can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d61f54fb23f9.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Megalopolitan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) | 1 |
+| [Megalopolitan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 _2022-09-17 · Maurits_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020761663336624128-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761663336624128-unknown.webp)
 
 Hello everyone!
 
@@ -10,15 +10,15 @@ The new RIS map will not just bring you highly detailed representations of Greec
 
 Before anything else, there was the desert, home to only those most daring and hardy:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020761793913688206-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761793913688206-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020761834111910038-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761834111910038-unknown.webp)
 
 **Massyli**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020762964917235783-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020762964917235783-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020762992016633876-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020762992016633876-unknown.webp)
 
 The Massylii are the original Numidian faction from the base game. We had changed their name to the Massylii in anticipation of splitting the Numidians into their historical division of 270 BC, and now that the Masaesyli are in, the division is properly represented!
 
@@ -28,15 +28,15 @@ Historically, they were allied with Carthage against Rome in the 2nd Punic War (
 
 In 270 BC, you lead the tribal nation of the Massylii. You have good relations with Carthage, as do the Masaesyli, your blood rivals. Taking them out, as well as dealing with the Musulamii and Gaetuli to the south, will strengthen your position if you ultimately decide to follow in Masinissa's footsteps and to backstab Carthage!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020763082189971567-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763082189971567-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020763148313182358-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763148313182358-unknown.webp)
 
 **Masaesyli**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020763265288114338-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763265288114338-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020763301493354587-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763301493354587-unknown.webp)
 
 The Masaesyli were a coalition of Numidian tribes in what is now Algeria. Little is known about their early history, but they seem to have come to form a loose alliance in the course of the third century. In the last decades of the century, the Masaesyli confederation tightened its bonds and became a monarchy.
 
@@ -44,7 +44,7 @@ By the time of the 2nd Punic War, Syphax was the ruler of this people. When the 
 
 In RIS, you will have the chance to change the course of history. In 270 BC, the Masaesyli have just settled in Western Numidia and find themselves surrounded by (other) nomadic peoples. The relations to Carthage are amiable, but its power should not be underestimated. In the East, the Massylii aspire to establish their position as the leading kingdom in the interior and they stand in your way to glory. Will you prove to be a better king than Syphax?
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020763513683189860-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763513683189860-unknown.webp)
 
 I would like to share the all new campaign description for the Masaesyli, which will definitely get you in the mood for war among the endless sand dunes:
 
@@ -58,12 +58,12 @@ To the East we also find our brethren and dearest rivals, the Massyli. Some say 
 
 Times are changing. Our wise try and consult the ancestors, pondering the mysteries of Tifinagh, secrets not even you or me or any of our brave warriors can understand. All we need to know is the dull beat of the hoof on the sand. Sharpen your spears! Summon the courage of old, let us be the likes of Änti himself! For in the desert, only he can rule who wrestles and wins…
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020764068157587557-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020764068157587557-unknown.webp)
 
 That's all we have prepared for this Dev Diary, but stay tuned - more is to come very shortly!
 
 In the meantime, let us know in the a channel which of the Numidias you will play first! Will you opt for Masinissa, or Syphax? Do *you* have what it takes to become the ruler of the desert? :gldgmtk:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020764173900202136-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020764173900202136-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

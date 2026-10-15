@@ -1,8 +1,8 @@
 # Mercenary Mysian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry_info.png" alt="Mercenary Mysian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_cavalry.png" alt="Mercenary Mysian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_cavalry_info.png" alt="Mercenary Mysian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_cavalry.png" alt="Mercenary Mysian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -83,18 +83,18 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **6,320–7,035 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Kydonia](/Tarnholm/ris-wiki/wiki/mercenaries-kydonia_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+**Mercenary pools:** [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kydonia_merc_center) · [Troad Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-troad_mysia)
 
-![Where Mercenary Mysian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-675a23197cbe.webp)
+![Where Mercenary Mysian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-675a23197cbe.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia).
+Some pools additionally restrict it to [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia).
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
+[Ano Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) · [Pityoussa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Propontis) · [Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troias)
 
 </details>
 

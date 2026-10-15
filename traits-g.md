@@ -1,9 +1,9 @@
 # Traits: G
 
-[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **38** traits whose display name begins with **G**.
-[A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · **G** · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
+[A](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f) · **G** · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-z)
 
 ### Galabrioi
 
@@ -16,7 +16,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 <details>
 <summary>Cultures that never receive it (12)</summary>
 
-[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+[Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian)
 
 </details>
 
@@ -37,8 +37,8 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on enslaving a captured city | +1 | 15% | the target faction is Galatians · does not have [Galatian Chieftains Ransomed](/Tarnholm/ris-wiki/wiki/traits-g#galatian-chieftains-ransomed) |
-| when selected | loses 1 | 100% | has [Galatian Chieftains Ransomed](/Tarnholm/ris-wiki/wiki/traits-g#galatian-chieftains-ransomed) |
+| on enslaving a captured city | +1 | 15% | the target faction is Galatians · does not have [Galatian Chieftains Ransomed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#galatian-chieftains-ransomed) |
+| when selected | loses 1 | 100% | has [Galatian Chieftains Ransomed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#galatian-chieftains-ransomed) |
 
 </details>
 
@@ -46,7 +46,7 @@ Appears on family members (generals, governors, leaders).
 
 ### Gallaeci Chieftain
 
-Appears on family members (generals, governors, leaders) · pulls against [Faction Heir](/Tarnholm/ris-wiki/wiki/traits-f#faction-heir), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader).
+Appears on family members (generals, governors, leaders) · pulls against [Faction Heir](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faction-heir), [Faction Leader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faction-leader).
 
 **Effects:** +1 Influence, +1 Law, +1 Hit Points, +3 Personal Security, +2 Fertility, +4 Movement Points
 
@@ -65,7 +65,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Facti
 
 ### Gate Breaker
 
-Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls).
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Dislikes Attacking Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dislikes-attacking-walls).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -88,7 +88,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris-wiki/wiki/ancillaries-e#epimachus-of-athens), [Marcus Vitruvius Pollio](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio), [Siege Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-s#siege-engineer).
+Retinue whose arrival is tied to this trait: [Epimachus of Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epimachus-of-athens), [Marcus Vitruvius Pollio](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio), [Siege Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#siege-engineer).
 
 <details>
 <summary>How it is gained: at the end of the character's turn, when offered for adoption, on coming of age, on capturing a settlement</summary>
@@ -100,61 +100,61 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | when offered for adoption | +6 | 15% | always |
 | on coming of age | +6 | 4% | always |
-| at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
 | on capturing a settlement | +1 | 30% | is a general (plus hidden conditions) |
 | on capturing a settlement | +1 | 80% | is a general (plus hidden conditions) |
 | on capturing a settlement | +1 | 80% | not of Roman culture · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture |
 | on capturing a settlement | +1 | 60% | of Roman culture |
 | on capturing a settlement | +1 | 80% | is a general · of Gallic, Dacian, Brittonic, Germanic or Celtiberian culture |
-| on capturing a settlement | +2 | 100% | in Mastia · belongs to Carthage · does not have [Founder of New Carthage](/Tarnholm/ris-wiki/wiki/traits-f#founder-of-new-carthage) |
-| on capturing a settlement | +3 | 100% | in Syracuse · belongs to Carthage · does not have [Conqueror of Syrakousai](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-syrakousai) |
-| on capturing a settlement | +3 | 100% | in Capua · belongs to Carthage · does not have [Conqueror of Capua](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-capua-capuaconqueror) |
-| on capturing a settlement | +3 | 100% | in Capua · does not belong to Carthage · does not have [Conqueror of Capua](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-capua) |
-| on capturing a settlement | +3 | 100% | in Tarentum · belongs to Carthage · does not have [Conqueror of Tarentum](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-tarentum) |
-| on capturing a settlement | +1 | 100% | in Tarentum · does not belong to Carthage · does not have [Conqueror of Tarentum](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-tarentum) |
-| on capturing a settlement | +3 | 100% | in Massalia · belongs to Carthage · does not have [Conqueror of Massalia](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-massalia) |
-| on capturing a settlement | +3 | 100% | in Arse · belongs to Carthage · does not have [Conqueror of Arse](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-arse) |
-| on capturing a settlement | +3 | 100% | in Cirta · belongs to Carthage · does not have [Conqueror of Cirta](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-cirta) |
-| on capturing a settlement | +3 | 100% | in Thugga · belongs to Carthage · does not have [Conqueror of Thugga](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-thugga) |
-| on capturing a settlement | +3 | 100% | in Rome · belongs to Carthage · does not have [Conqueror of Rome](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-rome) |
-| on capturing a settlement | +3 | 100% | in Athens · belongs to Carthage · does not have [Conqueror of Athens](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-athens) |
-| on capturing a settlement | +2 | 100% | in Tyre · belongs to Carthage · does not have [Liberator of Canaan](/Tarnholm/ris-wiki/wiki/traits-l#liberator-of-canaan) |
-| on capturing a settlement | +1 | 100% | in Hermandica · belongs to Carthage · does not have [Conqueror of Hermandica](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-hermandica) |
-| on capturing a settlement | +1 | 100% | in Salacia · belongs to Carthage · does not have [Conqueror of Salacia](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-salacia) |
-| on capturing a settlement | +1 | 100% | in Asta · belongs to Carthage · does not have [Conqueror of Asta](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-asta) |
-| on capturing a settlement | +1 | 100% | in Carmo · belongs to Carthage · does not have [Conqueror of Carmo](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-carmo) |
-| on capturing a settlement | +1 | 100% | in Nertobriga Celticorum · belongs to Carthage · does not have [Conqueror of Nertobriga of the Celtici](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-nertobriga-of-the-celtici) |
-| on capturing a settlement | +1 | 100% | in Gades · belongs to Carthage · does not have [Conqueror of Gades](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-gades) |
-| on capturing a settlement | +2 | 100% | in Pella · does not have [Nikesas Pelles](/Tarnholm/ris-wiki/wiki/traits-n#nikesas-pelles) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
-| on capturing a settlement | +3 | 100% | in Rhodes · does not have [Nikesas Rhodou](/Tarnholm/ris-wiki/wiki/traits-n#nikesas-rhodou) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
-| on capturing a settlement | +2 | 100% | in Athens · does not have [Vanquisher of Athenae](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-athenae) · belongs to Rome or Roman Rebels |
-| on capturing a settlement | +2 | 100% | in Babylon · does not have [Conqueror of Babylon!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-babylon) · does not belong to Antigonid Kingdom |
-| on capturing a settlement | +2 | 100% | in Babylon · does not have [Supreme Master of Asia](/Tarnholm/ris-wiki/wiki/traits-s#supreme-master-of-asia) · belongs to Antigonid Kingdom |
-| on capturing a settlement | +2 | 100% | in Olympia · does not have [Conqueror of Olympia!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-olympia) |
-| on capturing a settlement | +2 | 100% | in Delos · does not have [Conqueror of Delos!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-delos) |
-| on capturing a settlement | +2 | 100% | in Kyrene · does not have [Conqueror of Kyrene!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-kyrene) |
-| on capturing a settlement | +2 | 100% | in Sardis · does not have [Conqueror of Sardis!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-sardis) |
-| on capturing a settlement | +2 | 100% | in Byzantium · does not have [Conqueror of Byzantium!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-byzantium) |
-| on capturing a settlement | +2 | 100% | in Demetrias · does not have [Conqueror of Demetrias!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-demetrias) |
-| on capturing a settlement | +1 | 100% | in Chalkis · does not have [Conqueror of Chalkis!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-chalkis) |
-| on capturing a settlement | +2 | 100% | in Herakleia-Pontos · does not have [Conqueror of Herakleia-Pontos!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-herakleia-pontos) |
-| on capturing a settlement | +2 | 100% | in Sinope · does not have [Conqueror of Sinope!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-sinope) |
-| on capturing a settlement | +2 | 100% | in Amaseia · does not have [Conqueror of Amaseia!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-amaseia) |
-| on capturing a settlement | +1 | 100% | in Kios · does not have [Conqueror of Kios!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-kios) |
-| on capturing a settlement | +1 | 100% | in Tyre · does not have [Conqueror of Tyre!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-tyre) · does not belong to Carthage |
-| on capturing a settlement | +1 | 100% | in Sidon · does not have [Conqueror of Sidon!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-sidon) |
-| on capturing a settlement | +1 | 100% | in Apameia-Syria · does not have [Conqueror of Apameia!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-apameia) |
-| on capturing a settlement | +1 | 100% | in Gaza · does not have [Conqueror of Gaza!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-gaza) |
-| on capturing a settlement | +1 | 100% | in Ekbatana · does not have [Conqueror of Ekbatana!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-ekbatana) |
-| on capturing a settlement | +1 | 100% | in Samos · does not have [Conqueror of Samos!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-samos) |
-| on capturing a settlement | +2 | 100% | in Dodona · does not have [Conqueror of Dodona!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-dodona) |
-| on capturing a settlement | +2 | 100% | in Miletos · does not have [Conqueror of Miletos!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-miletos) |
-| on capturing a settlement | +2 | 100% | in Messene · does not have [Conqueror of Messene!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-messene) |
-| on capturing a settlement | +2 | 100% | in Lysimacheia · does not have [Conqueror of Lysimacheia!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-lysimacheia) |
-| on capturing a settlement | +2 | 100% | in Seuthopolis · does not have [Conqueror of Seuthopolis!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-seuthopolis) |
-| on capturing a settlement | +2 | 100% | in Ambrakia · does not have [Conqueror of Ambrakia!](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-ambrakia) |
-| on capturing a settlement | +2 | 100% | in Gades · does not belong to Carthage · does not have [Conqueror of Gades](/Tarnholm/ris-wiki/wiki/traits-c#conqueror-of-gades-gades-captured) |
-| on capturing a settlement | +2 | 100% | in Seleucia · does not have [Avenger of Ptolemaic Honour](/Tarnholm/ris-wiki/wiki/traits-a#avenger-of-ptolemaic-honour) · belongs to Ptolemaic Empire |
+| on capturing a settlement | +2 | 100% | in Mastia · belongs to Carthage · does not have [Founder of New Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#founder-of-new-carthage) |
+| on capturing a settlement | +3 | 100% | in Syracuse · belongs to Carthage · does not have [Conqueror of Syrakousai](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-syrakousai) |
+| on capturing a settlement | +3 | 100% | in Capua · belongs to Carthage · does not have [Conqueror of Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-capua-capuaconqueror) |
+| on capturing a settlement | +3 | 100% | in Capua · does not belong to Carthage · does not have [Conqueror of Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-capua) |
+| on capturing a settlement | +3 | 100% | in Tarentum · belongs to Carthage · does not have [Conqueror of Tarentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-tarentum) |
+| on capturing a settlement | +1 | 100% | in Tarentum · does not belong to Carthage · does not have [Conqueror of Tarentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-tarentum) |
+| on capturing a settlement | +3 | 100% | in Massalia · belongs to Carthage · does not have [Conqueror of Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-massalia) |
+| on capturing a settlement | +3 | 100% | in Arse · belongs to Carthage · does not have [Conqueror of Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-arse) |
+| on capturing a settlement | +3 | 100% | in Cirta · belongs to Carthage · does not have [Conqueror of Cirta](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-cirta) |
+| on capturing a settlement | +3 | 100% | in Thugga · belongs to Carthage · does not have [Conqueror of Thugga](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-thugga) |
+| on capturing a settlement | +3 | 100% | in Rome · belongs to Carthage · does not have [Conqueror of Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-rome) |
+| on capturing a settlement | +3 | 100% | in Athens · belongs to Carthage · does not have [Conqueror of Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-athens) |
+| on capturing a settlement | +2 | 100% | in Tyre · belongs to Carthage · does not have [Liberator of Canaan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liberator-of-canaan) |
+| on capturing a settlement | +1 | 100% | in Hermandica · belongs to Carthage · does not have [Conqueror of Hermandica](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-hermandica) |
+| on capturing a settlement | +1 | 100% | in Salacia · belongs to Carthage · does not have [Conqueror of Salacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-salacia) |
+| on capturing a settlement | +1 | 100% | in Asta · belongs to Carthage · does not have [Conqueror of Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-asta) |
+| on capturing a settlement | +1 | 100% | in Carmo · belongs to Carthage · does not have [Conqueror of Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-carmo) |
+| on capturing a settlement | +1 | 100% | in Nertobriga Celticorum · belongs to Carthage · does not have [Conqueror of Nertobriga of the Celtici](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-nertobriga-of-the-celtici) |
+| on capturing a settlement | +1 | 100% | in Gades · belongs to Carthage · does not have [Conqueror of Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-gades) |
+| on capturing a settlement | +2 | 100% | in Pella · does not have [Nikesas Pelles](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nikesas-pelles) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
+| on capturing a settlement | +3 | 100% | in Rhodes · does not have [Nikesas Rhodou](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nikesas-rhodou) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
+| on capturing a settlement | +2 | 100% | in Athens · does not have [Vanquisher of Athenae](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher-of-athenae) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | in Babylon · does not have [Conqueror of Babylon!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-babylon) · does not belong to Antigonid Kingdom |
+| on capturing a settlement | +2 | 100% | in Babylon · does not have [Supreme Master of Asia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#supreme-master-of-asia) · belongs to Antigonid Kingdom |
+| on capturing a settlement | +2 | 100% | in Olympia · does not have [Conqueror of Olympia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-olympia) |
+| on capturing a settlement | +2 | 100% | in Delos · does not have [Conqueror of Delos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-delos) |
+| on capturing a settlement | +2 | 100% | in Kyrene · does not have [Conqueror of Kyrene!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-kyrene) |
+| on capturing a settlement | +2 | 100% | in Sardis · does not have [Conqueror of Sardis!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-sardis) |
+| on capturing a settlement | +2 | 100% | in Byzantium · does not have [Conqueror of Byzantium!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-byzantium) |
+| on capturing a settlement | +2 | 100% | in Demetrias · does not have [Conqueror of Demetrias!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-demetrias) |
+| on capturing a settlement | +1 | 100% | in Chalkis · does not have [Conqueror of Chalkis!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-chalkis) |
+| on capturing a settlement | +2 | 100% | in Herakleia-Pontos · does not have [Conqueror of Herakleia-Pontos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-herakleia-pontos) |
+| on capturing a settlement | +2 | 100% | in Sinope · does not have [Conqueror of Sinope!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-sinope) |
+| on capturing a settlement | +2 | 100% | in Amaseia · does not have [Conqueror of Amaseia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-amaseia) |
+| on capturing a settlement | +1 | 100% | in Kios · does not have [Conqueror of Kios!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-kios) |
+| on capturing a settlement | +1 | 100% | in Tyre · does not have [Conqueror of Tyre!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-tyre) · does not belong to Carthage |
+| on capturing a settlement | +1 | 100% | in Sidon · does not have [Conqueror of Sidon!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-sidon) |
+| on capturing a settlement | +1 | 100% | in Apameia-Syria · does not have [Conqueror of Apameia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-apameia) |
+| on capturing a settlement | +1 | 100% | in Gaza · does not have [Conqueror of Gaza!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-gaza) |
+| on capturing a settlement | +1 | 100% | in Ekbatana · does not have [Conqueror of Ekbatana!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-ekbatana) |
+| on capturing a settlement | +1 | 100% | in Samos · does not have [Conqueror of Samos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-samos) |
+| on capturing a settlement | +2 | 100% | in Dodona · does not have [Conqueror of Dodona!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-dodona) |
+| on capturing a settlement | +2 | 100% | in Miletos · does not have [Conqueror of Miletos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-miletos) |
+| on capturing a settlement | +2 | 100% | in Messene · does not have [Conqueror of Messene!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-messene) |
+| on capturing a settlement | +2 | 100% | in Lysimacheia · does not have [Conqueror of Lysimacheia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-lysimacheia) |
+| on capturing a settlement | +2 | 100% | in Seuthopolis · does not have [Conqueror of Seuthopolis!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-seuthopolis) |
+| on capturing a settlement | +2 | 100% | in Ambrakia · does not have [Conqueror of Ambrakia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-ambrakia) |
+| on capturing a settlement | +2 | 100% | in Gades · does not belong to Carthage · does not have [Conqueror of Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-gades-gades-captured) |
+| on capturing a settlement | +2 | 100% | in Seleucia · does not have [Avenger of Ptolemaic Honour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#avenger-of-ptolemaic-honour) · belongs to Ptolemaic Empire |
 | _…and 38 more ways_ | | | |
 
 </details>
@@ -163,7 +163,7 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 
 ### Gate Keeper
 
-Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Cowers Behind Walls](/Tarnholm/ris-wiki/wiki/traits-c#cowers-behind-walls).
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Cowers Behind Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cowers-behind-walls).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -195,7 +195,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | on coming of age | +1 | 3% | hidden conditions only |
 | at the end of the character's turn | +1 | 2% | under siege · Command above 2 |
 | at the end of the character's turn | +1 | 3% | under siege · Command above 2 (plus hidden conditions) |
-| at the end of the character's turn | +1 | 2% | under siege · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · Command above 2 |
+| at the end of the character's turn | +1 | 2% | under siege · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · Command above 2 |
 
 </details>
 
@@ -203,7 +203,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 ### General of the Army
 
-Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · at most **3** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · at most **3** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Command, +2 Influence, +10 Bribe Resistance, +4 Personal Security, +10 Training Units
 
@@ -212,7 +212,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Disgr
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
 
 </details>
 
@@ -221,13 +221,13 @@ Appears on family members (generals, governors, leaders) · pulls against [Disgr
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 4 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · Command above 1 · has less than level 2 of [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · has [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · has [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · has [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/Tarnholm/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · Command above 1 |
+| at the end of the character's turn | +1 | 2% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 4 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Carthaginian Aristocrat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · Command above 1 · has less than level 2 of [Inept Politician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#inept-politician) |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · Command above 1 |
 
 </details>
 
@@ -246,8 +246,8 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | has [Generous Despoiler](/Tarnholm/ris-wiki/wiki/traits-g#generous-despoiler) |
-| after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/Tarnholm/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/Tarnholm/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/Tarnholm/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 5% chance (plus hidden conditions) |
+| at the end of the character's turn | loses 1 | 100% | has [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) |
+| after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 5% chance (plus hidden conditions) |
 
 </details>
 
@@ -255,13 +255,13 @@ Appears on family members (generals, governors, leaders).
 
 ### Germanic Culture
 
-Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture). Once it reaches **True German** it cannot drop back.
+Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mesopotamian-culture), [Celtic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liburnian-roots), [Epirote Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#epirote-culture), [Makedonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#makedonian-culture). Once it reaches **True German** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Germanic Culture** | 1 | +1 [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) belief |
-| **True German** | 5 | +1 Law, +1 [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) belief |
-| **Respected German** | 12 | +1 Law, +2 Bodyguard Valour, +5 Bribe Resistance, +1 [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) belief |
+| **Germanic Culture** | 1 | +1 [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) belief |
+| **True German** | 5 | +1 Law, +1 [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) belief |
+| **Respected German** | 12 | +1 Law, +2 Bodyguard Valour, +5 Bribe Resistance, +1 [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) belief |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -283,30 +283,30 @@ Appears on every character, agents included · **3** levels · pulls against [It
 | when the agent is trained | +1 | 100% | is a diplomat · of Germanic culture (plus hidden conditions) |
 | when the agent is trained | +1 | 100% | is an assassin · of Germanic culture (plus hidden conditions) |
 | when the agent is trained | +1 | 100% | is a spy · of Germanic culture (plus hidden conditions) |
-| on coming of age | +1 | 100% | his father has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) |
+| on coming of age | +1 | 100% | his father has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
 | when offered for adoption | +1 | 100% | of Germanic culture |
 | when offered for adoption as a man of the hour | +1 | 100% | of Germanic culture |
 | when offered for marriage | +1 | 100% | of Germanic culture |
 | on accepting a bribe | +1 | 100% | of Germanic culture (plus hidden conditions) |
 | on coming of age | +1 | 100% | belongs to Semnones |
 | at the start of the character's turn | +1 | 100% | belongs to Semnones (plus hidden conditions) |
-| on refusing a bribe | +3 | 30% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) |
-| after a battle | +1 | 2% | is a general · won the battle · has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) |
-| on capturing a settlement | +1 | 30% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) |
-| when his faction destroys another | +2 | 100% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Confident Attacker](/Tarnholm/ris-wiki/wiki/traits-c#confident-attacker) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Axebitten](/Tarnholm/ris-wiki/wiki/traits-a#axebitten) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
-| at the end of the character's turn | +1 | 5% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-p#proudly-scarred) at level 3 or higher |
-| at the end of the character's turn | +2 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) at level 2 or higher |
-| at the end of the character's turn | +1 | 4% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Bloody](/Tarnholm/ris-wiki/wiki/traits-b#bloody) |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture) · has [Eagle Taker](/Tarnholm/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
+| on refusing a bribe | +3 | 30% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
+| after a battle | +1 | 2% | is a general · won the battle · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
+| on capturing a settlement | +1 | 30% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
+| when his faction destroys another | +2 | 100% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Confident Attacker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#confident-attacker) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Axebitten](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#axebitten) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
+| at the end of the character's turn | +1 | 5% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#proudly-scarred) at level 3 or higher |
+| at the end of the character's turn | +2 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Chancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#chancer) at level 2 or higher |
+| at the end of the character's turn | +1 | 4% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Bloody](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bloody) |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Eagle Taker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
 
 </details>
 
@@ -323,7 +323,7 @@ Appears on family members (generals, governors, leaders) · at most **28** chara
 <details>
 <summary>Cultures that never receive it (14)</summary>
 
-[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian)
+[Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian)
 
 </details>
 
@@ -332,7 +332,7 @@ Appears on family members (generals, governors, leaders) · at most **28** chara
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 4% | is a general · has [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates) · has [Krypteia](/Tarnholm/ris-wiki/wiki/traits-k#krypteia) · has [Ephor](/Tarnholm/ris-wiki/wiki/traits-e#ephor) at level 3 or higher |
+| at the end of the character's turn | +1 | 4% | is a general · has [Spartiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartiates) · has [Krypteia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#krypteia) · has [Ephor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#ephor) at level 3 or higher |
 
 </details>
 
@@ -365,8 +365,8 @@ Appears on family members (generals, governors, leaders) · **3** levels · at m
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · has less than level 3 of [Getting Senile](/Tarnholm/ris-wiki/wiki/traits-g#getting-senile) · 20% chance |
-| at the end of the character's turn | +1 | 1% | has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 7 or higher · has less than level 3 of [Getting Senile](/Tarnholm/ris-wiki/wiki/traits-g#getting-senile) |
+| at the end of the character's turn | +1 | 1% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) · 20% chance |
+| at the end of the character's turn | +1 | 1% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 7 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) |
 
 </details>
 
@@ -383,7 +383,7 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
 
 </details>
 
@@ -392,11 +392,11 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) |
-| at the end of the character's turn | +1 | 5% | is a general · belongs to Carthage · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) |
-| at the end of the character's turn | +1 | 5% | is a diplomat · belongs to Carthage · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) |
-| at the end of the character's turn | +1 | 5% | is an admiral · belongs to Carthage · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) |
-| on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) |
+| on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) |
+| at the end of the character's turn | +1 | 5% | is a general · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| at the end of the character's turn | +1 | 5% | is a diplomat · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| at the end of the character's turn | +1 | 5% | is an admiral · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
 
 </details>
 
@@ -413,7 +413,7 @@ Appears on family members (generals, governors, leaders) · sons inherit it 1% o
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
 
 </details>
 
@@ -423,7 +423,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Gisqo Favour
 
-Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -434,7 +434,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour) |
+| at the end of the character's turn | +1 | 100% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour) |
 
 </details>
 
@@ -442,7 +442,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 ### Gladiatorial Fan
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [No Taste for Blood](/Tarnholm/ris-wiki/wiki/traits-n#no-taste-for-blood) · never on 6 of the cultures. Once it reaches **Gladiatorial Fan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [No Taste for Blood](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-taste-for-blood) · never on 6 of the cultures. Once it reaches **Gladiatorial Fan** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -465,22 +465,22 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 <details>
 <summary>Cultures that never receive it (6)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian)
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Animal Trader](/Tarnholm/ris-wiki/wiki/ancillaries-a#animal-trader), [Editor](/Tarnholm/ris-wiki/wiki/ancillaries-e#editor), [Gladiator](/Tarnholm/ris-wiki/wiki/ancillaries-g#gladiator), [Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-l#lanista).
+Retinue whose arrival is tied to this trait: [Animal Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#animal-trader), [Editor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#editor), [Gladiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gladiator), [Lanista](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lanista).
 
 <details>
 <summary>How it is gained: on coming of age, when a building completes in the governed city, on holding games</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 25% | his father has [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits-g#gladiatorial-fan) |
-| on coming of age | +1 | 10% | his father has [No Taste for Blood](/Tarnholm/ris-wiki/wiki/traits-n#no-taste-for-blood) |
+| on coming of age | +1 | 25% | his father has [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) |
+| on coming of age | +1 | 10% | his father has [No Taste for Blood](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-taste-for-blood) |
 | on coming of age | +1 | 2% | of Roman culture |
 | when a building completes in the governed city | +1 | 100% | the building completed is Wooden Arena (Leisure) or a higher level |
-| on holding games | +1 | 5% | has less than level 3 of [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
+| on holding games | +1 | 5% | has less than level 3 of [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -497,7 +497,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 <details>
 <summary>Cultures that never receive it (12)</summary>
 
-[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+[Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian)
 
 </details>
 
@@ -507,7 +507,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Gloomy
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Cheerful](/Tarnholm/ris-wiki/wiki/traits-c#cheerful), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined). Once it reaches **Morose** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Cheerful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cheerful), [Calm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#calm), [Testy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#testy), [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined). Once it reaches **Morose** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -527,20 +527,20 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech).
+Retinue whose arrival is tied to this trait: [Leech](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#leech).
 
 <details>
 <summary>How it is gained: on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 10% | his father has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · his father has at most level 4 of [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) |
-| on coming of age | +1 | 15% | his father has [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm) |
-| on coming of age | +1 | 5% | his father has [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/Tarnholm/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Nostalgic Governor](/Tarnholm/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · 10% chance |
-| at the end of the character's turn | +1 | 1% | has [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) |
-| at the end of the character's turn | +1 | 1% | has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) |
+| on coming of age | +1 | 10% | his father has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · his father has at most level 4 of [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) |
+| on coming of age | +1 | 15% | his father has [Calm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#calm) |
+| on coming of age | +1 | 5% | his father has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Nostalgic Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · 10% chance |
+| at the end of the character's turn | +1 | 1% | has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) |
+| at the end of the character's turn | +1 | 1% | has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) |
 
 </details>
 
@@ -548,7 +548,7 @@ Retinue whose arrival is tied to this trait: [Leech](/Tarnholm/ris-wiki/wiki/anc
 
 ### Good Ambusher
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Ambusher](/Tarnholm/ris-wiki/wiki/traits-p#poor-ambusher).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#poor-ambusher).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -568,7 +568,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Master Hunter](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-hunter), [Priest of Anahita](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Aram](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Artemis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Bast](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Diana](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Neith](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
+Retinue whose arrival is tied to this trait: [Master Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-hunter), [Priest of Anahita](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Aram](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Artemis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Bast](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Diana](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Neith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
 <summary>How it is gained: at the end of the character's turn, after a battle, on coming of age, ending a turn in a settlement</summary>
@@ -579,18 +579,18 @@ Retinue whose arrival is tied to this trait: [Master Hunter](/Tarnholm/ris-wiki/
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 5% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
-| after a battle | +1 | 5% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 5% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#inferior-commander) |
 | after a battle | +1 | 100% | was the attacker · won the battle · a successful ambush |
-| on coming of age | +2 | 30% | his father has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) |
+| on coming of age | +2 | 30% | his father has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) |
 | on coming of age | +3 | 5% | always |
-| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
-| at the end of the character's turn | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
+| at the end of the character's turn | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Promising Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#promising-commander) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
 
 </details>
 
@@ -598,7 +598,7 @@ Retinue whose arrival is tied to this trait: [Master Hunter](/Tarnholm/ris-wiki/
 
 ### Good Looking
 
-Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Plain](/Tarnholm/ris-wiki/wiki/traits-p#plain). Once it reaches **Good Looking** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain). Once it reaches **Good Looking** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -626,23 +626,23 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for adoption | +1 | 5% | has less than level 5 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
-| when offered for adoption as a man of the hour | +1 | 10% | has less than level 5 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
-| on coming of age | +1 | 50% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) |
-| on coming of age | +1 | 25% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) |
-| on coming of age | +1 | 100% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
-| on coming of age | +1 | 45% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
-| on coming of age | +1 | 45% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
-| on coming of age | +1 | 100% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
-| on coming of age | +1 | 45% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
-| on coming of age | +1 | 45% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
-| on coming of age | +1 | 45% | his father has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
+| when offered for adoption | +1 | 5% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| on coming of age | +1 | 50% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
+| on coming of age | +1 | 25% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
+| on coming of age | +1 | 100% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
+| on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
+| on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
+| on coming of age | +1 | 100% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
+| on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
+| on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
+| on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
 | on coming of age | +1 | 10% | hidden conditions only |
 | on coming of age | +2 | 5% | hidden conditions only |
 | on coming of age | +1 | 1% | hidden conditions only |
-| on coming of age | +1 | 60% | has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) |
-| on coming of age | +1 | 60% | has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
-| on coming of age | +1 | 60% | has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
+| on coming of age | +1 | 60% | has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
+| on coming of age | +1 | 60% | has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
+| on coming of age | +1 | 60% | has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
 
 </details>
 
@@ -672,7 +672,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · at m
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · of Greek culture · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has less than level 2 of [Good Patron](/Tarnholm/ris-wiki/wiki/traits-g#good-patron) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · of Greek culture · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has less than level 2 of [Good Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-patron) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -680,7 +680,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · at m
 
 ### Good Scout
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Bad Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bad-scout).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -700,7 +700,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Expert Scout](/Tarnholm/ris-wiki/wiki/ancillaries-e#expert-scout), [Isidore of Charax](/Tarnholm/ris-wiki/wiki/ancillaries-i#isidore-of-charax), [Pet Falcon](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-falcon).
+Retinue whose arrival is tied to this trait: [Expert Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#expert-scout), [Isidore of Charax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#isidore-of-charax), [Pet Falcon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-falcon).
 
 <details>
 <summary>How it is gained: at the end of the character's turn, after a battle, on withdrawing before battle, on coming of age</summary>
@@ -710,23 +710,23 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/Tarnholm/ris-wiki/w
 | at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
 | after a battle | +1 | 10% | was the defender · is a general · won the battle · the outcome was clear · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
 | after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
-| after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
-| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | on withdrawing before battle | +1 | 2% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
 | on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
-| at the end of the character's turn | +1 | 4% | ended the turn outside a settlement · over 90% of his movement left · does not have [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · 10% chance |
-| at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · under 50% of his movement left · has less than level 3 of [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 4% | ended the turn outside a settlement · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · 10% chance |
+| at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · under 50% of his movement left · has less than level 3 of [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) · 10% chance (plus hidden conditions) |
 | after a battle | +1 | 60% | was the attacker · won the battle · a successful ambush |
 | on coming of age | +2 | 10% | always |
 | on coming of age | +2 | 4% | of Gallic culture |
-| on coming of age | +1 | 10% | has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) |
-| on coming of age | +1 | 10% | has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) at level 2 or higher |
-| on coming of age | +1 | 25% | has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) at level 3 or higher |
+| on coming of age | +1 | 10% | has [Natural Command Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#natural-command-talent) |
+| on coming of age | +1 | 10% | has [Natural Command Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#natural-command-talent) at level 2 or higher |
+| on coming of age | +1 | 25% | has [Natural Command Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#natural-command-talent) at level 3 or higher |
 | on coming of age | +2 | 8% | of Scythian culture |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
 
 </details>
 
@@ -734,7 +734,7 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/Tarnholm/ris-wiki/w
 
 ### Good When Outnumbered
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered), [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered), [Indifferent Defender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indifferent-defender).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -762,12 +762,12 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
 | after a battle | +1 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
-| after a battle | +1 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
-| after a battle | +1 | 40% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
-| after a battle | loses 1 | 50% | was the defender · is a general · did not win the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered) |
+| after a battle | +1 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| after a battle | +1 | 40% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| after a battle | loses 1 | 50% | was the defender · is a general · did not win the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Good When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-when-outnumbered) |
 | after a battle | +2 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting off |
-| after a battle | +2 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
-| after a battle | loses 1 | 50% | was the defender · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered) |
+| after a battle | +2 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| after a battle | loses 1 | 50% | was the defender · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Good When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-when-outnumbered) |
 | on coming of age | +1 | 2% | always |
 
 </details>
@@ -785,7 +785,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian)
 
 </details>
 
@@ -818,11 +818,11 @@ Appears on family members (generals, governors, leaders) · **3** levels · neve
 <details>
 <summary>Cultures that never receive it (4)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Gourmand's Chef](/Tarnholm/ris-wiki/wiki/ancillaries-g#gourmand-s-chef).
+Retinue whose arrival is tied to this trait: [Gourmand's Chef](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gourmand-s-chef).
 
 <details>
 <summary>How it is gained: on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
@@ -831,7 +831,7 @@ Retinue whose arrival is tied to this trait: [Gourmand's Chef](/Tarnholm/ris-wik
 |---|---|---:|---|
 | on coming of age | +2 | 4% | always |
 | on coming of age | +2 | 4% | of Roman culture |
-| at the end of the character's turn | +1 | 1% | has [Gourmand](/Tarnholm/ris-wiki/wiki/traits-g#gourmand) |
+| at the end of the character's turn | +1 | 1% | has [Gourmand](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmand) |
 | ending a turn in a settlement | +1 | 2% | treasury above 90,000 (plus hidden conditions) |
 
 </details>
@@ -840,7 +840,7 @@ Retinue whose arrival is tied to this trait: [Gourmand's Chef](/Tarnholm/ris-wik
 
 ### Gourmet of Life
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) · never on 1 of the cultures. Once it reaches **Refined Tastes** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) · never on 1 of the cultures. Once it reaches **Refined Tastes** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -863,36 +863,36 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/Tarnholm/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus), [Comedian](/Tarnholm/ris-wiki/wiki/ancillaries-c#comedian), [Hermarchus of Mytilene](/Tarnholm/ris-wiki/wiki/ancillaries-h#hermarchus-of-mytilene), [Lucretius Carus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucretius-carus), [Philodemus of Gadara](/Tarnholm/ris-wiki/wiki/ancillaries-p#philodemus-of-gadara), [Zeno of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-z#zeno-of-sidon).
+Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus), [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian), [Hermarchus of Mytilene](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hermarchus-of-mytilene), [Lucretius Carus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lucretius-carus), [Philodemus of Gadara](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philodemus-of-gadara), [Zeno of Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zeno-of-sidon).
 
 <details>
 <summary>How it is gained: on coming of age, ending a turn in a settlement, at the end of the character's turn, on holding games</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 25% | his father has [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| on coming of age | +1 | 25% | his father has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Great Bathhouse (Sanitation) or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Theatre (Leisure) or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) |
-| ending a turn in a settlement | +1 | 1% | treasury above 105,000 · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 150,000 · has less than level 2 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 200,000 · has less than level 3 of [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Great Bathhouse (Sanitation) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Theatre (Leisure) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| ending a turn in a settlement | +1 | 1% | treasury above 105,000 · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | treasury above 150,000 · has less than level 2 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 200,000 · has less than level 3 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance (plus hidden conditions) |
 | on holding games | +1 | 1% | not of Roman culture |
-| on holding games | +1 | 1% | has less than level 3 of [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
-| ending a turn in a settlement | +1 | 1% | has less than level 2 of [Seduced by Campanian Luxuries](/Tarnholm/ris-wiki/wiki/traits-s#seduced-by-campanian-luxuries) · has less than level 2 of [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · does not have [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not belong to Capua · in Capua |
-| ending a turn in a settlement | +1 | 2% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
-| ending a turn in a settlement | +1 | 2% | has [Wealthy Chieftain](/Tarnholm/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |
-| at the end of the character's turn | +1 | 5% | has [Incompetent Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incompetent-despoiler) |
+| on holding games | +1 | 1% | has less than level 3 of [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | +1 | 1% | has less than level 2 of [Seduced by Campanian Luxuries](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#seduced-by-campanian-luxuries) · has less than level 2 of [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) · does not have [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · does not belong to Capua · in Capua |
+| ending a turn in a settlement | +1 | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
+| ending a turn in a settlement | +1 | 2% | has [Wealthy Chieftain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |
+| at the end of the character's turn | +1 | 5% | has [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) |
 
 </details>
 
@@ -900,23 +900,23 @@ Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/Tarnholm/ri
 
 ### Governor-Hunter
 
-Appears on family members (generals, governors, leaders) · pulls against [Hobbled](/Tarnholm/ris-wiki/wiki/traits-h#hobbled), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured), [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty), [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained), [Philosophically Inclined](/Tarnholm/ris-wiki/wiki/traits-p#philosophically-inclined), [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Hobbled](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hobbled), [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured), [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty), [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained), [Philosophically Inclined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#philosophically-inclined), [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government), [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#calm), [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy), [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined), [Socially Awkward](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#focused) · at most **10** characters may hold it.
 
 **Effects:** +1 Line of Sight, -1 Management
 
 > This man has taken up hunting as both a pastime and an excuse to avoid actual governance. When not issuing decrees, he's busy stalking deer, boar, and the occasional rabbit. Though his administrative skills may suffer while he's chasing game, his tales of the hunt have made him a local legend.
 
-Retinue whose arrival is tied to this trait: [Hunting Dog](/Tarnholm/ris-wiki/wiki/ancillaries-h#hunting-dog).
+Retinue whose arrival is tied to this trait: [Hunting Dog](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hunting-dog).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | does not have [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · does not have [Governor-Hunter](/Tarnholm/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Homesick Administrator](/Tarnholm/ris-wiki/wiki/traits-h#homesick-administrator) · does not have [Governor-Hunter](/Tarnholm/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher · does not have [Governor-Hunter](/Tarnholm/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · over 75% of his movement left (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Homesick Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#homesick-administrator) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · over 75% of his movement left (plus hidden conditions) |
 
 </details>
 
@@ -933,7 +933,7 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 <details>
 <summary>Cultures that never receive it (10)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian)
 
 </details>
 
@@ -942,10 +942,10 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/Tarnholm/ris-wiki/wiki/traits-g#governs-for-himself) · has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) at level 2 or higher · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/Tarnholm/ris-wiki/wiki/traits-g#governs-for-himself) · has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) at level 2 or higher · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/Tarnholm/ris-wiki/wiki/traits-g#governs-for-himself) · has [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) · 10% chance (plus hidden conditions) |
-| at the end of the character's turn | loses 1 | 100% | has [Governs for Himself](/Tarnholm/ris-wiki/wiki/traits-g#governs-for-himself) · distance to the capital below 150 · is not the faction leader · is not the faction heir |
+| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) at level 2 or higher · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) at level 2 or higher · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Punisher Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#punisher-judge) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | loses 1 | 100% | has [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · distance to the capital below 150 · is not the faction leader · is not the faction heir |
 
 </details>
 
@@ -962,7 +962,7 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 <details>
 <summary>Cultures that never receive it (21)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -990,7 +990,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | his father has [Father Conquered Carthage](/Tarnholm/ris-wiki/wiki/traits-f#father-conquered-carthage) · does not have [Grandfather Conquered Carthage](/Tarnholm/ris-wiki/wiki/traits-g#grandfather-conquered-carthage) |
+| on coming of age | +1 | 100% | his father has [Father Conquered Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#father-conquered-carthage) · does not have [Grandfather Conquered Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grandfather-conquered-carthage) |
 
 </details>
 
@@ -1009,7 +1009,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | his father has [Father Conquered Messana](/Tarnholm/ris-wiki/wiki/traits-f#father-conquered-messana) · does not have [Grandfather Conquered Messana](/Tarnholm/ris-wiki/wiki/traits-g#grandfather-conquered-messana) |
+| on coming of age | +1 | 100% | his father has [Father Conquered Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#father-conquered-messana) · does not have [Grandfather Conquered Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grandfather-conquered-messana) |
 
 </details>
 
@@ -1028,7 +1028,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | his father has [Father Conquered Rome](/Tarnholm/ris-wiki/wiki/traits-f#father-conquered-rome) · does not have [Grandfather Conquered Rome](/Tarnholm/ris-wiki/wiki/traits-g#grandfather-conquered-rome) |
+| on coming of age | +1 | 100% | his father has [Father Conquered Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#father-conquered-rome) · does not have [Grandfather Conquered Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grandfather-conquered-rome) |
 
 </details>
 
@@ -1047,7 +1047,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | his father has [Father Conquered Syrakousai](/Tarnholm/ris-wiki/wiki/traits-f#father-conquered-syrakousai) · does not have [Grandfather Conquered Syrakousai](/Tarnholm/ris-wiki/wiki/traits-g#grandfather-conquered-syrakousai) |
+| on coming of age | +1 | 100% | his father has [Father Conquered Syrakousai](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#father-conquered-syrakousai) · does not have [Grandfather Conquered Syrakousai](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grandfather-conquered-syrakousai) |
 
 </details>
 
@@ -1064,7 +1064,7 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 <details>
 <summary>Cultures that never receive it (21)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -1073,11 +1073,11 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +1 | 25% | has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 3 or higher · belongs to Rome or Roman Rebels · does not have [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) · has less than level 3 of [Senatorial Suspicion](/Tarnholm/ris-wiki/wiki/traits-s#senatorial-suspicion) · the target faction is Free Peoples |
-| at the end of the character's turn | +2 | 15% | has [Imperator](/Tarnholm/ris-wiki/wiki/traits-i#imperator) · Influence below 5 · does not have [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) |
-| at the end of the character's turn | +1 | 100% | has [Imperator](/Tarnholm/ris-wiki/wiki/traits-i#imperator) · has [Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher · 20% chance |
-| ending a turn in a settlement | loses 1 | 100% | in Rome · has [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) |
-| when selected | loses 1 | 100% | has [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · distance to the capital below 3 · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) |
+| on capturing a settlement | +1 | 25% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 3 or higher · belongs to Rome or Roman Rebels · does not have [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) · has less than level 3 of [Senatorial Suspicion](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#senatorial-suspicion) · the target faction is Free Peoples |
+| at the end of the character's turn | +2 | 15% | has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · Influence below 5 · does not have [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
+| at the end of the character's turn | +1 | 100% | has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · has [Vanquisher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher · 20% chance |
+| ending a turn in a settlement | loses 1 | 100% | in Rome · has [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
+| when selected | loses 1 | 100% | has [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · distance to the capital below 3 · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
 
 </details>
 
@@ -1085,9 +1085,9 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 
 ### Greco-Bactrian Culture
 
-Appears on every character, agents included · pulls against [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture), [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture), [Arcadian Culture](/Tarnholm/ris-wiki/wiki/traits-a#arcadian-culture), [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture), [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Indo-Greek Culture](/Tarnholm/ris-wiki/wiki/traits-i#indo-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture), [Bosporan Culture](/Tarnholm/ris-wiki/wiki/traits-b#bosporan-culture), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Pamphylian Greek Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-greek-culture), [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots) · sons inherit it 1% of the time.
+Appears on every character, agents included · pulls against [Dorian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dorian-culture), [Ionian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#ionian-culture), [Arcadian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#arcadian-culture), [Aeolian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aeolian-culture), [Northwest Greek Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#northwest-greek-culture), [Epirote Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#epirote-culture), [Indo-Greek Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indo-greek-culture), [Makedonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#makedonian-culture), [Bosporan Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bosporan-culture), [Cypriot Greek Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Pamphylian Greek Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pamphylian-greek-culture), [Italic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liburnian-roots) · sons inherit it 1% of the time.
 
-**Effects:** +1 [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) belief
+**Effects:** +1 [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) belief
 
 > This man is Greco-Bactrian, from the farthest reaches of Greek culture, where they mix philosophy with the art of surviving in deserts. He can navigate the Silk Road with ease, though he’ll remind you of Alexander the Great at least twice before lunch.
 
@@ -1099,26 +1099,26 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 | when the agent is trained | +1 | 100% | is a diplomat · belongs to Bactria (plus hidden conditions) |
 | when the agent is trained | +1 | 100% | is an assassin · belongs to Bactria (plus hidden conditions) |
 | when the agent is trained | +1 | 100% | is a spy · belongs to Bactria (plus hidden conditions) |
-| when offered for adoption | +1 | 90% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
-| when offered for adoption | +1 | 25% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
-| when offered for adoption | +1 | 15% | the faction leader has [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
-| when offered for adoption | +1 | 10% | the faction leader has [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
-| when offered for adoption | +1 | 5% | the faction leader has [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for adoption | +1 | 60% | the faction leader does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for adoption | +1 | 100% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 40% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 20% | the faction leader has [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 10% | the faction leader has [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 10% | the faction leader has [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 30% | the faction leader does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for adoption as a man of the hour | +1 | 100% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for marriage | +1 | 50% | the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
-| when offered for marriage | +1 | 10% | the faction leader has [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
-| when offered for marriage | +1 | 20% | the faction leader has [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
-| when offered for marriage | +1 | 10% | the faction leader has [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
-| when offered for marriage | +1 | 30% | belongs to Bactria · the faction leader does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) |
-| when offered for marriage | +1 | 100% | belongs to Bactria · the faction leader has [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture) |
-| on coming of age | +1 | 100% | belongs to Bactria · does not have [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture) |
+| when offered for adoption | +1 | 90% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
+| when offered for adoption | +1 | 25% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
+| when offered for adoption | +1 | 15% | the faction leader has [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
+| when offered for adoption | +1 | 10% | the faction leader has [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
+| when offered for adoption | +1 | 5% | the faction leader has [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for adoption | +1 | 60% | the faction leader does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for adoption | +1 | 100% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 40% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 20% | the faction leader has [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 10% | the faction leader has [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 10% | the faction leader has [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 30% | the faction leader does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for adoption as a man of the hour | +1 | 100% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for marriage | +1 | 50% | the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · belongs to Bactria |
+| when offered for marriage | +1 | 10% | the faction leader has [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · belongs to Bactria |
+| when offered for marriage | +1 | 20% | the faction leader has [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · belongs to Bactria |
+| when offered for marriage | +1 | 10% | the faction leader has [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) · belongs to Bactria |
+| when offered for marriage | +1 | 30% | belongs to Bactria · the faction leader does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) |
+| when offered for marriage | +1 | 100% | belongs to Bactria · the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) |
+| on coming of age | +1 | 100% | belongs to Bactria · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) |
 | at the start of the character's turn | +1 | 100% | belongs to Bactria (plus hidden conditions) |
 
 </details>
@@ -1156,14 +1156,14 @@ Appears on family members (generals, governors, leaders) · **6** levels. Once i
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtiberian-horse), [Falernian Wine Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-f#falernian-wine-merchant), [Former Makedonian Soldier](/Tarnholm/ris-wiki/wiki/ancillaries-f#former-makedonian-soldier), [Horse Breeder](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-breeder), [Hypaspist](/Tarnholm/ris-wiki/wiki/ancillaries-h#hypaspist), [Hypaspist](/Tarnholm/ris-wiki/wiki/ancillaries-h#hypaspist-hypaspist2), [Master of Arms](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-arms), [Old Battle Companion](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-battle-companion), [Sacred Band Captain](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-band-captain), [Styrax Javelin Maker](/Tarnholm/ris-wiki/wiki/ancillaries-s#styrax-javelin-maker), [Veteran Centurion](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-centurion), [Veteran Legionary](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-legionary), and 3 more.
+Retinue whose arrival is tied to this trait: [Celtiberian Horse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#celtiberian-horse), [Falernian Wine Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#falernian-wine-merchant), [Former Makedonian Soldier](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#former-makedonian-soldier), [Horse Breeder](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#horse-breeder), [Hypaspist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hypaspist), [Hypaspist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hypaspist-hypaspist2), [Master of Arms](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-arms), [Old Battle Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#old-battle-companion), [Sacred Band Captain](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sacred-band-captain), [Styrax Javelin Maker](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#styrax-javelin-maker), [Veteran Centurion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-centurion), [Veteran Legionary](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-legionary), and 3 more.
 
 <details>
 <summary>How it is gained: when selected, at the end of the character's turn, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when selected | +1 | 100% | does not have [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · is a general |
+| when selected | +1 | 100% | does not have [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) · is a general |
 | at the end of the character's turn | +1 | 30% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
 | when offered for adoption | +1 | 100% | always |
 | when offered for adoption | +1 | 25% | always |
@@ -1174,9 +1174,9 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-w
 | when offered for marriage | +2 | 25% | always |
 | when offered for marriage | +3 | 15% | always |
 | when offered for marriage | +5 | 5% | always |
-| after a battle | +1 | 100% | is a general · has less than level 6 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
-| at the end of the character's turn | +1 | 100% | is a general · does not have [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
-| on devastating land | +1 | 100% | is a general · has less than level 2 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
+| after a battle | +1 | 100% | is a general · has less than level 6 of [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
+| at the end of the character's turn | +1 | 100% | is a general · does not have [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
+| on devastating land | +1 | 100% | is a general · has less than level 2 of [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
 | on coming of age | +1 | 100% | always |
 | when offered for adoption | +1 | 100% | always |
 | when offered for adoption as a man of the hour | +2 | 100% | always |
@@ -1187,7 +1187,7 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-w
 
 ### Grower
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Bad Farmer](/Tarnholm/ris-wiki/wiki/traits-b#bad-farmer). Once it reaches **Agriculturalist** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Bad Farmer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bad-farmer). Once it reaches **Agriculturalist** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1207,7 +1207,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert), [Agriculture Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculture-treatise), [Cassius Dionysius of Utica](/Tarnholm/ris-wiki/wiki/ancillaries-c#cassius-dionysius-of-utica), [Diophanes of Nicaea](/Tarnholm/ris-wiki/wiki/ancillaries-d#diophanes-of-nicaea), [Mago, The Father of Agriculture](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-the-father-of-agriculture), [Mago's Agricultural Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-s-agricultural-treatise), [Olive Grower](/Tarnholm/ris-wiki/wiki/ancillaries-o#olive-grower), [Priest of Ameretat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ara Geghetsik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Argimpasa](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rosmerta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 7 more.
+Retinue whose arrival is tied to this trait: [Agricultural Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agricultural-expert), [Agriculture Treatise](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculture-treatise), [Cassius Dionysius of Utica](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cassius-dionysius-of-utica), [Diophanes of Nicaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#diophanes-of-nicaea), [Mago, The Father of Agriculture](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mago-the-father-of-agriculture), [Mago's Agricultural Treatise](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mago-s-agricultural-treatise), [Olive Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#olive-grower), [Priest of Ameretat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ara Geghetsik](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Argimpasa](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Cybele](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rosmerta](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 7 more.
 
 <details>
 <summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
@@ -1227,15 +1227,15 @@ Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris
 | when offered for adoption as a man of the hour | +1 | 3% | hidden conditions only |
 | ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Extensive Sulphur Mine (Industry) or better |
 | on coming of age | +1 | 6% | always |
-| ending a turn in a settlement | +1 | 1% | in a region with Grain · has less than level 3 of [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) (plus hidden conditions) |
-| when a building completes in the governed city | +1 | 100% | the building completed is Irrigation Ditches (Crops) or a higher level · has less than level 3 of [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
-| when a building completes in the governed city | +1 | 100% | the building completed is Assart Clearings (Crops) or a higher level · has less than level 3 of [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
-| when a building completes in the governed city | +1 | 100% | the building completed is Marsh Drainage Channels (Crops) or a higher level · has less than level 3 of [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
-| when a building completes in the governed city | +1 | 100% | the building completed is Land Clearance (Crops) or a higher level · has less than level 3 of [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
+| ending a turn in a settlement | +1 | 1% | in a region with Grain · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) (plus hidden conditions) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Irrigation Ditches (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Assart Clearings (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Marsh Drainage Channels (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Land Clearance (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 | when a building completes in the governed city | +1 | 50% | the building completed is Olive Grove (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 50% | the building completed is Date Palm Plantation (Rural) or a higher level |
-| ending a turn in a settlement | +1 | 1% | has [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) · has [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 5% | belongs to Carthage · has [Investing in the Countryside](/Tarnholm/ris-wiki/wiki/traits-i#investing-in-the-countryside) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 1% | has [Phoenician Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phoenician-culture) · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) · has [Carthaginian Citizen](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-citizen) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | belongs to Carthage · has [Investing in the Countryside](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#investing-in-the-countryside) · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) |
 
 </details>
 
@@ -1254,8 +1254,8 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 100% | belongs to Epirus · does not have [Guardian of Taras](/Tarnholm/ris-wiki/wiki/traits-g#guardian-of-taras) · is the faction leader · Tarentum is held by Epirus |
-| on becoming faction leader | +1 | 100% | belongs to Epirus · does not have [Guardian of Taras](/Tarnholm/ris-wiki/wiki/traits-g#guardian-of-taras) · Tarentum is held by Epirus |
+| at the start of the character's turn | +2 | 100% | belongs to Epirus · does not have [Guardian of Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#guardian-of-taras) · is the faction leader · Tarentum is held by Epirus |
+| on becoming faction leader | +1 | 100% | belongs to Epirus · does not have [Guardian of Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#guardian-of-taras) · Tarentum is held by Epirus |
 
 </details>
 
@@ -1272,7 +1272,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian)
 
 </details>
 
@@ -1309,7 +1309,7 @@ Appears on family members (generals, governors, leaders) · at most **40** chara
 <details>
 <summary>Cultures that never receive it (16)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian)
 
 </details>
 
@@ -1318,7 +1318,7 @@ Appears on family members (generals, governors, leaders) · at most **40** chara
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | Management 3 or more · does not have [Gymnasiarches](/Tarnholm/ris-wiki/wiki/traits-g#gymnasiarches) · the settlement has Small School (Civic) · the settlement has Arena (Leisure) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | Management 3 or more · does not have [Gymnasiarches](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gymnasiarches) · the settlement has Small School (Civic) · the settlement has Arena (Leisure) (plus hidden conditions) |
 
 </details>
 

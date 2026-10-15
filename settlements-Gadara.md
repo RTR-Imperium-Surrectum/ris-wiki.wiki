@@ -1,16 +1,16 @@
 # Gadara
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Gadaris and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gadaris.webp)
+![Map of Gadaris and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Gadaris.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gadaris)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
+The settlement of the region of **[Gadaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadaris)**, held at the campaign start by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,400 · **Buildings:** 11
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,400 · **Buildings:** 11
 
 </div>
 
@@ -20,17 +20,17 @@ The settlement of the region of **[Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gada
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__colony_2.png" alt="" width="64"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__wooden_pallisade.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="64"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__cisterns.png" alt="" width="64"> | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__roads.png" alt="" width="64"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="64"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__odeon.png" alt="" width="64"> | [Theatre & Music](/Tarnholm/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="64"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__colony_2.png" alt="" width="64"> | [Colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="64"> | [Government (direct rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__cisterns.png" alt="" width="64"> | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="64"> | [Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__odeon.png" alt="" width="64"> | [Theatre & Music](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="64"> | [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 
@@ -38,41 +38,41 @@ The settlement of the region of **[Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gada
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 807 | 295 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,647 | 603 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,054 | 386 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,522 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,510 | 553 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,346 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,576 | 577 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,743 | 638 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,621 | 653 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,082 | 396 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_hoplites) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,647 | 603 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,522 | 613 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,510 | 553 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,346 | 542 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machairaphoroi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,576 | 577 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,743 | 638 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,621 | 653 |
 
 </div>
 
 **4 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1)** (2 units)
+**Waiting on the [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1)** (2 units)
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_epilektoi.png" alt="" width="41" height="56"> | [**Machimoi Epilektoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,758 | 643 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_pikemen.png" alt="" width="41" height="56"> | [**Machimoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-machimoi_pikemen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,575 | 576 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_epilektoi.png" alt="" width="41" height="56"> | [**Machimoi Epilektoi Phalangites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,758 | 643 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_pikemen.png" alt="" width="41" height="56"> | [**Machimoi Phalangites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,575 | 576 |
 
 </div>
 
-**Waiting on the [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2)** (2 units)
+**Waiting on the [Amnesty & Restructuring of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_2)** (2 units)
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,463 | 589 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_swordsmen.png" alt="" width="41" height="56"> | [**Machimoi Swordsmen**](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,756 | 643 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,463 | 589 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_swordsmen.png" alt="" width="41" height="56"> | [**Machimoi Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,756 | 643 |
 
 </div>
 
@@ -82,8 +82,8 @@ The settlement of the region of **[Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gada
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 </div>
 
@@ -91,7 +91,7 @@ The settlement of the region of **[Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gada
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

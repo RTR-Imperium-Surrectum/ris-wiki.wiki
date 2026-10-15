@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Caucasian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Caucasian
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Caucasian group. Held in **35** of 1,305 regions · its people live in **35** · the state belief of **5** factions
 
@@ -17,14 +17,14 @@ Part of the Caucasian group. Held in **35** of 1,305 regions · its people live 
 <details>
 <summary>Majority: 27 regions</summary>
 
-[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) · [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) · [Chalybia](/Tarnholm/ris-wiki/wiki/regions-Chalybia) · [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) · [Didouria-Touskia](/Tarnholm/ris-wiki/wiki/regions-Didouria-Touskia) · [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) · [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) · [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) · [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) · [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) · [Legaia-Gelaia](/Tarnholm/ris-wiki/wiki/regions-Legaia-Gelaia) · [Makronia](/Tarnholm/ris-wiki/wiki/regions-Makronia) · [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) · [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) · [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) · [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) · [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) · [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) · [Taochia](/Tarnholm/ris-wiki/wiki/regions-Taochia) · [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) · [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia)
+[Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania) · [Chaldaia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia-Pontos) · [Chalybia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalybia) · [Chorzene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorzene) · [Didouria-Touskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Didouria-Touskia) · [Drilaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Drilaia) · [Egritike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Egritike) · [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia) · [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Kerketaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kerketaia) · [Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kolchis) · [Lazia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lazia) · [Legaia-Gelaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Legaia-Gelaia) · [Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Makronia) · [Moschia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Moschia) · [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) · [Notia Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Kolchis) · [Sanaraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sanaraia) · [Skythenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skythenia) · [Soanaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Soanaia) · [Syspiritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syspiritis) · [Taochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taochia) · [Tibarenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tibarenia) · [Zygia-Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zygia-Achaia)
 
 </details>
 
 <details>
 <summary>Minority: 8 regions</summary>
 
-[Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) · [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) · [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) · [Koraxia](/Tarnholm/ris-wiki/wiki/regions-Koraxia) · [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) · [Phasis](/Tarnholm/ris-wiki/wiki/regions-Phasis) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion)
+[Boreia Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hellenike Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Makronia) · [Hellenike Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Mossynoikia) · [Hellenike Tibarenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Tibarenia) · [Koraxia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koraxia) · [Megas Pityous](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megas_Pityous) · [Phasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phasis) · [Themiskyra Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Themiskyra_Pedion)
 
 </details>
 
@@ -37,41 +37,41 @@ Part of the Caucasian group. Held in **35** of 1,305 regions · its people live 
 
 | Region | Share |
 |---|---:|
-| [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | 100% |
-| [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | 100% |
-| [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) | 100% |
-| [Chalybia](/Tarnholm/ris-wiki/wiki/regions-Chalybia) | 100% |
-| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 100% |
-| [Didouria-Touskia](/Tarnholm/ris-wiki/wiki/regions-Didouria-Touskia) | 100% |
-| [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) | 100% |
-| [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) | 100% |
-| [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | 100% |
-| [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) | 100% |
-| [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) | 100% |
-| [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) | 100% |
-| [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) | 100% |
-| [Legaia-Gelaia](/Tarnholm/ris-wiki/wiki/regions-Legaia-Gelaia) | 100% |
-| [Makronia](/Tarnholm/ris-wiki/wiki/regions-Makronia) | 100% |
-| [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) | 100% |
-| [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) | 100% |
-| [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) | 100% |
-| [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) | 100% |
-| [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) | 100% |
-| [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) | 100% |
-| [Taochia](/Tarnholm/ris-wiki/wiki/regions-Taochia) | 100% |
-| [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) | 100% |
-| [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia) | 100% |
-| [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) | 90% |
-| [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) | 80% |
-| [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) | 60% |
-| [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) | 40% |
-| [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) | 40% |
-| [Phasis](/Tarnholm/ris-wiki/wiki/regions-Phasis) | 40% |
-| [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) | 20% |
-| [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) | 20% |
-| [Koraxia](/Tarnholm/ris-wiki/wiki/regions-Koraxia) | 20% |
-| [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) | 10% |
-| [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) | 10% |
+| [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) | 100% |
+| [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania) | 100% |
+| [Chaldaia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia-Pontos) | 100% |
+| [Chalybia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalybia) | 100% |
+| [Chorzene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorzene) | 100% |
+| [Didouria-Touskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Didouria-Touskia) | 100% |
+| [Drilaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Drilaia) | 100% |
+| [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia) | 100% |
+| [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) | 100% |
+| [Kambysene-Gogarene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kambysene-Gogarene) | 100% |
+| [Kerketaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kerketaia) | 100% |
+| [Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kolchis) | 100% |
+| [Lazia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lazia) | 100% |
+| [Legaia-Gelaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Legaia-Gelaia) | 100% |
+| [Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Makronia) | 100% |
+| [Moschia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Moschia) | 100% |
+| [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) | 100% |
+| [Notia Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Kolchis) | 100% |
+| [Sanaraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sanaraia) | 100% |
+| [Skythenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skythenia) | 100% |
+| [Soanaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Soanaia) | 100% |
+| [Taochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taochia) | 100% |
+| [Tibarenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tibarenia) | 100% |
+| [Zygia-Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zygia-Achaia) | 100% |
+| [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) | 90% |
+| [Syspiritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syspiritis) | 80% |
+| [Egritike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Egritike) | 60% |
+| [Boreia Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Lychnitis) | 40% |
+| [Megas Pityous](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megas_Pityous) | 40% |
+| [Phasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phasis) | 40% |
+| [Hellenike Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Makronia) | 20% |
+| [Hellenike Tibarenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Tibarenia) | 20% |
+| [Koraxia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koraxia) | 20% |
+| [Hellenike Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Mossynoikia) | 10% |
+| [Themiskyra Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Themiskyra_Pedion) | 10% |
 
 </details>
 
@@ -83,11 +83,11 @@ Part of the Caucasian group. Held in **35** of 1,305 regions · its people live 
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/albanians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/colchians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mossynoeci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/albanians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Albanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-albanians) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/colchians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/iberians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/heniochi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mossynoeci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 1 |
 
 ## What builds it
 
@@ -95,20 +95,20 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
 These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Caucasian belief +16 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Caucasian belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Caucasian belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Caucasian belief +8 |
 
 ### Other buildings that spread it
 
@@ -116,13 +116,13 @@ These also add the belief, depending on who owns the settlement, what government
 
 | Where | Amounts |
 |---|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
+| [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5, +7 |
+| [**Amber Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
 ## What it unlocks
 

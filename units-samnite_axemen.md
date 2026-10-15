@@ -1,8 +1,8 @@
 # Samnite Axemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_axemen_info.png" alt="Samnite Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_axemen.png" alt="Samnite Axemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/samnite_axemen_info.png" alt="Samnite Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/samnite_axemen.png" alt="Samnite Axemen unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
@@ -80,7 +80,7 @@
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites)
+[Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites)
 
 Any faction holding one of the provinces below can field it.
 
@@ -89,18 +89,18 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Samnite area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#samnite) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Samnite area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#samnite) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Samnite Axemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-23d7bcb1e552.webp)
+![Where Samnite Axemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23d7bcb1e552.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Samnite](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#samnite) | 4 |
+| [Samnite](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#samnite) | 4 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

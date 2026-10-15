@@ -1,8 +1,8 @@
 # Mercenary Dii Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dii_swordsmen_info.png" alt="Mercenary Dii Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dii_swordsmen.png" alt="Mercenary Dii Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dii_swordsmen_info.png" alt="Mercenary Dii Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dii_swordsmen.png" alt="Mercenary Dii Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -91,18 +91,18 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **4,878–5,440 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Rhodope](/Tarnholm/ris-wiki/wiki/mercenaries-rhodope)
+**Mercenary pools:** [Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Rhodope](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-rhodope)
 
-![Where Mercenary Dii Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3df4dfe8b161.webp)
+![Where Mercenary Dii Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3df4dfe8b161.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians).
+Some pools additionally restrict it to [Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians).
 
 <details>
 <summary>The 16 regions where this unit appears in a mercenary pool</summary>
 
-[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
+[Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) · [Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Briantike-Korpilike) · [Datos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Datos) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Diotike) · [Edonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edonis) · [Eumolpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eumolpia) · [Hebros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koilaletia) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Sapaia-Bistonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
 

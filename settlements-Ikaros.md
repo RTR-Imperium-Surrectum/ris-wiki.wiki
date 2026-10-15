@@ -1,16 +1,16 @@
 # Ikaros
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Ikaros and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ikaros.webp)
+![Map of Ikaros and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Ikaros.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
+The settlement of the region of **[Ikaros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ikaros)**, held at the campaign start by [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) ([Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,900 · **Buildings:** 10
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,900 · **Buildings:** 10
 
 </div>
 
@@ -20,16 +20,16 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__colony_2.png" alt="" width="64"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__garrison.png" alt="" width="64"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__gov3.png" alt="" width="64"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/iranian__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Barter**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="64"> | [Nomadic Pastoralism (husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__port.png" alt="" width="64"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__shrine.png" alt="" width="64"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__colony_2.png" alt="" width="64"> | [Colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__garrison.png" alt="" width="64"> | [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) | [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__gov3.png" alt="" width="64"> | [Government (direct rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/iranian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="64"> | [Nomadic Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism) | [**Nomad Communal Herding (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__shrine.png" alt="" width="64"> | [Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) |
 
 ## What can be recruited here
 
@@ -37,14 +37,14 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/Tarnholm/ris-wiki/wiki/units-persian_foot_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,154 | 422 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-asian_light_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,480 | 542 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-asian_skirmishers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 814 | 298 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/Tarnholm/ris-wiki/wiki/units-mardian_horse_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,672 | 639 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,412 | 568 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,670 | 611 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,535 | 562 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-persian_foot_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,154 | 422 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_light_spearmen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,480 | 542 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_skirmishers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 814 | 298 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_slingers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mardian_horse_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,672 | 639 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,412 | 568 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-median_spearmen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,670 | 611 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-persian_takabara) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,535 | 562 |
 
 </div>
 
@@ -54,8 +54,8 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 </div>
 
@@ -63,7 +63,7 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

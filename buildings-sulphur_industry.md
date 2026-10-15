@@ -1,6 +1,6 @@
 # Sulphur Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="56"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="56"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Sulphur Mine (Industry)
 
-![Sulphur Mine (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__sulphur_1.png)
+![Sulphur Mine (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__sulphur_1.png)
 
 **Smells horrible, but very usefull.**
 
@@ -37,10 +37,10 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
 - Only one heavy industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,14 +52,14 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +3 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +3 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Extensive Sulphur Mine (Industry)
 
-![Extensive Sulphur Mine (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__market.png)
+![Extensive Sulphur Mine (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__market.png)
 
 _The game ships no picture of its own for this level and shows the Local Market picture instead._
 
@@ -78,10 +78,10 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -93,14 +93,14 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +8 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +8 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Sulphur Fumigant Exports (Industry)
 
-![Sulphur Fumigant Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__forum.png)
+![Sulphur Fumigant Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__forum.png)
 
 _The game ships no picture of its own for this level and shows the Forum picture instead._
 
@@ -118,11 +118,11 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- No [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- No [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -135,8 +135,8 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -146,8 +146,8 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Sulphur Mine (Industry) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Sulphur Mine (Industry) or above | +1 | 80% |
-| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Extensive Sulphur Mine (Industry) or above | +1 | 3% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Sulphur Mine (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Sulphur Mine (Industry) or above | +1 | 80% |
+| [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) | Extensive Sulphur Mine (Industry) or above | +1 | 3% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Thessalian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thessalian_lancers_info.png" alt="Mercenary Thessalian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thessalian_lancers.png" alt="Mercenary Thessalian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thessalian_lancers_info.png" alt="Mercenary Thessalian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thessalian_lancers.png" alt="Mercenary Thessalian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -87,18 +87,18 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **6,385–7,107 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+**Mercenary pools:** [Ambrakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center) · [Thessaly](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-thessaly)
 
-![Where Mercenary Thessalian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1d5f4dcb074c.webp)
+![Where Mercenary Thessalian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1d5f4dcb074c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus).
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-Perrhaibia) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis)
+[Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) · [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Malis-Ainis) · [Pelasgiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Perrhaibia) · [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessaliotis)
 
 </details>
 

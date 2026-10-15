@@ -1,6 +1,6 @@
 # Dravidian Warriors
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
@@ -85,16 +85,16 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Indian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#indian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Dravidian Warriors can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5ec4ba41d12b.webp)
+![Where Dravidian Warriors can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5ec4ba41d12b.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Indian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) | 28 |
+| [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#indian) | 28 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

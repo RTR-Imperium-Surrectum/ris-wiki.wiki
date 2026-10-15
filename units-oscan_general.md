@@ -1,8 +1,8 @@
 # Oscan General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general_info.png" alt="Oscan General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_general.png" alt="Oscan General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_general_info.png" alt="Oscan General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_general.png" alt="Oscan General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
@@ -88,15 +88,15 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) · [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) · [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites)
+[Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) · [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) · [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

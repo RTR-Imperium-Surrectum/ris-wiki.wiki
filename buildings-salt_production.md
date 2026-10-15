@@ -1,6 +1,6 @@
 # Salt Extraction
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_1.png" alt="" width="56"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_2.png" alt="" width="56"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_supply.png" alt="" width="56"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_1.png" alt="" width="56"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_2.png" alt="" width="56"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_supply.png" alt="" width="56"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Saltworks (Industry)
 
-![Saltworks (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__salt_1.png)
+![Saltworks (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__salt_1.png)
 
 **A modest salt extraction site has begun operations, keeping life a little less tasteless.**
 
@@ -41,9 +41,9 @@ Gold may shine, but salt preserves food and life.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
+- The region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt)
 - Only one heavy industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,15 +52,15 @@ Gold may shine, but salt preserves food and life.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +3 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +5 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +3 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +5 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Salt Refiner (Industry)
 
-![Salt Refiner (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__salt_2.png)
+![Salt Refiner (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__salt_2.png)
 
 **A significant salt extraction center has been established, supplying the region and beyond.**
 
@@ -83,9 +83,9 @@ Salt might not build temples, but it’s what keeps the granaries filled and the
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -96,15 +96,15 @@ Salt might not build temples, but it’s what keeps the granaries filled and the
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +8 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +4 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +8 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Salt Exports (Industry)
 
-![Salt Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__salt_supply.png)
+![Salt Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__salt_supply.png)
 
 **Salt is now being exported on a large scale, enriching the region and beyond.**
 
@@ -122,10 +122,10 @@ Fields of salt shine under the sun, like white gold, filling amphorae destined f
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
-- No [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt)
+- No [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -138,9 +138,9 @@ Fields of salt shine under the sun, like white gold, filling amphorae destined f
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +6 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +6 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -150,13 +150,13 @@ Fields of salt shine under the sun, like white gold, filling amphorae destined f
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Saltworks (Industry) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Saltworks (Industry) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Saltworks (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Saltworks (Industry) or above | +1 | 80% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Salt Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#salt-trader) | Saltworks (Industry) or above | 2% |
+| [Salt Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#salt-trader) | Saltworks (Industry) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

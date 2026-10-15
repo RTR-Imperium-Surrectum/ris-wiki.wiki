@@ -1,6 +1,6 @@
 # Ethiopian
 
-[← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **3** factions · **10** settlements at the start
 
@@ -10,9 +10,9 @@
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 8 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/Tarnholm/ris-wiki/wiki/religions-ethiopian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/Tarnholm/ris-wiki/wiki/religions-ethiopian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/timbuktu.png" alt="" width="24" height="24" style="vertical-align:middle"> [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/Tarnholm/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 8 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/timbuktu.png" alt="" width="24" height="24" style="vertical-align:middle"> [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
 
 ## What its factions believe
 
@@ -20,11 +20,11 @@ All 3 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/Tarnholm/ris-wiki/wiki/religions-ethiopian) | 3 | Kush, Axum, Timbuktu |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) | 3 | Kush, Axum, Timbuktu |
 
 ## Buildings Ethiopian factions cannot build
 
-[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health).
 
 ## Agents and forts
 

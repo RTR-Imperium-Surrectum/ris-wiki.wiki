@@ -1,6 +1,6 @@
 # Stone Quarry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_1.png" alt="" width="56"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="56"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_supply.png" alt="" width="56"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_1.png" alt="" width="56"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_2.png" alt="" width="56"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_supply.png" alt="" width="56"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Stone Quarry (Industry)
 
-![Stone Quarry (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__stone_1.png)
+![Stone Quarry (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__stone_1.png)
 
 **Where the earth’s bones are slowly chipped away, one stone at a time, this modest stone pit, provides materials for the local building projects.**
 
@@ -43,9 +43,9 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
+- The region has [Stone](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone)
 - Only one heavy industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -57,17 +57,17 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +15, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- construction cost bonus defensive +10, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- +2 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +4 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- construction time bonus defensive +15, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +10, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +2 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +4 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Stone Cutter (Industry)
 
-![Stone Cutter (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__stone_2.png)
+![Stone Cutter (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__stone_2.png)
 
 **A significant stone quarry, supplying large amounts of building material for regional projects.**
 
@@ -92,8 +92,8 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Stone](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -105,17 +105,17 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +25, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- construction cost bonus defensive +15, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- +4 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +8 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- construction time bonus defensive +25, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +15, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +4 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +8 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Stone Exports (Industry)
 
-![Stone Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__stone_supply.png)
+![Stone Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__stone_supply.png)
 
 **Send stones far and wide, and watch the world build itself in your image. - Stone is now being exported on a large scale, building the wealth of the region one block at a time.**
 
@@ -139,11 +139,11 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
-- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
-- No [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
+- The region has [Stone](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone)
+- No [Stone Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -157,11 +157,11 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +35, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- construction cost bonus defensive +20, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
-- +5 taxable income, only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- construction time bonus defensive +35, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +5 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -171,6 +171,6 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Geometer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geometer) | Stone Quarry (Industry) or above | 3% |
+| [Geometer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geometer) | Stone Quarry (Industry) or above | 3% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,6 +1,6 @@
 # Spices Trader
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__spices_1.png" alt="" width="56"> | Spice Stall (Urban) | 2,000 | 2 | large town | Aromas Market (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__spices_2.png" alt="" width="56"> | Aromas Market (Urban) | 5,000 | 5 | city | Spices Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__spices_supply.png" alt="" width="56"> | Spices Exports (Urban) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_1.png" alt="" width="56"> | Spice Stall (Urban) | 2,000 | 2 | large town | Aromas Market (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_2.png" alt="" width="56"> | Aromas Market (Urban) | 5,000 | 5 | city | Spices Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_supply.png" alt="" width="56"> | Spices Exports (Urban) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Spice Stall (Urban)
 
-![Spice Stall (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__spices_1.png)
+![Spice Stall (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__spices_1.png)
 
 **A modest spice trading operation, adding flavor to both food and economy.**
 
@@ -39,10 +39,10 @@ While the supply may be modest, the impact on the local cuisine (and the trader�
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Spices](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-spices)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -51,7 +51,7 @@ While the supply may be modest, the impact on the local cuisine (and the trader�
 
 ## Aromas Market (Urban)
 
-![Aromas Market (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__spices_2.png)
+![Aromas Market (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__spices_2.png)
 
 **A significant spice trading operation, adding a touch of luxury to the region.**
 
@@ -72,9 +72,9 @@ The traders are all too happy to benefit from the ever-growing hunger for rare f
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Spices](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-spices)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -83,7 +83,7 @@ The traders are all too happy to benefit from the ever-growing hunger for rare f
 
 ## Spices Exports (Urban)
 
-![Spices Exports (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__spices_supply.png)
+![Spices Exports (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__spices_supply.png)
 
 **Spices are being exported far and wide, enriching the region and bringing a touch of the exotic to distant lands.**
 
@@ -101,10 +101,10 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
-- No [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Spices](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-spices)
+- No [Spices Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-spices_trading) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -118,8 +118,8 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Spice Stall (Urban) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Spice Stall (Urban) or above | +1 | 80% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Spice Stall (Urban) or above | +1 | 25–100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Spice Stall (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Spice Stall (Urban) or above | +1 | 80% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Spice Stall (Urban) or above | +1 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

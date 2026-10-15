@@ -1,6 +1,6 @@
 # Agent traits
 
-[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **63** traits that appear only on diplomats, spies and assassins: the skill ladders
 and habits of the characters who work alone. Traits open to every character type,
@@ -19,8 +19,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Manipulative Wife](/Tarnholm/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Admirable Wife](/Tarnholm/ris-wiki/wiki/traits-agents#admirable-wife) · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -28,7 +28,7 @@ Appears on diplomats · at most **3** characters may hold it.
 
 ### Agent of Chaos
 
-Appears on spies · **2** levels · pulls against [Foolish Conspirator](/Tarnholm/ris-wiki/wiki/traits-f#foolish-conspirator). Once it reaches **Master of Insurrections** it cannot drop back.
+Appears on spies · **2** levels · pulls against [Foolish Conspirator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#foolish-conspirator). Once it reaches **Master of Insurrections** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -93,7 +93,7 @@ Appears on diplomats · **3** levels.
 
 ### Bland Negotiator
 
-Appears on diplomats · **4** levels · pulls against [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful).
+Appears on diplomats · **4** levels · pulls against [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -123,8 +123,8 @@ Appears on diplomats · **4** levels · pulls against [Tactful](/Tarnholm/ris-wi
 |---|---|---:|---|
 | on a bribery mission | +1 | 30% | the mission failed |
 | on a diplomatic mission | +1 | 30% | the mission failed · with the "gradual trait loss" setting off |
-| on a diplomatic mission | +1 | 20% | the mission failed · does not have [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) · with the "gradual trait loss" setting on |
-| on a diplomatic mission | loses 1 | 40% | the mission succeeded · has [Bland Negotiator](/Tarnholm/ris-wiki/wiki/traits-agents#bland-negotiator) · with the "gradual trait loss" setting on |
+| on a diplomatic mission | +1 | 20% | the mission failed · does not have [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) · with the "gradual trait loss" setting on |
+| on a diplomatic mission | loses 1 | 40% | the mission succeeded · has [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) · with the "gradual trait loss" setting on |
 
 </details>
 
@@ -143,7 +143,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 15% | the target faction is Arevaci · belongs to Carthage · the mission failed · does not have [Celtiberian Misunderstanding](/Tarnholm/ris-wiki/wiki/traits-agents#celtiberian-misunderstanding) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) · does not have [Champion Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#champion-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Arevaci · belongs to Carthage · the mission failed · does not have [Celtiberian Misunderstanding](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#celtiberian-misunderstanding) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) · does not have [Champion Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#champion-diplomat) |
 
 </details>
 
@@ -162,7 +162,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 15% | the target faction is Arevaci · the mission succeeded · does not have [Champion Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#champion-diplomat) · does not have [Celtiberian Misunderstanding](/Tarnholm/ris-wiki/wiki/traits-agents#celtiberian-misunderstanding) · not of Celtiberian culture · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Arevaci · the mission succeeded · does not have [Champion Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#champion-diplomat) · does not have [Celtiberian Misunderstanding](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#celtiberian-misunderstanding) · not of Celtiberian culture · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -170,7 +170,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 ### Cultural Beliefs
 
-Appears on diplomats · **3** levels · pulls against [Tolerant](/Tarnholm/ris-wiki/wiki/traits-agents#tolerant).
+Appears on diplomats · **3** levels · pulls against [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -197,7 +197,7 @@ Appears on diplomats · **3** levels · pulls against [Tolerant](/Tarnholm/ris-w
 |---|---|---:|---|
 | when the agent is trained | +2 | 20% | is a diplomat · distance to the capital 80 or more |
 | when the agent is trained | +4 | 20% | is a diplomat · distance to the capital 80 or more |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Cultural Beliefs](/Tarnholm/ris-wiki/wiki/traits-agents#cultural-beliefs) · has less than level 2 of [Tolerant](/Tarnholm/ris-wiki/wiki/traits-agents#tolerant) · does not have [Local Ambassador](/Tarnholm/ris-wiki/wiki/traits-agents#local-ambassador) · distance to the capital below 50 |
+| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Cultural Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#cultural-beliefs) · has less than level 2 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · distance to the capital below 50 |
 
 </details>
 
@@ -205,7 +205,7 @@ Appears on diplomats · **3** levels · pulls against [Tolerant](/Tarnholm/ris-w
 
 ### Cutthroat
 
-Appears on assassins · **5** levels · pulls against [Inept Poisoner](/Tarnholm/ris-wiki/wiki/traits-agents#inept-poisoner).
+Appears on assassins · **5** levels · pulls against [Inept Poisoner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#inept-poisoner).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -231,7 +231,7 @@ Appears on assassins · **5** levels · pulls against [Inept Poisoner](/Tarnholm
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Famed Champion](/Tarnholm/ris-wiki/wiki/ancillaries-f#famed-champion), [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner), [Sicilian Exile](/Tarnholm/ris-wiki/wiki/ancillaries-s#sicilian-exile).
+Retinue whose arrival is tied to this trait: [Famed Champion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#famed-champion), [Poisoner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poisoner), [Sicilian Exile](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sicilian-exile).
 
 <details>
 <summary>How it is gained: on an assassination mission</summary>
@@ -257,8 +257,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · does not have [Damaged Reputation](/Tarnholm/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · does not have [Object of Rumors](/Tarnholm/ris-wiki/wiki/traits-agents#object-of-rumors) |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Damaged Reputation](/Tarnholm/ris-wiki/wiki/traits-agents#damaged-reputation) |
+| at the end of the character's turn | +1 | 5% | is a diplomat · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · does not have [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
+| at the end of the character's turn | +1 | 1% | is a diplomat · has [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) |
 
 </details>
 
@@ -292,8 +292,8 @@ Appears on diplomats · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 100% | is a diplomat |
-| when the agent is trained | +1 | 33% | is a diplomat · has [Diplomatic Talent](/Tarnholm/ris-wiki/wiki/traits-agents#diplomatic-talent) at level 1 |
-| when the agent is trained | +1 | 33% | is a diplomat · has [Diplomatic Talent](/Tarnholm/ris-wiki/wiki/traits-agents#diplomatic-talent) at level 2 |
+| when the agent is trained | +1 | 33% | is a diplomat · has [Diplomatic Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#diplomatic-talent) at level 1 |
+| when the agent is trained | +1 | 33% | is a diplomat · has [Diplomatic Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#diplomatic-talent) at level 2 |
 
 </details>
 
@@ -312,7 +312,7 @@ Appears on diplomats · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 20% | the target faction is Antigonid Kingdom · of Greek culture · does not have [Drinks wine like a Makedonian](/Tarnholm/ris-wiki/wiki/traits-agents#drinks-wine-like-a-makedonian) · has less than level 3 of [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) |
+| on a diplomatic mission | +1 | 20% | the target faction is Antigonid Kingdom · of Greek culture · does not have [Drinks wine like a Makedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#drinks-wine-like-a-makedonian) · has less than level 3 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -331,8 +331,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 60% | is a diplomat · does not have [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 15% | is a diplomat · has [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) |
+| at the end of the character's turn | +1 | 60% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
 
 </details>
 
@@ -351,7 +351,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 5% | is a diplomat · does not have [Feared Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#feared-diplomat) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) |
+| on a diplomatic mission | +1 | 5% | is a diplomat · does not have [Feared Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#feared-diplomat) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -404,18 +404,18 @@ Appears on diplomats · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 100% | is a diplomat |
-| at the end of the character's turn | +1 | 100% | is a diplomat · does not have [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 35% | is a diplomat · the settlement has Academy (Civic) · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Great Academy (Civic) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 20% | is a diplomat · over 85% of his movement left · the settlement has Small School (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · over 85% of his movement left · the settlement has Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 40% | is a diplomat · over 85% of his movement left · the settlement has Great Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · Negotiation above 6 · has less than level 2 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 15% | is a diplomat · the settlement has Great Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
-| on a bribery mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
+| at the end of the character's turn | +1 | 100% | is a diplomat · does not have [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 35% | is a diplomat · the settlement has Academy (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Great Academy (Civic) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 20% | is a diplomat · over 85% of his movement left · the settlement has Small School (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | is a diplomat · over 85% of his movement left · the settlement has Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 40% | is a diplomat · over 85% of his movement left · the settlement has Great Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · Negotiation above 6 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 15% | is a diplomat · the settlement has Great Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
+| on a bribery mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
 
 </details>
 
@@ -432,7 +432,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -441,7 +441,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Rome · belongs to Carthage · the mission succeeded · does not have [Generous Host](/Tarnholm/ris-wiki/wiki/traits-agents#generous-host) · does not have [Tested Roman Patience](/Tarnholm/ris-wiki/wiki/traits-agents#tested-roman-patience) · does not have [Honey-Giver](/Tarnholm/ris-wiki/wiki/traits-agents#honey-giver) · has [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) at level 2 or higher |
+| on a diplomatic mission | +1 | 10% | the target faction is Rome · belongs to Carthage · the mission succeeded · does not have [Generous Host](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#generous-host) · does not have [Tested Roman Patience](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tested-roman-patience) · does not have [Honey-Giver](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#honey-giver) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) at level 2 or higher |
 
 </details>
 
@@ -458,7 +458,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+[Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
 
 </details>
 
@@ -467,8 +467,8 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a bribery mission | +1 | 15% | the target faction is Royal Scythians · the mission failed · does not have [Golden Fool](/Tarnholm/ris-wiki/wiki/traits-agents#golden-fool) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a bribery mission | +1 | 15% | the target faction is Scythians · the mission failed · does not have [Golden Fool](/Tarnholm/ris-wiki/wiki/traits-agents#golden-fool) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a bribery mission | +1 | 15% | the target faction is Royal Scythians · the mission failed · does not have [Golden Fool](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#golden-fool) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a bribery mission | +1 | 15% | the target faction is Scythians · the mission failed · does not have [Golden Fool](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#golden-fool) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -487,7 +487,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 15% | the target faction is Rome · belongs to Carthage · the mission failed · does not have [Honey-Giver](/Tarnholm/ris-wiki/wiki/traits-agents#honey-giver) · does not have [Tested Roman Patience](/Tarnholm/ris-wiki/wiki/traits-agents#tested-roman-patience) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Rome · belongs to Carthage · the mission failed · does not have [Honey-Giver](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#honey-giver) · does not have [Tested Roman Patience](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tested-roman-patience) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -495,7 +495,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 ### Inept Poisoner
 
-Appears on assassins · **3** levels · pulls against [Cutthroat](/Tarnholm/ris-wiki/wiki/traits-agents#cutthroat).
+Appears on assassins · **3** levels · pulls against [Cutthroat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#cutthroat).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -537,7 +537,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 <details>
 <summary>Cultures that never receive it (3)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -546,10 +546,10 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Antigonid Kingdom · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Ptolemaic Empire · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Athens · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Seleucid Empire · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Antigonid Kingdom · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Ptolemaic Empire · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Athens · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Seleucid Empire · of Roman culture · is a diplomat · the mission failed · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -568,7 +568,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 15% | the target faction is Asta · belongs to Carthage · the mission failed · does not have [Insulted Iberian Coins](/Tarnholm/ris-wiki/wiki/traits-agents#insulted-iberian-coins) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Asta · belongs to Carthage · the mission failed · does not have [Insulted Iberian Coins](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insulted-iberian-coins) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -585,7 +585,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 <details>
 <summary>Cultures that never receive it (3)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -594,8 +594,8 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Arverni · of Roman culture · is a diplomat · the mission failed · does not have [Latin Law Lecture](/Tarnholm/ris-wiki/wiki/traits-agents#latin-law-lecture) · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Aedui · of Roman culture · is a diplomat · the mission failed · does not have [Latin Law Lecture](/Tarnholm/ris-wiki/wiki/traits-agents#latin-law-lecture) · does not have [Insistent Inviter](/Tarnholm/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Arverni · of Roman culture · is a diplomat · the mission failed · does not have [Latin Law Lecture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#latin-law-lecture) · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Aedui · of Roman culture · is a diplomat · the mission failed · does not have [Latin Law Lecture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#latin-law-lecture) · does not have [Insistent Inviter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#insistent-inviter) · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -614,7 +614,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 5% | the mission failed · is a diplomat · does not have [Liar](/Tarnholm/ris-wiki/wiki/traits-agents#liar) · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) |
+| on a diplomatic mission | +1 | 5% | the mission failed · is a diplomat · does not have [Liar](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#liar) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
 
 </details>
 
@@ -633,8 +633,8 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 15% | the target faction is Massylii · not of Libyan culture · is a diplomat · the mission failed · does not have [Lion Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#lion-diplomat) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 15% | the target faction is Masaesyli · not of Libyan culture · is a diplomat · the mission failed · does not have [Lion Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#lion-diplomat) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Massylii · not of Libyan culture · is a diplomat · the mission failed · does not have [Lion Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lion-diplomat) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 15% | the target faction is Masaesyli · not of Libyan culture · is a diplomat · the mission failed · does not have [Lion Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lion-diplomat) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -642,7 +642,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 ### Local Ambassador
 
-Appears on diplomats · pulls against [Retired Ambassador](/Tarnholm/ris-wiki/wiki/traits-agents#retired-ambassador).
+Appears on diplomats · pulls against [Retired Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#retired-ambassador).
 
 **Effects:** +2 Negotiation, +2 Line of Sight, +2 Personal Security, -5 Movement Points, +10 Bribe Resistance
 
@@ -653,7 +653,7 @@ Appears on diplomats · pulls against [Retired Ambassador](/Tarnholm/ris-wiki/wi
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 100% | is a diplomat · does not have [Local Ambassador](/Tarnholm/ris-wiki/wiki/traits-agents#local-ambassador) · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · over 75% of his movement left |
+| ending a turn in a settlement | +1 | 100% | is a diplomat · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · over 75% of his movement left |
 
 </details>
 
@@ -672,8 +672,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 40% | is a diplomat · does not have [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | is a diplomat · has [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) |
+| at the end of the character's turn | +1 | 40% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
 
 </details>
 
@@ -692,7 +692,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 20% | the target faction is Odrysian Kingdom · the mission succeeded · does not have [Lover of Thracian Hospitality](/Tarnholm/ris-wiki/wiki/traits-agents#lover-of-thracian-hospitality) · has [Talks Over Wine](/Tarnholm/ris-wiki/wiki/traits-agents#talks-over-wine) |
+| on a diplomatic mission | +1 | 20% | the target faction is Odrysian Kingdom · the mission succeeded · does not have [Lover of Thracian Hospitality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lover-of-thracian-hospitality) · has [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) |
 
 </details>
 
@@ -711,8 +711,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/Tarnholm/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Admirable Wife](/Tarnholm/ris-wiki/wiki/traits-agents#admirable-wife) · Influence below 4 · does not have [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Manipulative Wife](/Tarnholm/ris-wiki/wiki/traits-agents#manipulative-wife) · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · Influence below 4 · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -731,8 +731,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | is a diplomat · does not have [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | is a diplomat · does not have [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
 
 </details>
 
@@ -749,7 +749,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 <details>
 <summary>Cultures that never receive it (3)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -758,7 +758,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Antigonid Kingdom · of Roman culture · the mission failed · does not have [Misguided Gift](/Tarnholm/ris-wiki/wiki/traits-agents#misguided-gift) · has [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Antigonid Kingdom · of Roman culture · the mission failed · does not have [Misguided Gift](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misguided-gift) · has [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -775,7 +775,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 <details>
 <summary>Cultures that never receive it (3)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -784,7 +784,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Athens · is a diplomat · the mission failed · does not have [Misquoted Greek Tragedy](/Tarnholm/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Athens · is a diplomat · the mission failed · does not have [Misquoted Greek Tragedy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#misquoted-greek-tragedy) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -803,7 +803,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 5% | is a diplomat · does not have [Mistress](/Tarnholm/ris-wiki/wiki/traits-agents#mistress) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| on a diplomatic mission | +1 | 5% | is a diplomat · does not have [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#mistress) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
 
 </details>
 
@@ -833,8 +833,8 @@ Appears on diplomats · **2** levels · at most **4** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Object of Rumors](/Tarnholm/ris-wiki/wiki/traits-agents#object-of-rumors) · does not have [Damaged Reputation](/Tarnholm/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Outgoing](/Tarnholm/ris-wiki/wiki/traits-agents#outgoing) · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has [Object of Rumors](/Tarnholm/ris-wiki/wiki/traits-agents#object-of-rumors) |
+| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
+| at the end of the character's turn | +1 | 2% | is a diplomat · has [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
 
 </details>
 
@@ -868,8 +868,8 @@ Appears on diplomats · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +3 | 15% | is a diplomat |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Outgoing](/Tarnholm/ris-wiki/wiki/traits-agents#outgoing) |
-| on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · has less than level 3 of [Outgoing](/Tarnholm/ris-wiki/wiki/traits-agents#outgoing) |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) |
+| on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · has less than level 3 of [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) |
 
 </details>
 
@@ -886,7 +886,7 @@ Appears on diplomats · never on 21 of the cultures.
 <details>
 <summary>Cultures that never receive it (21)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -895,7 +895,7 @@ Appears on diplomats · never on 21 of the cultures.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when the agent is trained | +1 | 100% | is a diplomat · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-agents#patrician) · belongs to Rome or Roman Rebels |
+| when the agent is trained | +1 | 100% | is a diplomat · does not have [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#patrician) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -914,7 +914,7 @@ Appears on diplomats · at most **4** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | the settlement has plague · does not have [Plague Survivor](/Tarnholm/ris-wiki/wiki/traits-agents#plague-survivor) · is a general |
+| ending a turn in a settlement | +1 | 2% | the settlement has plague · does not have [Plague Survivor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plague-survivor) · is a general |
 
 </details>
 
@@ -922,7 +922,7 @@ Appears on diplomats · at most **4** characters may hold it.
 
 ### Plausible
 
-Appears on diplomats · **3** levels · pulls against [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language).
+Appears on diplomats · **3** levels · pulls against [Strong Language](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strong-language).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -947,10 +947,10 @@ Appears on diplomats · **3** levels · pulls against [Strong Language](/Tarnhol
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 20% | his father has [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible) |
+| on coming of age | +1 | 20% | his father has [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) |
 | on a bribery mission | +1 | 30% | the mission succeeded |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible) |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 2 of [Talks Over Wine](/Tarnholm/ris-wiki/wiki/traits-agents#talks-over-wine) · has less than level 3 of [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) |
+| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
 
 </details>
 
@@ -958,7 +958,7 @@ Appears on diplomats · **3** levels · pulls against [Strong Language](/Tarnhol
 
 ### Poor Spy
 
-Appears on spies · **3** levels · pulls against [Sneaky](/Tarnholm/ris-wiki/wiki/traits-agents#sneaky).
+Appears on spies · **3** levels · pulls against [Sneaky](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sneaky).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1002,11 +1002,11 @@ Appears on diplomats · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/Tarnholm/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
 
 </details>
 
@@ -1025,8 +1025,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 45% | is a diplomat · does not have [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 15% | is a diplomat · has [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) |
+| at the end of the character's turn | +1 | 45% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
 
 </details>
 
@@ -1043,7 +1043,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)
+[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian)
 
 </details>
 
@@ -1052,7 +1052,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Carthage · not of Libyan culture · the mission failed · does not have [Punic Language Blunder](/Tarnholm/ris-wiki/wiki/traits-agents#punic-language-blunder) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Carthage · not of Libyan culture · the mission failed · does not have [Punic Language Blunder](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#punic-language-blunder) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -1069,7 +1069,7 @@ Appears on diplomats · at most **1** character may hold it · never on 4 of the
 <details>
 <summary>Cultures that never receive it (4)</summary>
 
-[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)
+[Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)
 
 </details>
 
@@ -1078,8 +1078,8 @@ Appears on diplomats · at most **1** character may hold it · never on 4 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Arverni · of Roman culture · the mission failed · does not have [Refuses Feasts](/Tarnholm/ris-wiki/wiki/traits-agents#refuses-feasts) · does not have [Talks Over Wine](/Tarnholm/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Aedui · of Roman culture · the mission failed · does not have [Refuses Feasts](/Tarnholm/ris-wiki/wiki/traits-agents#refuses-feasts) · does not have [Talks Over Wine](/Tarnholm/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Arverni · of Roman culture · the mission failed · does not have [Refuses Feasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#refuses-feasts) · does not have [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Aedui · of Roman culture · the mission failed · does not have [Refuses Feasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#refuses-feasts) · does not have [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -1098,9 +1098,9 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Respected Advisor](/Tarnholm/ris-wiki/wiki/traits-agents#respected-advisor) |
-| on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · does not have [Respected Advisor](/Tarnholm/ris-wiki/wiki/traits-agents#respected-advisor) · does not have [Liar](/Tarnholm/ris-wiki/wiki/traits-agents#liar) |
-| on a diplomatic mission | +1 | 3% | is a diplomat · does not have [Respected Advisor](/Tarnholm/ris-wiki/wiki/traits-agents#respected-advisor) |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) |
+| on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) · does not have [Liar](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#liar) |
+| on a diplomatic mission | +1 | 3% | is a diplomat · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) |
 
 </details>
 
@@ -1108,7 +1108,7 @@ Appears on diplomats.
 
 ### Retired Ambassador
 
-Appears on diplomats · pulls against [Local Ambassador](/Tarnholm/ris-wiki/wiki/traits-agents#local-ambassador).
+Appears on diplomats · pulls against [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador).
 
 **Effects:** no stat effects
 
@@ -1119,7 +1119,7 @@ Appears on diplomats · pulls against [Local Ambassador](/Tarnholm/ris-wiki/wiki
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is a diplomat · ended the turn outside a settlement · has [Local Ambassador](/Tarnholm/ris-wiki/wiki/traits-agents#local-ambassador) |
+| at the end of the character's turn | +1 | 100% | is a diplomat · ended the turn outside a settlement · has [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) |
 
 </details>
 
@@ -1138,8 +1138,8 @@ Appears on diplomats · at most **5** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · has [Admirable Wife](/Tarnholm/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Revered Wife](/Tarnholm/ris-wiki/wiki/traits-agents#revered-wife) · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -1156,7 +1156,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -1165,8 +1165,8 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Ardiaei · not of Thracian culture · the mission failed · does not have [Serpent Killer](/Tarnholm/ris-wiki/wiki/traits-agents#serpent-killer) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| on a diplomatic mission | +1 | 10% | the target faction is Illyrian Kingdom · not of Thracian culture · the mission failed · does not have [Serpent Killer](/Tarnholm/ris-wiki/wiki/traits-agents#serpent-killer) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Ardiaei · not of Thracian culture · the mission failed · does not have [Serpent Killer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#serpent-killer) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| on a diplomatic mission | +1 | 10% | the target faction is Illyrian Kingdom · not of Thracian culture · the mission failed · does not have [Serpent Killer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#serpent-killer) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 
 </details>
 
@@ -1185,9 +1185,9 @@ Appears on diplomats · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Sickly Wife](/Tarnholm/ris-wiki/wiki/traits-agents#sickly-wife) |
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · has [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) · does not have [Sickly Wife](/Tarnholm/ris-wiki/wiki/traits-agents#sickly-wife) |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · has [Sickly Wife](/Tarnholm/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
 
 </details>
 
@@ -1214,7 +1214,7 @@ Appears on assassins.
 
 ### Sneaky
 
-Appears on spies · **5** levels · pulls against [Poor Spy](/Tarnholm/ris-wiki/wiki/traits-agents#poor-spy).
+Appears on spies · **5** levels · pulls against [Poor Spy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#poor-spy).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1240,7 +1240,7 @@ Appears on spies · **5** levels · pulls against [Poor Spy](/Tarnholm/ris-wiki/
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Accomplice](/Tarnholm/ris-wiki/wiki/ancillaries-a#accomplice), [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey), [Guide](/Tarnholm/ris-wiki/wiki/ancillaries-g#guide), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
+Retinue whose arrival is tied to this trait: [Accomplice](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#accomplice), [Clever Monkey](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#clever-monkey), [Guide](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#guide), [Herbalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#herbalist).
 
 <details>
 <summary>How it is gained: on a spying mission, insurrection</summary>
@@ -1284,8 +1284,8 @@ Appears on spies · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 100% | is a spy |
-| when the agent is trained | +1 | 33% | is a spy · has [Spying Talent](/Tarnholm/ris-wiki/wiki/traits-agents#spying-talent) at level 1 |
-| when the agent is trained | +1 | 20% | is a spy · has [Spying Talent](/Tarnholm/ris-wiki/wiki/traits-agents#spying-talent) at level 2 |
+| when the agent is trained | +1 | 33% | is a spy · has [Spying Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#spying-talent) at level 1 |
+| when the agent is trained | +1 | 20% | is a spy · has [Spying Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#spying-talent) at level 2 |
 
 </details>
 
@@ -1318,13 +1318,13 @@ Appears on diplomats · **3** levels · at most **5** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/Tarnholm/ris-wiki/wiki/traits-agents#married) · does not have [Admirable Wife](/Tarnholm/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Revered Wife](/Tarnholm/ris-wiki/wiki/traits-agents#revered-wife) · has less than level 4 of [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) · does not have [Manipulative Wife](/Tarnholm/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 1 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/Tarnholm/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has less than level 4 of [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 1 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -1332,7 +1332,7 @@ Appears on diplomats · **3** levels · at most **5** characters may hold it.
 
 ### Tactful
 
-Appears on diplomats · **5** levels · pulls against [Bland Negotiator](/Tarnholm/ris-wiki/wiki/traits-agents#bland-negotiator).
+Appears on diplomats · **5** levels · pulls against [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1365,10 +1365,10 @@ Appears on diplomats · **5** levels · pulls against [Bland Negotiator](/Tarnho
 |---|---|---:|---|
 | on a bribery mission | +1 | 100% | the mission succeeded |
 | on a diplomatic mission | +1 | 100% | the mission succeeded · with the "gradual trait loss" setting off |
-| on a diplomatic mission | +1 | 100% | the mission succeeded · does not have [Bland Negotiator](/Tarnholm/ris-wiki/wiki/traits-agents#bland-negotiator) · with the "gradual trait loss" setting on |
-| on a diplomatic mission | loses 1 | 15% | the mission failed · has [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) · with the "gradual trait loss" setting on |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Small School (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 5 of [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) |
+| on a diplomatic mission | +1 | 100% | the mission succeeded · does not have [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) · with the "gradual trait loss" setting on |
+| on a diplomatic mission | loses 1 | 15% | the mission failed · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) · with the "gradual trait loss" setting on |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Small School (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 5 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -1402,8 +1402,8 @@ Appears on assassins · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 100% | is an assassin |
-| when the agent is trained | +1 | 33% | is an assassin · has [Talent for Assassination](/Tarnholm/ris-wiki/wiki/traits-agents#talent-for-assassination) at level 1 |
-| when the agent is trained | +1 | 33% | is an assassin · has [Talent for Assassination](/Tarnholm/ris-wiki/wiki/traits-agents#talent-for-assassination) at level 2 or higher |
+| when the agent is trained | +1 | 33% | is an assassin · has [Talent for Assassination](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talent-for-assassination) at level 1 |
+| when the agent is trained | +1 | 33% | is an assassin · has [Talent for Assassination](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talent-for-assassination) at level 2 or higher |
 | when the agent is trained | +1 | 100% | is an assassin · the settlement has Large Forum |
 | when the agent is trained | +2 | 100% | is an assassin · the settlement has Great Forum |
 
@@ -1435,7 +1435,7 @@ Appears on diplomats · **2** levels.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Talks Over Wine](/Tarnholm/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Outgoing](/Tarnholm/ris-wiki/wiki/traits-agents#outgoing) · has [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
 
 </details>
 
@@ -1452,7 +1452,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -1461,7 +1461,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 10% | the target faction is Rome · belongs to Carthage · the mission succeeded · does not have [Tested Roman Patience](/Tarnholm/ris-wiki/wiki/traits-agents#tested-roman-patience) · does not have [Honey-Giver](/Tarnholm/ris-wiki/wiki/traits-agents#honey-giver) · has [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) at level 2 or higher · does not have [Generous Host](/Tarnholm/ris-wiki/wiki/traits-agents#generous-host) |
+| on a diplomatic mission | +1 | 10% | the target faction is Rome · belongs to Carthage · the mission succeeded · does not have [Tested Roman Patience](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tested-roman-patience) · does not have [Honey-Giver](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#honey-giver) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) at level 2 or higher · does not have [Generous Host](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#generous-host) |
 
 </details>
 
@@ -1469,7 +1469,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 
 ### Tolerant
 
-Appears on diplomats · **3** levels · pulls against [Cultural Beliefs](/Tarnholm/ris-wiki/wiki/traits-agents#cultural-beliefs).
+Appears on diplomats · **3** levels · pulls against [Cultural Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#cultural-beliefs).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1496,8 +1496,8 @@ Appears on diplomats · **3** levels · pulls against [Cultural Beliefs](/Tarnho
 |---|---|---:|---|
 | when the agent is trained | +2 | 20% | is a diplomat · distance to the capital 80 or more |
 | when the agent is trained | +4 | 15% | is a diplomat · distance to the capital 80 or more |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 3 of [Tolerant](/Tarnholm/ris-wiki/wiki/traits-agents#tolerant) · has [Bilingual](/Tarnholm/ris-wiki/wiki/traits-agents#bilingual) · distance to the capital 50 or more |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Tolerant](/Tarnholm/ris-wiki/wiki/traits-agents#tolerant) · distance to the capital 100 or more |
+| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · has [Bilingual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bilingual) · distance to the capital 50 or more |
+| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · distance to the capital 100 or more |
 
 </details>
 
@@ -1516,7 +1516,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 3% | the mission failed · is a diplomat · does not have [Uninformed Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#uninformed-diplomat) · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) |
+| on a diplomatic mission | +1 | 3% | the mission failed · is a diplomat · does not have [Uninformed Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#uninformed-diplomat) · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) |
 
 </details>
 
@@ -1535,7 +1535,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Bland Negotiator](/Tarnholm/ris-wiki/wiki/traits-agents#bland-negotiator) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) |
 
 </details>
 
@@ -1555,7 +1555,7 @@ Appears on diplomats.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 15% | is a diplomat |
-| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/Tarnholm/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/Tarnholm/ris-wiki/wiki/traits-agents#tactful) |
+| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -1569,7 +1569,7 @@ Appears on diplomats.
 
 > People tend to listen and to agree more with people who are generous with their coins. After all, a bribe can sometimes do what the talking cannot.
 
-Retinue whose arrival is tied to this trait: [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator).
+Retinue whose arrival is tied to this trait: [Translator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#translator).
 
 <details>
 <summary>How it is gained: when the agent is trained</summary>
@@ -1601,15 +1601,15 @@ Appears on diplomats · **2** levels.
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator).
+Retinue whose arrival is tied to this trait: [Translator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#translator).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) |
-| on a diplomatic mission | +1 | 10% | the mission succeeded · is a diplomat · does not have [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) · does not have [Uninformed Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#uninformed-diplomat) |
+| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) |
+| on a diplomatic mission | +1 | 10% | the mission succeeded · is a diplomat · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · does not have [Uninformed Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#uninformed-diplomat) |
 
 </details>
 
@@ -1628,8 +1628,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 20% | is a diplomat · does not have [Proud Father!](/Tarnholm/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/Tarnholm/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/Tarnholm/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 5% | is a diplomat · has [Wife Died During Childbirth](/Tarnholm/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 20% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -1648,7 +1648,7 @@ Appears on diplomats · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on a diplomatic mission | +1 | 20% | the target faction is Rome · of Celtiberian culture · does not have [Wolf Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#wolf-diplomat) · has [Fresh Diplomat](/Tarnholm/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher |
+| on a diplomatic mission | +1 | 20% | the target faction is Rome · of Celtiberian culture · does not have [Wolf Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wolf-diplomat) · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher |
 
 </details>
 

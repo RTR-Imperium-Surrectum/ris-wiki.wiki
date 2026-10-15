@@ -2,7 +2,7 @@
 
 _2022-02-18 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944314968327733269-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944314968327733269-rtris-small-separator-small-wide.webp)
 
 "But the best known of the nomads are those who took away Baktriane from the Greeks, I mean the Asioi, Pasianoi, Tocharoi, and Sakarauloi, who originally came from the country on the other side of the Iaxartes River that adjoins that of the Sakai and the Sogdianoi and was occupied by the Sakai." 
 - Strabo, *The Geography*, 11.8.2
@@ -28,9 +28,9 @@ Hi, everyone!
 Today we are going to look at the *Sacarauli*... the *Sacaraucae* ... Hmm, let me try again: the *Sacaraulans* -- no! The *Sacaraucaeans* ... (sigh)
 We'll just call them **Saka**!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944315938919051304-symbol128-saka.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944315938919051304-symbol128-saka.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944315938919051304-standard-saka.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944315938919051304-standard-saka.webp)
 
 A surprise addition to our so called "Greek" patch... but a welcome one! 
 
@@ -38,15 +38,15 @@ The Great Saka start at the north-eastern corner of our map, in what is today kn
 Will you embrace your steppe nomad way of life and rule the plains of central Asia? Or will you go the historical route and invade the Greek kingdoms of the south?
 Either way, the terrifying sound of the galloping hooves on the horizon would strike fear into hearts of any man!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944317865845194773-map.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944317865845194773-map.webp)
 
 The Saka are destined to become the rulers of the steppe ... but for those who seek richer pastures, adventure and greater glory, a new world awaits ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944318287842508820-20220218191024-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944318287842508820-20220218191024-1.webp)
 
 That's it for today's Dev Diary folks. 
 Hope you have a great weekend ahead, and you'll be hearing from us next week!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/944318785291182121-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944318785291182121-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

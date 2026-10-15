@@ -1,6 +1,6 @@
 # Grain Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="56"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="56"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__bakery.png" alt="" width="56"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mill.png" alt="" width="56"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.png" alt="" width="56"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__bakery.png" alt="" width="56"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Milling District (Urban)
 
-![Milling District (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__mill.png)
+![Milling District (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__mill.png)
 
 **Grain goes in, flour (and life) comes out.**
 
@@ -37,10 +37,10 @@ In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is sa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -49,15 +49,15 @@ In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is sa
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +3 taxable income, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
-- +6 taxable income, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
-- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
+- +3 taxable income, only when the region's water source is not [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river)
+- +6 taxable income, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river)
+- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river)
 
 </details>
 
 ## Brewing Quarter (Urban)
 
-![Brewing Quarter (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__brewery.png)
+![Brewing Quarter (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__brewery.png)
 
 **Where the city's flour is made ready.**
 
@@ -74,31 +74,31 @@ It's the step between the fields and the bread people eat every day.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 <details>
 <summary>Show 10 effects that apply only in some circumstances</summary>
 
-- +1 population growth, only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +2 population growth, only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +6 taxable income, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +6 taxable income, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +6 taxable income, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +10 taxable income, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +2 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +1 trade income, only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus, only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +1 population growth, only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 population growth, only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income, only when the region's water source is not [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income, only when the region's water source is not [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +1 trade income, only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus, only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
 
 </details>
 
 ## Baking Guild (Urban)
 
-![Baking Guild (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__bakery.png)
+![Baking Guild (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__bakery.png)
 
 **Bread so fresh and soft, it’ll make your legions weep.**
 
@@ -118,9 +118,9 @@ Archaeological research conducted in Britain identified five different kinds of 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -129,14 +129,14 @@ Archaeological research conducted in Britain identified five different kinds of 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +10 taxable income, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +10 taxable income, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +10 taxable income, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +15 taxable income, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +2 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- +1 trade income, only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
-- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus, only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income, only when the region's water source is not [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income, only when the region's water source is not [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +15 taxable income, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +1 trade income, only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional tax bonus due to a river allowing for a watermill, only when the region's water source is [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus, only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction
 
 </details>
 
@@ -146,26 +146,26 @@ Archaeological research conducted in Britain identified five different kinds of 
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Brewing Quarter (Urban) or above | 2% |
-| [Cook](/Tarnholm/ris-wiki/wiki/ancillaries-c#cook) | Brewing Quarter (Urban) or above | 2% |
-| [Courtesan](/Tarnholm/ris-wiki/wiki/ancillaries-c#courtesan) | Brewing Quarter (Urban) or above | 4% |
-| [Dancer](/Tarnholm/ris-wiki/wiki/ancillaries-d#dancer) | Brewing Quarter (Urban) or above | 4% |
-| [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion) | Brewing Quarter (Urban) | 3% |
-| [Idiot Savant](/Tarnholm/ris-wiki/wiki/ancillaries-i#idiot-savant) | Brewing Quarter (Urban) or above | 1% |
-| [Lur Players](/Tarnholm/ris-wiki/wiki/ancillaries-l#lur-players) | Brewing Quarter (Urban) or above | 2% |
-| [Musician](/Tarnholm/ris-wiki/wiki/ancillaries-m#musician) | Brewing Quarter (Urban) or above | 2% |
-| [Oracle](/Tarnholm/ris-wiki/wiki/ancillaries-o#oracle) | Brewing Quarter (Urban) or above | 2% |
-| [Priest of Anahit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Bacchus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Bes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Dionysus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7–10% |
-| [Priest of Dionysus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Haoma](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Osiris](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Phol](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Priest of Sucellus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
-| [Titus Maccius Plautus](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus) | Brewing Quarter (Urban) or above | 80% |
-| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Brewing Quarter (Urban) or above | 2% |
-| [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Brewing Quarter (Urban) or above | 2% |
+| [Brewer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brewer) | Brewing Quarter (Urban) or above | 2% |
+| [Cook](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cook) | Brewing Quarter (Urban) or above | 2% |
+| [Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#courtesan) | Brewing Quarter (Urban) or above | 4% |
+| [Dancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dancer) | Brewing Quarter (Urban) or above | 4% |
+| [Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drinking-companion) | Brewing Quarter (Urban) | 3% |
+| [Idiot Savant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#idiot-savant) | Brewing Quarter (Urban) or above | 1% |
+| [Lur Players](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lur-players) | Brewing Quarter (Urban) or above | 2% |
+| [Musician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#musician) | Brewing Quarter (Urban) or above | 2% |
+| [Oracle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oracle) | Brewing Quarter (Urban) or above | 2% |
+| [Priest of Anahit](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Bacchus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Bes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Dionysus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7–10% |
+| [Priest of Dionysus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Haoma](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Osiris](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Phol](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Sucellus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Titus Maccius Plautus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus) | Brewing Quarter (Urban) or above | 80% |
+| [Vates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vates) | Brewing Quarter (Urban) or above | 2% |
+| [Wine Steward](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wine-steward) | Brewing Quarter (Urban) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

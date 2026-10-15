@@ -1,10 +1,10 @@
 # Leves Armaturae
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · Older units become this one with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+**Reforms:** Unlocked by [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) · Older units become this one with [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) · No longer recruitable after [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
 ## Stats
 
@@ -80,16 +80,16 @@
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) |
 
 </details>
 

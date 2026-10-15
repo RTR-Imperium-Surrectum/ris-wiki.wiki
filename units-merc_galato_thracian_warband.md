@@ -1,8 +1,8 @@
 # Mercenary Galato-Thracian Warband
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galato_thracian_warband_info.png" alt="Mercenary Galato-Thracian Warband info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galato_thracian_warband.png" alt="Mercenary Galato-Thracian Warband unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galato_thracian_warband_info.png" alt="Mercenary Galato-Thracian Warband info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galato_thracian_warband.png" alt="Mercenary Galato-Thracian Warband unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -81,18 +81,18 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,765 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center)
+**Mercenary pool:** [Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kabyle_merc_center)
 
-![Where Mercenary Galato-Thracian Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d536758bd81a.webp)
+![Where Mercenary Galato-Thracian Warband can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d536758bd81a.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians)
+[Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)
+[Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia)
 
 </details>
 

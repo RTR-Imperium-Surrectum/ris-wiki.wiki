@@ -1,8 +1,8 @@
 # Belgic Champions
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions_info.png" alt="Belgic Champions info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/belgic_champions.png" alt="Belgic Champions unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/belgic_champions_info.png" alt="Belgic Champions info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/belgic_champions.png" alt="Belgic Champions unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
@@ -85,7 +85,7 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) · [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) · [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) · [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri)
+[Belgae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belgae) · [Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones) · [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) · [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri)
 
 Any faction holding one of the provinces below can field it.
 
@@ -94,19 +94,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Belgic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Belgic Champions can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-29a6d6d9fdaf.webp)
+![Where Belgic Champions can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-29a6d6d9fdaf.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
+| [Belgic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

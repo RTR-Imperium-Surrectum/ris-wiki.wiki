@@ -1,8 +1,8 @@
 # Mercenary Galatian Thorakitai
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_thorakitai_info.png" alt="Mercenary Galatian Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_thorakitai.png" alt="Mercenary Galatian Thorakitai unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_thorakitai_info.png" alt="Mercenary Galatian Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_thorakitai.png" alt="Mercenary Galatian Thorakitai unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,18 +85,18 @@ Mercenary Galatian Thorakitai are heavily armoured infantry, recruited from the 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **7 regions**, at **5,268–5,863 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+**Mercenary pools:** [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia) · [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleucia_merc_center)
 
-![Where Mercenary Galatian Thorakitai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-13a9b0cdeb9d.webp)
+![Where Mercenary Galatian Thorakitai can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13a9b0cdeb9d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+[Anatolike Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trokmia)
 
 </details>
 

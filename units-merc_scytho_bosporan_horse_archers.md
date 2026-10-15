@@ -1,8 +1,8 @@
 # Mercenary Scytho-Bosporan Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scytho_bosporan_horse_archers_info.png" alt="Mercenary Scytho-Bosporan Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scytho_bosporan_horse_archers.png" alt="Mercenary Scytho-Bosporan Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_scytho_bosporan_horse_archers_info.png" alt="Mercenary Scytho-Bosporan Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_scytho_bosporan_horse_archers.png" alt="Mercenary Scytho-Bosporan Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,16 +96,16 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **5,653 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Scytho-Bosporan](/Tarnholm/ris-wiki/wiki/mercenaries-scytho-bosporan)
+**Mercenary pool:** [Scytho-Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-scytho-bosporan)
 
-![Where Mercenary Scytho-Bosporan Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ca2f6ff1ff55.webp)
+![Where Mercenary Scytho-Bosporan Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ca2f6ff1ff55.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>
 
-[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Kriou Metopon](/Tarnholm/ris-wiki/wiki/regions-Kriou_Metopon) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos)
+[Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Kriou Metopon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kriou_Metopon) · [Stenopos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Stenopos)
 
 </details>
 

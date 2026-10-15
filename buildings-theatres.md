@@ -1,6 +1,6 @@
 # Theatre & Music
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__town_theatre.png" alt="" width="56"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__odeon.png" alt="" width="56"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__lyceum.png" alt="" width="56"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__theatre.png" alt="" width="56"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__town_theatre.png" alt="" width="56"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__odeon.png" alt="" width="56"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__lyceum.png" alt="" width="56"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__theatre.png" alt="" width="56"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Town Theatre (Leisure)
 
-![Town Theatre (Leisure)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__town_theatre.png)
+![Town Theatre (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__town_theatre.png)
 
 **A town theatre is a wooden structure used for plays.**
 
@@ -36,7 +36,7 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -48,54 +48,54 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 
 ## Odeon (Leisure)
 
-![Odeon (Leisure)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__odeon.png)
+![Odeon (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__odeon.png)
 
 **A small platform and adequate seating set the stage.**
 
@@ -112,7 +112,7 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -124,54 +124,54 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +5
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +5
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +5
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +5
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +5
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +5
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +5
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +5
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +5
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +5
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +5
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +5
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +5
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +5
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +5
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +5
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +5
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +5
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +5
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +5
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +5
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +5
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +5
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +5
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +5
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +5
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +5
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +5
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +5
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +5
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +5
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +5
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +5
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +5
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +5
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +5
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +5
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +5
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +5
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +5
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +5
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +5
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +5
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +5
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +5
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +5
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +5
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +5
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 
 ## Theatre (Leisure)
 
-![Theatre (Leisure)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__lyceum.png)
+![Theatre (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__lyceum.png)
 
 **Greek drama is greece's top export.**
 
@@ -186,7 +186,7 @@ The Greeks have admittedly brought the world many things, not least of which is 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -195,8 +195,8 @@ The Greeks have admittedly brought the world many things, not least of which is 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +6 public order (happiness), only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +5 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
@@ -205,54 +205,54 @@ The Greeks have admittedly brought the world many things, not least of which is 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +7
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +7
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +7
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +7
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +7
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +7
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +7
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +7
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +7
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +7
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +7
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +7
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +7
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +7
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +7
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +7
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +7
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +7
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +7
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +7
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +7
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +7
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +7
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +7
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +7
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +7
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +7
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +7
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +7
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +7
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +7
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +7
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +7
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +7
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +7
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +7
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +7
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +7
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +7
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +7
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +7
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +7
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +7
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +7
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +7
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +7
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +7
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +7
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 
 ## Great Theatre (Leisure)
 
-![Great Theatre (Leisure)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__theatre.png)
+![Great Theatre (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__theatre.png)
 
 **Greek wit and drama, enhanced by Roman sensibilty, are performed here to an adoring crowd.**
 
@@ -266,11 +266,11 @@ The artform of drama and music have long since stopped to be the sole province o
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one leisure building allowed
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Any Large Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -279,8 +279,8 @@ The artform of drama and music have long since stopped to be the sole province o
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
-- +7 public order (happiness), only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +6 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
+- +7 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -289,48 +289,48 @@ The artform of drama and music have long since stopped to be the sole province o
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +9
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +9
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +9
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +7
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +9
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +7
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +7
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +7
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +7
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +9
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +9
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +9
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +9
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +9
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +7
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +9
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +7
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +7
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +9
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +7
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +9
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +7
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +7
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +7
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +9
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +9
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +9
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +7
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +9
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +7
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +7
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +7
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +7
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +9
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +9
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +9
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +9
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +9
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +7
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +9
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +7
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +7
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +9
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +7
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +9
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +7
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +7
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +7
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 
@@ -340,38 +340,38 @@ The artform of drama and music have long since stopped to be the sole province o
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Bored by Dramas](/Tarnholm/ris-wiki/wiki/traits-b#bored-by-dramas) | Odeon (Leisure) or above | +1 | 1% |
-| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Odeon (Leisure) or above | +1 | 1% |
-| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Theatre (Leisure) or above | +1 | 1% |
-| [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) | Theatre (Leisure) or above | +1 | 3% |
-| [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/traits-h#huge-drama-fan) | Town Theatre (Leisure) or above | +1 | 50–100% |
-| [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/traits-h#huge-drama-fan) | Odeon (Leisure) or above | +1 | 1% |
-| [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) | Odeon (Leisure) or above | +1 | 1% |
-| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Odeon (Leisure) or above | +1 | 1% |
-| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Theatre (Leisure) or above | +1 | 1% |
-| [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) | Theatre (Leisure) or above | +1 | 3% |
-| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Theatre (Leisure) or above | +1 | 3% |
-| [Naturally Funny](/Tarnholm/ris-wiki/wiki/traits-n#naturally-funny) | Odeon (Leisure) or above | +1 | 1% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Town Theatre (Leisure) or above | +1 | 40% |
-| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Odeon (Leisure) or above | +1 | 1% |
+| [Bored by Dramas](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bored-by-dramas) | Odeon (Leisure) or above | +1 | 1% |
+| [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) | Odeon (Leisure) or above | +1 | 1% |
+| [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) | Theatre (Leisure) or above | +1 | 1% |
+| [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) | Theatre (Leisure) or above | +1 | 3% |
+| [Huge Drama Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#huge-drama-fan) | Town Theatre (Leisure) or above | +1 | 50–100% |
+| [Huge Drama Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#huge-drama-fan) | Odeon (Leisure) or above | +1 | 1% |
+| [Immoral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#immoral) | Odeon (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-a-flutter) | Odeon (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-a-flutter) | Theatre (Leisure) or above | +1 | 1% |
+| [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty) | Theatre (Leisure) or above | +1 | 3% |
+| [Mildly Extravagant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mildly-extravagant) | Theatre (Leisure) or above | +1 | 3% |
+| [Naturally Funny](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#naturally-funny) | Odeon (Leisure) or above | +1 | 1% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Town Theatre (Leisure) or above | +1 | 40% |
+| [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) | Odeon (Leisure) or above | +1 | 1% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Actor](/Tarnholm/ris-wiki/wiki/ancillaries-a#actor) | Town Theatre (Leisure) or above | 1% |
-| [Asclepiades of Samos](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiades-of-samos) | Odeon (Leisure) or above | 40% |
-| [Colotes of Lampsacus](/Tarnholm/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus) | Odeon (Leisure) or above | 40% |
-| [Hermarchus of Mytilene](/Tarnholm/ris-wiki/wiki/ancillaries-h#hermarchus-of-mytilene) | Odeon (Leisure) or above | 40% |
-| [Lucius Livius Andronicus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucius-livius-andronicus) | Great Theatre (Leisure) or above | 20% |
-| [Metrobius](/Tarnholm/ris-wiki/wiki/ancillaries-m#metrobius) | Odeon (Leisure) or above | 40% |
-| [Musician](/Tarnholm/ris-wiki/wiki/ancillaries-m#musician) | Great Theatre (Leisure) or above | 3% |
-| [Orator](/Tarnholm/ris-wiki/wiki/ancillaries-o#orator) | Odeon (Leisure) or above | 3% |
-| [Philodemus of Gadara](/Tarnholm/ris-wiki/wiki/ancillaries-p#philodemus-of-gadara) | Odeon (Leisure) or above | 40% |
-| [Playwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#playwright) | Great Theatre (Leisure) | 3% |
-| [Poet](/Tarnholm/ris-wiki/wiki/ancillaries-p#poet) | Odeon (Leisure) or above | 2% |
-| [Quintus Roscius Gallus](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-roscius-gallus) | Odeon (Leisure) or above | 40% |
-| [Theocritus of Syracuse](/Tarnholm/ris-wiki/wiki/ancillaries-t#theocritus-of-syracuse) | Theatre (Leisure) or above | 20–80% |
-| [Zeno of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-z#zeno-of-sidon) | Odeon (Leisure) or above | 40% |
+| [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor) | Town Theatre (Leisure) or above | 1% |
+| [Asclepiades of Samos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#asclepiades-of-samos) | Odeon (Leisure) or above | 40% |
+| [Colotes of Lampsacus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus) | Odeon (Leisure) or above | 40% |
+| [Hermarchus of Mytilene](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hermarchus-of-mytilene) | Odeon (Leisure) or above | 40% |
+| [Lucius Livius Andronicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lucius-livius-andronicus) | Great Theatre (Leisure) or above | 20% |
+| [Metrobius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#metrobius) | Odeon (Leisure) or above | 40% |
+| [Musician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#musician) | Great Theatre (Leisure) or above | 3% |
+| [Orator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#orator) | Odeon (Leisure) or above | 3% |
+| [Philodemus of Gadara](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philodemus-of-gadara) | Odeon (Leisure) or above | 40% |
+| [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) | Great Theatre (Leisure) | 3% |
+| [Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poet) | Odeon (Leisure) or above | 2% |
+| [Quintus Roscius Gallus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quintus-roscius-gallus) | Odeon (Leisure) or above | 40% |
+| [Theocritus of Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#theocritus-of-syracuse) | Theatre (Leisure) or above | 20–80% |
+| [Zeno of Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zeno-of-sidon) | Odeon (Leisure) or above | 40% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

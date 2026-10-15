@@ -1,8 +1,8 @@
 # Mercenary Nubian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry_info.png" alt="Mercenary Nubian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_nubian_cavalry.png" alt="Mercenary Nubian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_cavalry_info.png" alt="Mercenary Nubian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_cavalry.png" alt="Mercenary Nubian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,16 +84,16 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **4,459 dn** to hire and **1 experience**.
 
-**Mercenary pools:** [Kush](/Tarnholm/ris-wiki/wiki/mercenaries-kush) · [Nigiria](/Tarnholm/ris-wiki/wiki/mercenaries-nigiria)
+**Mercenary pools:** [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kush) · [Nigiria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-nigiria)
 
-![Where Mercenary Nubian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5184cd2ec7fc.webp)
+![Where Mercenary Nubian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5184cd2ec7fc.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi) · [Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia) · [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) · [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) · [Nigiria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Meridionalis) · [Nigiria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Occidentalis) · [Nigiria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Orientalis) · [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis) · [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) · [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis) · [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme) · [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis)
+[Aborepi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aborepi) · [Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Euonymitaia) · [Medwi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Medwi) · [Napa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Napa) · [Nigiria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Meridionalis) · [Nigiria Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Occidentalis) · [Nigiria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Orientalis) · [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) · [Notia Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Euonymitaia) · [Notia Meroitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Meroitis) · [Pedeme](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedeme) · [Sirtibis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirtibis)
 
 </details>
 

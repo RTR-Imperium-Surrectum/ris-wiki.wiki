@@ -1,8 +1,8 @@
 # Asian Royal Bodyguards
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards_info.png" alt="Asian Royal Bodyguards info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_royal_bodyguards.png" alt="Asian Royal Bodyguards unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_royal_bodyguards_info.png" alt="Asian Royal Bodyguards info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_royal_bodyguards.png" alt="Asian Royal Bodyguards unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
@@ -80,15 +80,15 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
 
-[Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) · [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) · [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) · [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) · [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre)
+[Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

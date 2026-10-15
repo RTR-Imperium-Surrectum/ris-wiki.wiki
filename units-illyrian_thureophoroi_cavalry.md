@@ -1,12 +1,12 @@
 # Illyrian Thureophoroi Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi_cavalry_info.png" alt="Illyrian Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi_cavalry.png" alt="Illyrian Thureophoroi Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_thureophoroi_cavalry_info.png" alt="Illyrian Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_thureophoroi_cavalry.png" alt="Illyrian Thureophoroi Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 30
 
-**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
+**Reforms:** Unlocked by [Military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms), [Illyrian Thureophoroi Cavalry Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
 
 ## Description
 
@@ -94,7 +94,7 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 
 A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
 
-[Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) · [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) · [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) · [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) · [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) · [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) · [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+[Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei) · [Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania) · [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) · [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri) · [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) · [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) · [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni)
 
 Any faction holding one of the provinces below can field it.
 
@@ -103,20 +103,20 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Southern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · [Northern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) · not [Daesitiate area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#daesitiate) · not [Pannonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pannonian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms) · [Southern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · [Northern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) · not [Daesitiate area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#daesitiate) · not [Pannonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pannonian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Illyrian Thureophoroi Cavalry Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Illyrian Thureophoroi Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5cfa2a1dc48b.webp)
+![Where Illyrian Thureophoroi Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5cfa2a1dc48b.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Northern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) | 9 |
-| [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+| [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) | 9 |
+| [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Cappadocian Skirmisher Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cappadocian_skirmisher_cavalry_info.png" alt="Mercenary Cappadocian Skirmisher Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cappadocian_skirmisher_cavalry.png" alt="Mercenary Cappadocian Skirmisher Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cappadocian_skirmisher_cavalry_info.png" alt="Mercenary Cappadocian Skirmisher Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cappadocian_skirmisher_cavalry.png" alt="Mercenary Cappadocian Skirmisher Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,16 +95,16 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **18 regions**, at **3,712 dn** to hire and **1 experience**.
 
-**Mercenary pools:** [Cappadocia](/Tarnholm/ris-wiki/wiki/mercenaries-cappadocia) · [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos)
+**Mercenary pools:** [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-cappadocia) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pontos)
 
-![Where Mercenary Cappadocian Skirmisher Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3cdfaeaafe29.webp)
+![Where Mercenary Cappadocian Skirmisher Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3cdfaeaafe29.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 18 regions where this unit appears in a mercenary pool</summary>
 
-[Gadilonitis](/Tarnholm/ris-wiki/wiki/regions-Gadilonitis) · [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Kamisene](/Tarnholm/ris-wiki/wiki/regions-Kamisene) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Kappadoxia](/Tarnholm/ris-wiki/wiki/regions-Kappadoxia) · [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) · [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Saramene](/Tarnholm/ris-wiki/wiki/regions-Saramene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)
+[Gadilonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadilonitis) · [Garsaouritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garsaouritis) · [Hieratikos Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Kamisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kamisene) · [Kappadokia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Kappadoxia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadoxia) · [Kataonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kataonia) · [Melitene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melitene) · [Morimene-Chammanene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Morimene-Chammanene) · [Phanaroia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos) · [Saramene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saramene) · [Saraouene-Laouiniasene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Themiskyra Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Tyanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyanitis) · [Zelitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zelitis)
 
 </details>
 

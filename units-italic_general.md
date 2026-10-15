@@ -1,6 +1,6 @@
 # Italic General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 

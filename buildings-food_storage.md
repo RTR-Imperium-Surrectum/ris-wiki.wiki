@@ -1,6 +1,6 @@
 # Granary
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Food trade) | 1,500 | 2 | town | Grain Export Silos (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Food trade) | 3,000 | 4 | large town | Huge Granary (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Food trade) | 4,500 | 6 | city | Grain Export Port (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Food trade) | 6,000 | 8 | large city | — | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Food trade) | 1,500 | 2 | town | Grain Export Silos (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Food trade) | 3,000 | 4 | large town | Huge Granary (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Food trade) | 4,500 | 6 | city | Grain Export Port (Food trade) | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Food trade) | 6,000 | 8 | large city | — | Grain Imports (Food trade) |
 
 Costs in denarii, build time in turns.
 
 ## Small Granary (Food trade)
 
-![Small Granary (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__granary.png)
+![Small Granary (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary.png)
 
 **Roman life cannot flourish without access to its staple. Let it stand as a reminder: without grain, Rome would be but a collection of ruins.**
 
@@ -38,10 +38,10 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Tier 1 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) is built or being built here
+- [Tier 1 or above of any cropfarm building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
 
 **What it does**
 
@@ -51,7 +51,7 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 
 ## Grain Export Silos (Food trade)
 
-![Grain Export Silos (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__granary_1.png)
+![Grain Export Silos (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_1.png)
 
 **Large grain silos ensure the masses might be fed, at least for now.**
 
@@ -78,10 +78,10 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Tier 2 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) is built or being built here
+- [Tier 2 or above of any cropfarm building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
 
 **What it does**
 
@@ -93,7 +93,7 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 
 ## Huge Granary (Food trade)
 
-![Huge Granary (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__granary_2.png)
+![Huge Granary (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_2.png)
 
 **Behind every empire and hungry army there is a well-stocked granary.**
 
@@ -116,11 +116,11 @@ That such a mundane thing as grain might cause such passion and create such powe
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Tier 3 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
-- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) is built or being built here
+- [Tier 3 or above of any cropfarm building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
+- Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -132,7 +132,7 @@ That such a mundane thing as grain might cause such passion and create such powe
 
 ## Grain Export Port (Food trade)
 
-![Grain Export Port (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__grain_supply.png)
+![Grain Export Port (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__grain_supply.png)
 
 **This region is exporting enormous amounts of grain, enough for a massive city or for several smaller ones.**
 
@@ -148,11 +148,11 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Tier 4 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
-- [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
+- The region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No level of [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) is built or being built here
+- [Tier 4 or above of any cropfarm building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
+- [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port)
 
 **What it does**
 
@@ -168,8 +168,8 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Grain Patron](/Tarnholm/ris-wiki/wiki/traits-g#grain-patron) | Grain Export Port (Food trade) | +1 | 50% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Food trade) or above | +1 | 60% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Food trade) | +1 | 50% |
+| [Grain Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grain-patron) | Grain Export Port (Food trade) | +1 | 50% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Food trade) or above | +1 | 60% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Food trade) | +1 | 50% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

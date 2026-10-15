@@ -1,16 +1,16 @@
 # Coisstobocia
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Coisstobocia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Coisstobocia.webp)
+![Map of Coisstobocia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Coisstobocia.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
+**Its settlement is [Vibantarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vibantarium)**, held at the campaign start by [Costoboci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-costoboci) ([Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
-**People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Fruits, Hemp, Livestock
+**People:** [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Fruits, Hemp, Livestock
 
 </div>
 
@@ -20,21 +20,21 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/Tarnholm/ris-wiki/wiki/goods-fruits) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/Tarnholm/ris-wiki/wiki/goods-hemp) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% |
-| Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
-| Terrain | [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) |
-| Climate | [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental) |
-| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) 100% |
+| Fertility | [**4** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-4) |
+| Terrain | [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest) |
+| Climate | [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental) |
+| Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (2)</summary>
@@ -43,8 +43,8 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Getic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) |
-| Cultural homeland | [Costobocian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#costobocian) |
+| Recruitment zones | [Getic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#getic) |
+| Cultural homeland | [Costobocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#costobocian) |
 
 </details>
 
@@ -52,20 +52,20 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Coisstobocia can raise these 8 units here. A faction with one of them on its own roster raises it that way instead.
 
-**[Getic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic)** (8 units)
+**[Getic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#getic)** (8 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-dacian_horse_archers) | [Dacian Horse Archers](/Tarnholm/ris-wiki/wiki/units-dacian_horse_archers) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Dacian Skirmisher Cavalry](/Tarnholm/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Getic Archers](/Tarnholm/ris-wiki/wiki/units-getic_archers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | [Getic Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-getic_heavy_infantry) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Getic Light Infantry](/Tarnholm/ris-wiki/wiki/units-getic_light_infantry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_noble_cavalry) | [Getic Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-getic_noble_cavalry) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Getic Peltasts](/Tarnholm/ris-wiki/wiki/units-getic_peltasts) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Getic Slingers](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dacian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dacian_horse_archers) | [Dacian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dacian_horse_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dacian_skirmisher_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Dacian Skirmisher Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dacian_skirmisher_cavalry) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_archers) | [Getic Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_archers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_heavy_infantry) | [Getic Heavy Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_heavy_infantry) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_light_infantry) | [Getic Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_light_infantry) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_noble_cavalry) | [Getic Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_noble_cavalry) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_peltasts.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_peltasts) | [Getic Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_peltasts) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_slingers) | [Getic Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-getic_slingers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

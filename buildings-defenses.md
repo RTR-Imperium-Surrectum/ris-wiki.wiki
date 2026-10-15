@@ -1,6 +1,6 @@
 # Walls
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,17 +12,17 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="56"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="56"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="56"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_stone_wall.png" alt="" width="56"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__epic_stone_wall.png" alt="" width="56"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="56"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="56"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="56"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_stone_wall.png" alt="" width="56"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__epic_stone_wall.png" alt="" width="56"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Wooden Palisade
 
-![Wooden Palisade](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wooden_pallisade.png)
+![Wooden Palisade](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wooden_pallisade.png)
 
 A wall of logs around a settlement gives a comforting sense of security, but it cannot delay attackers for very long. It's enough to keep livestock from straying at night. That said a palisade like this is cheap and easy to erect even for an unskilled work force. It will help make a settlement feel like a homely place where people live, work and prosper.
 
@@ -35,7 +35,7 @@ A wall of logs around a settlement gives a comforting sense of security, but it 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -45,7 +45,7 @@ A wall of logs around a settlement gives a comforting sense of security, but it 
 
 ## Small Stone Wall
 
-![Small Stone Wall](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wooden_wall.png)
+![Small Stone Wall](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wooden_wall.png)
 
 **A rough wooden wall is a better defence than a crude palisade, but it is not likely to present much of a problem to attackers.**
 
@@ -62,7 +62,7 @@ These walls represent a settlement's growing prosperity, a step beyond simple wo
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -80,7 +80,7 @@ These walls represent a settlement's growing prosperity, a step beyond simple wo
 
 ## Stone Wall
 
-![Stone Wall](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__stone_wall.png)
+![Stone Wall](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__stone_wall.png)
 
 **Stone walls are fairly substantial and give a degree of security to a town, but truly determined attackers will be able to breach them.**
 
@@ -97,7 +97,7 @@ The need for security - and Roman pride - will mean that stone walls are desirab
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -116,7 +116,7 @@ The need for security - and Roman pride - will mean that stone walls are desirab
 
 ## Large Stone Wall
 
-![Large Stone Wall](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__large_stone_wall.png)
+![Large Stone Wall](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__large_stone_wall.png)
 
 **Large walls are substantial, and even organised enemies will have a hard time scaling them or breaking into the city.**
 
@@ -133,8 +133,8 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -153,7 +153,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 ## Epic Stone Wall
 
-![Epic Stone Wall](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__epic_stone_wall.png)
+![Epic Stone Wall](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__epic_stone_wall.png)
 
 **These awesome walls will present all attackers with an apparently impregnable barrier when assaulting a protected city.**
 
@@ -169,8 +169,8 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -193,23 +193,23 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf) | Stone Wall or above | +1 | 2% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Stone Wall or above | +1 | 25% |
-| [Teichon Epistates](/Tarnholm/ris-wiki/wiki/traits-t#teichon-epistates) | below Stone Wall | +2 | 15% |
-| [Teichon Epistates](/Tarnholm/ris-wiki/wiki/traits-t#teichon-epistates) | Stone Wall or above | +2 | 15% |
+| [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) | Stone Wall or above | +1 | 2% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Stone Wall or above | +1 | 25% |
+| [Teichon Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#teichon-epistates) | below Stone Wall | +2 | 15% |
+| [Teichon Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#teichon-epistates) | Stone Wall or above | +2 | 15% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Lycinus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lycinus) | Stone Wall or above | 10% |
-| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Small Stone Wall or above | 1% |
-| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Stone Wall or above | 2% |
-| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Large Stone Wall or above | 3% |
-| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Epic Stone Wall | 4% |
-| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Small Stone Wall or above | 1% |
-| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Stone Wall or above | 2% |
-| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Large Stone Wall or above | 3% |
-| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Epic Stone Wall | 4% |
+| [Lycinus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lycinus) | Stone Wall or above | 10% |
+| [Vigilis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vigilis) | Small Stone Wall or above | 1% |
+| [Vigilis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vigilis) | Stone Wall or above | 2% |
+| [Vigilis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vigilis) | Large Stone Wall or above | 3% |
+| [Vigilis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vigilis) | Epic Stone Wall | 4% |
+| [Watchman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#watchman) | Small Stone Wall or above | 1% |
+| [Watchman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#watchman) | Stone Wall or above | 2% |
+| [Watchman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#watchman) | Large Stone Wall or above | 3% |
+| [Watchman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#watchman) | Epic Stone Wall | 4% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

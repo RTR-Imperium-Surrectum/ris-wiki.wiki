@@ -2,7 +2,7 @@
 
 _2022-09-16 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello, everyone!
 
@@ -11,40 +11,40 @@ While being more of an afterthought of past mods and historical games, the regio
 
 Though more difficult to research than Greece, Italy or Asia Minor, we have managed to populate the map with many ancient tribes that were known to Roman and Greek historians. For all those from my neck of the woods, I am especially pleased that settlements like Nauportus, Nesactium, Tergeste, Metulum and Poetovio, and tribes such as the Taurisci, Carni, Iapodes and Histri are making their first appearance in Total War mods (at least all of them together).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020413792137527326-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413792137527326-unknown.webp)
 
 Moving on to Dalmatia, we see known settlements of Idassa (Iader, mod. Zadar) and Salona (mod. Split), as well as Delminium and Daorson, which were already present in Rome2 and RTW. But, especially for this era, the Greek colony on the island of Hvar would have been the most important settlement of the region in the 3rd century BC. A popular tourist spot today, Pharos was home to one of the most important figures in the 2nd Illyrian War – Demetrios of Pharos.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020413952309608518-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413952309608518-unknown.webp)
 
 In southern Illyria, we can see that the days when there were only Apollonia and Dyrrhachium up for grabs are behind us. Instead, it has become a tough battlefield for the Antigonids, Epirus, the Ardiaei and potentially even Rome or the Aitolians.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414183046647808-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414183046647808-unknown.webp)
 
 The region which gave the historians many difficulties with figuring out the settlements is the area between the Sava and the Danube rivers, as proper settlements are attested only after the 3rd or even 2nd centuries BC (and in some cases even only with the Roman presence). There is of course evidence of villages, hamlets, and farmsteads, as well as earlier Illyrian and Celtic burial places, but with most of those, we only have names of the subsequent hillforts and towns encountered or established by the Romans. Similar can be said of other regions of the map too – Germania, Britain, Gaul, Numidia, Iran and India, as well as the nomadic lands of the north and the east. 
 Therefore, we have made a conscious decision to bend the historical accuracy to balance out these regions with the rest of the map.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414335639638168-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414335639638168-unknown.webp)
 
 The lands of the Scordisci and the Thracian tribes following the Danube to the east have also been populated with new settlements. I can tell you from my testing experience that the Scordisci especially, will be a strong faction to face after you reach them.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414484315131974-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414484315131974-unknown.webp)
 
 And while Tylis and the Getae struggle for control of the lower Danube region, the Odrysians have plenty of new expansion options which can make them a formidable opponent! And all the three will have a lot of Greek cities along the Black Sea coast to prey upon …
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414589411803247-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414589411803247-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414643165999114-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414643165999114-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414693107564585-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414693107564585-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414741136547851-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414741136547851-unknown.webp)
 
 **Ardiaei**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414852591788113-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414852591788113-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020414935152467998-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020414935152467998-unknown.webp)
 
 The Illyrian Ardiaei that inhabited the areas of modern Montenegro and northern Albania, are in 270bc still a minor regional power vying for supremacy over their neighbours such as the Autariatai and Labeatai. 
 In RIS, they are a faction that has a lot of potential due to the lack of strong enemies in their immediate vicinity. This means that players will be able to forge a strong kingdom quite easily at start, though in the later campaign the difficulty rises exponentially due to the difference in military strength. 
@@ -55,15 +55,15 @@ As we encourage the players to try out different playstyles, maybe the Ardiaei a
 Take their settlements, tear them down and enslave or kill their population. Be a prick to Romans and Greeks alike. 
 You do you. No remorse.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415038772756480-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415038772756480-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415096310222930-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415096310222930-unknown.webp)
 
 **Scordisci**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415223389241395-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415223389241395-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415301948559370-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415301948559370-unknown.webp)
 
 I will post two quotes of ancient historians that describe how the Scordisci were seen by the more "civilized" people.
 
@@ -78,15 +78,15 @@ But after the Roman conquest of Greece and the dissolution of the Antigonid king
 
 As a player, you will have great opportunities for conquest in your neighbourhood. Forge out a powerful kingdom and a mighty host, and bring honour to the Scordisci - my favourite Celtic faction!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415523076452392-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415523076452392-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415588855730286-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415588855730286-unknown.webp)
 
 **Tylis**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415749933772963-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415749933772963-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415824219086929-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415824219086929-unknown.webp)
 
 *In spite of all, however, the Byzantines continued to bear the burden to which they had grown accustomed of the war with the Thracians, without departing from their ancient engagements to the Greek states. But when they were attacked also by the Gauls under Comontorius, they found themselves in very grave danger. These Gauls had quitted their homes together with Brennus and his Gauls, and after escaping from the disaster at Delphi reached the Hellespont, where instead of crossing to Asia, they remained on the spot, as they took a fancy to the country near Byzantium. Here when they had conquered the Thracians and had established their capital at Tylis, they placed the Byzantines in extreme danger. At first, during the inroads made under Comontorios the first king, the Byzantines continued to pay on each occasion three thousand, five thousand, and sometimes even ten thousand gold pieces to save their territory from being laid waste.* (Polybius, *Histories*, 4.45-46)
 
@@ -96,11 +96,11 @@ But, to the east and south, along the shores of the Black Sea, the cities of the
 
 As a player, every neighbour is fair game. So expand, multiply, spread fear among your enemies, and remember - the birds of prey follow you into battle, and into death ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020415991106248724-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020415991106248724-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020416042784268380-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020416042784268380-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020416088451854336-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020416088451854336-unknown.webp)
 
 I hope you have enjoyed this “Balkan” dev diary, as it really is one of my favourites to write up. 
 
@@ -110,6 +110,6 @@ One of my personal favourite factions to play as (and I usually only play the He
 
 How about you?
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1020416171201269771-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020416171201269771-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

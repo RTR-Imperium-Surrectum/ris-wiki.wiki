@@ -1,13 +1,13 @@
 # Government (dependency)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A single-level building: there is nothing to upgrade it into.
 
 
 ## Dependency
 
-![Dependency](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__gov1.png)
+![Dependency](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__gov1.png)
 
 **Dependent polity or integrated ally**
 
@@ -31,7 +31,7 @@ The advantages are the low cost of installing this government, the public order 
 
 - Only one government building allowed
 - This settlement is not your capital
-- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Not Homeland region](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -45,57 +45,57 @@ The advantages are the low cost of installing this government, the public order 
 <details>
 <summary>Show the 51 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4 to +16
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +4 to +16
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4 to +16
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4 to +16
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +4 to +16
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +4 to +16
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +4 to +16
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4 to +16
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +4 to +16
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +4 to +16
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +4 to +16
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +4 to +16
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +4 to +16
-- [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) +4 to +16
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +4 to +16
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +4 to +16
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4 to +16
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +4 to +16
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4 to +16
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +4 to +16
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +4 to +16
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +4 to +16
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +4 to +16
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +4 to +16
-- [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) +4 to +16
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4 to +16
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +4 to +16
-- [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian) +4 to +16
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4 to +16
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +4 to +16
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +4 to +16
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +4 to +16
-- [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) +4 to +16
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +4 to +16
-- [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) +4 to +16
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4 to +16
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +4 to +16
-- [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) +4 to +16
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4 to +16
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +4 to +16
-- [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) +4 to +16
-- [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) +4 to +16
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +4 to +16
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +4 to +16
-- [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) +4 to +16
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +4 to +16
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +4 to +16
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +4 to +16
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +4 to +16
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +4 to +16
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +4 to +16
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +4 to +16
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +4 to +16
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +4 to +16
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +4 to +16
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +4 to +16
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +4 to +16
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +4 to +16
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +4 to +16
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +4 to +16
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +4 to +16
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +4 to +16
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +4 to +16
+- [Cypriot Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cypriot_greek) +4 to +16
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +4 to +16
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +4 to +16
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +4 to +16
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +4 to +16
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +4 to +16
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +4 to +16
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +4 to +16
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +4 to +16
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +4 to +16
+- [Indo-Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indo_greek) +4 to +16
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +4 to +16
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +4 to +16
+- [Isaurian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-isaurian) +4 to +16
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +4 to +16
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +4 to +16
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +4 to +16
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +4 to +16
+- [Lycaonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycaonian) +4 to +16
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +4 to +16
+- [Lydian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lydian) +4 to +16
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +4 to +16
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +4 to +16
+- [Mysian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mysian) +4 to +16
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +4 to +16
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +4 to +16
+- [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian) +4 to +16
+- [Pamphylian Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian_greek) +4 to +16
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +4 to +16
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +4 to +16
+- [Phrygian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phrygian) +4 to +16
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +4 to +16
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +4 to +16
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +4 to +16
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +4 to +16
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +4 to +16
 
 </details>
 
@@ -107,6 +107,6 @@ The advantages are the low cost of installing this government, the public order 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Dependency | +1 | 25–100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Dependency | +1 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

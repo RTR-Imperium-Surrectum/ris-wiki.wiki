@@ -1,6 +1,6 @@
 # Incense Trader
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_1.png" alt="" width="56"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_2.png" alt="" width="56"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_3.png" alt="" width="56"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__incense_supply.png" alt="" width="56"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_1.png" alt="" width="56"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_2.png" alt="" width="56"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_3.png" alt="" width="56"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_supply.png" alt="" width="56"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Incense Resin Collectors (Urban)
 
-![Incense Resin Collectors (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__incense_1.png)
+![Incense Resin Collectors (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__incense_1.png)
 
 **A modest incense trader has set up shop, enough to perfume a few temples and homes.**
 
@@ -42,10 +42,10 @@ Incense not only perfumes the temples but also lines the pockets of those cunnin
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -54,7 +54,7 @@ Incense not only perfumes the temples but also lines the pockets of those cunnin
 
 ## Incense Trader (Urban)
 
-![Incense Trader (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__incense_2.png)
+![Incense Trader (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__incense_2.png)
 
 **A significant incense trader now fills the streets with exotic scents and heavier purses.**
 
@@ -75,9 +75,9 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -87,7 +87,7 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 
 ## Incense Caravan (Urban)
 
-![Incense Caravan (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__incense_3.png)
+![Incense Caravan (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__incense_3.png)
 
 **A large-scale incense trading hub now thrives, perfuming both temples and pockets with vast profits.**
 
@@ -106,9 +106,9 @@ The sheer scale of this operation may turn heads, just try not to sneeze.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -118,7 +118,7 @@ The sheer scale of this operation may turn heads, just try not to sneeze.
 
 ## Incense Exports (Urban)
 
-![Incense Exports (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__incense_supply.png)
+![Incense Exports (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__incense_supply.png)
 
 **Incense is now being exported far and wide, enriching the region with each fragrant shipment.**
 
@@ -138,10 +138,10 @@ This has become the land where incense travels far and wide, filling foreign lan
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
-- No [Incense Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Great Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense)
+- No [Incense Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-incense_trader) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -155,14 +155,14 @@ This has become the land where incense travels far and wide, filling foreign lan
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Incense Resin Collectors (Urban) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Incense Resin Collectors (Urban) or above | +1 | 80% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Incense Resin Collectors (Urban) or above | +1, +2 | 25–100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Incense Resin Collectors (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Incense Resin Collectors (Urban) or above | +1 | 80% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Incense Resin Collectors (Urban) or above | +1, +2 | 25–100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Incense Trader](/Tarnholm/ris-wiki/wiki/ancillaries-i#incense-trader) | Incense Resin Collectors (Urban) or above | 1% |
+| [Incense Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#incense-trader) | Incense Resin Collectors (Urban) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

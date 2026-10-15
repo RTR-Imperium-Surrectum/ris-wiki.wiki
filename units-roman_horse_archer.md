@@ -1,8 +1,8 @@
 # Ala Gallorum et Thracum Antiana Sagittariorum
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_horse_archer_info.png" alt="Ala Gallorum et Thracum Antiana Sagittariorum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_horse_archer.png" alt="Ala Gallorum et Thracum Antiana Sagittariorum unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_horse_archer_info.png" alt="Ala Gallorum et Thracum Antiana Sagittariorum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_horse_archer.png" alt="Ala Gallorum et Thracum Antiana Sagittariorum unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 

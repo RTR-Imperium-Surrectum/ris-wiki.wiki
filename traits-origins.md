@@ -1,6 +1,6 @@
 # Origins and hometowns
 
-[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **579** birthplace stamps: "From" a city for family members, "Native of" a city for
 agents. Most carry no stat effects at all (they exist so a character's biography names

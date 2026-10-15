@@ -2,7 +2,7 @@
 
 _2022-02-04 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939228994056888380-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939228994056888380-rtris-small-separator-small-wide.webp)
 
 "To thy very self, O Sun, did the people of Dorian Rhodes raise high to heaven this colossus, then, when having laid to rest the brazen wave of war, they crowned their country with the spoils of their foes. Not only over the sea, but on the land, too, did they establish the lovely light of unfettered freedom. For to those who spring from the race of Heracles dominion is a heritage both on land and sea." 
 – The Greek Anthology, 6.171
@@ -43,25 +43,25 @@ Perhaps with patience and Helios' goodwill, Rhodes can establish its own empire 
 
 We are continuing our Dev Diaries with fast pace. I am particularly fond of today's faction spotlight, as it quickly became one of my favourites. As ahowl stated, we are nearing the release of the 0.4.0 patch which focuses on the Greeks, and I have the pleasure of introducing the federal state of Rhodes!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939230270761103400-symbol128-rhodes.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939230270761103400-symbol128-rhodes.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939230270761103400-standard-rhodes.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939230270761103400-standard-rhodes.webp)
 
 The federation of the cities of Lindos, Ialysos and Kameiros, who had created a common metropolis at the northern tip of the island, has long been subject to the power struggles of the neighbouring empires, but managed to more or less maintain its own autonomy throughout the centuries.
 Indeed the greatest threat came in the form of Demetrios Poliorketes, son of Antigonos, who besieged the city of Rhodes in 305-304 BC. His massive war machines (the Helepolis weighed around a 160 tonnes) earned him the nickname 'The Besieger of Cities', but were ultimately unable to strike fear in the resilient defenders. Leaving the siege, it is said that the Rhodians negotiated for his siege engines to be left on the island -- indeed, the massive Helepolis was used as building material for the construction of the enormous Colossus of Rhodes, a 33m/108ft high statue of the god Helios that quickly became one of the Seven Wonders of the World!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939230412511776809-colosse-de-rhodes-barclay.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939230412511776809-colosse-de-rhodes-barclay.webp)
 
 As you begin the campaign, you control a one city island state, neighboured by the great Successor states of the Seleucids and Ptolemies. You will have to act quickly, as naval attacks are incoming. You can look to expand toward the other islands in the Aegean, relying on your navies to intercept the enemy fleets, or go the historical route and take over Caria and Lycia (known as the Rhodian Peraia after the Peace of Apamea in 188 bc).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939230856025874545-20220204191356-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939230856025874545-20220204191356-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939230856025874545-traitsarmy.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939230856025874545-traitsarmy.webp)
 
 The Rhodian campaign is also one of the harder ones being introduced, so we advise it for more experienced players ... those who can, even in times of hardships, maintain a sunny disposition 🙂 
 
 That's it for this Dev Diary! Hope you've enjoyed reading about the mythological and political history of Rhodes. Be sure to let us know in the a channel!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/939231278492954634-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939231278492954634-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

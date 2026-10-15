@@ -1,8 +1,8 @@
 # Mercenary Salluvian Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen_info.png" alt="Mercenary Salluvian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_salluvian_swordsmen.png" alt="Mercenary Salluvian Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_salluvian_swordsmen_info.png" alt="Mercenary Salluvian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_salluvian_swordsmen.png" alt="Mercenary Salluvian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **7 regions**, at **4,250 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Salluvia](/Tarnholm/ris-wiki/wiki/mercenaries-salluvia)
+**Mercenary pool:** [Salluvia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-salluvia)
 
-![Where Mercenary Salluvian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f5a4916c4ef.webp)
+![Where Mercenary Salluvian Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4f5a4916c4ef.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-[Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) · [Deciatia](/Tarnholm/ris-wiki/wiki/regions-Deciatia) · [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Oxybia](/Tarnholm/ris-wiki/wiki/regions-Oxybia) · [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia) · [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)
+[Avaticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avaticia) · [Deciatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deciatia) · [Hellenike Arekomikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Oxybia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxybia) · [Salluvia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salluvia) · [Segobrigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segobrigia)
 
 </details>
 

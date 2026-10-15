@@ -1,8 +1,8 @@
 # Northern Illyrian General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general_info.png" alt="Northern Illyrian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="Northern Illyrian General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/northern_illyrian_general_info.png" alt="Northern Illyrian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/northern_illyrian_general.png" alt="Northern Illyrian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
@@ -86,15 +86,15 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) · [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) · [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) · [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) · [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+[Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) · [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) · [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri) · [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) · [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

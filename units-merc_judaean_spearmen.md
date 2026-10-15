@@ -1,8 +1,8 @@
 # Mercenary Judaean Spearmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_judaean_spearmen_info.png" alt="Mercenary Judaean Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_judaean_spearmen.png" alt="Mercenary Judaean Spearmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_judaean_spearmen_info.png" alt="Mercenary Judaean Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_judaean_spearmen.png" alt="Mercenary Judaean Spearmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **3,515 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Palestine](/Tarnholm/ris-wiki/wiki/mercenaries-palestine)
+**Mercenary pool:** [Palestine](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-palestine)
 
-![Where Mercenary Judaean Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-850f169b54d7.webp)
+![Where Mercenary Judaean Spearmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-850f169b54d7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Ake](/Tarnholm/ris-wiki/wiki/regions-Ake) · [Ashdud](/Tarnholm/ris-wiki/wiki/regions-Ashdud) · [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon) · [Boreia Palaistine](/Tarnholm/ris-wiki/wiki/regions-Boreia_Palaistine) · [Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) · [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia) · [Paralia](/Tarnholm/ris-wiki/wiki/regions-Paralia) · [Shamerayin](/Tarnholm/ris-wiki/wiki/regions-Shamerayin)
+[Ake](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ake) · [Ashdud](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ashdud) · [Ashqalon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ashqalon) · [Boreia Palaistine](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Palaistine) · [Gaulanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaulanitis) · [Gazaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gazaia) · [Idoumaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Idoumaia) · [Ioudaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ioudaia) · [Paralia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia) · [Shamerayin](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Shamerayin)
 
 </details>
 

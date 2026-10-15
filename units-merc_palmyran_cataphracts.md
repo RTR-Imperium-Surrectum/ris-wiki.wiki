@@ -1,8 +1,8 @@
 # Mercenary Median Cataphracts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_palmyran_cataphracts_info.png" alt="Mercenary Median Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_palmyran_cataphracts.png" alt="Mercenary Median Cataphracts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_palmyran_cataphracts_info.png" alt="Mercenary Median Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_palmyran_cataphracts.png" alt="Mercenary Median Cataphracts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -83,18 +83,18 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **7,885–8,777 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Ekbatana](/Tarnholm/ris-wiki/wiki/mercenaries-ekbatana_merc_center) · [Media](/Tarnholm/ris-wiki/wiki/mercenaries-media)
+**Mercenary pools:** [Ekbatana](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ekbatana_merc_center) · [Media](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-media)
 
-![Where Mercenary Median Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-70676a192a74.webp)
+![Where Mercenary Median Cataphracts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-70676a192a74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) · [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) · [Media](/Tarnholm/ris-wiki/wiki/regions-Media) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Sagartia](/Tarnholm/ris-wiki/wiki/regions-Sagartia) · [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)
+[Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kadousia) · [Matiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Matiane) · [Media](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Media) · [Notia Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Parthia) · [Pedias Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedias_Atropatene) · [Rhagiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhagiane) · [Sagartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sagartia) · [Syromedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syromedia) · [Tracheia Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tracheia_Atropatene)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 _2022-02-14 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942903319028973598-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903319028973598-rtris-small-separator-small-wide.webp)
 
 "The government under which the Massaliotes live is aristocratic, and of all aristocracies theirs is the best ordered" – Strabo, *The Geography*, 4.1.5
 
@@ -23,15 +23,15 @@ It is not in the nature of modders to cater to fans wishes, but oh well -- the t
 Behold! The extremely interesting little faction of Massalia!
 Isolated from the rest of the Greek world, surrounded by barbarians: the ultimate test for RIS players.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942903865374818356-symbol128-massalia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903865374818356-symbol128-massalia.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942903865374818356-standard-massalia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903865374818356-standard-massalia.webp)
 
 In the midst of Keltike, Massalia stands alone. Your only ally are the Romans, but in their lust for power they may eventually betray you, too. The various Gauls to the North are a threat not only to you, but also to your colonies such as Emporion. You may choose to unite them into a small Phokaian Empire, or expand overseas.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942903984581140552-map.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903984581140552-map.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942903984581140552-advisors2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903984581140552-advisors2.webp)
 
 And as a special treat, we present to you the Massaliote Thorakitai!
 
@@ -47,11 +47,11 @@ The city-state of Massalia, however, founded around 600 BC by Phokaian coloniser
 At the height of its power in the middle of the first century BC, Massalia’s population is estimated to have been around 20,000 people; with a force of at most 6,000 men that could be mobilized for defence, even less for potential offensive military campaigns.
 Until the appearance of the Romans in the Rhône basin, Massalia’s focus had been much more naval-oriented and defensive (Dietler, Archaeologies of Colonialism, p. 189). By the second half of the 2nd century BC, Massalia increasingly called the Romans for assistance in its wars against the “Barbarians”, resulting in the establishment of the Roman province of Gallia Narbonensis in 118 BC (Cic. Font. 5,13; Vell. Pat. I, 15, 5). During the civil war between Pompey and Caesar, Massalia sided with the Senate, thereby provoking a lengthy siege by Caesar in 49 BC (Caes. Civ. 2, 22).  The city was overcome after a long fight, yet Caesar acknowledged its autonomy, and it remained a free city well into the imperial period (Strab. IV, 1, 5).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942905025523482715-20220212130712-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942905025523482715-20220212130712-1.webp)
 
 And this is all for today's Dev Diary. Hope you have enjoyed it as much as our historians researching it! 
 Be sure to let us know in the a channel
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942905291169742888-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942905291169742888-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

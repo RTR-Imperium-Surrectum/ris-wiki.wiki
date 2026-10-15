@@ -1,8 +1,8 @@
 # Mercenary Galatian Skirmishers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_skirmishers_info.png" alt="Mercenary Galatian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_skirmishers.png" alt="Mercenary Galatian Skirmishers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_skirmishers_info.png" alt="Mercenary Galatian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_skirmishers.png" alt="Mercenary Galatian Skirmishers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -86,18 +86,18 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **2,303–2,579 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+**Mercenary pools:** [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia) · [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center)
 
-![Where Mercenary Galatian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-47d79256a3b9.webp)
+![Where Mercenary Galatian Skirmishers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-47d79256a3b9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+[Anatolike Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trokmia)
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Caledonian Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman_info.png" alt="Mercenary Caledonian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caledonian_swordsman.png" alt="Mercenary Caledonian Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caledonian_swordsman_info.png" alt="Mercenary Caledonian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caledonian_swordsman.png" alt="Mercenary Caledonian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -87,16 +87,16 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **13 regions**, at **3,491 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Caledonia](/Tarnholm/ris-wiki/wiki/mercenaries-caledonia)
+**Mercenary pool:** [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-caledonia)
 
-![Where Mercenary Caledonian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ba65dc57e91a.webp)
+![Where Mercenary Caledonian Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ba65dc57e91a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 13 regions where this unit appears in a mercenary pool</summary>
 
-[Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) · [Carnonacaea-Ceronia](/Tarnholm/ris-wiki/wiki/regions-Carnonacaea-Ceronia) · [Cornavia](/Tarnholm/ris-wiki/wiki/regions-Cornavia) · [Damnonia](/Tarnholm/ris-wiki/wiki/regions-Damnonia) · [Epidia](/Tarnholm/ris-wiki/wiki/regions-Epidia) · [Haemodae](/Tarnholm/ris-wiki/wiki/regions-Haemodae) · [Hebudes](/Tarnholm/ris-wiki/wiki/regions-Hebudes) · [Lugia-Decantaea](/Tarnholm/ris-wiki/wiki/regions-Lugia-Decantaea) · [Novantaea-Selgovaea](/Tarnholm/ris-wiki/wiki/regions-Novantaea-Selgovaea) · [Orcades](/Tarnholm/ris-wiki/wiki/regions-Orcades) · [Smertaea-Caerenia](/Tarnholm/ris-wiki/wiki/regions-Smertaea-Caerenia) · [Taexalia](/Tarnholm/ris-wiki/wiki/regions-Taexalia) · [Vacomagia](/Tarnholm/ris-wiki/wiki/regions-Vacomagia)
+[Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia) · [Carnonacaea-Ceronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carnonacaea-Ceronia) · [Cornavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cornavia) · [Damnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damnonia) · [Epidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epidia) · [Haemodae](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haemodae) · [Hebudes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hebudes) · [Lugia-Decantaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lugia-Decantaea) · [Novantaea-Selgovaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Novantaea-Selgovaea) · [Orcades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orcades) · [Smertaea-Caerenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Smertaea-Caerenia) · [Taexalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taexalia) · [Vacomagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vacomagia)
 
 </details>
 

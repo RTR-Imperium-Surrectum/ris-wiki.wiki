@@ -1,8 +1,8 @@
 # Mercenary Achaian Peltasts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_peltast_info.png" alt="Mercenary Achaian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_peltast.png" alt="Mercenary Achaian Peltasts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_peltast_info.png" alt="Mercenary Achaian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_peltast.png" alt="Mercenary Achaian Peltasts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,18 +97,18 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **8 regions**, at **2,819–3,157 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+**Mercenary pools:** [Achaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pergamon_merc_center)
 
-![Where Mercenary Achaian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f06a0113d625.webp)
+![Where Mercenary Achaian Peltasts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f06a0113d625.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).
+Some pools additionally restrict it to [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon).
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia)
+[Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Sikyonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikyonia)
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Bithynian Thureophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="Mercenary Bithynian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi.png" alt="Mercenary Bithynian Thureophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="Mercenary Bithynian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_bithynian_thureophoroi.png" alt="Mercenary Bithynian Thureophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -109,18 +109,18 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **6 regions**, at **2,547–2,853 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-bithynia) · [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center)
 
-![Where Mercenary Bithynian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bf19fe518f74.webp)
+![Where Mercenary Bithynian Thureophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bf19fe518f74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)
+[Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bithynia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hellenike Mariandynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hypios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hypios) · [Notia Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bithynia)
 
 </details>
 

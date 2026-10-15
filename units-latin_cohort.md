@@ -1,10 +1,10 @@
 # Latin Cohort
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Becomes a newer unit with [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)
+**Reforms:** Unlocked by [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) · Older units become this one with [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) · No longer recruitable after [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Becomes a newer unit with [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms)
 
 ## Stats
 
@@ -87,16 +87,16 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Latin Cohort can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
+![Where Latin Cohort can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Latin](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
+| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

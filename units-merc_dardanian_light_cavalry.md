@@ -1,8 +1,8 @@
 # Mercenary Dardanian Light Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dardanian_light_cavalry_info.png" alt="Mercenary Dardanian Light Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dardanian_light_cavalry.png" alt="Mercenary Dardanian Light Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_light_cavalry_info.png" alt="Mercenary Dardanian Light Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_light_cavalry.png" alt="Mercenary Dardanian Light Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,16 +95,16 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **3,483 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Paionia](/Tarnholm/ris-wiki/wiki/mercenaries-paionia)
+**Mercenary pool:** [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paionia)
 
-![Where Mercenary Dardanian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-51a02f4e02bb.webp)
+![Where Mercenary Dardanian Light Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-51a02f4e02bb.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
+[Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Naissitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naissitania) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
 

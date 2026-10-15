@@ -10,13 +10,13 @@ The RIS team is happy to have @Genava55 among us as an expert on all things Celt
 
 I gladly give the word to Genava from here, join me and enjoy our expedition in Caesar’s footsteps!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021521874687119420-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021521874687119420-unknown.webp)
 
 **Arverni**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021521956014665788-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021521956014665788-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021521987690057758-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021521987690057758-unknown.webp)
 
 The Arverni were a powerful nation, mostly known due to its final days under the coalition of Vercingetorix, an Arvernian aristocrat revolting against Julius Caesar during his conquest. Vercingetorix and his father Celtillus were the last known members of a monarchic family, from whom Bituit and Luernos were the first mentioned kings in the classical literature. The powerful monarchy of the Arverni is contrasting with the aristocratic governments of their neighbours, notably the Aedui. This monarchic regime will be an important feature in future releases, as it will shape how the player will play the faction.
 
@@ -26,15 +26,15 @@ The faction symbol is based on a particular kind of painted ceramics popular dur
 
 The Arverni established an influential hegemony over most of their neighbours, the Vellavi were originally incorporated in their nation according to Strabo and the Gabali have been their clients according to Caesar. During the war the Romans waged against the Salluvii between 122 and 120 BC, the Arverni took the side of the natives, as they were allied to the Allobroges who were themselves allied to the Salluvii. The Romans faced an impressive coalition, composed of the Allobroges, the Salluvi, the Arverni and their allies the Ruteni. They faced Quintus Fabius Maximus and Cnaeus Domitius Ahenobarbus during at least two battles. This war had deep consequences in Gaul, as it destabilized two powerful nations just a few years before the invasion of the Cimbri.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522172264583329-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522172264583329-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522249913737397-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522249913737397-unknown.webp)
 
 **Aedui**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522342972760074-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522342972760074-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522374832685237-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522374832685237-unknown.webp)
 
 The Aedui are famous for their early alliance with Rome. They even called themselves brothers of the Romans. Prior to the Gallic Wars, the Aedui had the hegemony over most of Gaul and were able to impose their will on multiple nations. Their power seems to have risen after the defeat of the Allobroges and of the Arverni by the Romans during the campaign of Gnaeus Domitius Ahenobarbus at the end of the 2nd century BC. Although their new situation antagonized the Sequani who waged war against them and called the Suebi to join in order to stand a chance against their hegemony.
 
@@ -46,15 +46,15 @@ According to Caesar, the Ambarres, a neighbouring tribe of the Aedui, shared the
 
 The government of the Aedui is one of the better known from the classical sources, as Caesar provides multiple details about it in his account of the Gallic Wars. The power was held mostly by the Aeduian senate and it elected the magistrate ruling the nation. The Vergobret held the authority in society and choose the supreme commander leading the army. Although the Vergobret was powerful, his power was not absolute. He was forbidden to leave the territory and he could keep his position only for a year.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522533947809803-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522533947809803-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522570572480563-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522570572480563-unknown.webp)
 
 **Allobroges**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522662373195826-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522662373195826-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522692094042162-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522692094042162-unknown.webp)
 
 They were a rich people who controlled the Rhone between Lake Geneva and Grenoble. The Allobroges really entered history when in 218 BC Hannibal arbitrated an internal conflict between Brancos and his brother. Each claimed to be the legitimate king of the Allobroges. Brancos will provide help to the Carthaginians, but not being unanimous, a part of the Allobroges will try to forbid the passage of the Alps to the Carthaginians. 
 
@@ -64,15 +64,15 @@ The Allobroges, as their name indicates, are a people who recently settled in th
 
 The symbol of the faction is a reference to the anthropomorphic daggers of which a specimen was found on the territory of the Allobroges. These daggers are interpreted as symbols of authority, just like the torc.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522803339558963-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522803339558963-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522843881705502-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522843881705502-unknown.webp)
 
 **Belgae**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522926408835154-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522926408835154-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021522962496639166-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021522962496639166-unknown.webp)
 
 The mighty and brave Belgae are a well-known people and probably a lot of players are looking forward to play them in the campaign. It has been chosen to depict them through the tribes of the Bellovaci, Ambiani, Viromandui, Atrebates and Suessiones. If you are wondering why the Belgae are starting in a territory equivalent to modern Picardy in Northern France, and not in modern Belgium, this is due to a long misunderstanding. The modern nation of Belgium has nothing to do with the original Belgium described by the classical sources, as the name of that nation has been created mostly to separate themselves from the French (identified with the Gauls) and from the Germans and Dutch (identified with the Germanic people). Caesar in his account describes a large ensemble of people under the collective name Belgae, but at several points of his work, he describes a precise region called Belgium centred around the tribes mentioned above.
 
@@ -82,14 +82,14 @@ It has been chosen to represent the Belgae as a newly formed political entity ap
 
 The faction symbol is a reference to a particular coin minted during the 1st century BC and used extensively in Northern and North-Eastern Gaul.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021523122228318268-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021523122228318268-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021523157611454564-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021523157611454564-unknown.webp)
 
 That's all we have prepared for this Dev Diary, but stay tuned - more is to come very shortly!
 
 Please let us know what you think in the a channel channel. We know that many of you have since long fallen in love with Rome. Has this wonderful tale from the depths of Gaul made your reconsider your Caesarian sympathies? Will you join the proper masters of metalworking, and put his conquests to a deserved halt?!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1021523623871250472-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1021523623871250472-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

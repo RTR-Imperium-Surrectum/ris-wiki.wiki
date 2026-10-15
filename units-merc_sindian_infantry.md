@@ -1,8 +1,8 @@
 # Mercenary Sindian Infantry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sindian_infantry_info.png" alt="Mercenary Sindian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sindian_infantry.png" alt="Mercenary Sindian Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sindian_infantry_info.png" alt="Mercenary Sindian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sindian_infantry.png" alt="Mercenary Sindian Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -101,16 +101,16 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **2,572 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Sindike](/Tarnholm/ris-wiki/wiki/mercenaries-sindike)
+**Mercenary pool:** [Sindike](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sindike)
 
-![Where Mercenary Sindian Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9fc61c35c958.webp)
+![Where Mercenary Sindian Infantry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9fc61c35c958.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 4 regions where this unit appears in a mercenary pool</summary>
 
-[Aspourgiania](/Tarnholm/ris-wiki/wiki/regions-Aspourgiania) · [Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike)
+[Aspourgiania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspourgiania) · [Korokondamitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sindike)
 
 </details>
 

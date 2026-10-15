@@ -1,8 +1,8 @@
 # Saka Noble Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers_info.png" alt="Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="Saka Noble Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roxolanian_lancers_info.png" alt="Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roxolanian_lancers.png" alt="Saka Noble Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
@@ -83,16 +83,16 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) · [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) · [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha) · [Saka](/Tarnholm/ris-wiki/wiki/factions-saka)
+[Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi) · [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) · [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) · [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

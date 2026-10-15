@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![The Gracchan Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/marian_reform.png)
+![The Gracchan Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
 
 </div>
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 > Tiberius Gracchus, as Tribune of the Plebs sought to heal the growing divide in the Republic by passing the Lex Agraria. This land reform aimed to confiscate excess public lands hoarded by the elite and redistribute them to Rome's landless citizens and impoverished veterans. 
 > 
@@ -24,20 +24,20 @@ Checked at the start of each turn, all of these hold:
 
 - it is turn 100 (246 BC) or later
 - a 35% chance each time it is checked
-- [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened
-- at least 5 of these buildings stand in settlements held by [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
+- [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) has happened
+- at least 5 of these buildings stand in settlements held by [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
 - then a further 35% chance
 
 The game checks this at the end of every round.
 
-Comes after: [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms).
+Comes after: [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms).
 
-Opens the way to: [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms), [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+Opens the way to: [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms), [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 
 **Message only.** It unlocks, retires and converts no units.
 
-Its only effect is that [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) and [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics) wait for it.
+Its only effect is that [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) and [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics) wait for it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

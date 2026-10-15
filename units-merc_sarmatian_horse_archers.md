@@ -1,8 +1,8 @@
 # Mercenary Sarmatian Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sarmatian_horse_archers_info.png" alt="Mercenary Sarmatian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sarmatian_horse_archers.png" alt="Mercenary Sarmatian Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sarmatian_horse_archers_info.png" alt="Mercenary Sarmatian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sarmatian_horse_archers.png" alt="Mercenary Sarmatian Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,18 +84,18 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **15 regions**, at **4,372–4,885 dn** to hire and **1–2 experience**.
 
-**Mercenary pools:** [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Sarmatia](/Tarnholm/ris-wiki/wiki/mercenaries-sarmatia)
+**Mercenary pools:** [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Sarmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sarmatia)
 
-![Where Mercenary Sarmatian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-301d90982592.webp)
+![Where Mercenary Sarmatian Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-301d90982592.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
+Some pools additionally restrict it to [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan).
 
 <details>
 <summary>The 15 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) · [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) · [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Iaxamataia](/Tarnholm/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) · [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) · [Thyssagetaia-Iyrkaia](/Tarnholm/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia)
+[Anatolike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Skythia) · [Ano Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aorsia) · [Basilike Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Iaxamataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Oudia-Orgasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Perierbidia) · [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania) · [Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene) · [Thyssagetaia-Iyrkaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia)
 
 </details>
 

@@ -29,23 +29,23 @@ Today we are showing off another new faction that we are adding to RIS 0.4.0, Sy
 
 Syracuse finds itself in a dangerous position. With the new power of Rome to the North, its ancient foe Carthage to the West and with rogue mercenaries running riot in Messana and Rhegion, there are plenty of threats around. But maybe this grave situation can become an opportunity for expansion. Will you strike first and terrorise your enemies? Will you crush your Carthaginian rivals and finally expell them from Sicily? You can choose to go down the historical route and ally yourself with Rome as Hieron II did, or you can try and emulate Dionysios I and Agathokles in expanding into Italy. The choice is yours, and with formidable cavalry and a diverse selection of mercenaries, Syracuse shall rule the battlefields!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/940582502429519945-unknown-removebg-preview.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582502429519945-unknown-removebg-preview.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/940582502429519945-standard-syracuse-removebg-preview.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582502429519945-standard-syracuse-removebg-preview.webp)
 
 Syracuse starts with just a single city, but what a city it is!
 The city of Syracuse is the crown jewel of Sicily and both Carthage and Rome look at it with envy. As Syracuse you will have to defend yourself against these mighty powers. Will you play them against each other or will you take your rightful land through raw Greek military power alone?
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/940582584365252628-20220207182301-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582584365252628-20220207182301-1.webp)
 
 Known for its masterful defence Syracuse gets additional bonuses when besieged.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/940582635552522241-20220207182357-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582635552522241-20220207182357-1.webp)
 
 We know many of you will find Syracuse an excellent addition to our map making the war for Sicily yet more a struggle for the powers involved!
 
 This was all we had to show for this time, but rest assure more is on its way as we come ever closer to our next release.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/940582728439586897-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582728439586897-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

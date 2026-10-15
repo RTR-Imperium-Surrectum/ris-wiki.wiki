@@ -1,8 +1,8 @@
 # Mercenary Maeotian Mounted Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_maeotian_mounted_archers_info.png" alt="Mercenary Maeotian Mounted Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_maeotian_mounted_archers.png" alt="Mercenary Maeotian Mounted Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_maeotian_mounted_archers_info.png" alt="Mercenary Maeotian Mounted Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_maeotian_mounted_archers.png" alt="Mercenary Maeotian Mounted Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,16 +95,16 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **2 regions**, at **4,839 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Maiotia](/Tarnholm/ris-wiki/wiki/mercenaries-maiotia)
+**Mercenary pool:** [Maiotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-maiotia)
 
-![Where Mercenary Maeotian Mounted Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7faabc453e52.webp)
+![Where Mercenary Maeotian Mounted Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7faabc453e52.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 2 regions where this unit appears in a mercenary pool</summary>
 
-[Maiotis](/Tarnholm/ris-wiki/wiki/regions-Maiotis) · [Tanaitis](/Tarnholm/ris-wiki/wiki/regions-Tanaitis)
+[Maiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maiotis) · [Tanaitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tanaitis)
 
 </details>
 

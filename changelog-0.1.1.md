@@ -1,6 +1,6 @@
 # RIS 0.1.1
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.1.0](/Tarnholm/ris-wiki/wiki/changelog-0.1.0) · newer: [0.1.2](/Tarnholm/ris-wiki/wiki/changelog-0.1.2)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.1.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.0) · newer: [0.1.2](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.2)
 
 ## What's Changed (v. 0.1.1)
 
@@ -18,7 +18,7 @@
 5. Rebalanced unit stats and costs, and mount stats, for a more realistic experience.
 
 6. Changed some city garrisons to improve campaign balance.
-   - Getia was given to the [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) to improve their campaign performance.
+   - Getia was given to the [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae) to improve their campaign performance.
    - Altered the peasant unit to be extremely expensive to recruit to prevent AI using it for army composition, but allow for it to spawn during revolt and prevent CTDs.
 
 7. Added RS2 animations.

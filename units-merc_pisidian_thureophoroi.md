@@ -1,8 +1,8 @@
 # Mercenary Pisidian Thureophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pisidian_thureophoroi_info.png" alt="Mercenary Pisidian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pisidian_thureophoroi.png" alt="Mercenary Pisidian Thureophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_thureophoroi_info.png" alt="Mercenary Pisidian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_thureophoroi.png" alt="Mercenary Pisidian Thureophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,18 +95,18 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **13 regions**, at **3,190–3,573 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Athens](/Tarnholm/ris-wiki/wiki/mercenaries-athens_merc_center) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Pisidia](/Tarnholm/ris-wiki/wiki/mercenaries-pisidia)
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-athens_merc_center) · [Boeotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-boeotia) · [Pisidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pisidia)
 
-![Where Mercenary Pisidian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b5ff2949489f.webp)
+![Where Mercenary Pisidian Thureophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b5ff2949489f.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 13 regions where this unit appears in a mercenary pool</summary>
 
-[Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Etennia-Kotennia](/Tarnholm/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Paroreia Pisidia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos) · [Pisidia](/Tarnholm/ris-wiki/wiki/regions-Pisidia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+[Attike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Attike) · [Boiotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boiotia) · [Etennia-Kotennia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eurymedoneia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hesperos Pisidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Kibyratis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kibyratis) · [Milyas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Milyas) · [Paroreia Pisidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Petnelissos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Petnelissos) · [Pisidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pisidia) · [Poimandris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poimandris) · [Thebai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thebai)
 
 </details>
 

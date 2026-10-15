@@ -1,8 +1,8 @@
 # Mercenary Rhodian Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites_info.png" alt="Mercenary Rhodian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_rhodian_hoplites.png" alt="Mercenary Rhodian Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_rhodian_hoplites_info.png" alt="Mercenary Rhodian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_rhodian_hoplites.png" alt="Mercenary Rhodian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **3 regions**, at **3,414 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center)
+**Mercenary pools:** [Dorian Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-rhodes_merc_center)
 
-![Where Mercenary Rhodian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-92f5195f96ba.webp)
+![Where Mercenary Rhodian Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-92f5195f96ba.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>
 
-[Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) · [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)
+[Kos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kos) · [Notios Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhodos)
 
 </details>
 

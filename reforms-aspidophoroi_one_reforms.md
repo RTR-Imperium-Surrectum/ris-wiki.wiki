@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks1_reform.png)
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks1_reform.png)
 
 </div>
 
-**Who gets it:** [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) and [Messene](/Tarnholm/ris-wiki/wiki/factions-messene)
+**Who gets it:** [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos), [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis), [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa), [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) and [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene)
 
 > Chairete, noble citizens! We have received word that other Greek cities have started equipping some of their cavalrymen with shields…
 > 
@@ -30,12 +30,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos), [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis), [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa), [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis), [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos), [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis), [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa), [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis), [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

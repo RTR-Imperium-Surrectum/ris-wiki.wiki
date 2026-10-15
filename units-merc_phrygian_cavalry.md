@@ -1,8 +1,8 @@
 # Mercenary Phrygian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phrygian_cavalry_info.png" alt="Mercenary Phrygian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phrygian_cavalry.png" alt="Mercenary Phrygian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_phrygian_cavalry_info.png" alt="Mercenary Phrygian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_phrygian_cavalry.png" alt="Mercenary Phrygian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -89,16 +89,16 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **3,049 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia)
+**Mercenary pool:** [Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-phrygia)
 
-![Where Mercenary Phrygian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-77212709f5ad.webp)
+![Where Mercenary Phrygian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-77212709f5ad.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) · [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/Tarnholm/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/Tarnholm/ris-wiki/wiki/regions-Megale_Phrygia) · [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) · [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) · [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)
+[Aizanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Phrygia) · [Charonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Phrygia) · [Mlaundos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mlaundos) · [Orgasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orgasia) · [Paroreia Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Pessinountis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia)
 
 </details>
 

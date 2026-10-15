@@ -1,16 +1,16 @@
 # Gaetulia
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Gaetulia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gaetulia.webp)
+![Map of Gaetulia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Gaetulia.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**, held at the campaign start by [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
+**Its settlement is [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**, held at the campaign start by [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
-**People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Horses ×3, Livestock ×2, Wild Animals
+**People:** [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Horses ×3, Livestock ×2, Wild Animals
 
 </div>
 
@@ -20,20 +20,20 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/Tarnholm/ris-wiki/wiki/goods-horses) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% |
-| Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
-| Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
-| Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) 100% |
+| Fertility | [**2** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-2) |
+| Terrain | [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) |
+| Climate | [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (2)</summary>
@@ -42,8 +42,8 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) |
-| Cultural homeland | [Musulamian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#musulamian) |
+| Recruitment zones | [Numidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#numidian) |
+| Cultural homeland | [Musulamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#musulamian) |
 
 </details>
 
@@ -51,18 +51,18 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Gaetulia can raise these 6 units here. A faction with one of them on its own roster raises it that way instead.
 
-**[Numidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian)** (6 units)
+**[Numidian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#numidian)** (6 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Numidian Archers](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Numidian Cavalry](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Numidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Numidian Light Infantry](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Numidian Royal Cavalry](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Numidian Slingers](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_archers) | [Numidian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_archers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_cavalry) | [Numidian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_cavalry) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_javelinmen) | [Numidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_javelinmen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_light_infantry) | [Numidian Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_light_infantry) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_royal_cavalry) | [Numidian Royal Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_royal_cavalry) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_slingers) | [Numidian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_slingers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

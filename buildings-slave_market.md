@@ -1,6 +1,6 @@
 # Slave Market
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_trader.png" alt="" width="56"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slave_market.png" alt="" width="56"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_trader.png" alt="" width="56"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_market.png" alt="" width="56"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Slave Trader (Urban)
 
-![Slave Trader (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__slave_trader.png)
+![Slave Trader (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__slave_trader.png)
 
 **Where people come cheaper than a good pair of sandals and twice as useful.**
 
@@ -37,10 +37,10 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -49,7 +49,7 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 
 ## Slave Auction (Urban)
 
-![Slave Auction (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__slave_market.png)
+![Slave Auction (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__slave_market.png)
 
 **Need some more hands for that? Why not buy some.**
 
@@ -74,10 +74,10 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -86,7 +86,7 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 
 ## Slave Trading Hub (Urban)
 
-![Slave Trading Hub (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__forum.png)
+![Slave Trading Hub (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__forum.png)
 
 _The game ships no picture of its own for this level and shows the Forum picture instead._
 
@@ -112,10 +112,10 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
-- No [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade)
+- No [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -128,7 +128,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 
 </details>
 
@@ -138,7 +138,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Slave Trader (Urban) or above | +1, +2 | 60–100% |
-| [Small Estate](/Tarnholm/ris-wiki/wiki/traits-s#small-estate) | Slave Trader (Urban) or above | +3 | 100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Slave Trader (Urban) or above | +1, +2 | 60–100% |
+| [Small Estate](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#small-estate) | Slave Trader (Urban) or above | +3 | 100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Bosporan Thureos Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+![Bosporan Thureos Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
 
 </div>
 
-**Who gets it:** [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
+**Who gets it:** [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan)
 
 > Hail, Archon of Pantikapaion and Phanagoreia and Basileios of the Kimmerian Bosporos! A military innovation has occurred in your realm. Our horsemen have tested the oval Celtic shield, and they are pleased with the results. You may now recruit new cavalry units equipped with the Thureos from the royal barracks. May Herakles lead us to victory!
 
 ## How to get it
 
-It fires when a settlement held by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 _2026-07-01 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521900680351322134-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521900680351322134-image.webp)
 
 Hello everyone and welcome back to a new Developer Diary. Since last time we presented the Early Roman roster, it is time to talk about the first reform you will experience when playing the Romans: The Polybian reforms.
 The Roman army of Polybios' time is probably the best understood army system of the Roman Republic. Never before and never again do we get such a clear-cut explanation on how the Roman army is levied, organised and armed. In addition to that, it is from an outsider’s perspective, the Greek hostage turned pro-Roman (or rather pro-Scipio) historian Polybios of Megalopolis (ca. 200–120 BC), trying to explain this special system to his Greek readers in all the depth it deserves. At his time of writing, the 160s-150s BC presumably, the Roman army has crushed the hegemons of Greece and Asia, the Antigonids and Seleucids respectively, in several wars with minimal losses, reordered the political situation of the Eastern Mediterranean and have become the arbiters of Greek foreign politics. Polybios’ work is not just a chronological retelling of Rome’s rise to power, it is an analysis of the Roman state – and thus its army – and how this system led to Roman rule over basically most of the Mediterranean by the middle of the 2nd century BC. 
@@ -19,28 +19,28 @@ VI.22.
 > [1] The youngest soldiers [*νεωτάτοις / neotatois*] are ordered to carry a sword [*μάχαιραν / machairan*], light javelins [*γρόσφους / grosphous*], and a parma shield [*πάρμην / parmen*]. [2] The parma [*πάρμη / parmen*] is strongly made and sufficiently large to afford protection, being circular and measuring three feet in diameter. [3] They also wear a plain helmet [*λιτῷ περικεφαλαίῳ / lito perikephalaio*] and sometimes cover it with a wolf's skin [*λυκείαν / lykeian*] or something similar both to protect and to act as a distinguishing mark by which their officers [*ἡγεμόσι / hegemosi*] can recognize them and judge if they fight pluckily or not. [4] The wooden shaft of the javelin [*γρόσφων / grosphon*] measures about two cubits in length and is about a finger's breadth in thickness; its head is a span long hammered out to such a fine edge that it is necessarily bent by the first impact, and the enemy is unable to return it. If this were not so, the missile [*βέλος / belos*] would be available for both sides.
 By Polybios’ time of writing, the velites have probably replaced what Livy (VIII.8) called the “leves” and “rorarii” (see the last Dev Diary). Polybios still refers to the light armed of the Romans in the first 5 books as “*akontistai*” – javelinmen, but the terminology shifts with this contemporary description of the Roman army. He will continue calling them “grosphomachoi” in all subsequent events of the 2nd Punic War and thereafter, coinciding with the velites reform at the battle of Capua 211 BC that Livy describes. Some of them wear wolf pelts to stand out in battle and draw attention of their superiors, the rest wear “plain helmets” though it’s up to interpretative freedom what this means; as is what other 'similar' decoration to wolf pelts he refers to. We went with helmets that don’t have the feather decorations of the heavy infantry.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901346037432613-20260701181448-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901346037432613-20260701181448-1.webp)
 
 VI.23 
 > [1] The next in seniority called hastati [*ἁστάτοις / hastatois*] are ordered to wear a complete panoply [*πανοπλίαν / panoplian*]. [2] The Roman panoply consists firstly of an oblong shield [*θυρεός / thureos*], the convex surface which measures two and a half feet in width and four feet in length, the thickness at the rim being a palm's breadth, [3] It is made of two planks glued together, the outer surface being then covered first with canvas and then with calf-skin. [4] Its upper and lower rims are strengthened by an iron edging which protects it from descending blows and from injury when rested on the ground. [5] It has an iron boss fixed to it which turns aside the more formidable blows of stones, pikes, and heavy missiles in general. 
 > [6] Besides the oblong shield [*θυρεῷ / thureo*] they also carry a sword [*μάχαιρα / machaira*], hanging on the right thigh and called an ‘Iberian’ [*Ἰβηρικήν / Iberiken*]. [7] This is excellent for thrusting, and both of its edges cut effectually, as the blade is very strong and firm. [8] In addition they have two pila [*ὑσσοὶ δύο / hyssoi duo*], a brass helmet [*περικεφαλαία χαλκῆ / perikephalaia chalke*], and a shin-guard [*προκνημίς / proknemis*]. The pila [*ὑσσῶν / hysson*] are of two sorts—stout and fine. […] [12] Finally they wear as an ornament a crown [*στεφάνῳ / stephano*] of feathers with three upright red [*φοινικοῖς / phoinikois*] or black [*μέλασιν / melasin*] feathers [*πτεροῖς / pterois*] [13] about a cubit in height, the addition of which on the head surmounting their other arms is to make every man look twice his real height, and to give him a fine appearance, such as will strike terror into the enemy. [14] The common soldiers wear in addition a breastplate of brass [*χάλκωμα / chalkoma*] a span square, which they place in front of the heart and call the heart-protector [*καρδιοφύλακα / kardiophylaka*] this completing their accoutrements;
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901507463741460-20260701181324-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901507463741460-20260701181324-1.webp)
 
 This is the famed equipment of the hastati everyone knows ever since booting up Rome Total War for the first time. There is not much to add to the equipment themselves, except which visual elements helped us determine the look. The “crown” of feathers on the helmet was for a long time interpreted as the feathers coming out of the knob of the Montefortino helmet, like a flower bouquet. From numerous depictions and also now the occasional findings, we can determine that this interpretation is wrong. Similar to what we already knew about the Samnite way of attaching feathers to their helmets, the Romans had a metal crest with three small tubes, which was attached to the knob. These held the feathers. Numerous depictions on Roman rams, Paestum wall paintings and a tablet of Entella dedicated to the Romans confirm that this construction must have been in place by the early 3rd century BC at least.
 
 Images from: Francesco Galluccio: Gli Elmi di Tipo Montefortino con Decorazioni Apicali dal Mare di Sicilia (2023):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901741581533354-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901743242215455-1521901741581533354-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901742093242659-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901743242215455-1521901742093242659-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901743242215455-1521901742894350346-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901743242215455-1521901742894350346-image.webp)
 
 The *kardiophylax* is still a mystery to us. It is usually interpreted as a simple bronze sheet attached to the breast with leather straps. This is not necessarily wrong. Still, we went with the elaborate muscle-shaped *kardiophylakes* depicted on Campanian wall paintings and pottery. Though it may go a little bit beyond of what Polybios describes, it still remains the closest evidence from a visual point of view. The metal attachments offer more protection to the shoulders and sides than leather straps and make this whole construction into something moreso resembling a tube and yoke cuirass rather than just a flat and ineffective metals sheet protecting a very small area.
 Image: Campanian Wall painting from Nola, ca. 4th century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521901820497363277-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521901820497363277-image.webp)
 
 The “shin-guard” – *proknemis* – is in singular. This leads to the common interpretation of the Romans wearing only one greave and we adhered to that *communis opinio*. It is still somewhat debatable, on which leg this greave was worn or if *proknemis* may just refer to “leg protection” in a general sense and could still imply more than one, but since a decision had to be made, we went with the most common one, and attached one greave to the leading leg. 
 The following section might be a bit surprising to some of you:
@@ -50,18 +50,18 @@ This is all we get on those soldier types. Both are usually interpreted with jus
 
 Principes:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521902046700240936-20260701181106-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521902046700240936-20260701181106-1.webp)
 
 Triarii:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521902279320539329-20260701175225-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521902279320539329-20260701175225-1.webp)
 
 Now, we’ll look at the cavalry of the Romans at the time of Polybios: 
 VI.25:
 > Similarly they divide the cavalry into ten squadrons [*ἴλας δέκα / ilas deka*], and from each they select three cavalry officers [*ἰλάρχας / ilarchas*], who each select a rearguard officer [*οὐραγούς / ouragous*]. The cavalry officer first elected commands the squadron, the other two have the rank of decuriones [*δεκαδάρχων / dekadarchon*]: a name indeed which applies to all alike. If the first cavalry officer is not on the field, the second takes command of the squadron. The armour of the cavalry is very like that in Greece. […] Wherefore, as experience showed them the uselessness of [their old arms], they lost no time in changing to the Greek fashion of arms: the advantages of which were, first, that men were able to deliver the first stroke of their lance-head with a good aim and effect, because the shaft from the nature of its construction was steady and not quivering; and, secondly, that they were able, by reversing the lance, to use the spike at the buttend for a steady and effective blow. And the same may be said about the Greek shields [*θυρεῶν / thureon*]: for, whether used to ward off a blow or to thrust against the enemy, they neither give nor bend. When the Romans learnt these facts about the Greek arms they were not long in copying them; for no nation has ever surpassed them in readiness to adopt new fashions from other people, and to imitate what they see is better in others than themselves.
 I skipped the parts that were already included in the last Dev Diary on the early Roman equites. It is clear that the Roman cavalry changed into the appearance of cavalry common to the Mediterranean at the time: heavily armoured, with Greco-Roman equipment, a round shield with spine, like a thureos shield and strong lances.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521902382181515405-20260701172723-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521902382181515405-20260701172723-1.webp)
 
 Last but not least, we shall take a peek at the allies of the Polybian Roman army. On those, our dear author says:
 VI.26
@@ -70,37 +70,37 @@ The “picked” allies of the Romans, most commonly known as “extraordinarii�
 
 Socii cohort:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521902752010338337-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521902752010338337-image.webp)
 
 Socii Extraordinarii:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521902864564486325-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521902864564486325-image.webp)
 
 Extraordinarii Cavalry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521903012774412528-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521903012774412528-image.webp)
 
 And now finally some action shots from the Historical Battle of Kynoskephalai 197 BC, where these units will appear on your side!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521903789257265173-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521903789257265173-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521903840344150016-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521903840344150016-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521903893959671910-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521903893959671910-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521903973722751148-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521903973722751148-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521904035131818145-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904035131818145-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521904101011492945-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904101011492945-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521904128727584940-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904128727584940-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521904174026194994-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904174026194994-image.webp)
 
 This concludes our Developer Diary for today! 
 Discuss your thoughts and questions in a channel and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1521904587387441373-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904587387441373-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

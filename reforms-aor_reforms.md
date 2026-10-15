@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military innovations have arrived!](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
 
 </div>
 
@@ -24,28 +24,28 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai) | any faction in its recruitment area |
-| [Aitolian Thorakitai](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | any faction in its recruitment area |
-| [Ambrakiote Phalangites](/Tarnholm/ris-wiki/wiki/units-ambrakiote_phalangites) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon), [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
-| [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi) | any faction in its recruitment area |
-| [Deuteroi](/Tarnholm/ris-wiki/wiki/units-deuteroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon), [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) |
-| [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | any faction in its recruitment area |
-| [Iapodian Swordsmen](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | any faction in its recruitment area |
-| [Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | any faction in its recruitment area |
-| [Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) | any faction in its recruitment area |
-| [Libyan Phalangites](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon), [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
-| [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | any faction in its recruitment area |
-| [Outsider Slinger Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble) | any faction in its recruitment area |
-| [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | any faction in its recruitment area |
-| [Syracusan Thorakitai](/Tarnholm/ris-wiki/wiki/units-syracusan_thorakitai) | any faction in its recruitment area |
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | any faction in its recruitment area |
-| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | any faction in its recruitment area |
+| [Achaian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thorakitai) | any faction in its recruitment area |
+| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | any faction in its recruitment area |
+| [Ambrakiote Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ambrakiote_phalangites) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
+| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | any faction in its recruitment area |
+| [Deuteroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-deuteroi) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) |
+| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | any faction in its recruitment area |
+| [Iapodian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iapodian_swordsmen) | any faction in its recruitment area |
+| [Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | any faction in its recruitment area |
+| [Labeataean Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-labeataean_thureophoroi) | any faction in its recruitment area |
+| [Libyan Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-libyan_phalangites) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Massaliote Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-massaliote_thorakitai) | any faction in its recruitment area |
+| [Outsider Slinger Rabble](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-outsider_slinger_rabble) | any faction in its recruitment area |
+| [Pisidian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_thureophoroi) | any faction in its recruitment area |
+| [Syracusan Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | any faction in its recruitment area |
+| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | any faction in its recruitment area |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | any faction in its recruitment area |
 
 **Units already in your armies are converted:**
 
 | Before | After |
 |---|---|
-| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) |
-| [Thracian Peltasts](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Thracian Peltasts (Reform)](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts_reform) |
+| [Achaian Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaian Xystophoroi (Reformed)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_achaian_xystophoroi) |
+| [Thracian Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts) | [Thracian Peltasts (Reform)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts_reform) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

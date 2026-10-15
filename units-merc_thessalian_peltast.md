@@ -1,8 +1,8 @@
 # Mercenary Thessalian Peltasts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thessalian_peltast_info.png" alt="Mercenary Thessalian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thessalian_peltast.png" alt="Mercenary Thessalian Peltasts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thessalian_peltast_info.png" alt="Mercenary Thessalian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thessalian_peltast.png" alt="Mercenary Thessalian Peltasts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -99,16 +99,16 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **7 regions**, at **2,799 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+**Mercenary pool:** [Thessaly](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-thessaly)
 
-![Where Mercenary Thessalian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-07d87060d96d.webp)
+![Where Mercenary Thessalian Peltasts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-07d87060d96d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-[Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-Perrhaibia) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis)
+[Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) · [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Malis-Ainis) · [Pelasgiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Perrhaibia) · [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessaliotis)
 
 </details>
 

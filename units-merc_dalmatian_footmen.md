@@ -1,8 +1,8 @@
 # Mercenary Dalmatian Footmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dalmatian_footmen_info.png" alt="Mercenary Dalmatian Footmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dalmatian_footmen.png" alt="Mercenary Dalmatian Footmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dalmatian_footmen_info.png" alt="Mercenary Dalmatian Footmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dalmatian_footmen.png" alt="Mercenary Dalmatian Footmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **4,125 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Dalmatia](/Tarnholm/ris-wiki/wiki/mercenaries-dalmatia)
+**Mercenary pool:** [Dalmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dalmatia)
 
-![Where Mercenary Dalmatian Footmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ba93517552bd.webp)
+![Where Mercenary Dalmatian Footmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ba93517552bd.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)
+[Daorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epetia-Salonitis) · [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issa) · [Liburnonesoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia) · [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) · [Tragouria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tragouria)
 
 </details>
 

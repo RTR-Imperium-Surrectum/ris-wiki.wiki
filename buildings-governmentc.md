@@ -1,13 +1,13 @@
 # Government (direct rule)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A single-level building: there is nothing to upgrade it into.
 
 
 ## Direct Rule
 
-![Direct Rule](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__gov3.png)
+![Direct Rule](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__gov3.png)
 
 **Direct Rule**
 
@@ -30,7 +30,7 @@ The advantages are the unlocking the full economic potential of the region and r
 **Requirements:** all of these must hold before this level can be built.
 
 - Only one government building allowed
-- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Not Homeland region](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -40,11 +40,11 @@ The advantages are the unlocking the full economic potential of the region and r
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- -2 public order (happiness), only when [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -3 public order (happiness), only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -4 public order (happiness), only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -5 public order (happiness), only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -6 public order (happiness), only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -2 public order (happiness), only when [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -3 public order (happiness), only when [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -4 public order (happiness), only when [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 public order (happiness), only when [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -6 public order (happiness), only when [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 
 </details>
 
@@ -53,57 +53,57 @@ The advantages are the unlocking the full economic potential of the region and r
 <details>
 <summary>Show the 51 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2 to +8
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2 to +8
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2 to +8
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2 to +8
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2 to +8
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2 to +8
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2 to +8
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2 to +8
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2 to +8
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2 to +8
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2 to +8
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2 to +8
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2 to +8
-- [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) +2 to +8
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2 to +8
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2 to +8
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2 to +8
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2 to +8
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2 to +8
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2 to +8
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2 to +8
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2 to +8
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2 to +8
-- [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) +2 to +8
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2 to +8
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2 to +8
-- [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian) +2 to +8
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2 to +8
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2 to +8
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2 to +8
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2 to +8
-- [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) +2 to +8
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2 to +8
-- [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) +2 to +8
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2 to +8
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2 to +8
-- [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) +2 to +8
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2 to +8
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2 to +8
-- [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) +2 to +8
-- [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) +2 to +8
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2 to +8
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2 to +8
-- [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) +2 to +8
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2 to +8
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2 to +8
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2 to +8
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2 to +8
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2 to +8
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2 to +8
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2 to +8
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2 to +8
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +2 to +8
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +2 to +8
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +2 to +8
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +2 to +8
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +2 to +8
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +2 to +8
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +2 to +8
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +2 to +8
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +2 to +8
+- [Cypriot Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cypriot_greek) +2 to +8
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +2 to +8
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2 to +8
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2 to +8
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2 to +8
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2 to +8
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2 to +8
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +2 to +8
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +2 to +8
+- [Indo-Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indo_greek) +2 to +8
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +2 to +8
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +2 to +8
+- [Isaurian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-isaurian) +2 to +8
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +2 to +8
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +2 to +8
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +2 to +8
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +2 to +8
+- [Lycaonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycaonian) +2 to +8
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +2 to +8
+- [Lydian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lydian) +2 to +8
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +2 to +8
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +2 to +8
+- [Mysian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mysian) +2 to +8
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +2 to +8
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +2 to +8
+- [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian) +2 to +8
+- [Pamphylian Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pamphylian_greek) +2 to +8
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +2 to +8
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +2 to +8
+- [Phrygian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phrygian) +2 to +8
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +2 to +8
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +2 to +8
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +2 to +8
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +2 to +8
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +2 to +8
 
 </details>
 
@@ -812,6 +812,6 @@ The advantages are the unlocking the full economic potential of the region and r
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Direct Rule | +1, +2 | 25–100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Direct Rule | +1, +2 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,16 +1,16 @@
 # Lelegia
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Lelegia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lelegia.webp)
+![Map of Lelegia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Lelegia.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Aphrodisias](/Tarnholm/ris-wiki/wiki/settlements-Aphrodisias)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
+**Its settlement is [Aphrodisias](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Aphrodisias)**, held at the campaign start by [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Marble ×3, Timber ×2, Salt, Grapes
+**People:** [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) 60%, [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Marble ×3, Timber ×2, Salt, Grapes
 
 </div>
 
@@ -20,23 +20,23 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="48"> | [**Marble**](/Tarnholm/ris-wiki/wiki/goods-marble) | 3 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/Tarnholm/ris-wiki/wiki/goods-timber) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/Tarnholm/ris-wiki/wiki/goods-salt) | 1 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/Tarnholm/ris-wiki/wiki/goods-wine) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/marble.png" alt="" width="48"> | [**Marble**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-marble) | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/carian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% |
-| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
-| Terrain | [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) |
-| Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
-| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/carian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 40% |
+| Fertility | [**6** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-6) |
+| Terrain | [Plateau](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#plateau) |
+| Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
+| Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
+| River trade | [Navigable river](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (1)</summary>
@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Karian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian), [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
 
 </details>
 
@@ -53,16 +53,16 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Lelegia can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
 
-**[Karian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian)** (4 units)
+**[Karian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian)** (4 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | [Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-karian_heavy_infantry) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Karian Hoplites](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government except Homeland ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | [Karian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-karian_thureophoroi) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government except Homeland ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_heavy_infantry) | [Karian Heavy Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_heavy_infantry) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_hoplites) | [Karian Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_hoplites) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_light_infantry) | [Karian Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_light_infantry) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_thureophoroi) | [Karian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_thureophoroi) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

@@ -1,13 +1,13 @@
 # Retinue: D
 
-[← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries) · [all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **33** retinue members whose name begins with **D**.
-[A](/Tarnholm/ris-wiki/wiki/ancillaries-a) · [B](/Tarnholm/ris-wiki/wiki/ancillaries-b) · [C](/Tarnholm/ris-wiki/wiki/ancillaries-c) · **D** · [E](/Tarnholm/ris-wiki/wiki/ancillaries-e) · [F](/Tarnholm/ris-wiki/wiki/ancillaries-f) · [G](/Tarnholm/ris-wiki/wiki/ancillaries-g) · [H](/Tarnholm/ris-wiki/wiki/ancillaries-h) · [I](/Tarnholm/ris-wiki/wiki/ancillaries-i) · [J](/Tarnholm/ris-wiki/wiki/ancillaries-j) · [K](/Tarnholm/ris-wiki/wiki/ancillaries-k) · [L](/Tarnholm/ris-wiki/wiki/ancillaries-l) · [M](/Tarnholm/ris-wiki/wiki/ancillaries-m) · [N](/Tarnholm/ris-wiki/wiki/ancillaries-n) · [O](/Tarnholm/ris-wiki/wiki/ancillaries-o) · [P](/Tarnholm/ris-wiki/wiki/ancillaries-p) · [Q](/Tarnholm/ris-wiki/wiki/ancillaries-q) · [R](/Tarnholm/ris-wiki/wiki/ancillaries-r) · [S](/Tarnholm/ris-wiki/wiki/ancillaries-s) · [T](/Tarnholm/ris-wiki/wiki/ancillaries-t) · [U](/Tarnholm/ris-wiki/wiki/ancillaries-u) · [V](/Tarnholm/ris-wiki/wiki/ancillaries-v) · [W](/Tarnholm/ris-wiki/wiki/ancillaries-w) · [X](/Tarnholm/ris-wiki/wiki/ancillaries-x) · [Y](/Tarnholm/ris-wiki/wiki/ancillaries-y) · [Z](/Tarnholm/ris-wiki/wiki/ancillaries-z)
+[A](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c) · **D** · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f) · [G](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g) · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w) · [X](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z)
 
 ### Dacian Warlord
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sword_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sword_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
 
 **Effects:** +1 Command, +1 Troop Morale, +1 Infantry Command
 
@@ -16,7 +16,7 @@
 <details>
 <summary>Cultures that never receive it (14)</summary>
 
-[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -25,7 +25,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 100% | is a general · won the battle · the outcome was clear or more decisive · a field battle · battle odds below 1.5 (his strength against the enemy's) · killed at least 45% of the enemy · is not the faction leader · is not the faction heir · belongs to Getae · no one in his faction has [Dacian Warlord](/Tarnholm/ris-wiki/wiki/ancillaries-d#dacian-warlord) · Command 4 or more |
+| after a battle | 100% | is a general · won the battle · the outcome was clear or more decisive · a field battle · battle odds below 1.5 (his strength against the enemy's) · killed at least 45% of the enemy · is not the faction leader · is not the faction heir · belongs to Getae · no one in his faction has [Dacian Warlord](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dacian-warlord) · Command 4 or more |
 
 </details>
 
@@ -33,20 +33,20 @@
 
 ### Damophon
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Sculptor](/Tarnholm/ris-wiki/wiki/ancillaries-s#sculptor), [Specialized Artisan](/Tarnholm/ris-wiki/wiki/ancillaries-s#specialized-artisan).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Sculptor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sculptor), [Specialized Artisan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#specialized-artisan).
 
 **Effects:** +1 Influence, +5 Construction
 
 > An ancient Greek sculptor from Messene, who executed many statues for the people of Messene, Megalopolis, Aegium and other cities of Peloponnesus. His statues were acroliths. Damophon also restored Phidias' statue of the Greek god Zeus, which had been damaged in an earthquake.
 
-Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty).
+Acquisition is tied to the trait: [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty).
 
 <details>
 <summary>How it is gained: when a building completes in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a building completes in the governed city | 40% | not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 322 on · before turn 724 · has [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) at level 2 or higher |
+| when a building completes in the governed city | 40% | not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 322 on · before turn 724 · has [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty) at level 2 or higher |
 
 </details>
 
@@ -54,7 +54,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 ### Dancer
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Dancer](/Tarnholm/ris-wiki/wiki/ancillaries-d#dancer-dancer2).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Dancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dancer-dancer2).
 
 **Effects:** +2 Subterfuge
 
@@ -73,7 +73,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 ### Dancer (dancer2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Dancer](/Tarnholm/ris-wiki/wiki/ancillaries-d#dancer).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Dancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dancer).
 
 **Effects:** +2 Subterfuge
 
@@ -92,18 +92,18 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 
 ### Debt Slave
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Educated Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#educated-slave), [Talented Slave](/Tarnholm/ris-wiki/wiki/ancillaries-t#talented-slave) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Educated Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#educated-slave), [Talented Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#talented-slave) · never for 6 of the cultures.
 
 **Effects:** +1 Influence, +1 Trading
 
 > Some people become slaves due to their debt, but being merely a slave cannot pay off their debt though, they still have to pay it off with their labour.
 
-Acquisition is tied to traits: [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Lenient Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-judge), [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
 <summary>Cultures that never receive it (6)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian)
 
 </details>
 
@@ -112,9 +112,9 @@ Acquisition is tied to traits: [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) · over 90% of his movement left · the settlement has Forum or better · the settlement has Great Bathhouse (Sanitation) or better |
-| ending a turn in a settlement | 2% | has [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) · over 90% of his movement left · the settlement has Forum or better · the settlement has Silk Caravan (Urban) or better |
-| ending a turn in a settlement | 2% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · the settlement has something above Forum |
+| ending a turn in a settlement | 2% | has [Lenient Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-judge) · over 90% of his movement left · the settlement has Forum or better · the settlement has Great Bathhouse (Sanitation) or better |
+| ending a turn in a settlement | 2% | has [Lenient Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-judge) · over 90% of his movement left · the settlement has Forum or better · the settlement has Silk Caravan (Urban) or better |
+| ending a turn in a settlement | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · the settlement has something above Forum |
 
 </details>
 
@@ -122,18 +122,18 @@ Acquisition is tied to traits: [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#
 
 ### Deceneus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Priest of Zalmoxis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Wise Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-man) · never for 13 of the cultures.
 
 **Effects:** +1 Management, +1 Influence, +2 Training Units, +4 Mining, -1 Squalor
 
 > The greatest priest of Zalmoxis and adviser of Burebista(70 BC - 44 BC), who held "almost royal powers" and taught the Dacians the belagines laws, ethics and sciences, including physics and astronomy, philosophy, given as the lawgiver of the Goths.
 
-Acquisition is tied to the trait: [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#war-chief).
+Acquisition is tied to the trait: [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief).
 
 <details>
 <summary>Cultures that never receive it (13)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -142,7 +142,7 @@ Acquisition is tied to the trait: [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · of Dacian culture · from turn 762 on · before turn 948 · has [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · of Dacian culture · from turn 762 on · before turn 948 · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
 
 </details>
 
@@ -150,18 +150,18 @@ Acquisition is tied to the trait: [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#w
 
 ### Decimus Silanus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Berber Turncoat](/Tarnholm/ris-wiki/wiki/ancillaries-b#berber-turncoat), [Librarian](/Tarnholm/ris-wiki/wiki/ancillaries-l#librarian) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Berber Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#berber-turncoat), [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian) · never for 18 of the cultures.
 
 **Effects:** +1 Combat vs Phoenician, +1 Farming
 
 > An Roman from a noble family and was an expert in Punic language and literature. He compiled many punic literature include Mago’s treatise on agriculture…known what enemy think is the first step to known their weakness.
 
-Acquisition is tied to the trait: [Despises Carthaginians](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits).
+Acquisition is tied to the trait: [Despises Carthaginians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits).
 
 <details>
 <summary>Cultures that never receive it (18)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -170,7 +170,7 @@ Acquisition is tied to the trait: [Despises Carthaginians](/Tarnholm/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 402 on · before turn 604 · does not have [Despises Carthaginians](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 402 on · before turn 604 · does not have [Despises Carthaginians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
 
 </details>
 
@@ -178,18 +178,18 @@ Acquisition is tied to the trait: [Despises Carthaginians](/Tarnholm/ris-wiki/wi
 
 ### Decorated Hero
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/italic_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior) · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/italic_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Famous Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#famous-warrior) · never for 8 of the cultures.
 
 **Effects:** +2 Training Units, +1 Influence
 
 > His deeds on the battlefield are legendary. Your own? Well, with him standing beside you, they don’t really need to be. Let his glory be your shield!
 
-Acquisition is tied to the trait: [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism).
+Acquisition is tied to the trait: [Scandalous Favoritism](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scandalous-favoritism).
 
 <details>
 <summary>Cultures that never receive it (8)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -199,7 +199,7 @@ Acquisition is tied to the trait: [Scandalous Favoritism](/Tarnholm/ris-wiki/wik
 | When | Chance | Conditions |
 |---|---:|---|
 | after a battle | 5% | won the battle · lost over 30% of his army · killed over 35% of the enemy · is a general |
-| after a battle | 5% | won the battle · lost over 30% of his army · killed over 35% of the enemy · has [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism) |
+| after a battle | 5% | won the battle · lost over 30% of his army · killed over 35% of the enemy · has [Scandalous Favoritism](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scandalous-favoritism) |
 
 </details>
 
@@ -207,7 +207,7 @@ Acquisition is tied to the trait: [Scandalous Favoritism](/Tarnholm/ris-wiki/wik
 
 ### Decorated Veteran
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/carthaginian.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/carthaginian.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Troop Morale, +1 Bodyguard Valour
 
@@ -226,18 +226,18 @@ Acquisition is tied to the trait: [Scandalous Favoritism](/Tarnholm/ris-wiki/wik
 
 ### Deimachus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/sophist_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Negotiator](/Tarnholm/ris-wiki/wiki/ancillaries-n#negotiator), [Senior Envoy](/Tarnholm/ris-wiki/wiki/ancillaries-s#senior-envoy) · never for 16 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#negotiator), [Senior Envoy](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#senior-envoy) · never for 16 of the cultures.
 
 **Effects:** +1 Combat vs Caucasian, +1 Influence
 
 > A Greek of the Seleucid Empire. He became an ambassador to the court of Bindusara "Amitragata", son of Chandragupta Maurya, in Pataliputra in India. So if you want to known about India, then ask him.
 
-Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker).
+Acquisition is tied to the trait: [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker).
 
 <details>
 <summary>Cultures that never receive it (16)</summary>
 
-[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -246,7 +246,7 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Seleucid Empire · is a general · from turn 4 on · before turn 64 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) · Influence above 4 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Seleucid Empire · is a general · from turn 4 on · before turn 64 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) · Influence above 4 |
 
 </details>
 
@@ -254,18 +254,18 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Demetrius of Pharos
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/grizzled_veteran_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Powerful Adviser](/Tarnholm/ris-wiki/wiki/ancillaries-p#powerful-adviser), [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant) · never for 16 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Powerful Adviser](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#powerful-adviser), [Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#merchant) · never for 16 of the cultures.
 
 **Effects:** +10 Looting, -20 Trading, +20 Tax Collection, +2 Unrest, -2 Law
 
 > A Greek governor, and pirate from Illyria and later became a trusted councilor at the court of Macedonia. His influence for king drive him to tyrannical behaviour.
 
-Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler).
+Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler).
 
 <details>
 <summary>Cultures that never receive it (16)</summary>
 
-[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -274,7 +274,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | belongs to Antigonid Kingdom · is the faction leader · does not have [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · from turn 126 on · before turn 268 |
+| at the end of the character's turn | 40% | belongs to Antigonid Kingdom · is the faction leader · does not have [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · from turn 126 on · before turn 268 |
 
 </details>
 
@@ -282,20 +282,20 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 ### Demosthene - Discourses of Aristophanes
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence
 
 > Demosthenes was a prominent Greek statesman and orator of ancient Athens. His orations constitute a significant expression of contemporary Athenian intellectual prowess and provide an insight into the politics and culture of ancient Greece during the 4th century BC.
 
-Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
+Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities), [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · over 90% of his movement left · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · the settlement has Small School (Civic) or better · no one in his faction has [Demosthene - Discourses of Aristophanes](/Tarnholm/ris-wiki/wiki/ancillaries-d#demosthene-discourses-of-aristophanes) |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · over 90% of his movement left · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · the settlement has Small School (Civic) or better · no one in his faction has [Demosthene - Discourses of Aristophanes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#demosthene-discourses-of-aristophanes) |
 
 </details>
 
@@ -303,7 +303,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 ### Dihqan
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/grizzled_veteran_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Azat](/Tarnholm/ris-wiki/wiki/ancillaries-a#azat), [Pahlavan](/Tarnholm/ris-wiki/wiki/ancillaries-p#pahlavan), [Pahlavan Master](/Tarnholm/ris-wiki/wiki/ancillaries-p#pahlavan-master) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Azat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#azat), [Pahlavan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pahlavan), [Pahlavan Master](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pahlavan-master) · never for 14 of the cultures.
 
 **Effects:** +1 Farming, +1 Bodyguard Valour
 
@@ -312,7 +312,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 <details>
 <summary>Cultures that never receive it (14)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -322,7 +322,7 @@ _Granted by events._
 
 ### Diodorus Siculus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mercenary_spartiate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian), [Librarian](/Tarnholm/ris-wiki/wiki/ancillaries-l#librarian).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mercenary_spartiate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Historian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#historian), [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian).
 
 **Effects:** +1 Command, +1 Management
 
@@ -341,21 +341,21 @@ _Granted by events._
 
 ### Diogenes of Babylon
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Dubious Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dubious-judge).
 
 **Effects:** +1 Management, +5 Bribe Resistance
 
 > A Stoic philosopher and the head of the Stoic school in Athens, he was one of three philosophers sent to Rome in 155 BC. Among his pupils were Panaetius and Antipater of Tarsus who succeeded him as scholarch. Cicero calls Diogenes "a great and important Stoic."
 
-Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained).
+Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained).
 
 <details>
 <summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
 
 </details>
 
@@ -363,7 +363,7 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 ### Diogenes' Pot
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/diogenes_jar.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/diogenes_jar.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher).
 
 **Effects:** -1 Unrest
 
@@ -382,18 +382,18 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 ### Dioiketes
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oikonomos](/Tarnholm/ris-wiki/wiki/ancillaries-o#oikonomos), [Bibliophylax](/Tarnholm/ris-wiki/wiki/ancillaries-b#bibliophylax), [Chaldean](/Tarnholm/ris-wiki/wiki/ancillaries-c#chaldean) · never for 17 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oikonomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oikonomos), [Bibliophylax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bibliophylax), [Chaldean](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chaldean) · never for 17 of the cultures.
 
 **Effects:** +1 Management, +1 Influence, +2 Loyalty
 
 > A dioiketes is the head of the government in Alexandria under the king of Ptolemaic Egypt. Infinite sheets and rolls of petitions and questions were delivered everyday to the office of the dioiketes. And everyday, infinite sheets and rolls of instructions and answers were sent out.
 
-Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious).
+Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious).
 
 <details>
 <summary>Cultures that never receive it (17)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
 
 </details>
 
@@ -402,7 +402,7 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Influence above 5 · Management above 3 · Ptolemaic Empire holds above 30 settlements · Alexandria is held by Ptolemaic Empire · no one in his faction has [Dioiketes](/Tarnholm/ris-wiki/wiki/ancillaries-d#dioiketes) · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Influence above 5 · Management above 3 · Ptolemaic Empire holds above 30 settlements · Alexandria is held by Ptolemaic Empire · no one in his faction has [Dioiketes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dioiketes) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -410,21 +410,21 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 
 ### Dionysius of Cyrene
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Mathematician](/Tarnholm/ris-wiki/wiki/ancillaries-m#mathematician).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Mathematician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mathematician).
 
 **Effects:** +1 Law, +10 Trading
 
 > A Stoic philosopher and mathematician. He was a pupil of Diogenes of Babylon and Antipater of Tarsus. He was famed as a mathematician, and he is probably the Dionysius whose arguments are attacked by Philodemus in his book On Signs, where Dionysius is reported as arguing that the Sun must be very large because it reappears slowly from behind an obstruction.
 
-Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained).
+Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained).
 
 <details>
 <summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
 
 </details>
 
@@ -432,21 +432,21 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 ### Dionysius Thrax
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor), [Tutor](/Tarnholm/ris-wiki/wiki/ancillaries-t#tutor).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Wise Mentor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-mentor), [Tutor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tutor).
 
 **Effects:** +1 Influence, +1 Law
 
 > A Hellenistic era Greek grammarian, he wrote the first extant grammar of Greek, "Art of Grammar". It concerns itself primarily with a morphological description of Greek, lacking any treatment of syntax.
 
-Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker).
+Acquisition is tied to the trait: [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker).
 
 <details>
 <summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
 
 </details>
 
@@ -454,20 +454,20 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Diophanes of Nicaea
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist), [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist), [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor).
 
 **Effects:** +1 Farming
 
 > An Greek agricultural writer. Diophanes abridged into six books the very lengthy farming manual. Both works were entitled Georgika "Agriculture".
 
-Acquisition is tied to the trait: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower).
+Acquisition is tied to the trait: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower).
 
 <details>
 <summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 802 on · before turn 1004 · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 802 on · before turn 1004 · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 
 </details>
 
@@ -475,20 +475,20 @@ Acquisition is tied to the trait: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grow
 
 ### Discourses by Isocrates
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Aristotle - Organon](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristotle-organon), [Aristotle - Nicomachic](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristotle-nicomachic).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Aristotle - Organon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aristotle-organon), [Aristotle - Nicomachic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aristotle-nicomachic).
 
 **Effects:** +1 Influence, +1 Management
 
 > Isocrates, an ancient Greek rhetorician, was one of the ten Attic orators. Among the most influential Greek rhetoricians of his time, Isocrates made many contributions to rhetoric and education through his teaching and written works. Unlike most rhetoric schools of the time, which were taught by itinerant sophists, Isocrates defined himself with his treatise Against the Sophists. This polemic was written to explain and advertise the reasoning and educational principles behind his newly-opened school. He promoted his broad-based education by speaking against two types of teachers: the Eristics, who disputed about theoretical and ethical matters, and the Sophists, who taught political debate techniques.
 
-Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities).
+Acquisition is tied to the trait: [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · no one in his faction has [Discourses by Isocrates](/Tarnholm/ris-wiki/wiki/ancillaries-d#discourses-by-isocrates) · is a general |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · no one in his faction has [Discourses by Isocrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#discourses-by-isocrates) · is a general |
 
 </details>
 
@@ -496,18 +496,18 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 ### Diviciacus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid), [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 12 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid), [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 12 of the cultures.
 
 **Effects:** +1 Command, -1 Combat vs Roman, +1 Influence, +1 Troop Morale, +10 Battle Surgery, +1 Health
 
 > The only druid from Antiquity whose existence is historically attested. He was a guest of Cicero, who spoke of his knowledge of divination, astronomy and natural philosophy. He also noted in particular skills as a diplomat and friend of romans.
 
-Acquisition is tied to the trait: [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf).
+Acquisition is tied to the trait: [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf).
 
 <details>
 <summary>Cultures that never receive it (12)</summary>
 
-[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -516,7 +516,7 @@ Acquisition is tied to the trait: [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#l
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · does not belong to Semnones · does not belong to Getae · does not belong to Arevaci · does not belong to Siraces · the settlement has Pro-Consul's Palace · from turn 842 on · before turn 1004 · has [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf) at level 2 or higher |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · does not belong to Semnones · does not belong to Getae · does not belong to Arevaci · does not belong to Siraces · the settlement has Pro-Consul's Palace · from turn 842 on · before turn 1004 · has [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) at level 2 or higher |
 
 </details>
 
@@ -524,13 +524,13 @@ Acquisition is tied to the trait: [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#l
 
 ### Doctor
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chirugeon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chirugeon).
 
 **Effects:** +1 Fertility, +10 Battle Surgery
 
 > Medical care is always a sound investment, at least until the patient dies...
 
-Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured), [Lightly Wounded](/Tarnholm/ris-wiki/wiki/traits-l#lightly-wounded).
+Acquisition is tied to traits: [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences), [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured), [Lightly Wounded](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lightly-wounded).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement</summary>
@@ -538,14 +538,14 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Lightly Wounded](/Tarnholm/ris-wiki/wiki/traits-l#lightly-wounded) at level 3 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance |
-| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance |
-| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Healing Sanctuary (Healing) or better · 10% chance |
+| ending a turn in a settlement | 1% | has [Lightly Wounded](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lightly-wounded) at level 3 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Healing Sanctuary (Healing) or better · 10% chance |
 | ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Healing Sanctuary (Healing) or better · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Lightly Wounded](/Tarnholm/ris-wiki/wiki/traits-l#lightly-wounded) at level 3 or higher |
+| ending a turn in a settlement | 1% | has [Lightly Wounded](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lightly-wounded) at level 3 or higher |
 | ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Local Healer (Healing) or better · 10% chance |
 | ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Mouseion and the Great Library · 10% chance · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · 10% chance · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) · 10% chance · is a general |
 
 </details>
 
@@ -553,18 +553,18 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 ### Drillmaster
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
 
 **Effects:** +4 Movement Points, +3 Training Units, +1 Command
 
 > Battles are less frightening for new soldiers if they have been cowed by learning drill from a fierce taskmaster.
 
-Acquisition is tied to the trait: [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer).
+Acquisition is tied to the trait: [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer).
 
 <details>
 <summary>Cultures that never receive it (7)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -574,7 +574,7 @@ Acquisition is tied to the trait: [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/tr
 | When | Chance | Conditions |
 |---|---:|---|
 | when a unit is trained in the governed city | 1% | the unit trained is infantry · Command 3 or more |
-| ending a turn in a settlement | 2% | Command 3 or more · has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) (plus hidden conditions) |
+| ending a turn in a settlement | 2% | Command 3 or more · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) (plus hidden conditions) |
 
 </details>
 
@@ -582,21 +582,21 @@ Acquisition is tied to the trait: [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/tr
 
 ### Drinking Companion
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/drunkard_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Drunken "Uncle"](/Tarnholm/ris-wiki/wiki/ancillaries-d#drunken-uncle).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/drunkard_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Slubberdegullion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Drunken "Uncle"](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drunken-uncle).
 
 **Effects:** -1 Influence, -1 Command
 
 > Every great general needs a good drinking buddy. He may not offer much in the way of wisdom, but he’ll raise morale with every cup.
 
-Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker).
+Acquisition is tied to the trait: [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 2 or higher · the settlement has Brewing Quarter (Urban) |
-| ending a turn in a settlement | 3% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 2 or higher · the settlement has Tavern (Leisure) or better |
+| ending a turn in a settlement | 3% | has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 2 or higher · the settlement has Brewing Quarter (Urban) |
+| ending a turn in a settlement | 3% | has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 2 or higher · the settlement has Tavern (Leisure) or better |
 
 </details>
 
@@ -604,18 +604,18 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Druid
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 15 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 15 of the cultures.
 
 **Effects:** +1 Influence, +10 Battle Surgery
 
 > The gods must be appeased or the sky will fall on our heads!
 
-Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent), [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout).
+Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent), [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout).
 
 <details>
 <summary>Cultures that never receive it (15)</summary>
 
-[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -624,9 +624,9 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) · over 90% of his movement left · the settlement has Local Healer (Healing) or better |
-| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) · is a general · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
-| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
+| ending a turn in a settlement | 3% | has [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout) · over 90% of his movement left · the settlement has Local Healer (Healing) or better |
+| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · is a general · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
 
 </details>
 
@@ -634,18 +634,18 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 ### Druid (druid2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid) · never for 14 of the cultures.
 
 **Effects:** +1 Troop Morale, +1 Attack
 
 > The gods must be appeased or the sky will fall on our heads!
 
-Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent).
+Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent).
 
 <details>
 <summary>Cultures that never receive it (14)</summary>
 
-[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -654,8 +654,8 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) · is a general · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
-| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
+| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · is a general · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian or Scythian culture |
 
 </details>
 
@@ -663,18 +663,18 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 
 ### Druidic Doctor
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid), [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid-druid2), [Carnute](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnute) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid), [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid-druid2), [Carnute](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#carnute) · never for 13 of the cultures.
 
 **Effects:** +10 Battle Surgery
 
 > Don't count him as a mere savage! His use of a combination of pain killers and skill that allows such capable of feats like brain surgery makes him one of most skilled medicine man of this era.
 
-Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly).
+Acquisition is tied to the trait: [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly).
 
 <details>
 <summary>Cultures that never receive it (13)</summary>
 
-[Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)
+[Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -683,7 +683,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) · over 90% of his movement left · of Gallic culture · does not belong to Semnones · does not belong to Arevaci · does not belong to Getae · does not belong to Siraces · the settlement has Pro-Consul's Palace · the settlement has Large Forum or better |
+| ending a turn in a settlement | 1% | has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · over 90% of his movement left · of Gallic culture · does not belong to Semnones · does not belong to Arevaci · does not belong to Getae · does not belong to Siraces · the settlement has Pro-Consul's Palace · the settlement has Large Forum or better |
 
 </details>
 
@@ -691,18 +691,18 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 
 ### Drunken "Uncle"
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/drunkard_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/drunkard_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Slubberdegullion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drinking-companion) · never for 7 of the cultures.
 
 **Effects:** -1 Influence
 
 > Ah yes, every family has one. He’s not really your uncle, but he sure drinks like one! His advice is questionable, his behaviour even more so, but somehow, he’s always around at family feasts, usually passed out under the table.
 
-Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker).
+Acquisition is tied to the trait: [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker).
 
 <details>
 <summary>Cultures that never receive it (7)</summary>
 
-[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)
+[Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian)
 
 </details>
 
@@ -711,7 +711,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 4 or higher · over 90% of his movement left |
+| ending a turn in a settlement | 1% | has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 4 or higher · over 90% of his movement left |
 
 </details>
 
@@ -719,7 +719,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Dubious Judge
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Judge](/Tarnholm/ris-wiki/wiki/ancillaries-j#judge), [Honest Man](/Tarnholm/ris-wiki/wiki/ancillaries-h#honest-man), [Corrupt Judge](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-judge) · never for 9 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-j#judge), [Honest Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#honest-man), [Corrupt Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#corrupt-judge) · never for 9 of the cultures.
 
 **Effects:** +4 Training Agents, +1 Unrest, +2 Law
 
@@ -728,7 +728,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 <details>
 <summary>Cultures that never receive it (9)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -745,7 +745,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Ducarius
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior), [Veteran Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-warrior) · never for 11 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Famous Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#famous-warrior), [Veteran Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-warrior) · never for 11 of the cultures.
 
 **Effects:** +1 Combat vs Roman, +5 Looting, +1 Bodyguard Valour, -2 Naval Command
 
@@ -754,7 +754,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 <details>
 <summary>Cultures that never receive it (11)</summary>
 
-[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)
+[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 </details>
 
@@ -771,18 +771,18 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 
 ### Dye Merchant
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 18 of the cultures.
 
 **Effects:** +10 Trading, +1 Influence
 
 > Phoenicia and Carthage are famous for their Royal Purple dye. And profit always follows fame.
 
-Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader).
+Acquisition is tied to the trait: [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader).
 
 <details>
 <summary>Cultures that never receive it (18)</summary>
 
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian)
 
 </details>
 
@@ -791,7 +791,7 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) · over 90% of his movement left · the settlement has Dyes Collectors (Urban) or better · of Phoenician culture |
+| ending a turn in a settlement | 1% | has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) · over 90% of his movement left · the settlement has Dyes Collectors (Urban) or better · of Phoenician culture |
 
 </details>
 
@@ -799,13 +799,13 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 
 ### Dyshomilos
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Idiot Savant](/Tarnholm/ris-wiki/wiki/ancillaries-i#idiot-savant), [Pet Idiot](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-idiot), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Idiot Savant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#idiot-savant), [Pet Idiot](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-idiot), [Pet Lion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-lion).
 
 **Effects:** -1 Influence, -2 Personal Security
 
 > Terrible Companion - Your best friend from an early age, and a constant companion, but you seem incapable of realizing how awful he really is. It is difficult to narrow the exact problem down: He is always in trouble with his wife, he isn't happy with his mount (which you gave him as a present), he may or may not have badly beaten an dock-warden in Delos last spring, and his children are indescribably wretched. But he makes you laugh and is loyal to you, which is more than you can say for some of your other 'friends'.
 
-Acquisition is tied to the trait: [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#extroverted).
+Acquisition is tied to the trait: [Extroverted](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#extroverted).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement</summary>
@@ -813,7 +813,7 @@ Acquisition is tied to the trait: [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 1% | is a general · the settlement has Governor's House or better · over 90% of his movement left · 6% chance · of Eastern Hellenistic, Western Hellenistic or Greek culture (plus hidden conditions) |
-| ending a turn in a settlement | 1% | is a general · the settlement has Governor's House or better · over 90% of his movement left · 6% chance · has [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#extroverted) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
+| ending a turn in a settlement | 1% | is a general · the settlement has Governor's House or better · over 90% of his movement left · 6% chance · has [Extroverted](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#extroverted) · of Eastern Hellenistic, Western Hellenistic or Greek culture |
 
 </details>
 

@@ -1,6 +1,6 @@
 # Legio III Cyrenaica 1st Cohort
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 60
 

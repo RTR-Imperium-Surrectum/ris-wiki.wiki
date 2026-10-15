@@ -1,8 +1,8 @@
 # Mercenary Pamphylian Heavy Javelinmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pamphylian_heavy_javelinmen_info.png" alt="Mercenary Pamphylian Heavy Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pamphylian_heavy_javelinmen.png" alt="Mercenary Pamphylian Heavy Javelinmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pamphylian_heavy_javelinmen_info.png" alt="Mercenary Pamphylian Heavy Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pamphylian_heavy_javelinmen.png" alt="Mercenary Pamphylian Heavy Javelinmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,18 +96,18 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **8 regions**, at **2,871–3,216 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+**Mercenary pools:** [Boeotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-boeotia) · [Pamphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pamphylia) · [Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sidon_merc_center)
 
-![Where Mercenary Pamphylian Heavy Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f63b4147cead.webp)
+![Where Mercenary Pamphylian Heavy Javelinmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f63b4147cead.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Estwediys](/Tarnholm/ris-wiki/wiki/regions-Estwediys) · [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pamphylia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
+[Boiotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boiotia) · [Estwediys](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Estwediys) · [Hesperos Pamphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Pamphylia) · [Lydia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lydia) · [Pamphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pamphylia) · [Poimandris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poimandris) · [Thebai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thebai) · [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun)
 
 </details>
 

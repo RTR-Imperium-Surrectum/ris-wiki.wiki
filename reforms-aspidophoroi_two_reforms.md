@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks2_reform.png)
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks2_reform.png)
 
 </div>
 
-**Who gets it:** [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) and [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope)
+**Who gets it:** [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium), [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios), [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria), [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia), [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus), [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) and [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope)
 
 > Chairete, noble citizens! We have received word that other Greek cities have started equipping some of their cavalrymen with shields…
 > 
@@ -30,13 +30,13 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | any faction in its recruitment area |
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) |
+| [Alabandian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-alabandian_aspidophoroi) | any faction in its recruitment area |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium), [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios), [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia), [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus), [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene), [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium), [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios), [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria), [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia), [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus), [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Oscan Heavy Skirmishers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_heavy_skirmisher_info.png" alt="Mercenary Oscan Heavy Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_oscan_heavy_skirmisher.png" alt="Mercenary Oscan Heavy Skirmishers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_oscan_heavy_skirmisher_info.png" alt="Mercenary Oscan Heavy Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_oscan_heavy_skirmisher.png" alt="Mercenary Oscan Heavy Skirmishers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **14 regions**, at **3,181 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Southwest Italy](/Tarnholm/ris-wiki/wiki/mercenaries-southwest_italy)
+**Mercenary pool:** [Southwest Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-southwest_italy)
 
-![Where Mercenary Oscan Heavy Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-11a3c5010bb2.webp)
+![Where Mercenary Oscan Heavy Skirmishers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-11a3c5010bb2.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>
 
-[Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) · [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi)
+[Bruttium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bruttium) · [Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania) · [Chonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chonia) · [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) · [Kroton](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kroton) · [Lokroi Epizephyrioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) · [Parthenope](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) · [Poseidonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhegion) · [Samnium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samnium) · [Thourioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thourioi)
 
 </details>
 

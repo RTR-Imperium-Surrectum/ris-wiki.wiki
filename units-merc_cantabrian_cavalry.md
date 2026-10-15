@@ -1,8 +1,8 @@
 # Mercenary Cantabrian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry_info.png" alt="Mercenary Cantabrian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cantabrian_cavalry.png" alt="Mercenary Cantabrian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cantabrian_cavalry_info.png" alt="Mercenary Cantabrian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cantabrian_cavalry.png" alt="Mercenary Cantabrian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **2 regions**, at **3,617 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Cantabria](/Tarnholm/ris-wiki/wiki/mercenaries-cantabria)
+**Mercenary pool:** [Cantabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-cantabria)
 
-![Where Mercenary Cantabrian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-364eb56bd4b9.webp)
+![Where Mercenary Cantabrian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-364eb56bd4b9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 2 regions where this unit appears in a mercenary pool</summary>
 
-[Cantabria](/Tarnholm/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)
+[Cantabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria_Meridionalis)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 _2023-09-09 · Tarnholm_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150078389433139220-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150078389433139220-unknown.webp)
 
 Today we will show you part 2 of our native Anatolian factions!
 
@@ -16,31 +16,31 @@ This was not the end of an independent Cilicia, however, as high up in the Amano
 
 Reconstruction of the Grand Temple of Tarsos, one of the largest in the known world
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150079501330554932-1920px-grand-temple-de-tarse-vue-de-biais.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079501330554932-1920px-grand-temple-de-tarse-vue-de-biais.webp)
 
 Cleopatra Gate, Tarsos, built by king Tarkondimotos I with support of Marc Antony in 40 BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150079552677232691-1920px-cleopatra-gate-in-tarsus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079552677232691-1920px-cleopatra-gate-in-tarsus.webp)
 
 Defence tower from the temple state of Olba, Hellenistic period
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150079601243074651-800px-olba-turm.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079601243074651-800px-olba-turm.webp)
 
 The temple of Zeus Olbios, central sanctuary of Olba
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150079652224831609-uzuncaburczeus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079652224831609-uzuncaburczeus.webp)
 
 Cilicia is a revolt tag and thus doesn't start with any cities.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150081294366158940-20230831201237-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150081294366158940-20230831201237-1.webp)
 
 Cilician Pirates:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150081470682103930-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150081470682103930-image.webp)
 
 Cilician Spearmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150081652228362350-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150081652228362350-image.webp)
 
 Our second last new native faction in Anatolia is the Kingdom of Paphlagonia. Paphlagonia is located in northern Asia Minor, on the coast of the Black Sea between Bithynia and (Cappadocia on the) Pontos. In the 2nd millennium BC, the Hittites called this land Palā, and its inhabitants, the Palaeans, spoke their own language, the precursor of Paphlagonian. Like the Hittites and the groups that spoke Luwian (like Lycians or Carians), they had migrated here in the third millennium BC and met the hostile native Kaskians. The Kaskians may have played a role in the downfall of the Hittite Empire, but their distinctive culture also disappeared from the records in the following centuries. Kaskians and Palaeans may simply have fused to form the Paphlagonian ethnic group.
 
@@ -53,35 +53,35 @@ Morzios also gained the territory around Krateia west of Gangra either through t
 
 Rock grave in the mountains of Gangra, Paphlagonia
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082215317880842-paflagonya-boyabat.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082215317880842-paflagonya-boyabat.webp)
 
 View of Çankırı, modern Gangra
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082259567779910-cankiri-iha-1901631.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082259567779910-cankiri-iha-1901631.webp)
 
 Obverse of a coin of a Paphlagonian king Pylaimenes, late 2nd century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082308024582164-s-l1600.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082308024582164-s-l1600.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082385526915194-paphlagonia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082385526915194-paphlagonia.webp)
 
 Paphlagonian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082479001194596-20230831173031-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082479001194596-20230831173031-1.webp)
 
 Paphlagonian Cavalry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082583766519929-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082583766519929-image.webp)
 
 Mariandynian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082690331193394-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082690331193394-image.webp)
 
 Masdyenian Infantry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082757096116244-20230831173919-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082757096116244-20230831173919-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150082983471104131-20230831195722-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082983471104131-20230831195722-1.webp)
 
 Our last faction is the LYSIAD DYNASTY. This seemingly obscure family ruled a sizeable principality in the 3rd and 2nd centuries BC. The first representative of the house is probably the Lysias who appears as a military commander under Seleukos I in 286 BC. He blocked the entrances to the Tauros mountains so that the defeated Demetrios Poliorketes could not enter Syria. He may have been the father of a Philomelos, who is only known as the father of Lysias (II), the first ruler of the principality. The family held ancestral possessions in central Phrygia but was of Macedonian descent. It seems obvious enough that the later dynasts were members of a long line of Macedonian officers, who had been in the service of the Seleucids for generations. The first Philomelos was probably still alive in 270 BC and he starts the RIS campaign as a Seleucid military governor in Phrygia. He and his son, the future prince Lysias, control Dokimeion and Synnada. Synnada was a Phrygian city which controlled the quarries at Dokimeion, a dependent community (kome), where valuable alabaster like marble was won. The revenues from the marble production and trade probably laid the ground for the power basis of the Lysiads.
 
@@ -102,55 +102,55 @@ Vulso then moved against the Galatians and won a string of victories which ended
 
 A sarcophagus made of the alabaster-like marble of Dokimeion and exported to Rome, 180-150 BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150083765708787732-1280px-roman-garland-sarcophagus-walters-2329.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150083765708787732-1280px-roman-garland-sarcophagus-walters-2329.webp)
 
 Rock grave, possibly from the Lysiad period, at Synnada
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150083830439477410-8860398c38c8495244b6ce88dfdf7aad.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150083830439477410-8860398c38c8495244b6ce88dfdf7aad.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150084342647889990-lysiad.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150084342647889990-lysiad.webp)
 
 Lysiads is a revolt tag and thus doesn't start with any cities.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150084386742603866-20230831201816-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150084386742603866-20230831201816-1.webp)
 
 Phrygian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150084560353251389-20230831171351-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150084560353251389-20230831171351-1.webp)
 
 Phrygian Cavalry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150084642859384885-20230831172104-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150084642859384885-20230831172104-1.webp)
 
 Phrygian Spearmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150084727580131409-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150084727580131409-image.webp)
 
 In addition to the faction specific units we got a few regional AOR units as well:
 
 Mysian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150085144900804733-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150085144900804733-unknown.webp)
 
 Mysian Archers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150085211527331942-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150085211527331942-unknown.webp)
 
 Lydian Akontistai:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150085274869710942-20230831153035-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150085274869710942-20230831153035-1.webp)
 
 Lydian Hippakontistai:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150085577601982565-20230831162308-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150085577601982565-20230831162308-1.webp)
 
 Isaurian Marauders:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150085679464853564-20230831174714-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150085679464853564-20230831174714-1.webp)
 
 This concludes our previews of the native Anatolian factions. Discussions can be had in a channel as always. 🙂
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1150087212952719400-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150087212952719400-unknown.webp)
 
 https://www.youtube.com/watch?v=CGUGImVSJao
 

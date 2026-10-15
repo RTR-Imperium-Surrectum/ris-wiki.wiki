@@ -1,16 +1,16 @@
 # Thebes-Megale Diospolis
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Peri Thebas-Pathyrites Nomos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Peri_Thebas-Pathyrites_Nomos.webp)
+![Map of Peri Thebas-Pathyrites Nomos and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Peri_Thebas-Pathyrites_Nomos.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
+The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos)**, held at the campaign start by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 8,200 · **Buildings:** 16
+**Size:** [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) · **Manpower:** 8,200 · **Buildings:** 16
 
 </div>
 
@@ -20,22 +20,22 @@ The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-w
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__colony_2.png" alt="" width="64"> | [Colonies](/Tarnholm/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Palace**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__wooden_wall.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary_1.png" alt="" width="64"> | [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | [**Grain Export Silos (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-food_storage) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="64"> | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__paved_roads.png" alt="" width="64"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__hospital_2.png" alt="" width="64"> | [Healing](/Tarnholm/ris-wiki/wiki/buildings-hospitals) | [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="64"> | [Justice System](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [**Magistrates' Court (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="64"> | [Temples](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__stone_2.png" alt="" width="64"> | [Stone Quarry](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Cutter (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mill.png" alt="" width="64"> | [Grain Industry](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) | [**Milling District (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-grain_industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/e_hellenistic__farms_2.png" alt="" width="64"> | [Dates Cultivation](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) | [**Palm Wine Maker (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="64"> | [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__colony_2.png" alt="" width="64"> | [Colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Palace**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__wooden_wall.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="64"> | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [**Grain Export Silos (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__gov3.png" alt="" width="64"> | [Government (direct rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__paved_roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Paved Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__hospital_2.png" alt="" width="64"> | [Healing](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) | [**Physician's Clinics (Healing)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Market**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="64"> | [Justice System](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | [**Magistrates' Court (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="64"> | [Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_2.png" alt="" width="64"> | [Stone Quarry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) | [**Stone Cutter (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mill.png" alt="" width="64"> | [Grain Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_industry) | [**Milling District (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__farms_2.png" alt="" width="64"> | [Dates Cultivation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) | [**Palm Wine Maker (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="64"> | [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) | [**Waystations and Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 
 ## What can be recruited here
 
@@ -43,38 +43,38 @@ The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-w
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 807 | 295 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56"> | [**Egyptian Longspearmen**](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,552 | 568 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,054 | 386 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,522 | 613 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,510 | 553 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,576 | 577 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 807 | 295 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56"> | [**Egyptian Longspearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_longspearmen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,552 | 568 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,082 | 396 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,054 | 386 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 937 | 343 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_machairaphoroi_cavalry.png" alt="" width="41" height="56"> | [**Machairophoroi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,522 | 613 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,510 | 553 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machairaphoroi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,576 | 577 |
 
 </div>
 
 **4 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1)** (2 units)
+**Waiting on the [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1)** (2 units)
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_epilektoi.png" alt="" width="41" height="56"> | [**Machimoi Epilektoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,758 | 643 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_pikemen.png" alt="" width="41" height="56"> | [**Machimoi Phalangites**](/Tarnholm/ris-wiki/wiki/units-machimoi_pikemen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,575 | 576 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_epilektoi.png" alt="" width="41" height="56"> | [**Machimoi Epilektoi Phalangites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,758 | 643 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_pikemen.png" alt="" width="41" height="56"> | [**Machimoi Phalangites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,575 | 576 |
 
 </div>
 
-**Waiting on the [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2)** (2 units)
+**Waiting on the [Amnesty & Restructuring of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_2)** (2 units)
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,463 | 589 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_swordsmen.png" alt="" width="41" height="56"> | [**Machimoi Swordsmen**](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,756 | 643 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56"> | [**Machimoi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,463 | 589 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/machimoi_swordsmen.png" alt="" width="41" height="56"> | [**Machimoi Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,756 | 643 |
 
 </div>
 
@@ -84,8 +84,8 @@ The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-w
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 </div>
 
@@ -93,7 +93,7 @@ The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-w
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

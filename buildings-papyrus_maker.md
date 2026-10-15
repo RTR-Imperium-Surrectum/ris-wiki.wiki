@@ -1,6 +1,6 @@
 # Papyrus Exploitation
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="56"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_2.png" alt="" width="56"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="56"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__papyrus_supply.png" alt="" width="56"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="56"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_2.png" alt="" width="56"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="56"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_supply.png" alt="" width="56"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Small Papyrus Plantation (Rural)
 
-![Small Papyrus Plantation (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__papyrus_1.png)
+![Small Papyrus Plantation (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__papyrus_1.png)
 
 **A modest papyrus maker, supplying essential writing material for local needs.**
 
@@ -42,9 +42,9 @@ A humble place, yet essential for writing all those complaints and declarations.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
+- The region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,7 +52,7 @@ A humble place, yet essential for writing all those complaints and declarations.
 
 ## Papyrus Maker (Rural)
 
-![Papyrus Maker (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__papyrus_2.png)
+![Papyrus Maker (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__papyrus_2.png)
 
 **A significant papyrus maker, supplying vital materials for the growing bureaucratic demands of the region.**
 
@@ -71,8 +71,8 @@ With so much papyrus flowing, knowledge, and bureaucracy, spread faster than eve
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -81,7 +81,7 @@ With so much papyrus flowing, knowledge, and bureaucracy, spread faster than eve
 
 ## Papyrus Press (Rural)
 
-![Papyrus Press (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__papyrus_3.png)
+![Papyrus Press (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__papyrus_3.png)
 
 **A massive papyrus operation, ensuring the flow of knowledge and paperwork across the region.**
 
@@ -102,8 +102,8 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -112,7 +112,7 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 
 ## Papyrus Supply (Rural)
 
-![Papyrus Supply (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__papyrus_supply.png)
+![Papyrus Supply (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__papyrus_supply.png)
 
 **Papyrus is being exported on a large scale, supporting the spread of knowledge and governance across the region.**
 
@@ -130,10 +130,10 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
-- No [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus)
+- No [Papyrus Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-papyrus_maker) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -147,7 +147,7 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Small Papyrus Plantation (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Small Papyrus Plantation (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Small Papyrus Plantation (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Small Papyrus Plantation (Rural) or above | +1 | 80% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

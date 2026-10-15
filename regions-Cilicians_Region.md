@@ -1,16 +1,16 @@
 # Cilicians Region
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Cilicians Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cilicians_Region.webp)
+![Map of Cilicians Region and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Cilicians_Region.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Cilicians Settlement](/Tarnholm/ris-wiki/wiki/settlements-Cilicians_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+**Its settlement is [Cilicians Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cilicians_Settlement)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 100%
+**People:** [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) 100%
 
 </div>
 
@@ -26,6 +26,6 @@ _No trade goods are placed inside this region._
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cilician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/cilician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) 100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pontus_reform_1.png)
+![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pontus_reform_1.png)
 
 </div>
 
-**Who gets it:** [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
+**Who gets it:** [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia)
 
 > Oh great king, the one who brings peace. Now that we have shaken off the bounds of the Macedonian tyrants, I urge you to adjust our army to the Greek fighting tactics so we can survive the onslaughter. We have taken the big shields of the Galatians and given them to our footmen so that they can hold out against the enemy's missiles. Use them wisely, and lead us to victory!
 
 ## How to get it
 
-It fires when at least 10 battles have been fought by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), against [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek#greek) armies.
+It fires when at least 10 battles have been fought by [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia), against [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek#greek) armies.
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

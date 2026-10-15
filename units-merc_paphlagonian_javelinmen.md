@@ -1,8 +1,8 @@
 # Mercenary Paphlagonian Javelinmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_javelinmen_info.png" alt="Mercenary Paphlagonian Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_javelinmen.png" alt="Mercenary Paphlagonian Javelinmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_javelinmen_info.png" alt="Mercenary Paphlagonian Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_javelinmen.png" alt="Mercenary Paphlagonian Javelinmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,16 +96,16 @@ Accordingly, these javelinmen are recruited from the free peasantry and fierce m
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **8 regions**, at **2,268 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main)
+**Mercenary pools:** [Paphlagonia Interior](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_interior) · [Paphlagonia Main](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_main)
 
-![Where Mercenary Paphlagonian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6658e1c71304.webp)
+![Where Mercenary Paphlagonian Javelinmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6658e1c71304.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) · [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) · [Paralia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) · [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+[Amastris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amastris) · [Boreia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kaukonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaukonia) · [Kimiatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphlagonia) · [Paralia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salone) · [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Autariatai Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_autariatai_swordsmen_info.png" alt="Mercenary Autariatai Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_autariatai_swordsmen.png" alt="Mercenary Autariatai Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_swordsmen_info.png" alt="Mercenary Autariatai Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_swordsmen.png" alt="Mercenary Autariatai Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,18 +95,18 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **21 regions**, at **3,202–3,586 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Paionia](/Tarnholm/ris-wiki/wiki/mercenaries-paionia) · [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+**Mercenary pools:** [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paionia) · [Pannonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pannonia) · [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center)
 
-![Where Mercenary Autariatai Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5e3aa0901f45.webp)
+![Where Mercenary Autariatai Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5e3aa0901f45.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 <details>
 <summary>The 21 regions where this unit appears in a mercenary pool</summary>
 
-[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Maezaeia](/Tarnholm/ris-wiki/wiki/regions-Maezaeia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Savia](/Tarnholm/ris-wiki/wiki/regions-Savia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
+[Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) · [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autariataia) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Breucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) · [Hesperos Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Maezaeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maezaeia) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Naissitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naissitania) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Savia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Savia) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
 

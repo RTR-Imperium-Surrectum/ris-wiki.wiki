@@ -1,8 +1,8 @@
 # Mercenary Saka Noble Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers_info.png" alt="Mercenary Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_roxolanian_lancers.png" alt="Mercenary Saka Noble Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_roxolanian_lancers_info.png" alt="Mercenary Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_roxolanian_lancers.png" alt="Mercenary Saka Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,18 +84,18 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **8 regions**, at **6,828–7,600 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Saka](/Tarnholm/ris-wiki/wiki/mercenaries-saka)
+**Mercenary pools:** [Baktra Zariaspa](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-saka)
 
-![Where Mercenary Saka Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c433074a1110.webp)
+![Where Mercenary Saka Noble Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c433074a1110.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria).
+Some pools additionally restrict it to [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria).
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Amyrgia](/Tarnholm/ris-wiki/wiki/regions-Amyrgia) · [Anatolike Amyrgia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Amyrgia) · [Argippaia](/Tarnholm/ris-wiki/wiki/regions-Argippaia) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Issedonia](/Tarnholm/ris-wiki/wiki/regions-Issedonia) · [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) · [Tsatsene](/Tarnholm/ris-wiki/wiki/regions-Tsatsene)
+[Amyrgia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amyrgia) · [Anatolike Amyrgia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Amyrgia) · [Argippaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Argippaia) · [Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baktriane) · [Issedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issedonia) · [Sakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaraulia) · [Tsatsene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsatsene)
 
 </details>
 

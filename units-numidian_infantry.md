@@ -1,12 +1,12 @@
 # Numidian Infantry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry_info.png" alt="Numidian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry.png" alt="Numidian Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_infantry_info.png" alt="Numidian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/numidian_infantry.png" alt="Numidian Infantry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
+**Reforms:** Unlocked by [Numidian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-massylii_reforms)
 
 ## Description
 
@@ -86,16 +86,16 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) · [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans) · [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) · [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) · [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) · [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) · [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones)
+[Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-massylii_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Numidian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-massylii_reforms) |
 
 </details>
 

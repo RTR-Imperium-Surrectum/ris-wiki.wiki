@@ -1,8 +1,8 @@
 # Mercenary Perrhaibian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_perrhaibian_cavalry_info.png" alt="Mercenary Perrhaibian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_perrhaibian_cavalry.png" alt="Mercenary Perrhaibian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perrhaibian_cavalry_info.png" alt="Mercenary Perrhaibian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perrhaibian_cavalry.png" alt="Mercenary Perrhaibian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,18 +93,18 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **20 regions**, at **3,968–4,434 dn** to hire and **1–2 experience**.
 
-**Mercenary pools:** [Central Greece](/Tarnholm/ris-wiki/wiki/mercenaries-central_greece) · [Halikarnassos](/Tarnholm/ris-wiki/wiki/mercenaries-halikarnassos_merc_center) · [Phoenicia](/Tarnholm/ris-wiki/wiki/mercenaries-phoenicia) · [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+**Mercenary pools:** [Central Greece](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_greece) · [Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-halikarnassos_merc_center) · [Phoenicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-phoenicia) · [Thessaly](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-thessaly)
 
-![Where Mercenary Perrhaibian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2903034185f8.webp)
+![Where Mercenary Perrhaibian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2903034185f8.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 20 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) · [Beruta](/Tarnholm/ris-wiki/wiki/regions-Beruta) · [Dolopia-Oitaia](/Tarnholm/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Gebal](/Tarnholm/ris-wiki/wiki/regions-Gebal) · [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) · [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) · [Opountia Lokris](/Tarnholm/ris-wiki/wiki/regions-Opountia_Lokris) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-Perrhaibia) · [Phokis-Doris](/Tarnholm/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) · [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
+[Achaia Phthiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Arka](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arka) · [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat) · [Beruta](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Beruta) · [Dolopia-Oitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Gebal](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gebal) · [Halikarnassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halikarnassia) · [Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) · [Kitiy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kitiy) · [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Malis-Ainis) · [Opountia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Opountia_Lokris) · [Pelasgiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Perrhaibia) · [Phokis-Doris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pytho) · [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessaliotis) · [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun) · [Zur](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zur)
 
 </details>
 

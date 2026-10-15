@@ -1,10 +1,10 @@
 # RIS 0.0.0 (teaser)
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · newer: [0.1.0](/Tarnholm/ris-wiki/wiki/changelog-0.1.0)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · newer: [0.1.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.0)
 
 ## What's Changed
 
-1. Unified [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii)
+1. Unified [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii)
    - No senate missions or civil war
    - Roman families still represented in family tree
    - Diplomacy adjusted to account for single Roman factions
@@ -20,12 +20,12 @@
    - Kingdoms show true Kingdom names
 
 4. Repositioned factions to more historical areas and balanced out starting armies to make for consistent gameplay (instead of being in the red from the start)
-   - Greek Cities have [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) and Massilia, but lose [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon) and Pergamum
-   - Seleucids have [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) and Susa
+   - Greek Cities have [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) and Massilia, but lose [Thermon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thermon) and Pergamum
+   - Seleucids have [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) and Susa
    - Egypt gets Halicarnassus
-   - [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) gets [Leptis](/Tarnholm/ris-wiki/wiki/settlements-Leptis) and [Tingi](/Tarnholm/ris-wiki/wiki/settlements-Tingi)
+   - [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) gets [Leptis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Leptis) and [Tingi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tingi)
    - All other factions are reduced to their historical starting points, and had starting armies nerfed to keep costs balanced
-   - [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) represent: [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui), [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae), [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) & [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians)
+   - [Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls) represent: [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui), [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae), [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) & [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians)
 
 5. Adjusted culture/faction ownerships of settlements, regions and rebels for more accuracy and immersion
 

@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Indian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Indian
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Indian group. Held in **34** of 1,305 regions · its people live in **36** · the state belief of **2** factions
 
@@ -17,14 +17,14 @@ Part of the Indian group. Held in **34** of 1,305 regions · its people live in 
 <details>
 <summary>Majority: 32 regions</summary>
 
-[Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) · [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) · [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) · [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) · [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) · [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) · [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) · [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) · [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) · [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) · [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) · [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) · [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) · [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
+[Abastania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agalassia) · [Anatolike Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Arbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbia) · [Arsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsa) · [Aspasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assakenia) · [Audoumbaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Glausaia) · [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia) · [Hesperos Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Hydaspes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hydaspes) · [Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kounindia) · [Mallia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mallia) · [Mousikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mousikania) · [Pandoouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Patalene) · [Portikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Portikania) · [Samboia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samboia) · [Sibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syrastrene) · [The Road to Methora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Palibothra)
 
 </details>
 
 <details>
 <summary>Minority: 2 regions</summary>
 
-[Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene)
+[Dioskoridou Nesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Kapisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kapisene)
 
 </details>
 
@@ -37,46 +37,46 @@ Part of the Indian group. Held in **34** of 1,305 regions · its people live in 
 
 | Region | Share |
 |---|---:|
-| [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) | 100% |
-| [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra) | 100% |
-| [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) | 80% |
-| [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) | 80% |
-| [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) | 80% |
-| [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) | 80% |
-| [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 80% |
-| [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) | 80% |
-| [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) | 80% |
-| [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) | 80% |
-| [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) | 80% |
-| [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) | 80% |
-| [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) | 80% |
-| [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) | 80% |
-| [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) | 80% |
-| [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) | 80% |
-| [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) | 80% |
-| [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) | 80% |
-| [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) | 80% |
-| [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) | 80% |
-| [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) | 80% |
-| [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) | 80% |
-| [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) | 80% |
-| [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) | 80% |
-| [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) | 80% |
-| [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) | 80% |
-| [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) | 80% |
-| [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) | 80% |
-| [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) | 70% |
-| [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) | 70% |
-| [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) | 70% |
-| [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) | 60% |
-| [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) | 35% |
-| [Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) | 20% |
-| [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia) | 5% |
-| [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia) | 5% |
+| [The Road to Methora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Methora) | 100% |
+| [The Road to Palibothra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Palibothra) | 100% |
+| [Abastania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Abastania) | 80% |
+| [Adraistaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adraistaia) | 80% |
+| [Agalassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agalassia) | 80% |
+| [Arbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbia) | 80% |
+| [Arsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsa) | 80% |
+| [Audoumbaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Audoumbaria) | 80% |
+| [Chatriaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chatriaia) | 80% |
+| [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) | 80% |
+| [Glausaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Glausaia) | 80% |
+| [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia) | 80% |
+| [Hydaspes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hydaspes) | 80% |
+| [Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Indos) | 80% |
+| [Kaspeiraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaspeiraia) | 80% |
+| [Kathaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kathaia) | 80% |
+| [Kounindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kounindia) | 80% |
+| [Mallia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mallia) | 80% |
+| [Mousikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mousikania) | 80% |
+| [Pandoouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandoouia) | 80% |
+| [Patalene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Patalene) | 80% |
+| [Portikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Portikania) | 80% |
+| [Samboia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samboia) | 80% |
+| [Sibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sibia) | 80% |
+| [Sogdia-Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdia-Indos) | 80% |
+| [Sopeitheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sopeitheia) | 80% |
+| [Sydrakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sydrakaia) | 80% |
+| [Syrastrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syrastrene) | 80% |
+| [Anatolike Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Assakenia) | 70% |
+| [Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assakenia) | 70% |
+| [Hesperos Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Assakenia) | 70% |
+| [Aspasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspasia) | 60% |
+| [Kapisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kapisene) | 35% |
+| [Dioskoridou Nesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dioskoridou_Nesos) | 20% |
+| [Gedrosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gedrosia) | 5% |
+| [Oreitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oreitaia) | 5% |
 
 </details>
 
-In **2** regions its people live but do not hold the belief: [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia).
+In **2** regions its people live but do not hold the belief: [Gedrosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oreitaia).
 
 ## Who follows it
 
@@ -84,8 +84,8 @@ In **2** regions its people live but do not hold the belief: [Gedrosia](/Tarnhol
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 15 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 6 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 15 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 6 |
 
 ## What builds it
 
@@ -93,20 +93,20 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
 These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Indian belief +16 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Indian belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Indian belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Indian belief +8 |
 
 ### Other buildings that spread it
 
@@ -114,15 +114,15 @@ These also add the belief, depending on who owns the settlement, what government
 
 | Where | Amounts |
 |---|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
-| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
+| [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
+| [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
+| [**Amber Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
 ## What it unlocks
 

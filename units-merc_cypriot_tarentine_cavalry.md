@@ -1,8 +1,8 @@
 # Mercenary Cypriote Tarentine Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cypriot_tarentine_cavalry_info.png" alt="Mercenary Cypriote Tarentine Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cypriot_tarentine_cavalry.png" alt="Mercenary Cypriote Tarentine Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cypriot_tarentine_cavalry_info.png" alt="Mercenary Cypriote Tarentine Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cypriot_tarentine_cavalry.png" alt="Mercenary Cypriote Tarentine Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **4,526 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus)
+**Mercenary pool:** [Cyprus](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-cyprus)
 
-![Where Mercenary Cypriote Tarentine Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f80fe23bae23.webp)
+![Where Mercenary Cypriote Tarentine Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f80fe23bae23.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 4 regions where this unit appears in a mercenary pool</summary>
 
-[Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina)
+[Aipeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amathousia) · [Paphia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphia) · [Salamina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salamina)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 _2022-02-20 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/945037217187909713-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945037217187909713-rtris-small-separator-small-wide.webp)
 
 "Let's admit the truth from here on in:
 We too are Greek – what else could we be? –
@@ -44,15 +44,15 @@ Welcome to our last faction reveal for 0.4.0 and my (2nd) favourite faction of t
 Not yet an independent state (historically they would become so in the 230s), the faction at campaign start represents the satrapy of Bactria-Sogdiana, one of the most important regions of the Far East for the Seleucids. Home to many Greek settlers, some descendants of Alexander's soldiers, others enticed to colonize this distant region by Seleukos and Antiochos; they live surrounded by the native population. 
 A rich, diverse region, full of opportunities for an adventurous soul!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/945041237281501236-symbol128-bactria.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945041237281501236-symbol128-bactria.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/945041237281501236-standard-bactria.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945041237281501236-standard-bactria.webp)
 
 As long as the Seleucid king is a strong one, the influx of Greek settlers is maintained and the border is defended, the Bactrian Greeks consider him the only true king. But the nomads from the north are becoming more and more daring in their raids, and the king is far away ... sometimes too far to react to imminent danger.
 
 The Saka and Parni horsemen are the main threats to the Greeks in the East and will require immediate attention. Vast resources are available for a capable satrap though, and should you succeed in fighting off these barbarians from the north, a much greater opportunity awaits you further east across the Paropamisos, where the abandoned Hellenes yearn to return to the Greek community.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/945043221912911872-map.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945043221912911872-map.webp)
 
 Thank you for your attention during this last month of Dev Diaries. We botched the faction announcements teaser a bit, so it wasn't that much of a guessing game, but we've learned from it! 
 In any case, I hope you are as excited to play RIS 0.4.0 as we were in creating this batch of factions!
@@ -80,6 +80,6 @@ The best (most detailed) answers will be rewarded with an early access to the ne
 
 And keep an eye on the announcements, as we still have some things we want to show you!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/945044107783471194-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945044107783471194-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![The War of the Allies](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/marian_reform.png)
+![The War of the Allies](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
 
 </div>
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 > For generations, the Italian allies, the Socii, have fought and bled alongside us, sharing the victories, but also the many burdens of the Republic. Yet, they are denied the rights of Roman citizenship, are subjected to the authority of Roman magistrates and with the public land reforms of Rome, they see their lands being taken away to be occupied by Roman settlers. 
 > 
@@ -16,11 +16,11 @@
 
 ## How to get it
 
-It fires when the faction [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) is still alive.
+It fires when the faction [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) is still alive.
 
 The game checks this at the end of every round.
 
-Comes after: [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+Comes after: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 

@@ -1,6 +1,6 @@
 # RIS 0.6.6
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.6.5](/Tarnholm/ris-wiki/wiki/changelog-0.6.5) · newer: [0.6.7](/Tarnholm/ris-wiki/wiki/changelog-0.6.7)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.6.5](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.5) · newer: [0.6.7](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.7)
 
 ## What's changed (v. 0.6.6)
 
@@ -11,12 +11,12 @@
   - Some population growth and income maluses to governor buildings.
   - Income malus from walls for players now applied to AI as well.
   - River Port building removed; instead markets now provide additional income in regions with the rivertrade hidden resource.*
-  - Blacksmith and [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) chains now have Empire Size-based income maluses instead of a flat malus.
-  - [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) and Herds now provide Empire Size-based income bonuses, with a larger empire earning less per farm.
-  - [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) building disabled.*
-  - Roads, [Taverns](/Tarnholm/ris-wiki/wiki/buildings-taverns), Entertainment, and Academic building chains now provide Empire Size-based income maluses.
+  - Blacksmith and [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) chains now have Empire Size-based income maluses instead of a flat malus.
+  - [Farms](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) and Herds now provide Empire Size-based income bonuses, with a larger empire earning less per farm.
+  - [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) building disabled.*
+  - Roads, [Taverns](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns), Entertainment, and Academic building chains now provide Empire Size-based income maluses.
   - AI will now destroy buildings their culture cannot build (e.g. Greeks will destroy Taverns).
-- Added script to keep Seleucid Rebels and Seleucids, along with [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) and Ptolemies at war.*
+- Added script to keep Seleucid Rebels and Seleucids, along with [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) and Ptolemies at war.*
 - Starting diplomats and spies removed, increasing turn times.*
 - Disabled artillery unit recruitment and siege engineer building until the battle crashing issue is investigated and fixed.*
 - Possible fix to Egyptians emergence script.*

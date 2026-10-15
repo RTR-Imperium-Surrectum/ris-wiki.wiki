@@ -2,7 +2,7 @@
 
 _2022-09-27 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024401773621956638-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024401773621956638-unknown.webp)
 
 Hello, everyone!
 
@@ -12,13 +12,13 @@ In this short DD, let me show you the last 3 of the 18 new factions coming with 
 
 *Faction descriptions and research provided by @Genava55*
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024402913054969967-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024402913054969967-unknown.webp)
 
 **Boii**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024403432527900732-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024403432527900732-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024403606075609178-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024403606075609178-unknown.webp)
 
 *The armies advance at speed, and a mighty noise spreads over the field when all the riders raise their horses' heads high with the bridle and then urge them forward; rearing aloft, the chargers then rush on and in their stormy flight over the plain leave hardly a trace of their hoof-prints on the dusty surface. A swift squadron of Boii, commanded by Crixus, takes the lead, dashing against the front rank of Romans, and blocking the way with their giant bodies. Crixus himself, proud of his ancestry, claimed descent from Brennus, and the taking of the Capitol was one of his titles to fame. He displayed on his shield the Gauls weighing the gold on the sacred eminence of the Tarpeian hill. A golden collar glittered on his snow-white neck; his garments were striped with gold, with gold his gauntlets were stiff, and his helmet-crest sparkled with the same metal.* 
 – Silius Italicus, *Punica*, IV
@@ -34,17 +34,17 @@ Rome will have to understand that we will not be exterminated or driven out of t
 Our warriors will be joined by our brothers from the north who daily face the monstrous beasts, animal or human, that live near the Albis [Elbe]. Our cavalry will be reinforced by our experienced allies who defeated Illyrians and Greeks alike in the Balkans. Our war chariots will roll over the bones of the insolent, our javelins will pierce their flesh and our swords will cut off their heads! 
 They will make fine trophies in our sanctuary!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024404355723579455-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024404355723579455-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024404439353798756-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024404439353798756-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024404577996525619-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024404577996525619-unknown.webp)
 
 **Insubres**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024404670715793448-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024404670715793448-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024404746167132260-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024404746167132260-unknown.webp)
 
 *The Romans, however, […] were terrified by the fine order of the Celtic host and the dreadful din, for there were innumerable horn-blowers and trumpeters, and, as the whole army were shouting their war-cries at the same  time, there was such a tumult of sound that it seemed that not only the trumpets and the soldiers but all the country round had got a voice and caught up the cry.* 
 – Polybios, *Histories*, 2.29.5-6
@@ -65,17 +65,17 @@ Stand fast, men, sharpen your swords and prepare for war. Watch out for our trea
 War is nigh, and will arrive ever sooner for those who do not prepare to face it. Therefore, ready your blades, and prepare to fight! 
 For we have burned Rome in the past, and burn it shall once again when we, Insubres, rise in valor and strength!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024405789592518656-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024405789592518656-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024406010737201173-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024406010737201173-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024406150332022874-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024406150332022874-unknown.webp)
 
 **Volcae**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024406335728668682-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024406335728668682-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024406858833854504-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024406858833854504-unknown.webp)
 
 *Now there was a time in the past when the Gauls were superior in valour to the Germans and made aggressive war upon them, and because of the number of their people and the lack of land they sent colonies across the Rhine. And thus the most fertile places of Germany round the Hercynian forest were seized by the Volcae Tectosages, who settled there, and the nation maintains itself to this day in these settlements, and enjoys the highest reputation for justice and for success in war.* 
 – Caesar, *Bellum Gallicum*, 6.24
@@ -92,7 +92,7 @@ Here, beyond the Hercynian Forest and the Rhine, we hunt! A lot. From early age 
 
 What a pleasure it is to sell at high price a commodity that we will get back next summer by sword!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024407756477825164-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024407756477825164-unknown.webp)
 
 And that's all for today's Dev Diary!
 
@@ -117,12 +117,12 @@ Scordisci :scordisci:
 Tylis :tylis: 
 Volcae :volcae:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024436972057546864-factions3.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024436972057546864-factions3.webp)
 
 Let us know what you think in a channel!
 
 Till next time ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1024437076600565841-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1024437076600565841-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

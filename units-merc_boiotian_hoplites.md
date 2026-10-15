@@ -1,8 +1,8 @@
 # Mercenary Boiotian Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_boiotian_hoplites_info.png" alt="Mercenary Boiotian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_boiotian_hoplites.png" alt="Mercenary Boiotian Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_boiotian_hoplites_info.png" alt="Mercenary Boiotian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_boiotian_hoplites.png" alt="Mercenary Boiotian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -94,16 +94,16 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **5 regions**, at **3,414 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Aiolis](/Tarnholm/ris-wiki/wiki/mercenaries-aiolis) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia)
+**Mercenary pools:** [Aiolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aiolis) · [Boeotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-boeotia)
 
-![Where Mercenary Boiotian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-150f443e7850.webp)
+![Where Mercenary Boiotian Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-150f443e7850.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+[Adramyttenos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Boiotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boiotia) · [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis) · [Poimandris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poimandris) · [Thebai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thebai)
 
 </details>
 

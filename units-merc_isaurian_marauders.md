@@ -1,8 +1,8 @@
 # Mercenary Isaurian Marauders
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_isaurian_marauders_info.png" alt="Mercenary Isaurian Marauders info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_isaurian_marauders.png" alt="Mercenary Isaurian Marauders unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_isaurian_marauders_info.png" alt="Mercenary Isaurian Marauders info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_isaurian_marauders.png" alt="Mercenary Isaurian Marauders unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,16 +93,16 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **3,171 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Lycaonia Isauria](/Tarnholm/ris-wiki/wiki/mercenaries-lycaonia_isauria)
+**Mercenary pool:** [Lycaonia Isauria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lycaonia_isauria)
 
-![Where Mercenary Isaurian Marauders can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a63fd36ce06d.webp)
+![Where Mercenary Isaurian Marauders can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a63fd36ce06d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Isauria](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Isauria) · [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia) · [Isauria](/Tarnholm/ris-wiki/wiki/regions-Isauria) · [Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Katakekaumene_Lykaonia) · [Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Lykaonia)
+[Anatolike Isauria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Isauria) · [Homonadia-Oroandia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Homonadia-Oroandia) · [Isauria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Isauria) · [Katakekaumene Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Katakekaumene_Lykaonia) · [Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykaonia)
 
 </details>
 

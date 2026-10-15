@@ -1,8 +1,8 @@
 # Mercenary Sicel Thureophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sicel_thureophoroi_info.png" alt="Mercenary Sicel Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sicel_thureophoroi.png" alt="Mercenary Sicel Thureophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sicel_thureophoroi_info.png" alt="Mercenary Sicel Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sicel_thureophoroi.png" alt="Mercenary Sicel Thureophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -91,16 +91,16 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **17 regions**, at **3,070 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Sicily](/Tarnholm/ris-wiki/wiki/mercenaries-sicily)
+**Mercenary pool:** [Sicily](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sicily)
 
-![Where Mercenary Sicel Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-01fed91f72ed.webp)
+![Where Mercenary Sicel Thureophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-01fed91f72ed.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 17 regions where this unit appears in a mercenary pool</summary>
 
-[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/Tarnholm/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) · [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
+[Akragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Arik](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arik) · [Dytike Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epikrateia) · [Hipparia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hipparia) · [Katania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Katania) · [Maleth](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maleth) · [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina) · [Notia Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Sikania) · [Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikania) · [Sikelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikelia) · [Trinakria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xouthia) · [Ziz](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ziz)
 
 </details>
 

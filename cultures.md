@@ -1,6 +1,6 @@
 # Cultures
 
-[← all factions](/Tarnholm/ris-wiki/wiki/factions) · [regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Every faction belongs to a culture. On top of a faction's own roster, its culture decides some
 of the buildings it can put up and the units it can raise, and what its agents and forts cost.
@@ -8,28 +8,28 @@ There are **22** cultures.
 
 | Culture | Factions | Settlements | Own buildings | Beliefs |
 |---|---:|---:|---:|---:|
-| [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 43 | 103 | — | 2 |
-| [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 38 | 76 | — | 6 |
-| [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 16 | 24 | — | 1 |
-| [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 14 | 41 | 1 | 1 |
-| [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 11 | 23 | — | 1 |
-| [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 11 | 20 | — | 1 |
-| [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 10 | 31 | — | 1 |
-| [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 10 | 24 | — | 1 |
-| [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 10 | 13 | — | 1 |
-| [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 9 | 20 | — | 2 |
-| [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | — | 5 |
-| [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 9 | 13 | — | 4 |
-| [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 8 | 222 | — | 3 |
-| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 8 | 511 | — | 2 |
-| [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 7 | 21 | — | 3 |
-| [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | — | 5 |
-| [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 5 | 9 | — | 1 |
-| [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 5 | 45 | — | 1 |
-| [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 5 | 53 | — | 3 |
-| [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 10 | — | 1 |
-| [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 2 | 21 | — | 1 |
-| [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | — | 1 |
+| [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 43 | 103 | — | 2 |
+| [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 38 | 76 | — | 6 |
+| [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 16 | 24 | — | 1 |
+| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 41 | 1 | 1 |
+| [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 11 | 23 | — | 1 |
+| [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 11 | 20 | — | 1 |
+| [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 10 | 31 | — | 1 |
+| [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 10 | 24 | — | 1 |
+| [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 10 | 13 | — | 1 |
+| [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 9 | 20 | — | 2 |
+| [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | — | 5 |
+| [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 9 | 13 | — | 4 |
+| [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 8 | 222 | — | 3 |
+| [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 8 | 511 | — | 2 |
+| [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 7 | 21 | — | 3 |
+| [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | — | 5 |
+| [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 5 | 9 | — | 1 |
+| [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 5 | 45 | — | 1 |
+| [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 5 | 53 | — | 3 |
+| [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 10 | — | 1 |
+| [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 2 | 21 | — | 1 |
+| [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | — | 1 |
 
 **Settlements** is what the culture's factions hold at the start of the campaign. **Own buildings** counts what only that culture's factions can have. **Beliefs**
 is how many different religions its factions follow.

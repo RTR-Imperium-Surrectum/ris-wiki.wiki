@@ -12,9 +12,9 @@ Our first new faction might be somewhat unfamiliar, even though this is definite
 
 **Chatti**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317056535015496-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317056535015496-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317082032177202-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317082032177202-unknown.webp)
 
 Like many other Germanic peoples, the origins and early history of the Chatti are veiled in obscurity. Strabo, writing between 7 BC and AD 23, left the oldest extant record of their existence, and later authors connect them to events no earlier than 10 BC. At that time, they occupied a vast domain, ranging all the way from the shores of the Rhine to the edge of the Hercynian Forest on the border of Bohemia. Yet, despite their vast territory, Caesar made no mention of the Chatti. Most likely they were submerged under the mighty Suebi Federation in the days of Caesar and actually acquired their later lands as partakers of the Suebi westwards expansion.
 
@@ -24,17 +24,17 @@ Unlike the later Franks, who showed deference to monarchs, the early Chatti appa
 
 Concerning their starting situation in 270 BC, it is of course based on a reasonable estimate. Given their supposedly humble beginnings and their connection to the Suebi, they start out as a relatively small faction on the western shores of the Elbes. Yet, the Chatti got a strong potential for greatness if the Chatti armies will just find themselves under a leader worthy of his appointment.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317167373701260-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317167373701260-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317192610811945-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317192610811945-unknown.webp)
 
 Even Rome itself still trembles when hearing the name of our second new faction:
 
 **Cimbri**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317270121549915-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317270121549915-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317290925293660-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317290925293660-unknown.webp)
 
 Cimbri history followed a radically different trajectory to the Chatti’s steady ascent out of obscurity unto greatness. The Cimbri seemingly appeared out of nowhere with a great army in 113 BC and inflicted defeats on the Romans that would traumatize them for centuries. And then, within little more than a decade, the Cimbri disappeared from the pages of history as suddenly as they had emerged. Certainly, Greco-Roman geographers like Strabo and Pliny the Elder later pointed towards the north of Jutland, and claimed there were still Cimbri there. However, whether or not those were the same Cimbri who had once shook Rome, they were no longer a major threat.
 
@@ -42,17 +42,17 @@ Who the Cimbri were and where they had come from was a contentious subject alrea
 
 The Cimbri starting position is in accordance with the above line of thought. Since it is not currently on the schedule to experiment with emerging factions, the Cimbri are represented as a Germanic faction at the northern end of Jutland. But since they just start with a single settlement, the player has the option to easily turn them into a migrating horde. Moreover, in accordance with the probable changes in ethnic composition of the Cimbri, their basic units are drawn from the Germanic roster, while their more advanced units are Celtic, instead.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317381341904916-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317381341904916-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317402028212315-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317402028212315-unknown.webp)
 
 On to the last faction!
 
 **Lugii**
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317468067536937-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317468067536937-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317489370406953-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317489370406953-unknown.webp)
 
 Last, but certainly not least, are the Lugii, who appear to have been the first major power in Germania. Sadly, the Lugii suffered the fate of barbarian powers far removed from Roman borders. After all, the amount of attention Roman authors paid to a barbarian polity was directly proportional to its impact on Roman affairs, and had very little relation to its actual relevance. So, due to that selection bias of Roman authors, the Lugii League may unfortunately be entirely unknown to many readers. Yet, despite the negligence of Roman writers, even the corpus of written sources contains a few hints of the permanence and power of the Lugii. For starters, that one of the kings of the Cimbri was named Lugius implies that the Lugii League was already fully formed by at least the late second century BC. Moreover, the testimony of geographers and ethnographers from the first to the mid-second centuries AD tie at least seven larger nations to the Lugii, and Tacitus suggested that the Lugii League included a multitude of smaller nations in addition to those. And lastly, given that Cassius Dio listed the Lugii among Rome’s enemies during the Marcomanni Wars, it would mean that their league persisted all the way into the late second century AD.
 
@@ -62,9 +62,9 @@ Given the sparse attention paid to the Lugii by ancient sources there is little 
 
 Even if the research situation is complicated for the Lugii, RIS aims to give justice to the strength and sophistication of the Lugii in its representation. At the present, that mainly extends to the strength of the Lugii. That means, unlike the fledgling Chatti and Suebi, the Lugii start with a grand total of five regions. However, in the interest of balance, four of those are completely undeveloped at the moment.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317583759036448-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317583759036448-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1019317609755324497-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1019317609755324497-unknown.webp)
 
 ————————
 With the Lugii, we conclude our presentation of the new Germanic factions. For now, these factions will all have units from old mods, such as RS2 and RTR, while their rosters are still WIP as well. Rest assured that exciting new rosters have been devised for them, though, and in the near future we will seek to expand a lot on immersive gameplay mechanics now that work has almost been finished on our beautiful new map.

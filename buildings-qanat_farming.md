@@ -1,6 +1,6 @@
 # Qanat Irrigated Farming (crops)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aquaducts (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aquaducts (Crops) | 5,400 | 9 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aquaducts (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aquaducts (Crops) | 5,400 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Qanat Well (Crops)
 
-![Qanat Well (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__qanat_well.png)
+![Qanat Well (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__qanat_well.png)
 
 **A well and tunnel system that brings underground water to the surface.**
 
@@ -51,9 +51,9 @@ Tier 2: mountains
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
+- The region's water source is [Aquifer](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#aquifer)
 
 **What it does**
 
@@ -63,16 +63,16 @@ Tier 2: mountains
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- From tier 2 onwards this line will gain +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- From tier 2 onwards this line will gain +1 farming due to resource: grain, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 
 </details>
 
 ## Qanat Network (Crops)
 
-![Qanat Network (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__qanat_network.png)
+![Qanat Network (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__qanat_network.png)
 
 **An interconnected network of underground canals for large-scale irrigation.**
 
@@ -103,9 +103,9 @@ Tier 2: mountains
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
+- The region's water source is [Aquifer](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#aquifer)
 
 **What it does**
 
@@ -114,18 +114,18 @@ Tier 2: mountains
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +4 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Additional +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +3 farming level, only when the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- +4 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Additional +1 farming due to resource: grain, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has no [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 
 </details>
 
 ## Subterranean Aquaducts (Crops)
 
-![Subterranean Aquaducts (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__expanded_qanats.png)
+![Subterranean Aquaducts (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__expanded_qanats.png)
 
 **The pinnacle of qanat engineering, creating large, fertile oases.**
 
@@ -155,7 +155,7 @@ Tier 2: mountains
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), and Only one farm building allowed, and the region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer), and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) or [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) and [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)) faction, or [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) or [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha), and the region's terrain is [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley); or the region's terrain is [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau), [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) or [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), and Only one farm building allowed, and the region's water source is [Aquifer](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#aquifer), and you play an [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) or [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) (other than [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) and [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene)) faction, or [Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilici), [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo), [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean), [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii), [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes), [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones), [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia), [Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi) or [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha), and the region's terrain is [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley); or the region's terrain is [Plateau](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#plateau), [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert), [Steppe](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#steppe) or [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills)
 
 **What it does**
 
@@ -165,13 +165,13 @@ Tier 2: mountains
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +5 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +6 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +2 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- +5 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +5 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- +5 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -181,8 +181,8 @@ Tier 2: mountains
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Qanat Network (Crops) or above | 1% |
-| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Qanat Network (Crops) or above | 2% |
-| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Qanat Network (Crops) or above | 1% |
+| [Agricultural Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Qanat Network (Crops) or above | 1% |
+| [Gardener](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gardener) | Qanat Network (Crops) or above | 2% |
+| [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Qanat Network (Crops) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

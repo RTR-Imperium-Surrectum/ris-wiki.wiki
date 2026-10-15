@@ -1,6 +1,6 @@
 # Pottery Production
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="56"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="56"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__fine_pottery_factory.png" alt="" width="56"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="56"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="56"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fine_pottery_factory.png" alt="" width="56"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Pottery Kiln (Urban)
 
-![Pottery Kiln (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__amphora_maker.png)
+![Pottery Kiln (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__amphora_maker.png)
 
 **A modest pottery workshop been set up, supplying local markets with sturdy, if modest, ceramics.**
 
@@ -43,10 +43,10 @@ In this region, pottery is in its infancy. The small workshop bustles, producing
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pottery](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -54,7 +54,7 @@ In this region, pottery is in its infancy. The small workshop bustles, producing
 
 ## Amphora Maker (Urban)
 
-![Amphora Maker (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__pottery_factory.png)
+![Amphora Maker (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__pottery_factory.png)
 
 **A large pottery industry has been established, meeting demand for both form and function.**
 
@@ -75,9 +75,9 @@ Now, with expanded workshops and larger kilns, pottery production is booming. Th
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pottery](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -86,7 +86,7 @@ Now, with expanded workshops and larger kilns, pottery production is booming. Th
 
 ## Fine Pottery Factory (Urban)
 
-![Fine Pottery Factory (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__fine_pottery_factory.png)
+![Fine Pottery Factory (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__fine_pottery_factory.png)
 
 **A massive pottery industry is thriving, turning this region famous for being a beacon of ceramic excellence, and even kings and queens have been known to seek out our wares.. The kilns are at full blaze, and the pottery flows like an endless river of art and function.**
 
@@ -106,9 +106,9 @@ If it's clay, we certainly make it.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pottery](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -121,15 +121,15 @@ If it's clay, we certainly make it.
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Pottery Kiln (Urban) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Pottery Kiln (Urban) or above | +1 | 80% |
-| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Pottery Kiln (Urban) or above | +1 | 100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Pottery Kiln (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Pottery Kiln (Urban) or above | +1 | 80% |
+| [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) | Pottery Kiln (Urban) or above | +1 | 100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Pottery Kiln (Urban) or above | 4% |
-| [Wine Trader](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-trader) | Pottery Kiln (Urban) or above | 2% |
+| [Brewer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brewer) | Pottery Kiln (Urban) or above | 4% |
+| [Wine Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wine-trader) | Pottery Kiln (Urban) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

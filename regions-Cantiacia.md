@@ -1,16 +1,16 @@
 # Cantiacia
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Cantiacia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cantiacia.webp)
+![Map of Cantiacia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Cantiacia.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum)**, held at the campaign start by [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
+**Its settlement is [Castrum Cantiacorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Cantiacorum)**, held at the campaign start by [Cantiaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Stone ×2, Fruits
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Stone ×2, Fruits
 
 </div>
 
@@ -20,21 +20,21 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/Tarnholm/ris-wiki/wiki/goods-stone) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/Tarnholm/ris-wiki/wiki/goods-fruits) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% |
-| Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
-| Terrain | [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) |
-| Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
-| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
-| Port | [Natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% |
+| Fertility | [**5** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-5) |
+| Terrain | [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest) |
+| Climate | [Oceanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#oceanic) |
+| Water source | [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs) |
+| Port | [Natural harbour up to Dockyard](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (2)</summary>
@@ -43,8 +43,8 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Equestris early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
-| Cultural homeland | [Cantiacian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#cantiacian) |
+| Recruitment zones | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Equestris early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
+| Cultural homeland | [Cantiacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#cantiacian) |
 
 </details>
 
@@ -52,16 +52,16 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Cantiacia can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
 
-**[Brittonic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic)** (4 units)
+**[Brittonic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic)** (4 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-brittonic_skirmishers) | [Brittonic Skirmishers](/Tarnholm/ris-wiki/wiki/units-brittonic_skirmishers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-brittonic_slingers) | [Brittonic Slingers](/Tarnholm/ris-wiki/wiki/units-brittonic_slingers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Brittonic Spearmen](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | [Brittonic Swordsmen](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | [Brittonic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | [Brittonic Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_spearmen) | [Brittonic Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_spearmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Brittonic Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

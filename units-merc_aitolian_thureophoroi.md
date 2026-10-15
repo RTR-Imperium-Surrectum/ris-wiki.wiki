@@ -1,8 +1,8 @@
 # Mercenary Aitolian Thureophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aitolian_thureophoroi_info.png" alt="Mercenary Aitolian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aitolian_thureophoroi.png" alt="Mercenary Aitolian Thureophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aitolian_thureophoroi_info.png" alt="Mercenary Aitolian Thureophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aitolian_thureophoroi.png" alt="Mercenary Aitolian Thureophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,18 +93,18 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **3,384–3,791 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Aitolia Akarnania](/Tarnholm/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Knossos](/Tarnholm/ris-wiki/wiki/mercenaries-knossos_merc_center)
+**Mercenary pools:** [Aitolia Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-knossos_merc_center)
 
-![Where Mercenary Aitolian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4ac34fd56e67.webp)
+![Where Mercenary Aitolian Thureophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4ac34fd56e67.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos).
+Some pools additionally restrict it to [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos).
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)
+[Acheloos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akarnania) · [Amphilochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphilochia) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa) · [Ozolia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ozolia_Lokris)
 
 </details>
 

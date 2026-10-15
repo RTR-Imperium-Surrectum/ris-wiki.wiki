@@ -1,12 +1,12 @@
 # Boiotian Epilektoi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boiotian_epilektoi_info.png" alt="Boiotian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/boiotian_epilektoi.png" alt="Boiotian Epilektoi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/boiotian_epilektoi_info.png" alt="Boiotian Epilektoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/boiotian_epilektoi.png" alt="Boiotian Epilektoi unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1)
+**Reforms:** Unlocked by [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1)
 
 ## Description
 
@@ -93,15 +93,15 @@ The best warriors of Boiotia are a flexible infantry force that protects the fla
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
+[Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) |
 
 </details>
 

@@ -1,8 +1,8 @@
 # Brittonic Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen_info.png" alt="Brittonic Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen.png" alt="Brittonic Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen_info.png" alt="Brittonic Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen.png" alt="Brittonic Swordsmen unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 60
 
@@ -84,7 +84,7 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
 
-[Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) · [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) · [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) · [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) · [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) · [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) · [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) · [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) · [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes)
+[Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) · [Cantiaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantiaci) · [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) · [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) · [Durotriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-durotriges) · [Iverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iverni) · [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) · [Silures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-silures) · [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes)
 
 Any faction holding one of the provinces below can field it.
 
@@ -93,19 +93,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Brittonic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic) · not [Caledonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caledonian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Brittonic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) · not [Caledonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#caledonian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Brittonic Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
+![Where Brittonic Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic) | 55 |
+| [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) | 55 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

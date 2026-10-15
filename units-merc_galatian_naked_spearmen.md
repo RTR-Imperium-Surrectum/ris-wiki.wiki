@@ -1,8 +1,8 @@
 # Mercenary Gaesatae
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen_info.png" alt="Mercenary Gaesatae info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_naked_spearmen.png" alt="Mercenary Gaesatae unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_naked_spearmen_info.png" alt="Mercenary Gaesatae info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_naked_spearmen.png" alt="Mercenary Gaesatae unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,18 +82,18 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **5,552 dn** to hire and **4 experience**.
 
-**Mercenary pool:** [Cisalpine Gaul](/Tarnholm/ris-wiki/wiki/mercenaries-cisalpine_gaul)
+**Mercenary pool:** [Cisalpine Gaul](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-cisalpine_gaul)
 
-![Where Mercenary Gaesatae can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d0fd70809e37.webp)
+![Where Mercenary Gaesatae can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d0fd70809e37.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) · [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres)
+[Cenomani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cenomani) · [Cisalpine Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cisalpine_boii) · [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres)
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia) · [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) · [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) · [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis) · [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis) · [Lingonia Cisalpina](/Tarnholm/ris-wiki/wiki/regions-Lingonia_Cisalpina) · [Maricia-Laevia](/Tarnholm/ris-wiki/wiki/regions-Maricia-Laevia) · [Septem Maria](/Tarnholm/ris-wiki/wiki/regions-Septem_Maria) · [Taurinia](/Tarnholm/ris-wiki/wiki/regions-Taurinia)
+[Athesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athesia) · [Boia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia_Occidentalis) · [Cenomania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania) · [Cenomania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania_Meridionalis) · [Insubria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria_Meridionalis) · [Lingonia Cisalpina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lingonia_Cisalpina) · [Maricia-Laevia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maricia-Laevia) · [Septem Maria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Septem_Maria) · [Taurinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taurinia)
 
 </details>
 

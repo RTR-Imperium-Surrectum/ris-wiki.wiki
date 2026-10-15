@@ -1,8 +1,8 @@
 # Mercenary Pamphylian Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pamphylian_hoplites_info.png" alt="Mercenary Pamphylian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pamphylian_hoplites.png" alt="Mercenary Pamphylian Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pamphylian_hoplites_info.png" alt="Mercenary Pamphylian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pamphylian_hoplites.png" alt="Mercenary Pamphylian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -78,18 +78,18 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,697 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center)
+**Mercenary pool:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center)
 
-![Where Mercenary Pamphylian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5cb829ecc8b5.webp)
+![Where Mercenary Pamphylian Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5cb829ecc8b5.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos)
+[Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos)
 
 </details>
 

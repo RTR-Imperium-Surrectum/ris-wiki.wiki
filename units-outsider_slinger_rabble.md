@@ -1,12 +1,12 @@
 # Outsider Slinger Rabble
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_slinger_rabble_info.png" alt="Outsider Slinger Rabble info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_slinger_rabble.png" alt="Outsider Slinger Rabble unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/outsider_slinger_rabble_info.png" alt="Outsider Slinger Rabble info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/outsider_slinger_rabble.png" alt="Outsider Slinger Rabble unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
+**Reforms:** Unlocked by [Military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms), [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1)
 
 ## Description
 
@@ -85,7 +85,7 @@ Slingers joined the Batavian revolt, they appear to have been among the reinforc
 
 A core roster unit for 14 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) · [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) · [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) · [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) · [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) · [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) · [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) · [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) · [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) · [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) · [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) · [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 
@@ -94,19 +94,19 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms) · [Germanic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Gallic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3bdcf80e3fb5.webp)
+![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3bdcf80e3fb5.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Germanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
+| [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

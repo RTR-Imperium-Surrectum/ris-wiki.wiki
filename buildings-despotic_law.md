@@ -1,6 +1,6 @@
 # Execution Square
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__execution_square.png" alt="" width="56"> | [Execution Square](#execution-square) | 4,000 | 4 | city | Secret Police HQ |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_hq.png" alt="" width="56"> | [Secret Police HQ](#secret-police-hq) | 8,000 | 6 | large city | Secret Police Network |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/eastern__secret_police_network.png" alt="" width="56"> | [Secret Police Network](#secret-police-network) | 14,000 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__execution_square.png" alt="" width="56"> | [Execution Square](#execution-square) | 4,000 | 4 | city | Secret Police HQ |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__secret_police_hq.png" alt="" width="56"> | [Secret Police HQ](#secret-police-hq) | 8,000 | 6 | large city | Secret Police Network |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__secret_police_network.png" alt="" width="56"> | [Secret Police Network](#secret-police-network) | 14,000 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Execution Square
 
-![Execution Square](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/eastern__execution_square.png)
+![Execution Square](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/eastern__execution_square.png)
 
 **An Execution Square does much to quell all rebellious spirits. Fear is a splendid way of ensuring public loyalty.**
 
@@ -40,13 +40,13 @@ removed
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +2 public order (law), only when you play a [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
 ## Secret Police HQ
 
-![Secret Police HQ](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/eastern__secret_police_hq.png)
+![Secret Police HQ](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/eastern__secret_police_hq.png)
 
 **The Secret Police make sure that foolish and rebellious people simply disappear. Peace and tranquility are maintained.**
 
@@ -66,13 +66,13 @@ removed
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +3 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +3 public order (law), only when you play a [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
 ## Secret Police Network
 
-![Secret Police Network](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/eastern__secret_police_network.png)
+![Secret Police Network](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/eastern__secret_police_network.png)
 
 **Better even than the Secret Police are a network of informers. When anyone may be listening, the disloyal and rebellious tongue remains still.**
 
@@ -91,7 +91,7 @@ removed
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +4 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +4 public order (law), only when you play a [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 

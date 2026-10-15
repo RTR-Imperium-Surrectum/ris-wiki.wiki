@@ -1,6 +1,6 @@
 # Wine Production
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="56"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_2.png" alt="" width="56"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_3.png" alt="" width="56"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_supply.png" alt="" width="56"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_1.png" alt="" width="56"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_2.png" alt="" width="56"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_3.png" alt="" width="56"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_supply.png" alt="" width="56"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Grape Orchards (Rural)
 
-![Grape Orchards (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wine_1.png)
+![Grape Orchards (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wine_1.png)
 
 **A modest vineyard producing wine that’s (mostly) drinkable, enough to keep the locals happy and the barrels full.**
 
@@ -46,9 +46,9 @@ The wine produced here may not win awards, but at least it won’t make you blin
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
+- The region has [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -56,7 +56,7 @@ The wine produced here may not win awards, but at least it won’t make you blin
 
 ## Vineyard (Rural)
 
-![Vineyard (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wine_2.png)
+![Vineyard (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wine_2.png)
 
 **A well-established vineyard, because life without wine is just barbaric.**
 
@@ -77,8 +77,8 @@ The vineyard may be humble, but the wine… it’s almost heroic.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -88,7 +88,7 @@ The vineyard may be humble, but the wine… it’s almost heroic.
 
 ## Winery (Rural)
 
-![Winery (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wine_3.png)
+![Winery (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wine_3.png)
 
 **The wine industry thrives, bringing cheers, fortune, and a few sleepy heads the next morning.**
 
@@ -109,8 +109,8 @@ This city’s fame for wine has grown faster than the vines themselves, drawing 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -120,7 +120,7 @@ This city’s fame for wine has grown faster than the vines themselves, drawing 
 
 ## Wine Exports (Rural)
 
-![Wine Exports (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__wine_supply.png)
+![Wine Exports (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__wine_supply.png)
 
 **Amphoras of wine are exported in abundance, bringing wealth, and perhaps a few worthy headaches.**
 
@@ -138,10 +138,10 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
-- No [Wine Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine)
+- No [Wine Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -155,15 +155,15 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Grape Orchards (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Grape Orchards (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Grape Orchards (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Grape Orchards (Rural) or above | +1 | 80% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or below | 4% |
-| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or above | 4% |
-| [Wine Trader](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-trader) | Grape Orchards (Rural) or above | 2% |
+| [Brewer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or below | 4% |
+| [Brewer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or above | 4% |
+| [Wine Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wine-trader) | Grape Orchards (Rural) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

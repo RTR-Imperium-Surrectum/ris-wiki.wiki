@@ -1,8 +1,8 @@
 # Mercenary Gautic Freemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen_info.png" alt="Mercenary Gautic Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gautic_freemen.png" alt="Mercenary Gautic Freemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gautic_freemen_info.png" alt="Mercenary Gautic Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gautic_freemen.png" alt="Mercenary Gautic Freemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -81,16 +81,16 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **3,467 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Gothic](/Tarnholm/ris-wiki/wiki/mercenaries-gothic)
+**Mercenary pool:** [Gothic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gothic)
 
-![Where Mercenary Gautic Freemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1522233f5c58.webp)
+![Where Mercenary Gautic Freemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1522233f5c58.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Hillevionia](/Tarnholm/ris-wiki/wiki/regions-Hillevionia) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia)
+[Atmonia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atmonia_Vetus) · [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Burgundia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Burgundia) · [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) · [Hillevionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hillevionia) · [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) · [Sciria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sciria) · [Sidonia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sidonia_Vetus) · [Varinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Varinia)
 
 </details>
 

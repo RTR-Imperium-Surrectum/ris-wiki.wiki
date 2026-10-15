@@ -1,8 +1,8 @@
 # Mercenary Cilician Pirates
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_pirates_info.png" alt="Mercenary Cilician Pirates info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_pirates.png" alt="Mercenary Cilician Pirates unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cilician_pirates_info.png" alt="Mercenary Cilician Pirates info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cilician_pirates.png" alt="Mercenary Cilician Pirates unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -129,18 +129,18 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **12 regions**, at **3,785–4,240 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+**Mercenary pools:** [Amaseia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Cyprus](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-cyprus) · [Kilikia Pedias](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleucia_merc_center)
 
-![Where Mercenary Cilician Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-34e52dc0ec68.webp)
+![Where Mercenary Cilician Pirates can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-34e52dc0ec68.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
+[Aipeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amathousia) · [Issikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mese_Kilikia) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Paphia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphia) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos) · [Pyramos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyramos) · [Salamina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salamina) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria)
 
 </details>
 

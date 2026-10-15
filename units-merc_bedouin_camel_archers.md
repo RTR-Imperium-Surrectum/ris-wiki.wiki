@@ -1,8 +1,8 @@
 # Mercenary Bedouin Camel Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bedouin_camel_archers_info.png" alt="Mercenary Bedouin Camel Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bedouin_camel_archers.png" alt="Mercenary Bedouin Camel Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_bedouin_camel_archers_info.png" alt="Mercenary Bedouin Camel Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_bedouin_camel_archers.png" alt="Mercenary Bedouin Camel Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **24 regions**, at **5,079 dn** to hire and **2 experience**.
 
-**Mercenary pools:** [Hejaz](/Tarnholm/ris-wiki/wiki/mercenaries-hejaz) · [Nabataea](/Tarnholm/ris-wiki/wiki/mercenaries-nabataea)
+**Mercenary pools:** [Hejaz](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hejaz) · [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-nabataea)
 
-![Where Mercenary Bedouin Camel Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-50985cab3728.webp)
+![Where Mercenary Bedouin Camel Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-50985cab3728.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 24 regions where this unit appears in a mercenary pool</summary>
 
-[Agraia-Agoubenia](/Tarnholm/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/Tarnholm/ris-wiki/wiki/regions-Aisitaia) · [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Entos Smyrnophoros](/Tarnholm/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Notia_Sarakenia) · [Pharanitaia](/Tarnholm/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) · [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) · [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) · [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) · [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib)
+[Agraia-Agoubenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Ailanitos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aisitaia) · [Banizomeneia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Minaia) · [Entos Smyrnophoros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Hesperos Arabia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Arabia) · [Kassanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kassanitis) · [Kauchabenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lechienia) · [Madabitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Madabitis) · [Martenia-Orchenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Martenia-Orchenia) · [Nagran](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nagran) · [Notia Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Sarakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Sarakenia) · [Pharanitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Raqemo) · [Rhaabenia-Masania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhambaia) · [Sarakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skenitaia) · [Thamoudaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thamoudaia) · [Yathrib](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Yathrib)
 
 </details>
 

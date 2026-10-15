@@ -1,6 +1,6 @@
 # Amber Trader
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amber_1.png" alt="" width="56"> | Amber Collectors (Urban) | 2,000 | 3 | large town | Amber Merchants' Exchange (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amber_2.png" alt="" width="56"> | Amber Merchants' Exchange (Urban) | 4,000 | 5 | city | Amber Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__amber_supply.png" alt="" width="56"> | Amber Exports (Urban) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_1.png" alt="" width="56"> | Amber Collectors (Urban) | 2,000 | 3 | large town | Amber Merchants' Exchange (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_2.png" alt="" width="56"> | Amber Merchants' Exchange (Urban) | 4,000 | 5 | city | Amber Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_supply.png" alt="" width="56"> | Amber Exports (Urban) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Amber Collectors (Urban)
 
-![Amber Collectors (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__amber_1.png)
+![Amber Collectors (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__amber_1.png)
 
 **Where nature's precious resin changes hands, one shiny bead at a time. This modest amber trader has set up shop, dealing in small quantities of this golden treasure.**
 
@@ -41,10 +41,10 @@ The trader knows the worth of each dazzling piece, even if the gods might shed m
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -53,7 +53,7 @@ The trader knows the worth of each dazzling piece, even if the gods might shed m
 
 ## Amber Merchants' Exchange (Urban)
 
-![Amber Merchants' Exchange (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__amber_2.png)
+![Amber Merchants' Exchange (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__amber_2.png)
 
 **A larger operation, trading amber as prized as gold in far-off markets, bringing in greater quantities of this precious fossilized resin.**
 
@@ -74,9 +74,9 @@ The gods may weep, but the traders certainly won't.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -86,7 +86,7 @@ The gods may weep, but the traders certainly won't.
 
 ## Amber Exports (Urban)
 
-![Amber Exports (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__amber_supply.png)
+![Amber Exports (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__amber_supply.png)
 
 **An amber empire that stretches across seas and land, glowing with wealth, enriching the region as the golden resin flows outward.**
 
@@ -104,10 +104,10 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
-- No [Amber Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber)
+- No [Amber Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -121,6 +121,6 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Amber Collectors (Urban) or above | +1 | 25–100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Amber Collectors (Urban) or above | +1 | 25–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

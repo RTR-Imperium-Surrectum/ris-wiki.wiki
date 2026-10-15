@@ -1,12 +1,12 @@
 # Knossian Hippeis
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/knossian_hippeis_info.png" alt="Knossian Hippeis info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/knossian_hippeis.png" alt="Knossian Hippeis unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/knossian_hippeis_info.png" alt="Knossian Hippeis info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/knossian_hippeis.png" alt="Knossian Hippeis unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-**Reforms:** No longer recruitable after [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · Becomes a newer unit with [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms)
+**Reforms:** No longer recruitable after [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · Becomes a newer unit with [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms)
 
 ## Description
 
@@ -104,7 +104,7 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos)
+[Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos)
 
 Any faction holding one of the provinces below can field it.
 
@@ -113,20 +113,20 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/Tarnholm/ris-wiki/wiki/reforms-knossos_reforms) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#knossian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#knossian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Knossian Hippeis can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-00040327e3c4.webp)
+![Where Knossian Hippeis can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-00040327e3c4.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Knossian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) | 1 |
+| [Knossian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#knossian) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

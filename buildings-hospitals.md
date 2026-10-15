@@ -1,6 +1,6 @@
 # Healing
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="56"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="56"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hospital_3.png" alt="" width="56"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="56"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="56"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_3.png" alt="" width="56"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Local Healer (Healing)
 
-![Local Healer (Healing)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hospital_1.png)
+![Local Healer (Healing)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hospital_1.png)
 
 **A trained medicus provides basic care for the sick and wounded, improving public health.**
 
@@ -37,7 +37,7 @@ A local medicus is trained in simple remedies, setting broken bones, and stitchi
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Only one sanitation or healing building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Only one sanitation or healing building allowed, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -47,13 +47,13 @@ A local medicus is trained in simple remedies, setting broken bones, and stitchi
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
 
 </details>
 
 ## Physician's Clinics (Healing)
 
-![Physician's Clinics (Healing)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hospital_2.png)
+![Physician's Clinics (Healing)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hospital_2.png)
 
 **A valetudinarium offers improved medical care, aiding both soldiers and civilians.**
 
@@ -70,7 +70,7 @@ So, as Rome’s armies march ever onward, its need for organized medical care gr
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You do not play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) or [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You do not play a [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) or [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) faction, nor [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -79,15 +79,15 @@ So, as Rome’s armies march ever onward, its need for organized medical care gr
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 population health, only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
-- +3 population health, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- +2 population health, only when the region has none of [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
+- +3 population health, only when the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
 
 </details>
 
 ## Healing Sanctuary (Healing)
 
-![Healing Sanctuary (Healing)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hospital_3.png)
+![Healing Sanctuary (Healing)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hospital_3.png)
 
 **A Sanctuary that ensures the health of Rome’s soldiers and citizens.**
 
@@ -103,10 +103,10 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You do not play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You do not play a [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction, nor [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni)
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- [Any Large Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -115,13 +115,13 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +3 population health, only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
-- +4 population health, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +4 population health, only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +5 population health, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +3 population health, only when the region has none of [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
+- +4 population health, only when (the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- +4 population health, only when the region has no [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- +5 population health, only when (the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has no [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
+- Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) or [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur)
 
 </details>
 
@@ -131,58 +131,58 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) | Physician's Clinics (Healing) or above | −1 | 1% |
-| [Fruitful](/Tarnholm/ris-wiki/wiki/traits-f#fruitful) | Local Healer (Healing) or above | +1 | 1% |
-| [Fruitful](/Tarnholm/ris-wiki/wiki/traits-f#fruitful) | Physician's Clinics (Healing) or above | +1 | 5% |
-| [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy) | Local Healer (Healing) or above | +1 | 1% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Local Healer (Healing) | +1 | 50% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Physician's Clinics (Healing) | +1 | 50–100% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Healing Sanctuary (Healing) | +1, +2 | 50–100% |
+| [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) | Physician's Clinics (Healing) or above | −1 | 1% |
+| [Fruitful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fruitful) | Local Healer (Healing) or above | +1 | 1% |
+| [Fruitful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fruitful) | Physician's Clinics (Healing) or above | +1 | 5% |
+| [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) | Local Healer (Healing) or above | +1 | 1% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Local Healer (Healing) | +1 | 50% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Physician's Clinics (Healing) | +1 | 50–100% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Healing Sanctuary (Healing) | +1, +2 | 50–100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Local Healer (Healing) or above | 2% |
-| [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Physician's Clinics (Healing) or above | 2% |
-| [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon) | Physician's Clinics (Healing) or above | 1% |
-| [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon) | Healing Sanctuary (Healing) or above | 1% |
-| [Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#doctor) | Local Healer (Healing) or above | 2% |
-| [Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#doctor) | Healing Sanctuary (Healing) or above | 1% |
-| [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid) | Local Healer (Healing) or above | 3% |
-| [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer) | Local Healer (Healing) or above | 2% |
-| [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Local Healer (Healing) or above | 2% |
-| [Hillel the Elder](/Tarnholm/ris-wiki/wiki/ancillaries-h#hillel-the-elder) | Physician's Clinics (Healing) or above | 3% |
-| [Master Embalmer](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-embalmer) | Physician's Clinics (Healing) | 3% |
-| [Mysterious “Physician”](/Tarnholm/ris-wiki/wiki/ancillaries-m#mysterious-physician) | Local Healer (Healing) or above | 1% |
-| [Nicander](/Tarnholm/ris-wiki/wiki/ancillaries-n#nicander) | Physician's Clinics (Healing) or above | 20–80% |
-| [Persian Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-physician) | Physician's Clinics (Healing) or above | 1% |
-| [Persian Surgeon](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-surgeon) | Physician's Clinics (Healing) or above | 2% |
-| [Phoenician Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-physician) | Physician's Clinics (Healing) or above | 1% |
-| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Local Healer (Healing) or above | 2% |
-| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Physician's Clinics (Healing) or above | 2–4% |
-| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Healing Sanctuary (Healing) or above | 1% |
-| [Priest of Airyaman](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
-| [Priest of Aralez](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Asklepios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
-| [Priest of Asklepios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
-| [Priest of Benelus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Derzelas](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
-| [Priest of Endovelicus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Eshmun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Eshmun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
-| [Priest of Goetosyrus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priest of Imhotep](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2–7% |
-| [Priestess of Brigantia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Priestess of Hera](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
-| [Priestess of Juno](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
-| [Priestess of Ostara](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
-| [Pythia](/Tarnholm/ris-wiki/wiki/ancillaries-p#pythia) | Physician's Clinics (Healing) or above | 1% |
-| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Physician's Clinics (Healing) or above | 2% |
-| [Wise Woman](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-woman) | Physician's Clinics (Healing) or above | 2% |
-| [Witch](/Tarnholm/ris-wiki/wiki/ancillaries-w#witch) | Physician's Clinics (Healing) or above | 1–3% |
-| [Yose ben Yoezer](/Tarnholm/ris-wiki/wiki/ancillaries-y#yose-ben-yoezer) | Physician's Clinics (Healing) or above | 3% |
+| [Beautician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#beautician) | Local Healer (Healing) or above | 2% |
+| [Brehon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brehon) | Physician's Clinics (Healing) or above | 2% |
+| [Chirugeon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chirugeon) | Physician's Clinics (Healing) or above | 1% |
+| [Chirugeon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chirugeon) | Healing Sanctuary (Healing) or above | 1% |
+| [Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#doctor) | Local Healer (Healing) or above | 2% |
+| [Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#doctor) | Healing Sanctuary (Healing) or above | 1% |
+| [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid) | Local Healer (Healing) or above | 3% |
+| [Healer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#healer) | Local Healer (Healing) or above | 2% |
+| [Herbalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Local Healer (Healing) or above | 2% |
+| [Hillel the Elder](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hillel-the-elder) | Physician's Clinics (Healing) or above | 3% |
+| [Master Embalmer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-embalmer) | Physician's Clinics (Healing) | 3% |
+| [Mysterious “Physician”](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mysterious-physician) | Local Healer (Healing) or above | 1% |
+| [Nicander](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nicander) | Physician's Clinics (Healing) or above | 20–80% |
+| [Persian Physician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#persian-physician) | Physician's Clinics (Healing) or above | 1% |
+| [Persian Surgeon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#persian-surgeon) | Physician's Clinics (Healing) or above | 2% |
+| [Phoenician Physician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-physician) | Physician's Clinics (Healing) or above | 1% |
+| [Physician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#physician) | Local Healer (Healing) or above | 2% |
+| [Physician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#physician) | Physician's Clinics (Healing) or above | 2–4% |
+| [Physician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#physician) | Healing Sanctuary (Healing) or above | 1% |
+| [Priest of Airyaman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Apollo](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Apollo](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priest of Aralez](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Asklepios](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
+| [Priest of Asklepios](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
+| [Priest of Benelus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Derzelas](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
+| [Priest of Endovelicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Eshmun](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Eshmun](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priest of Goetosyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Imhotep](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2–7% |
+| [Priestess of Brigantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priestess of Hera](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priestess of Juno](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
+| [Priestess of Ostara](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Pythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pythia) | Physician's Clinics (Healing) or above | 1% |
+| [Vates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#vates) | Physician's Clinics (Healing) or above | 2% |
+| [Wise Woman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-woman) | Physician's Clinics (Healing) or above | 2% |
+| [Witch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#witch) | Physician's Clinics (Healing) or above | 1–3% |
+| [Yose ben Yoezer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-y#yose-ben-yoezer) | Physician's Clinics (Healing) or above | 3% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

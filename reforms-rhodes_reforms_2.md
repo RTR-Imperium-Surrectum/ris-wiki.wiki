@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![The Cavalry Decree](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/rhodos_reform_2.png)
+![The Cavalry Decree](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/rhodos_reform_2.png)
 
 </div>
 
-**Who gets it:** [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
+**Who gets it:** [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes)
 
 > Messengers: Demos and Boule of the Rhodians, hear us out! We bring Aspis shields from Greece, to be carried by cavalry!
 > 
@@ -26,7 +26,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -36,6 +36,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

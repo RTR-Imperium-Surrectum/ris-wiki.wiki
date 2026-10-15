@@ -1,8 +1,8 @@
 # Mercenary Arcadian Peltasts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_arcadian_peltast_info.png" alt="Mercenary Arcadian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_arcadian_peltast.png" alt="Mercenary Arcadian Peltasts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_arcadian_peltast_info.png" alt="Mercenary Arcadian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_arcadian_peltast.png" alt="Mercenary Arcadian Peltasts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,18 +97,18 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **2,819–3,157 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Arkadia](/Tarnholm/ris-wiki/wiki/mercenaries-arkadia) · [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center)
+**Mercenary pools:** [Arkadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-arkadia) · [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center)
 
-![Where Mercenary Arcadian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9294610ee83c.webp)
+![Where Mercenary Arcadian Peltasts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9294610ee83c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
+Some pools additionally restrict it to [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan).
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia) · [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Mantineia](/Tarnholm/ris-wiki/wiki/regions-Mantineia) · [Olygirtos](/Tarnholm/ris-wiki/wiki/regions-Olygirtos) · [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis) · [Tegeatis](/Tarnholm/ris-wiki/wiki/regions-Tegeatis) · [Triphylia](/Tarnholm/ris-wiki/wiki/regions-Triphylia) · [Troizen](/Tarnholm/ris-wiki/wiki/regions-Troizen)
+[Arkadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arkadia) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elis) · [Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Mantineia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mantineia) · [Olygirtos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olygirtos) · [Pisatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pisatis) · [Tegeatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tegeatis) · [Triphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triphylia) · [Troizen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troizen)
 
 </details>
 

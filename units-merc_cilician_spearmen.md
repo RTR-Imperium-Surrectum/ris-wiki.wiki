@@ -1,8 +1,8 @@
 # Mercenary Cilician Spearmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_spearmen_info.png" alt="Mercenary Cilician Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_spearmen.png" alt="Mercenary Cilician Spearmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cilician_spearmen_info.png" alt="Mercenary Cilician Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cilician_spearmen.png" alt="Mercenary Cilician Spearmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,18 +97,18 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **7 regions**, at **3,204–3,588 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+**Mercenary pools:** [Amaseia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Kilikia Pedias](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sidon_merc_center)
 
-![Where Mercenary Cilician Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6339907e5b2c.webp)
+![Where Mercenary Cilician Spearmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6339907e5b2c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-[Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
+[Issikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mese_Kilikia) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos) · [Pyramos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyramos) · [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun)
 
 </details>
 

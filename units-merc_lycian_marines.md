@@ -1,8 +1,8 @@
 # Mercenary Lycian Marines
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_marines_info.png" alt="Mercenary Lycian Marines info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_marines.png" alt="Mercenary Lycian Marines unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_marines_info.png" alt="Mercenary Lycian Marines info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_marines.png" alt="Mercenary Lycian Marines unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -101,18 +101,18 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **11 regions**, at **3,256–3,647 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+**Mercenary pools:** [Dorian Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Lycia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lycia) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-rhodes_merc_center) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sidon_merc_center)
 
-![Where Mercenary Lycian Marines can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-765aa9ec16f4.webp)
+![Where Mercenary Lycian Marines can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-765aa9ec16f4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes).
+Some pools additionally restrict it to [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes).
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
+[Arinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arinna) · [Kos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kos) · [Lykia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykia) · [Myros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Myros) · [Notios Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notios_Rhodos) · [Phaselia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phaselia) · [Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhodos) · [Telmessis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsenmure) · [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun)
 
 </details>
 

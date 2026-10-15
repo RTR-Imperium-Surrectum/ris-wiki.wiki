@@ -1,12 +1,12 @@
 # Late Praetorian Cohort
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian_info.png" alt="Late Praetorian Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_late_praetorian_info.png" alt="Late Praetorian Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+**Reforms:** Unlocked by [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
 ## Description
 
@@ -84,6 +84,6 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 
 ## Who can recruit it
 
-No building recruits this unit: every route to it needs [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), a reform that is switched off in this version.
+No building recruits this unit: every route to it needs [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms), a reform that is switched off in this version.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

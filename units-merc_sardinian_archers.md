@@ -1,8 +1,8 @@
 # Mercenary Sardinian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sardinian_archers_info.png" alt="Mercenary Sardinian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sardinian_archers.png" alt="Mercenary Sardinian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sardinian_archers_info.png" alt="Mercenary Sardinian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sardinian_archers.png" alt="Mercenary Sardinian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -86,18 +86,18 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **11 regions**, at **3,148–3,511 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Sardinia-Corsica](/Tarnholm/ris-wiki/wiki/mercenaries-sardinia-corsica) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+**Mercenary pools:** [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Sardinia-Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sardinia-corsica) · [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleucia_merc_center)
 
-![Where Mercenary Sardinian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7150cf5b89ab.webp)
+![Where Mercenary Sardinian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7150cf5b89ab.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) · [Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia) · [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia) · [Karaly](/Tarnholm/ris-wiki/wiki/regions-Karaly) · [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia) · [Qart-Khadasht biShardana](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_biShardana) · [Sulky](/Tarnholm/ris-wiki/wiki/regions-Sulky) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
+[Balaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Balaria) · [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsicosardinia) · [Iliensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iliensia) · [Karaly](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karaly) · [Kyrnos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrnos) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Olbiana-Sardinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana-Sardinia) · [Qart-Khadasht biShardana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qart-Khadasht_biShardana) · [Sulky](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sulky) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria)
 
 </details>
 

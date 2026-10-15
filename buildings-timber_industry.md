@@ -1,6 +1,6 @@
 # Lumber Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="56"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="56"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__sawmill.png" alt="" width="56"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.png" alt="" width="56"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="56"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sawmill.png" alt="" width="56"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Lumber Camp (Rural)
 
-![Lumber Camp (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__loggers.png)
+![Lumber Camp (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__loggers.png)
 
 **Warmth, and shelter from the elements, can be found here naturally.**
 
@@ -45,9 +45,9 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
+- The region has [Timber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -58,14 +58,14 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +5, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +10, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +5, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +10, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
 ## Sawmill (Rural)
 
-![Sawmill (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__lumber_camp.png)
+![Sawmill (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__lumber_camp.png)
 
 **The place where kingdoms rise and logs fall, and from which empires are both built and fuelled.**
 
@@ -90,8 +90,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Timber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -103,14 +103,14 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +20, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +10, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
 ## Timber Exports (Rural)
 
-![Timber Exports (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__sawmill.png)
+![Timber Exports (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__sawmill.png)
 
 **From great ships of war to humble homes, this is where wood goes from raw to royal.**
 
@@ -132,11 +132,11 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
-- No [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Timber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber)
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
+- No [Timber Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -149,8 +149,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +20, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +10, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
@@ -160,13 +160,13 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Lumber Camp (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Lumber Camp (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Lumber Camp (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Lumber Camp (Rural) or above | +1 | 80% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Carpenter](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpenter) | Lumber Camp (Rural) or above | 2% |
+| [Carpenter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#carpenter) | Lumber Camp (Rural) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

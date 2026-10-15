@@ -1,8 +1,8 @@
 # Sabaean Infantry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry_info.png" alt="Sabaean Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_infantry.png" alt="Sabaean Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sabaean_infantry_info.png" alt="Sabaean Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sabaean_infantry.png" alt="Sabaean Infantry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
@@ -77,16 +77,16 @@
 
 A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
 
-[Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) · [Saba](/Tarnholm/ris-wiki/wiki/factions-saba)
+[Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-himyar) · [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) · [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) · [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

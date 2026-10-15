@@ -1,6 +1,6 @@
 # Unique Buildings
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 17 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,29 +12,29 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="56"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple_unique_sp2.png" alt="" width="56"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Stonehenge](#stonehenge) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Carnac Stones](#the-carnac-stones) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 11,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 200 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Paradise of Daphne](#paradise-of-daphne) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Pillars of Herakles](#pillars-of-herakles) | 800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="56"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple_unique_sp2.png" alt="" width="56"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Stonehenge](#stonehenge) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Carnac Stones](#the-carnac-stones) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 11,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 200 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Paradise of Daphne](#paradise-of-daphne) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Pillars of Herakles](#pillars-of-herakles) | 800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 800 | 2 | large town | — |
 |  | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Acropolis of Athens
 
-![Acropolis of Athens](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/greek__temple_unique_sp1.png)
+![Acropolis of Athens](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__temple_unique_sp1.png)
 
 The Acropolis is a flat-topped rock which rises 150 m above sea level in the city of Athens.The classical Parthenon was constructed between 447-432 BCE to be the focus of the Acropolis building complex. It was dedicated to the goddess Athena Parthenos (Virgin). The temple's main function was to shelter the monumental statue of Athena that was made by Pheidias out of gold and ivory. The temple and the chryselephantine statue were dedicated in 438, although work on the sculptures of its pediment continued until completion in 432 BCE.
 
@@ -59,20 +59,20 @@ The city of Athens was without doubt the most important cultural centre of the C
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +7 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +3 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +10 taxable income, only when you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+- +5 public order (happiness), only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +7 public order (happiness), only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +3 public order (happiness), only when you do not play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +10 taxable income, only when you play [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +5
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +5
 
 ## Capitoline Temple of Jupiter Optimus Maximus
 
-![Capitoline Temple of Jupiter Optimus Maximus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple_unique_sp2.png)
+![Capitoline Temple of Jupiter Optimus Maximus](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple_unique_sp2.png)
 
 Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in ancient Rome. It was considered one of the largest and the most beautiful temples in the city and was probably founded on an earlier Etruscan temple of Veiovis. The Temple of Jupiter was dedicated on September 13 in the first year of the Roman Republic, c. 509 BC. It was sacred to the Capitoline Triad consisting of Jupiter and his companion deities, Juno and Minerva. Lucius Tarquinius Priscus vowed to build this temple while battling with the Sabines, and seems to have laid some of its foundations; a large part of the work, however, was done by Lucius Tarquinius Superbus, who is said to have nearly completed it. Tradition also had it that prior to the temple's construction shrines to other gods occupied the site. When the augurs carried out the rites seeking permission to remove them, only Terminus and Iuventas were believed to have refused. Their shrines were therefore incorporated into the new structure. As the god of boundaries, Terminus' refusal to be moved was interpreted as a favorable omen for the future of the Roman state. The man to perform the dedication of the temple was chosen by lot. The duty fell to Marcus Horatius Pulvillus, one of the consuls in that year. The original Temple measured almost 60 metres x 60 metres and was considered the most important religious temple of the whole state of Rome. Each deity of the Triad had a separate cella, with Juno Regina on the left, Minerva on the right, and Jupiter Optimus Maximus in the middle. The temple was decorated with many terra cotta sculptures. The most famous of these was of Jupiter driving a quadriga, a chariot drawn by four horses, which was placed at the peak of the pediment. This sculpture, as well as the cult statue of Jupiter in the main cella, was said to have been the work of Etruscan artisan Vulca of Veii.
 
@@ -92,19 +92,19 @@ Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +6 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +3 public order (happiness), only when you do not play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, nor [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +4 public order (happiness), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +6 public order (happiness), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +3 public order (happiness), only when you do not play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction, nor [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +5
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +5
 
 ## Stonehenge
 
-![Stonehenge](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__awesome_temple.png)
+![Stonehenge](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__awesome_temple.png)
 
 _The game ships no picture of its own for this level and shows the Awesome Temple picture instead._
 
@@ -126,7 +126,7 @@ No direct effects.
 
 ## The Carnac Stones
 
-![The Carnac Stones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple.png)
+![The Carnac Stones](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple.png)
 
 _The game ships no picture of its own for this level and shows the Temple picture instead._
 
@@ -148,7 +148,7 @@ No direct effects.
 
 ## The Oracle of Delphi
 
-![The Oracle of Delphi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shrine.png)
+![The Oracle of Delphi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shrine.png)
 
 _The game ships no picture of its own for this level and shows the Shrine picture instead._
 
@@ -169,19 +169,19 @@ Delphi was the site of the Delphic oracle, whose priestess was known as the Pyth
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +4 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +15 taxable income, only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +5 public order (happiness), only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +4 public order (happiness), only when you do not play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +15 taxable income, only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +4
 
 ## The Oracle of Dodona
 
-![The Oracle of Dodona](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shrine.png)
+![The Oracle of Dodona](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shrine.png)
 
 _The game ships no picture of its own for this level and shows the Shrine picture instead._
 
@@ -202,19 +202,19 @@ Dodona in Epirus, was a prehistoric oracle devoted to the Greek god Zeus and to 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +2 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +8 taxable income, only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +4 public order (happiness), only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +2 public order (happiness), only when you do not play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +8 taxable income, only when you play a [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +5
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +5
 
 ## Sanctuary of Asklepios
 
-![Sanctuary of Asklepios](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple.png)
+![Sanctuary of Asklepios](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple.png)
 
 _The game ships no picture of its own for this level and shows the Temple picture instead._
 
@@ -238,7 +238,7 @@ No direct effects.
 
 ## Karahunj
 
-![Karahunj](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple.png)
+![Karahunj](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple.png)
 
 _The game ships no picture of its own for this level and shows the Temple picture instead._
 
@@ -261,18 +261,18 @@ The standing stones of Karahunj (also called Zorats Karer, the most likely trans
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
-- +2 public order (happiness), only when you do not play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +4 public order (happiness), only when you play [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene) or [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene)
+- +2 public order (happiness), only when you do not play [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene) or [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +4
 
 ## The Temple of Anahita at Ecbatana
 
-![The Temple of Anahita at Ecbatana](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple.png)
+![The Temple of Anahita at Ecbatana](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple.png)
 
 _The game ships no picture of its own for this level and shows the Temple picture instead._
 
@@ -295,19 +295,19 @@ Anahita was an ancient Iranian cosmological figure venerated as the female guard
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness), only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +3 public order (happiness), only when you do not play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- can stage games, only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +5 public order (happiness), only when you play [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene), [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
+- +3 public order (happiness), only when you do not play [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene), [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
+- can stage games, only when you play [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene), [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +5
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +5
 
 ## Kogaionon
 
-![Kogaionon](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shrine.png)
+![Kogaionon](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shrine.png)
 
 _The game ships no picture of its own for this level and shows the Shrine picture instead._
 
@@ -331,19 +331,19 @@ The mythical "secret place" of the Gods and of the High Priesthood, the sancto s
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
-- +2 public order (happiness), only when you do not play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
-- +5 taxable income, only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
+- +4 public order (happiness), only when you play a [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) faction
+- +2 public order (happiness), only when you do not play a [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) faction
+- +5 taxable income, only when you play a [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) faction
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +3
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +3
 
 ## Persepolis
 
-![Persepolis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__temple.png)
+![Persepolis](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__temple.png)
 
 _The game ships no picture of its own for this level and shows the Temple picture instead._
 
@@ -372,18 +372,18 @@ The city gradually declined over time, but the ruins remained as witness to its 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +8 taxable income, only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +4 public order (happiness), only when you play [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
+- +8 taxable income, only when you play [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +3
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +3
 
 ## Paradise of Daphne
 
-![Paradise of Daphne](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__awesome_temple.png)
+![Paradise of Daphne](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__awesome_temple.png)
 
 _The game ships no picture of its own for this level and shows the Awesome Temple picture instead._
 
@@ -407,18 +407,18 @@ Over 6 kilometres west and beyond the suburb, Heraclea, lay the paradise of Daph
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness), only when you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +2 public order (happiness), only when you do not play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +4 public order (happiness), only when you play an [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
+- +2 public order (happiness), only when you do not play an [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction, nor [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) or [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +3
 
 ## Pillars of Herakles
 
-![Pillars of Herakles](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shrine.png)
+![Pillars of Herakles](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shrine.png)
 
 _The game ships no picture of its own for this level and shows the Shrine picture instead._
 
@@ -445,7 +445,7 @@ This building complex can be improved as the settlement grows in size and import
 
 ## The Second Temple of Yahweh at Jerusalem
 
-![The Second Temple of Yahweh at Jerusalem](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__awesome_temple.png)
+![The Second Temple of Yahweh at Jerusalem](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__awesome_temple.png)
 
 _The game ships no picture of its own for this level and shows the Awesome Temple picture instead._
 
@@ -464,20 +464,20 @@ The Second Temple was the reconstructed Solomon's Temple in Jerusalem, and it wa
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness), only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- -4 public order (happiness), only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- +3 public order (law), only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- +1 public order (law), only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +6 public order (happiness), only when you play [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)
+- -4 public order (happiness), only when you do not play [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)
+- +3 public order (law), only when you play [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)
+- +1 public order (law), only when you do not play [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +5
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +5
 
 ## The Tophet of Carthage
 
-![The Tophet of Carthage](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/carthaginian__temple_unique_sp15.png)
+![The Tophet of Carthage](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/carthaginian__temple_unique_sp15.png)
 
 **The Carthage Tophet was a sacred sanctuary where people came to make vows and address requests to Baal Hammon and his consort Tanit.**
 
@@ -502,19 +502,19 @@ Punic children who died young possessed a special status. They were incinerated 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +8 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +3 public order (happiness), only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +10 taxable income, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +8 public order (happiness), only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +3 public order (happiness), only when you do not play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +10 taxable income, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +10
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +10
 
 ## The Oracle of Amon at Siwa
 
-![The Oracle of Amon at Siwa](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shrine.png)
+![The Oracle of Amon at Siwa](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shrine.png)
 
 _The game ships no picture of its own for this level and shows the Shrine picture instead._
 
@@ -553,19 +553,19 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +8 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +5 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +3 public order (happiness), only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +1 public order (law), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +4 taxable income, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- can stage games, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness), only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +8 public order (happiness), only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +5 public order (happiness), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +3 public order (happiness), only when you do not play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +1 public order (law), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus)
+- +4 taxable income, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- can stage games, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
 **Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3 to +5
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +3 to +5
 
 ## Traits and retinue
 
@@ -573,8 +573,8 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Oracle](/Tarnholm/ris-wiki/wiki/ancillaries-o#oracle) | Acropolis of Athens or above | 2% |
-| [Soothsayer](/Tarnholm/ris-wiki/wiki/ancillaries-s#soothsayer) | Acropolis of Athens or above | 1% |
-| [Spymaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#spymaster) | Acropolis of Athens or above | 1% |
+| [Oracle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oracle) | Acropolis of Athens or above | 2% |
+| [Soothsayer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#soothsayer) | Acropolis of Athens or above | 1% |
+| [Spymaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#spymaster) | Acropolis of Athens or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

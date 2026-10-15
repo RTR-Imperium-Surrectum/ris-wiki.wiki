@@ -1,8 +1,8 @@
 # Mercenary Hyrkanian Horsemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_hyrkanian_horsemen_info.png" alt="Mercenary Hyrkanian Horsemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_hyrkanian_horsemen.png" alt="Mercenary Hyrkanian Horsemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_horsemen_info.png" alt="Mercenary Hyrkanian Horsemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_horsemen.png" alt="Mercenary Hyrkanian Horsemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **8 regions**, at **3,925 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Hyrkania](/Tarnholm/ris-wiki/wiki/mercenaries-hyrkania)
+**Mercenary pool:** [Hyrkania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hyrkania)
 
-![Where Mercenary Hyrkanian Horsemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8cdb36742b74.webp)
+![Where Mercenary Hyrkanian Horsemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8cdb36742b74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Amardokaia-Anariakaia](/Tarnholm/ris-wiki/wiki/regions-Amardokaia-Anariakaia) · [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Boreia Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Boreia_Hyrkania) · [Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Hyrkania) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Margiane](/Tarnholm/ris-wiki/wiki/regions-Margiane) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia)
+[Amardokaia-Anariakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amardokaia-Anariakaia) · [Apauarktikene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apauarktikene) · [Boreia Hyrkania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Hyrkania) · [Hyrkania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hyrkania) · [Komisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Komisene) · [Margiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Margiane) · [Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthia) · [Tapyria-Kyrtia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tapyria-Kyrtia)
 
 </details>
 

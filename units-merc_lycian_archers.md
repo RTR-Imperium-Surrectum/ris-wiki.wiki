@@ -1,8 +1,8 @@
 # Mercenary Lycian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_archers_info.png" alt="Mercenary Lycian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_archers.png" alt="Mercenary Lycian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_archers_info.png" alt="Mercenary Lycian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_archers.png" alt="Mercenary Lycian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -100,18 +100,18 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **8 regions**, at **3,556–3,983 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia)
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Lycia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lycia)
 
-![Where Mercenary Lycian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3ab56dffba21.webp)
+![Where Mercenary Lycian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3ab56dffba21.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
+[Arinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arinna) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Lykia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykia) · [Myros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Myros) · [Phaselia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phaselia) · [Telmessis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsenmure)
 
 </details>
 

@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Boiotian Macedonian Reform](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/boeotia_reform_2.png)
+![Boiotian Macedonian Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/boeotia_reform_2.png)
 
 </div>
 
-**Who gets it:** [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia)
+**Who gets it:** [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia)
 
 > Strategoi: Boiotians, hear us!
 > 
@@ -26,7 +26,7 @@
 
 ## How to get it
 
-It fires when at least 20 battles have been fought by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia), led by a general.
+It fires when at least 20 battles have been fought by [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia), led by a general.
 
 The game checks this at the end of every round.
 
@@ -36,8 +36,8 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Boiotian Agema of the Peltophoroi](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
-| [Boiotian Epilektoi](/Tarnholm/ris-wiki/wiki/units-boiotian_epilektoi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
-| [Boiotian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-boiotian_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Agema of the Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_epilektoi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_peltophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

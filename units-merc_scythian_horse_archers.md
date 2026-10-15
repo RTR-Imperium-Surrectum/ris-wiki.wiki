@@ -1,8 +1,8 @@
 # Mercenary Scythian Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_horse_archers_info.png" alt="Mercenary Scythian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_horse_archers.png" alt="Mercenary Scythian Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_scythian_horse_archers_info.png" alt="Mercenary Scythian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_scythian_horse_archers.png" alt="Mercenary Scythian Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,18 +84,18 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **14 regions**, at **4,431–4,952 dn** to hire and **1–2 experience**.
 
-**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia) · [Syracuse](/Tarnholm/ris-wiki/wiki/mercenaries-syracuse_merc_center)
+**Mercenary pools:** [Amaseia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Scythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-scythia) · [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-syracuse_merc_center)
 
-![Where Mercenary Scythian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9008d431db46.webp)
+![Where Mercenary Scythian Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9008d431db46.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).
+Some pools additionally restrict it to [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) · [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse).
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>
 
-[Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) · [Androphagia](/Tarnholm/ris-wiki/wiki/regions-Androphagia) · [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Gerrhoia](/Tarnholm/ris-wiki/wiki/regions-Gerrhoia) · [Hesperos Georgike Skythia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/Tarnholm/ris-wiki/wiki/regions-Hylaia) · [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)
+[Agathyrsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agathyrsia) · [Androphagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Androphagia) · [Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Gerrhoia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gerrhoia) · [Hesperos Georgike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hylaia) · [Kallippidia-Alazonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Megale Chersonesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Basilike_Skythia) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos) · [Trinakria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinakria)
 
 </details>
 

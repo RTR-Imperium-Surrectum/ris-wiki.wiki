@@ -1,8 +1,8 @@
 # Mercenary Lycian Drepanophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_drepanophoroi_info.png" alt="Mercenary Lycian Drepanophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_drepanophoroi.png" alt="Mercenary Lycian Drepanophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_drepanophoroi_info.png" alt="Mercenary Lycian Drepanophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_drepanophoroi.png" alt="Mercenary Lycian Drepanophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,18 +93,18 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **19 regions**, at **3,163–3,543 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia)
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-crete) · [Lycia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lycia)
 
-![Where Mercenary Lycian Drepanophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4638805e281d.webp)
+![Where Mercenary Lycian Drepanophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4638805e281d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 19 regions where this unit appears in a mercenary pool</summary>
 
-[Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
+[Apteraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apteraia) · [Arinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arinna) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hierapytnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ida) · [Itania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Itania) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) · [Lykia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa) · [Myros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Myros) · [Phaselia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phaselia) · [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rithymna) · [Telmessis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsenmure)
 
 </details>
 

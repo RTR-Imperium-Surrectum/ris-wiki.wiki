@@ -1,6 +1,6 @@
 # Horse Trainer
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_1.png" alt="" width="56"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_2.png" alt="" width="56"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__horse_supply.png" alt="" width="56"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_1.png" alt="" width="56"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_2.png" alt="" width="56"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_supply.png" alt="" width="56"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Horse Trainer (Rural)
 
-![Horse Trainer (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__horse_1.png)
+![Horse Trainer (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__horse_1.png)
 
 **Turning wild steeds into war-ready wonders.**
 
@@ -39,9 +39,9 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- The region has [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -50,7 +50,7 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 
 ## Horse Breeder (Rural)
 
-![Horse Breeder (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__horse_2.png)
+![Horse Breeder (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__horse_2.png)
 
 **Breeding tomorrow’s champions, hoof by hoof.**
 
@@ -67,8 +67,8 @@ These horses are fit for everything, from chariot races to the heat of battle, e
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -78,14 +78,14 @@ These horses are fit for everything, from chariot races to the heat of battle, e
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness), only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
-- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +2 public order (happiness), only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 
 ## Fine Horses Exports (Rural)
 
-![Fine Horses Exports (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__horse_supply.png)
+![Fine Horses Exports (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__horse_supply.png)
 
 **Where we harness the power of the wild to serve our mighty armies (for a price)!**
 
@@ -107,10 +107,10 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- No [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses)
+- No [Fine Horses Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -121,8 +121,8 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness), only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
-- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +2 public order (happiness), only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 
@@ -132,10 +132,10 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Beastmaster](/Tarnholm/ris-wiki/wiki/ancillaries-b#beastmaster) | Horse Trainer (Rural) or above | 1% |
-| [Galloper](/Tarnholm/ris-wiki/wiki/ancillaries-g#galloper) | Horse Trainer (Rural) or above | 2% |
-| [Horse Breeder](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-breeder) | Horse Trainer (Rural) or above | 2% |
-| [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader) | Horse Trainer (Rural) or above | 2–5% |
-| [Trusty Steed](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusty-steed) | Horse Trainer (Rural) or above | 2% |
+| [Beastmaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#beastmaster) | Horse Trainer (Rural) or above | 1% |
+| [Galloper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#galloper) | Horse Trainer (Rural) or above | 2% |
+| [Horse Breeder](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#horse-breeder) | Horse Trainer (Rural) or above | 2% |
+| [Horse Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#horse-trader) | Horse Trainer (Rural) or above | 2–5% |
+| [Trusty Steed](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#trusty-steed) | Horse Trainer (Rural) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

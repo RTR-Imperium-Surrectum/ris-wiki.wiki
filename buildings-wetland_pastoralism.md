@@ -1,6 +1,6 @@
 # Wetland Pastoralism (adaptive husbandry)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Reedland Pasturing (Adaptive husbandry) | 700 | 2 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 3 | large town | Managed Wetland Pastures (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Reedland Pasturing (Adaptive husbandry) | 700 | 2 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 3 | large town | Managed Wetland Pastures (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Reedland Pasturing (Adaptive husbandry)
 
-![Reedland Pasturing (Adaptive husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms.png)
+![Reedland Pasturing (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms.png)
 
 _The game ships no picture of its own for this level and shows the Farms OLD picture instead._
 
@@ -45,27 +45,27 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- The region's terrain is [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
 
 **What it does**
 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +1 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +2 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +1 farming level, only when the region has neither [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) nor [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +2 farming level, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt, only when the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
 ## Seasonal Pasture Rotation (Adaptive husbandry)
 
-![Seasonal Pasture Rotation (Adaptive husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms_1.png)
+![Seasonal Pasture Rotation (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_1.png)
 
 _The game ships no picture of its own for this level and shows the Farms+1 picture instead._
 
@@ -90,9 +90,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- The region's terrain is [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
 
 **What it does**
 
@@ -101,20 +101,20 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +3 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +4 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +3 farming level, only when the region has neither [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) nor [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +4 farming level, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when either the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- +1 trade income, only when the region has no [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- +2 trade income, only when either the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
 ## Managed Wetland Pastures (Adaptive husbandry)
 
-![Managed Wetland Pastures (Adaptive husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms_2.png)
+![Managed Wetland Pastures (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_2.png)
 
 _The game ships no picture of its own for this level and shows the Farms+2 picture instead._
 
@@ -138,10 +138,10 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- You play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) (other than [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii), [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) and [Silures](/Tarnholm/ris-wiki/wiki/factions-silures)) faction, or [Getae](/Tarnholm/ris-wiki/wiki/factions-getae), [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi), [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae), [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci), [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres), [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci), [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia), [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii), [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates), [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii), [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones), [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti), [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri), [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii), [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii), [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci), [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci), [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae), [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi), [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri), [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae), [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians), [Characene](/Tarnholm/ris-wiki/wiki/factions-characene), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) or [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- The region's terrain is [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
+- You play a [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) (other than [Caledonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-caledonii), [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) and [Silures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-silures)) faction, or [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae), [Crobyzi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-crobyzi), [Tyragetae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyragetae), [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci), [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres), [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci), [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia), [Salluvii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salluvii), [Sotiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sotiates), [Cisalpine Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cisalpine_boii), [Ambrones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ambrones), [Veneti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti), [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri), [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii), [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii), [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci), [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci), [Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae), [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi), [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri), [Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae), [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi), [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta), [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians), [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene), [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri), [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) or [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi)
 
 **What it does**
 
@@ -150,14 +150,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +5 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +6 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +5 farming level, only when the region has neither [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) nor [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +6 farming level, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when either the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- +1 trade income, only when the region has no [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- +2 trade income, only when either the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) or [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes), [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) or [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -167,6 +167,6 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Respectable Herds](/Tarnholm/ris-wiki/wiki/traits-r#respectable-herds) | Reedland Pasturing (Adaptive husbandry) or above | +1, +2, +5 | 10–100% |
+| [Respectable Herds](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#respectable-herds) | Reedland Pasturing (Adaptive husbandry) or above | +1, +2, +5 | 10–100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

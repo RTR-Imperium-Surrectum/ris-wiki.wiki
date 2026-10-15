@@ -2,44 +2,44 @@
 
 <div class="reform-banner">
 
-![The Great Egyptian Revolt](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/revolt-images/egypt_play.png)
+![The Great Egyptian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/egypt_play.png)
 
 </div>
 
-**Breaks away:** [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) from the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
+**Breaks away:** [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) from the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic)
 
-The native [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) of Upper Egypt rise against the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) and form their own faction, the Egyptians. In a normal campaign it can only happen after the first Ptolemaic reform. If you choose to play the Egyptians, the game plays forward until they rise and then hands them to you.
+The native [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) of Upper Egypt rise against the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) and form their own faction, the Egyptians. In a normal campaign it can only happen after the first Ptolemaic reform. If you choose to play the Egyptians, the game plays forward until they rise and then hands them to you.
 
-_It can happen in any campaign once the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) has passed its first reform._
+_It can happen in any campaign once the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) has passed its first reform._
 
 ## What sets it off
 
-- Once the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) has passed its first reform, there is a 5% chance at the start of each Ptolemaic turn that the revolt breaks out, whether the Ptolemaic Empire is played by a human or the AI.
+- Once the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) has passed its first reform, there is a 5% chance at the start of each Ptolemaic turn that the revolt breaks out, whether the Ptolemaic Empire is played by a human or the AI.
 
 ## What happens
 
-- In a normal campaign, [Syene-Elephantine](/Tarnholm/ris-wiki/wiki/settlements-Syene-Elephantine), [Thebes-Megale Diospolis](/Tarnholm/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis), [Mikra Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis), [Panos Polis](/Tarnholm/ris-wiki/wiki/settlements-Panos_Polis) and [Megale Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) rebel at the start of the next turn, whoever owns them, and pass to the [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt).
-- The towns that go over to the Egyptians receive strong garrisons of [Egyptian Skirmishers](/Tarnholm/ris-wiki/wiki/units-egyptian_skirmishers), [Egyptian Slingers](/Tarnholm/ris-wiki/wiki/units-egyptian_slingers), [Machimoi Archers](/Tarnholm/ris-wiki/wiki/units-machimoi_archers), [Ptolemaic Machairophoroi](/Tarnholm/ris-wiki/wiki/units-machairaphoroi), [Egyptian Longspearmen](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen), [Machimoi Phalangites](/Tarnholm/ris-wiki/wiki/units-machimoi_pikemen), [Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) and [Machairophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry).
+- In a normal campaign, [Syene-Elephantine](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Syene-Elephantine), [Thebes-Megale Diospolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis), [Mikra Apollonos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis), [Panos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Panos_Polis) and [Megale Apollonos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) rebel at the start of the next turn, whoever owns them, and pass to the [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt).
+- The towns that go over to the Egyptians receive strong garrisons of [Egyptian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_skirmishers), [Egyptian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_slingers), [Machimoi Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_archers), [Ptolemaic Machairophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machairaphoroi), [Egyptian Longspearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_longspearmen), [Machimoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen), [Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) and [Machairophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_machairaphoroi_cavalry).
 - When Thebes-Megale Diospolis goes over, the Egyptians receive 10,000 denarii.
-- At the same time an army led by the general Ahmose appears near Thebes-Megale Diospolis: Machimoi Cavalry, two Machimoi Phalangites, two Egyptian Longspearmen, two [Machimoi Swordsmen](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen), two Egyptian Skirmishers, two Machimoi Archers and two Egyptian Slingers. It is placed on the first of 3 set spots that no character is standing on; if all 3 are occupied, no army appears.
-- The Egyptians are always at war with the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic): if they are ever at peace, they declare war again at the start of their turn.
+- At the same time an army led by the general Ahmose appears near Thebes-Megale Diospolis: Machimoi Cavalry, two Machimoi Phalangites, two Egyptian Longspearmen, two [Machimoi Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen), two Egyptian Skirmishers, two Machimoi Archers and two Egyptian Slingers. It is placed on the first of 3 set spots that no character is standing on; if all 3 are occupied, no army appears.
+- The Egyptians are always at war with the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic): if they are ever at peace, they declare war again at the start of their turn.
 - The revolt happens only once per campaign.
 
 **Army raised when Thebes-Megale Diospolis revolts** (general Ahmose):
 
 | Unit | Number |
 |---|---:|
-| [Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | 1 |
-| [Machimoi Phalangites](/Tarnholm/ris-wiki/wiki/units-machimoi_pikemen) | 2 |
-| [Egyptian Longspearmen](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | 2 |
-| [Machimoi Swordsmen](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | 2 |
-| [Egyptian Skirmishers](/Tarnholm/ris-wiki/wiki/units-egyptian_skirmishers) | 2 |
-| [Machimoi Archers](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | 2 |
-| [Egyptian Slingers](/Tarnholm/ris-wiki/wiki/units-egyptian_slingers) | 2 |
+| [Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) | 1 |
+| [Machimoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen) | 2 |
+| [Egyptian Longspearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_longspearmen) | 2 |
+| [Machimoi Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen) | 2 |
+| [Egyptian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_skirmishers) | 2 |
+| [Machimoi Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_archers) | 2 |
+| [Egyptian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_slingers) | 2 |
 
 ## Playing as the rebels
 
-If a human is playing the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) when the revolt breaks out, a pop-up titled 'The Great Egyptian Revolt' asks whether they want to leave their campaign and play the [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt). Accepting switches the player to the Egyptians and adds a government building in [Syene-Elephantine](/Tarnholm/ris-wiki/wiki/settlements-Syene-Elephantine), [Thebes-Megale Diospolis](/Tarnholm/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis), [Mikra Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis), [Megale Apollonos Polis](/Tarnholm/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) and [Panos Polis](/Tarnholm/ris-wiki/wiki/settlements-Panos_Polis). The Egyptians can also be chosen at the start of a new campaign: the game plays forward until they rise, and you take over from there.
+If a human is playing the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) when the revolt breaks out, a pop-up titled 'The Great Egyptian Revolt' asks whether they want to leave their campaign and play the [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt). Accepting switches the player to the Egyptians and adds a government building in [Syene-Elephantine](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Syene-Elephantine), [Thebes-Megale Diospolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis), [Mikra Apollonos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mikra_Apollonos_Polis), [Megale Apollonos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Megale_Apollonos_Polis) and [Panos Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Panos_Polis). The Egyptians can also be chosen at the start of a new campaign: the game plays forward until they rise, and you take over from there.
 
 <details>
 <summary>The in-game message: The Great Egyptian Revolt</summary>
@@ -55,8 +55,8 @@ If a human is playing the [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-pt
 
 </details>
 
-**Comes after:** [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1).
+**Comes after:** [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1).
 
-**Opens the way to:** [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2), [The Ptolemaic Revolt](/Tarnholm/ris-wiki/wiki/revolts-ptolemaic).
+**Opens the way to:** [Amnesty & Restructuring of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_2), [The Ptolemaic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-ptolemaic).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

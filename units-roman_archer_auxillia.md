@@ -1,12 +1,12 @@
 # Cohors Thracum Sagittariorum
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_archer_auxillia_info.png" alt="Cohors Thracum Sagittariorum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_archer_auxillia.png" alt="Cohors Thracum Sagittariorum unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_archer_auxillia_info.png" alt="Cohors Thracum Sagittariorum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/roman_archer_auxillia.png" alt="Cohors Thracum Sagittariorum unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Older units become this one with [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
+**Reforms:** Unlocked by [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_ · Older units become this one with [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
 ## Description
 
@@ -83,6 +83,6 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 
 ## Who can recruit it
 
-No building recruits this unit: every route to it needs [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), a reform that is switched off in this version.
+No building recruits this unit: every route to it needs [A New Man: Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-marian_reforms), a reform that is switched off in this version.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

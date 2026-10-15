@@ -1,8 +1,8 @@
 # Mercenary Yuezhi Cataphracts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kushan_cataphracts_info.png" alt="Mercenary Yuezhi Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_kushan_cataphracts.png" alt="Mercenary Yuezhi Cataphracts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_kushan_cataphracts_info.png" alt="Mercenary Yuezhi Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_kushan_cataphracts.png" alt="Mercenary Yuezhi Cataphracts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,18 +84,18 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **17 regions**, at **10,250–11,408 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Tarim Basin](/Tarnholm/ris-wiki/wiki/mercenaries-tarim_basin)
+**Mercenary pools:** [Baktra Zariaspa](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Tarim Basin](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-tarim_basin)
 
-![Where Mercenary Yuezhi Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-43a4bb48243b.webp)
+![Where Mercenary Yuezhi Cataphracts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-43a4bb48243b.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria).
+Some pools additionally restrict it to [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria).
 
 <details>
 <summary>The 17 regions where this unit appears in a mercenary pool</summary>
 
-[Achasa](/Tarnholm/ris-wiki/wiki/regions-Achasa) · [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) · [Auxakitis](/Tarnholm/ris-wiki/wiki/regions-Auxakitis) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Bariy](/Tarnholm/ris-wiki/wiki/regions-Bariy) · [Chaurania](/Tarnholm/ris-wiki/wiki/regions-Chaurania) · [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan) · [Kamuk](/Tarnholm/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/Tarnholm/ris-wiki/wiki/regions-Kasiane) · [Mpraysnrarqak](/Tarnholm/ris-wiki/wiki/regions-Mpraysnrarqak) · [Nroysoqak](/Tarnholm/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/Tarnholm/ris-wiki/wiki/regions-Ottorochora) · [Qudsdo](/Tarnholm/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/Tarnholm/ris-wiki/wiki/regions-Qudsrilqak) · [Snergaks](/Tarnholm/ris-wiki/wiki/regions-Snergaks) · [Toornaia](/Tarnholm/ris-wiki/wiki/regions-Toornaia) · [Tsendzot](/Tarnholm/ris-wiki/wiki/regions-Tsendzot)
+[Achasa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achasa) · [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni) · [Auxakitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auxakitis) · [Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baktriane) · [Bariy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bariy) · [Chaurania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaurania) · [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) · [Kamuk](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kasiane) · [Mpraysnrarqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mpraysnrarqak) · [Nroysoqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ottorochora) · [Qudsdo](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsrilqak) · [Snergaks](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Snergaks) · [Toornaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Toornaia) · [Tsendzot](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsendzot)
 
 </details>
 

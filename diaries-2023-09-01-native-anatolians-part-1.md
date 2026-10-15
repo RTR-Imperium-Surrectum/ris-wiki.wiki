@@ -4,7 +4,7 @@ _2023-09-01 · Tarnholm_
 
 Welcome to our first dev diary on the native Anatolian factions! After introducing all these Greeks, it is time to remind you that there were still many non-Greek cultures around Asia Minor during the Hellenistic period, even though most were Hellenised. To give you an overview, here is a map of the area in antiquity - forgive us for the Latin descriptions, but this is the best map available:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147240043820355625-1024px-asia-minor-in-the-greco-roman-period-general-map-regi.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147240043820355625-1024px-asia-minor-in-the-greco-roman-period-general-map-regi.webp)
 
 For 060, we will focus on the western half and the northern and southern coasts of Asia Minor, while the more Iranian east of the region will be worked on in more detail later. Let us start nearest to Greece, in the southwest of Anatolia, with the CHRYSAORIAN LEAGUE of the Carians. First, a word on the name because you may wonder why our Carian faction is not called Caria or Carians. "Chrysaor" meant "the one with the golden sword", and this was the Carian name for Zeus in Stratonikeia, where the federal temple of the Carian League, a religious federation of all Carians, was located. Hence, Chrysaoria was also used as a secondary name for Caria, and in mythology, there was also a hero called Chrysaor, the brother of the famous Bellerophon, who was supposed to be the founder of Caria. Primarily, the Carians revered Zeus, however, who also had a second, equally important sanctuary in Labraunda, a few kilometres north of the old capital of the region, Mylasa.
 
@@ -19,33 +19,33 @@ Even after Caria had finally gained independence, the Chrysaorian League did not
 
 The Greek theater of Halikarnassos, built by Mausolos in the mid 4th century BC:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147241402581909674-1024px-thumbnail.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241402581909674-1024px-thumbnail.webp)
 
 House of the temple, Washington, D.C., modelled after how the Mausoleum of Halikarnassos was imagined (it looks like that in RTW):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147241467719463024-1024px-scottish-rite-mason-temple-dc.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241467719463024-1024px-scottish-rite-mason-temple-dc.webp)
 
 Bellerophon, brother of Chryasor, and Pegasos on a relief from the Sebasteion (temple of Augustus), Aphrodisias:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147241525630218322-aphrodx2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241525630218322-aphrodx2.webp)
 
 The sphinx that guarded the temple of Zeus Labraundos, Labraunda:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147241581489967154-800px-castello-di-bodrum252c-labranda252c-sfinge-acroterio25.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241581489967154-800px-castello-di-bodrum252c-labranda252c-sfinge-acroterio25.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245446721450084-chrysaoria.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245446721450084-chrysaoria.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245613914804256-20230831202435-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245613914804256-20230831202435-1.webp)
 
 Karian Light Infantry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245823395106999-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245823395106999-image.webp)
 
 Karian Heavy Infantry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-1147245911706189935-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245912725389384-1147245911706189935-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147245912725389384-1147245912238870588-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245912725389384-1147245912238870588-image.webp)
 
 From Caria, we move eastwards to neighbouring LYCIA and the LYCIAN LEAGUE. Like the Carians, they initially spoke a Luwian language, traced back to the Bronze Age, during which a Lycian kingdom is already attested. As players of Total War: Troy - or avid readers of the Iliad - will doubtlessly know, King Sarpedon of Lycia led a sizeable contingent of his men to the defence of Troy. Sarpedon fought bravely but was eventually killed by Patroklos. Like their Carian relatives, the Lycians were accordingly known as renowned warriors and became famous mercenaries. 
 There were also connections with the Greek world from the earliest times on. Though the Persians conquered Lycia in the late 6th century BC, its local dynasts took advantage of the Greek victory during the Graeco-Persian Wars and became allies of the Athenians. The rulers of Xanthos dominated the region, and their monumental graves can nowadays be seen in the British Museum (surprise, surprise). 
@@ -55,41 +55,41 @@ Like the Carians, the Lycians used the scimitar like drepanon but were also avid
 
 The rock graves of Myra:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147247663142686730-1280px-myra-felsgr25c325a4ber.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147247663142686730-1280px-myra-felsgr25c325a4ber.webp)
 
 Payava of Xanthos (ca. 400-350 BC) and one of his generals on the former's tomb :
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147247735116935209-1920px-tomb-payava-south-bm-950.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147247735116935209-1920px-tomb-payava-south-bm-950.webp)
 
 Nereid Monument, Xanthos, Lycia (British Museum):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147247782722273330-1024px-reconstruction-nereid-monument-bm.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147247782722273330-1024px-reconstruction-nereid-monument-bm.webp)
 
 Main Street of Patara:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147247828805103717-1280px-patara-main-avenue-2019.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147247828805103717-1280px-patara-main-avenue-2019.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147248993487827104-lycia.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147248993487827104-lycia.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147249009963049091-20230831194508-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147249009963049091-20230831194508-1.webp)
 
 Lycia is a revolt tag and thus doesn't start with any cities.
 
 Lycian Drepanophoroi:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147249581676040272-20230831163656-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147249581676040272-20230831163656-1.webp)
 
 Lycian Marines:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147249719882563604-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147249719882563604-image.webp)
 
 Lycian Hoplites:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147249766409961612-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147249766409961612-image.webp)
 
 Lycian Archers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147249818125742080-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147249818125742080-image.webp)
 
 Our third faction is SELGE in Pisidia. Selge was a major city on a fertile plateau 1000m over the Mediterranean Sea. Its inhabitants grew olives and wine and collected styrax, a resin material similar to incense that was exported to Egypt. Strabo of Amaseia, who wrote a geographic description of the world in the time of Augustus, was clearly impressed by Selge's natural, political and military strength:
 
@@ -107,35 +107,35 @@ The Selgians made a truce and agreed to pay 700 talents to Achaios and the Aspen
 
 The theatre of Selge:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147250636480585728-1280px-selgetheater.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250636480585728-1280px-selgetheater.webp)
 
 Its famous slingers on a coin of Selge, 325-250 BC (two wrestlers left):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147250679669329970-image00312.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250679669329970-image00312.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147250849786110056-selge.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250849786110056-selge.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147250923974959114-20230831192518-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250923974959114-20230831192518-1.webp)
 
 Pisidian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147251132645785620-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251132645785620-image.webp)
 
 Pamphylian Heavy Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147251210957619311-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251210957619311-image.webp)
 
 Pisidian Thureophoroi:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147251427606003732-20230831160459-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251427606003732-20230831160459-1.webp)
 
 Etennian Hoplites:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147251589476798495-20230831170441-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251589476798495-20230831170441-1.webp)
 
 Selgian Slingers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1147251878309134367-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251878309134367-image.webp)
 
 Hopefully, you all enjoyed this first peek into some of the minor natives in Anatolia. We will be back soon with part two of our native Anatolian factions. Leave a comment in a channel. What unit were your favourites and who can't you wait to conquer?
 

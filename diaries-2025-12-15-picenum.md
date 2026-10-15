@@ -2,7 +2,7 @@
 
 _2025-12-15 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450130401988444211-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450130401988444211-image.webp)
 
 Hello everyone, and welcome to our second Developer Diary about Italy. Today we present to you the faction of Picenum.
 Picenum lies in the territory of the modern Marche and northern Abruzzo area, wedged between the Apennine mountain range in the west and the Adriatic Sea in the east. Rivers flowing from the foothills of the mountains into the sea made Picenum into a particularly fertile region, especially for the cultivation of fruits like apples, pears, grapes and olives. These rivers also connected the Etruscan and Umbrian inland with the trade networks of the Greeks, Liburnians and Illyrians on the Adriatic Sea, and from an early time, Picenum enjoyed the benefits of inhabiting this entry point into Italy. Archaeology has revealed Phoenician pendants of glass or ivory, Greek pottery, Etruscan bronze vessels, amber and many more items of trade. In turn, the Picentes probably exported local produce of agriculture and pastoralism, like olives, oil, grain, animals, milk, wool or leather.
@@ -17,17 +17,17 @@ Though Picenum continued to play a minor role in further Roman history, its rele
 
 The starting situation of Picenum in 270 BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450131210490744908-20251215145611-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450131210490744908-20251215145611-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450131268426792990-picanium-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450131268426792990-picanium-2.webp)
 
 The symbol is inspired by an Aes Grave coin from Hatria, Picenum, dated to ca. 275-225 BC, showing a stingray and a dolphin
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450131688259584010-hnitaly-14.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450131688259584010-hnitaly-14.webp)
 
 Their banner depicts the *picus*, the woodpecker that is sacred to the Picentes
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450131809273778196-pica.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450131809273778196-pica.webp)
 
 We can’t say much on the structure or organization of the Picentine military. If they kept some Sabine traditions, they may have ordered their youth in the “sacred spring” to swear an oath and go on military expeditions, though we never explicitly hear of them doing so on the rare occasion of our sources talking about the actions of the Picentes at all. Military equipment seems to have developed broadly along North Italic lines, often paralleling items found in Etruria at the same time. In the Archaic Period of the 8th – 6th centuries BC, this would have included round and ornate discs strapped in front of the torso, javelins, spears, axes and Greek-style swords, as well as double-crested and decorated brimmed pot helmets. And though, this may be the look they were famous for, as stated above, however, the 4th – 3rd century saw the Picentes adopt Gallic weaponry from the Senones, including Montefortino-type helmets (which are actually named after a site in Picenum near Ancona, where 12 helmets of this type were found in 1899), La Téne swords and oval thureos shields. Their style of clothing as well as their bronze belts, however, are based on the style of Sabellic peoples and are inspired by Samnite art from tomb paintings in Campania or Paestum, as well as Campanian pottery.
 
@@ -40,97 +40,97 @@ and a La Téne sword scabbard from the State Antiquarium of Numana, [Building in
 floor 1, room 1, display case 9, shelf 4, right
 Found in: Sirolo (AN), Window Sill Area/ t. 199
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132589468979211-iccd12971654-sa20an20218477.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450132589468979211-iccd12971654-sa20an20218477.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132589468979211-iccd11788445-sa20an20167094.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450132589468979211-iccd11788445-sa20an20167094.webp)
 
 Their roster includes the following units:
 Picentine Skirmishers, a missile unit which, like Greek akontistai, is just armed with javelins.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-1450132989622227107-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450132990431858759-1450132989622227107-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450132990431858759-1450132990175871141-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450132990431858759-1450132990175871141-image.webp)
 
 Next, there are Picentine Swordsmen, based on findings of La Tène swords and scabbards in Picenum.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-1450133141946892349-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133142789820448-1450133141946892349-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133142789820448-1450133142462795959-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133142789820448-1450133142462795959-image.webp)
 
 The Picentine Spearmen are a basic low-tier infantry that may be used to fill the ranks.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-1450133259450192055-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133260524060816-1450133259450192055-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133260524060816-1450133260024680538-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133260524060816-1450133260024680538-image.webp)
 
 The Picentine Heavy Spearmen are a high-tier spear infantry unit that can more reliably serve as main line soldiers; the feather decoration on their helmets shows Roman influence.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-1450133574585155787-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133575277219841-1450133574585155787-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133575277219841-1450133575067369633-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133575277219841-1450133575067369633-image.webp)
 
 Though we don’t have much evidence on Picentine Cavalry, we gave them at least two unit to round off their roster, which includes a light cavalry unit for scouting.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-1450133663835619399-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133664871485440-1450133663835619399-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133664871485440-1450133664594919455-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133664871485440-1450133664594919455-image.webp)
 
 As well as Picentine Heavy Cavalry that are more dependable in battle.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-1450133774913376306-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133776192766137-1450133774913376306-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450133776192766137-1450133775769010186-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450133776192766137-1450133775769010186-image.webp)
 
 Of course, some new traits, as well as some unique ancillaries await you, when playing this faction:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134587924676811-screenshot-2025-12-15-151127.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134587924676811-screenshot-2025-12-15-151127.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134640596619365-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134640596619365-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134670745534535-screenshot-2025-12-15-151149.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134670745534535-screenshot-2025-12-15-151149.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134705369518272-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134705369518272-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134726277988443-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134726277988443-image.webp)
 
 Last but not least, here are some amazing new action shots of the new units!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134835657179300-20251124190539-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134835657179300-20251124190539-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134851486224424-20251124191605-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134851486224424-20251124191605-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134897858576528-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134897858576528-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134951021514814-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134951021514814-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450134987633332388-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450134987633332388-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135015223595019-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135015223595019-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135037365325906-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135037365325906-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135058093576266-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135058093576266-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135080189300767-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135080189300767-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135114330800128-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135114330800128-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135158345957447-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135158345957447-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135217061756978-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135217061756978-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135352923652228-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135352923652228-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135383294611509-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135383294611509-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135405365297356-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135405365297356-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135429822025941-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135429822025941-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135458750267594-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135458750267594-image.webp)
 
 This concludes our Picenum Dev Diary. Feel free to discuss it in out a channel as always and see you for the next one!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1450135617827504232-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135617827504232-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

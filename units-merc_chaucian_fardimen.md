@@ -1,8 +1,8 @@
 # Mercenary Chaucian Fardimen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_chaucian_fardimen_info.png" alt="Mercenary Chaucian Fardimen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_chaucian_fardimen.png" alt="Mercenary Chaucian Fardimen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chaucian_fardimen_info.png" alt="Mercenary Chaucian Fardimen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chaucian_fardimen.png" alt="Mercenary Chaucian Fardimen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **18 regions**, at **3,402 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Inguaeones](/Tarnholm/ris-wiki/wiki/mercenaries-inguaeones)
+**Mercenary pool:** [Inguaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-inguaeones)
 
-![Where Mercenary Chaucian Fardimen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7c976cedf68d.webp)
+![Where Mercenary Chaucian Fardimen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7c976cedf68d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 18 regions where this unit appears in a mercenary pool</summary>
 
-[Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/Tarnholm/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/Tarnholm/ris-wiki/wiki/regions-Angrivaria) · [Avionia](/Tarnholm/ris-wiki/wiki/regions-Avionia) · [Caulcia-Campsiania](/Tarnholm/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) · [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) · [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) · [Nuithonia](/Tarnholm/ris-wiki/wiki/regions-Nuithonia) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Suardonia](/Tarnholm/ris-wiki/wiki/regions-Suardonia) · [Teutonia](/Tarnholm/ris-wiki/wiki/regions-Teutonia)
+[Ampsivaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Angrivaria) · [Avionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avionia) · [Caulcia-Campsiania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chamavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattuaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor) · [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria) · [Eudosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eudosia) · [Harudia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Harudia) · [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia) · [Nuithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nuithonia) · [Reudignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Reudignia) · [Suardonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Suardonia) · [Teutonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Teutonia)
 
 </details>
 

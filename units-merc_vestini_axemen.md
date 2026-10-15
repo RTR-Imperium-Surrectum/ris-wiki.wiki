@@ -1,8 +1,8 @@
 # Mercenary Vestini Axemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_vestini_axemen_info.png" alt="Mercenary Vestini Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_vestini_axemen.png" alt="Mercenary Vestini Axemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_vestini_axemen_info.png" alt="Mercenary Vestini Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_vestini_axemen.png" alt="Mercenary Vestini Axemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ Despite extensive military service, the Vestini suffered military subordination,
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **9 regions**, at **3,880 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Central Italy](/Tarnholm/ris-wiki/wiki/mercenaries-central_italy)
+**Mercenary pool:** [Central Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_italy)
 
-![Where Mercenary Vestini Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c962afce92f0.webp)
+![Where Mercenary Vestini Axemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c962afce92f0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/Tarnholm/ris-wiki/wiki/regions-Frentania) · [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) · [Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) · [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia)
+[Ankon Petra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frentania) · [Latium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latium) · [Latium Novum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum) · [Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sabinia-Aequia)
 
 </details>
 

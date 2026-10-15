@@ -1,6 +1,6 @@
 # Agroforestry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 2 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,14 +12,14 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="56"> | Orchards (Rural) | 1,000 | 3 | town | Fruit Dryer (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__agroforestry_2.png" alt="" width="56"> | Fruit Dryer (Rural) | 4,500 | 5 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="56"> | Orchards (Rural) | 1,000 | 3 | town | Fruit Dryer (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_2.png" alt="" width="56"> | Fruit Dryer (Rural) | 4,500 | 5 | large town | — |
 
 Costs in denarii, build time in turns.
 
 ## Orchards (Rural)
 
-![Orchards (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__agroforestry_1.png)
+![Orchards (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__agroforestry_1.png)
 
 **Orchards of offerings, snacks, and maybe a little profit.**
 
@@ -38,9 +38,9 @@ In good years, surplus fruit is sold, turning nature’s bounty into jingly coin
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- The region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -48,7 +48,7 @@ In good years, surplus fruit is sold, turning nature’s bounty into jingly coin
 
 ## Fruit Dryer (Rural)
 
-![Fruit Dryer (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__agroforestry_2.png)
+![Fruit Dryer (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__agroforestry_2.png)
 
 **Drying fruit for road trips, winters, and long speeches.**
 
@@ -64,8 +64,8 @@ These dried fruits serve soldiers, travelers, and winter hoarders who find joy i
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

@@ -1,26 +1,26 @@
 ### Start here
 
-- [Wiki index](/Tarnholm/ris-wiki/wiki/Home)
-- [All factions](/Tarnholm/ris-wiki/wiki/factions)
-- [All regions and settlements](/Tarnholm/ris-wiki/wiki/regions)
-- [All units](/Tarnholm/ris-wiki/wiki/units)
-- [All buildings](/Tarnholm/ris-wiki/wiki/buildings)
-- [Trade goods](/Tarnholm/ris-wiki/wiki/trade-goods)
-- [Cultures](/Tarnholm/ris-wiki/wiki/cultures)
-- [Beliefs](/Tarnholm/ris-wiki/wiki/religions)
-- [Character traits](/Tarnholm/ris-wiki/wiki/traits)
-- [Retinue](/Tarnholm/ris-wiki/wiki/ancillaries)
-- [Reforms](/Tarnholm/ris-wiki/wiki/reforms)
-- [Revolts](/Tarnholm/ris-wiki/wiki/revolts)
-- [Settlement sizes](/Tarnholm/ris-wiki/wiki/sizes)
+- [Wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/Home)
+- [All factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions)
+- [All regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions)
+- [All units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units)
+- [All buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
+- [Trade goods](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods)
+- [Cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures)
+- [Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions)
+- [Character traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits)
+- [Retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries)
+- [Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms)
+- [Revolts](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts)
+- [Settlement sizes](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes)
 
 ### Overviews
 
-- [Factions vs vanilla](/Tarnholm/ris-wiki/wiki/factions-overview)
-- [The map](/Tarnholm/ris-wiki/wiki/map-and-regions)
-- [Roster vs vanilla](/Tarnholm/ris-wiki/wiki/units-overview)
-- [Buildings & economy](/Tarnholm/ris-wiki/wiki/buildings-and-economy)
-- [Region tag reference](/Tarnholm/ris-wiki/wiki/tags)
+- [Factions vs vanilla](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-overview)
+- [The map](/RTR-Imperium-Surrectum/ris-wiki/wiki/map-and-regions)
+- [Roster vs vanilla](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-overview)
+- [Buildings & economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-and-economy)
+- [Region tag reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags)
 
 ### Finding a page
 
@@ -50,4 +50,4 @@ be overwritten — fix wrong
 numbers in the generator, not
 here.
 
-📖 [The styled site](https://tarnholm.github.io/ris-wiki/) has search.
+📖 [The styled site](https://rtr-imperium-surrectum.github.io/ris-wiki/) has search.

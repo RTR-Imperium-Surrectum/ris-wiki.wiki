@@ -1,8 +1,8 @@
 # Mercenary Aspidophoroi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aspidophoroi_info.png" alt="Mercenary Aspidophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aspidophoroi.png" alt="Mercenary Aspidophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aspidophoroi_info.png" alt="Mercenary Aspidophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aspidophoroi.png" alt="Mercenary Aspidophoroi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -100,18 +100,18 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **5,077 dn** to hire and **3 experience**.
 
-**Mercenary pool:** [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center)
+**Mercenary pool:** [Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gytheion_merc_center)
 
-![Where Mercenary Aspidophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0b2389f6c8b5.webp)
+![Where Mercenary Aspidophoroi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0b2389f6c8b5.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
+[Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)
+[Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos)
 
 </details>
 

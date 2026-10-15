@@ -1,8 +1,8 @@
 # Iberian Skirmishers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers_info.png" alt="Iberian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_skirmishers.png" alt="Iberian Skirmishers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_skirmishers_info.png" alt="Iberian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_skirmishers.png" alt="Iberian Skirmishers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
@@ -85,7 +85,7 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 
 A core roster unit for 21 factions, each able to raise it anywhere they hold the right building:
 
-[Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) · [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) · [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) · [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) · [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) · [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) · [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) · [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) · [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) · [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) · [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) · [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) · [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) · [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) · [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) · [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) · [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) · [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) · [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) · [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) · [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones)
+[Arevaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arevaci) · [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) · [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta) · [Astures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-astures) · [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-basti) · [Belli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belli) · [Cantabri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantabri) · [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo) · [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani) · [Celtici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-celtici) · [Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-edeta) · [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) · [Ilergetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilergetes) · [Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilici) · [Lacetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lacetani) · [Lusitanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lusitani) · [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) · [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians) · [Vaccaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vaccaei) · [Vascones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vascones) · [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones)
 
 Any faction holding one of the provinces below can field it.
 
@@ -94,20 +94,20 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Iberian Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
+![Where Iberian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
+| [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

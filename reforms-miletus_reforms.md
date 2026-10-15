@@ -2,21 +2,21 @@
 
 <div class="reform-banner">
 
-![Milesian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/miletus_reform.png)
+![Milesian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/miletus_reform.png)
 
 </div>
 
-**Who gets it:** [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus)
+**Who gets it:** [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus)
 
 > Hail, great king! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.
 
 ## How to get it
 
-It fires when at least 4 points have been scored by [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), where each unit of [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers) recruited scores 1 and each unit of [Cretan Archers](/Tarnholm/ris-wiki/wiki/units-cretan_archers) recruited scores 2.
+It fires when at least 4 points have been scored by [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus), where each unit of [Greek Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) recruited scores 1 and each unit of [Cretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cretan_archers) recruited scores 2.
 
 The game checks this at the end of every round.
 
-Comes after: [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
+Comes after: [The Revolt of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-miletus).
 
 ## What it unlocks
 
@@ -24,6 +24,6 @@ Comes after: [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers (Miletos)](/Tarnholm/ris-wiki/wiki/units-milesian_neocretan_archers) | [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) |
+| [Neocretan Archers (Miletos)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-milesian_neocretan_archers) | [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

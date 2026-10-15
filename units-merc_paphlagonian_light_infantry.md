@@ -1,8 +1,8 @@
 # Mercenary Paphlagonian Light Infantry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_light_infantry_info.png" alt="Mercenary Paphlagonian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_light_infantry.png" alt="Mercenary Paphlagonian Light Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_light_infantry_info.png" alt="Mercenary Paphlagonian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_light_infantry.png" alt="Mercenary Paphlagonian Light Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,16 +96,16 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **3,429 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior)
+**Mercenary pool:** [Paphlagonia Interior](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_interior)
 
-![Where Mercenary Paphlagonian Light Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-38457c1952ec.webp)
+![Where Mercenary Paphlagonian Light Infantry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-38457c1952ec.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>
 
-[Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)
+[Boreia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphlagonia)
 
 </details>
 

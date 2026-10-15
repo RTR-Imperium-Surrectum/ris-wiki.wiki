@@ -1,8 +1,8 @@
 # Mercenary Chattian Freemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_chattian_freemen_info.png" alt="Mercenary Chattian Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_chattian_freemen.png" alt="Mercenary Chattian Freemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chattian_freemen_info.png" alt="Mercenary Chattian Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chattian_freemen.png" alt="Mercenary Chattian Freemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **3,506 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Chatti](/Tarnholm/ris-wiki/wiki/mercenaries-chatti)
+**Mercenary pool:** [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-chatti)
 
-![Where Mercenary Chattian Freemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0ca42b2d35be.webp)
+![Where Mercenary Chattian Freemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0ca42b2d35be.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 4 regions where this unit appears in a mercenary pool</summary>
 
-[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca)
+[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mattiaca](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mattiaca)
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Mysian Javelinmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_javelineers_info.png" alt="Mercenary Mysian Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_javelineers.png" alt="Mercenary Mysian Javelinmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_javelineers_info.png" alt="Mercenary Mysian Javelinmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_javelineers.png" alt="Mercenary Mysian Javelinmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,18 +97,18 @@ Finally, Mysian mercenaries were also hired by the Antigonid kings, as is implie
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **11 regions**, at **2,264–2,536 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+**Mercenary pools:** [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center) · [Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Troad Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-troad_mysia)
 
-![Where Mercenary Mysian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b387fd48dd03.webp)
+![Where Mercenary Mysian Javelinmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b387fd48dd03.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
 
-[Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
+[Ano Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) · [Lydia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lydia) · [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) · [Pityoussa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Propontis) · [Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troias)
 
 </details>
 

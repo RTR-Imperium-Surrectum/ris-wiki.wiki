@@ -1,8 +1,8 @@
 # Mercenary Syracusan Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_syracusan_hoplites_info.png" alt="Mercenary Syracusan Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_syracusan_hoplites.png" alt="Mercenary Syracusan Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_syracusan_hoplites_info.png" alt="Mercenary Syracusan Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_syracusan_hoplites.png" alt="Mercenary Syracusan Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -91,18 +91,18 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,520 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Halikarnassos](/Tarnholm/ris-wiki/wiki/mercenaries-halikarnassos_merc_center)
+**Mercenary pool:** [Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-halikarnassos_merc_center)
 
-![Where Mercenary Syracusan Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-afab7121d418.webp)
+![Where Mercenary Syracusan Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-afab7121d418.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia)
+[Halikarnassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halikarnassia)
 
 </details>
 

@@ -1,6 +1,6 @@
 # RIS 0.1.2
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.1.1](/Tarnholm/ris-wiki/wiki/changelog-0.1.1) · newer: [0.1.3](/Tarnholm/ris-wiki/wiki/changelog-0.1.3)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.1.1](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.1) · newer: [0.1.3](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.3)
 
 ## What's Changed (v. 0.1.2 -- for the best experience, start a new save)
 

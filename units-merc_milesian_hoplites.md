@@ -1,8 +1,8 @@
 # Mercenary Milesian Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_milesian_hoplites_info.png" alt="Mercenary Milesian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_milesian_hoplites.png" alt="Mercenary Milesian Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_milesian_hoplites_info.png" alt="Mercenary Milesian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_milesian_hoplites.png" alt="Mercenary Milesian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -102,16 +102,16 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **22 regions**, at **3,455 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Ionia](/Tarnholm/ris-wiki/wiki/mercenaries-ionia)
+**Mercenary pool:** [Ionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ionia)
 
-![Where Mercenary Milesian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c2375656ab39.webp)
+![Where Mercenary Milesian Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c2375656ab39.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 22 regions where this unit appears in a mercenary pool</summary>
 
-[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) · [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) · [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos) · [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) · [Mimas](/Tarnholm/ris-wiki/wiki/regions-Mimas) · [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Samos](/Tarnholm/ris-wiki/wiki/regions-Samos) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
+[Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chios) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) · [Ionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ionia) · [Klazomenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Klazomenia) · [Latmikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latmikos_Kolpos) · [Lesbos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lesbos) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Methymnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Methymnia) · [Mimas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mimas) · [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale) · [Naissitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naissitania) · [Nea Ionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Ionia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Samos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samos) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
 

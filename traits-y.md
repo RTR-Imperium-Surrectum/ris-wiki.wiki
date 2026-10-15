@@ -1,9 +1,9 @@
 # Traits: Y
 
-[← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **1** trait whose display name begins with **Y**.
-[A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · **Y** · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
+[A](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f) · [G](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g) · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w) · **Y** · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-z)
 
 ### Youthful
 
@@ -45,7 +45,7 @@ Appears on family members (generals, governors, leaders) · **9** levels. Once i
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtiberian-horse).
+Retinue whose arrival is tied to this trait: [Celtiberian Horse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#celtiberian-horse).
 
 <details>
 <summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
@@ -53,23 +53,23 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-w
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | always |
-| when offered for adoption | +1 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
-| when offered for adoption | +2 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
-| when offered for adoption | +3 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
-| when offered for adoption | +4 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| when offered for adoption | +1 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
+| when offered for adoption | +2 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| when offered for adoption | +3 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| when offered for adoption | +4 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
 | when offered for adoption as a man of the hour | +2 | 100% | always |
-| when offered for marriage | +1 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
-| when offered for marriage | +2 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
-| when offered for marriage | +3 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
-| when offered for marriage | +4 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 2 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 50 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 6 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 60 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 7 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 70 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 8 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 80 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 9 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 90 |
+| when offered for marriage | +1 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
+| when offered for marriage | +2 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| when offered for marriage | +3 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| when offered for marriage | +4 | 100% | does not have [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 2 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 3 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 4 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 50 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 6 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 60 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 7 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 70 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 8 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 80 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 9 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 90 |
 
 </details>
 

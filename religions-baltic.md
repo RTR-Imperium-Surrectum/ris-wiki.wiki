@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/baltic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Baltic
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/baltic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Baltic
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Baltic group. Held in **14** of 1,305 regions · its people live in **14** · the state belief of **0** factions
 
@@ -17,14 +17,14 @@ Part of the Baltic group. Held in **14** of 1,305 regions · its people live in 
 <details>
 <summary>Majority: 12 regions</summary>
 
-[Aestia](/Tarnholm/ris-wiki/wiki/regions-Aestia) · [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Carbonia-Salia](/Tarnholm/ris-wiki/wiki/regions-Carbonia-Salia) · [Careotaea-Stavania](/Tarnholm/ris-wiki/wiki/regions-Careotaea-Stavania) · [Finnia](/Tarnholm/ris-wiki/wiki/regions-Finnia) · [Galindia](/Tarnholm/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/Tarnholm/ris-wiki/wiki/regions-Igyllionia) · [Insula Osiorum](/Tarnholm/ris-wiki/wiki/regions-Insula_Osiorum) · [Melanchlainia](/Tarnholm/ris-wiki/wiki/regions-Melanchlainia) · [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) · [Veltaea](/Tarnholm/ris-wiki/wiki/regions-Veltaea) · [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)
+[Aestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aestia) · [Borouskia-Pagyritaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Carbonia-Salia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carbonia-Salia) · [Careotaea-Stavania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Careotaea-Stavania) · [Finnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Finnia) · [Galindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Igyllionia) · [Insula Osiorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Osiorum) · [Melanchlainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanchlainia) · [Sudenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sudenia) · [Veltaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Veltaea) · [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)
 
 </details>
 
 <details>
 <summary>Minority: 2 regions</summary>
 
-[Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) · [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia)
+[Akibia-Sauaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akibia-Sauaria) · [Naskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naskia)
 
 </details>
 
@@ -37,20 +37,20 @@ Part of the Baltic group. Held in **14** of 1,305 regions · its people live in 
 
 | Region | Share |
 |---|---:|
-| [Aestia](/Tarnholm/ris-wiki/wiki/regions-Aestia) | 100% |
-| [Carbonia-Salia](/Tarnholm/ris-wiki/wiki/regions-Carbonia-Salia) | 100% |
-| [Careotaea-Stavania](/Tarnholm/ris-wiki/wiki/regions-Careotaea-Stavania) | 100% |
-| [Finnia](/Tarnholm/ris-wiki/wiki/regions-Finnia) | 100% |
-| [Galindia](/Tarnholm/ris-wiki/wiki/regions-Galindia) | 100% |
-| [Igyllionia](/Tarnholm/ris-wiki/wiki/regions-Igyllionia) | 100% |
-| [Insula Osiorum](/Tarnholm/ris-wiki/wiki/regions-Insula_Osiorum) | 100% |
-| [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) | 100% |
-| [Veltaea](/Tarnholm/ris-wiki/wiki/regions-Veltaea) | 100% |
-| [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia) | 100% |
-| [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia) | 95% |
-| [Melanchlainia](/Tarnholm/ris-wiki/wiki/regions-Melanchlainia) | 60% |
-| [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) | 40% |
-| [Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) | 20% |
+| [Aestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aestia) | 100% |
+| [Carbonia-Salia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carbonia-Salia) | 100% |
+| [Careotaea-Stavania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Careotaea-Stavania) | 100% |
+| [Finnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Finnia) | 100% |
+| [Galindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galindia) | 100% |
+| [Igyllionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Igyllionia) | 100% |
+| [Insula Osiorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Osiorum) | 100% |
+| [Sudenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sudenia) | 100% |
+| [Veltaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Veltaea) | 100% |
+| [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia) | 100% |
+| [Borouskia-Pagyritaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borouskia-Pagyritaia) | 95% |
+| [Melanchlainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanchlainia) | 60% |
+| [Naskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naskia) | 40% |
+| [Akibia-Sauaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akibia-Sauaria) | 20% |
 
 </details>
 
@@ -66,20 +66,20 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
 These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Baltic belief +16 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Baltic belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Baltic belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Baltic belief +8 |
 
 ### Other buildings that spread it
 
@@ -87,14 +87,14 @@ These also add the belief, depending on who owns the settlement, what government
 
 | Where | Amounts |
 |---|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5 |
-| [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
+| [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5 |
+| [**Tavern (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns) | +1, +2 |
+| [**Amber Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
 ## What it unlocks
 

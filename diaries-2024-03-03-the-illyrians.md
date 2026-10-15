@@ -2,7 +2,7 @@
 
 _2024-03-03 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213855896296226867-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213855896296226867-image.webp)
 
 Welcome to our new RIS dev diary. Today we will present to you the Illyrians that have been redone for the new patch.
 
@@ -15,45 +15,45 @@ Eventually, the territory of the kingdom might have fallen under the rule of the
 
 Silver stater of King Monounios, 10.56 gr, Dyrrhachion mint. Cow and suckling calf.Rev. Double stellate pattern, inscription ΜΟΝΟΥΝΙΟΥ ΒΑΣΙΛΕΩΣ
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856065918345266-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856065918345266-image.webp)
 
 The "Monounios" helmet
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856132595064895-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856132595064895-image.webp)
 
 Gradistë belt plate from Lake Ohrid.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856179399168040-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856179399168040-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856199741542400-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856199741542400-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856212668383242-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856212668383242-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856236353617950-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856236353617950-image.webp)
 
 Southern Illyrian Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856265822806018-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856265822806018-image.webp)
 
 Illyrian Noble Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856298538373120-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856298538373120-image.webp)
 
 Illyrian Epilektoi: This reform unit was sent by Demetrios of Pharos to his ally Philip V of Macedon. They served as assault units, often working in tandem with the Macedonian peltasts. Rome’s involvement on the eastern Adriatic coast, in Issa, Korkyra, and Apollonia, has had its effect on the armament of these units, who are armed with traded (or looted) Montefortino helmets that were slowly spreading throughout the Mediterranean.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856328800280597-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856328800280597-image.webp)
 
 Illyrian Skirmishers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856364988735578-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856364988735578-image.webp)
 
 Southern Illyrian Noble Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856396290953216-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856396290953216-image.webp)
 
 Illyrian Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856428062679070-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856428062679070-image.webp)
 
 Next, we will show you the redone Ardiaei. Though they already existed in RIS, their starting position has been completely revised – and, in effect, strengthened. Several new settlements in the hinterland of the Naro River demonstrate their origins as neighbours and rivals of the Autariatai, who they fought over the salt springs in the territory of the Narensioi. Furthermore, the settlement of Nestos shows their expansion into the coast opposite of the Dalmatian islands settled by the Greeks. The downfall of the Autariatai during the Celtic invasion of the 4th century BC led to the rise of the Ardiaei and their conquest of the Dalmatian coast and the Rhizonic Gulf under King Pleuratos, the father of the famous king Agron and Ardiaeian faction leader in RIS. Access to the Adriatic through the many rivers and protected gulfs of the eastern Adriatic allowed the Ardiaei to not only engage in trade, but also in piracy and overseas expansion. King Agron eventually added the territory of the old Illyrian Kingdom to his growing realm, making himself the supreme ruler of Illyria. In 232 BC, the Ardiaei under Agron helped out the Akarnanian city of Medion against the Aitolians, whose light infantry and cavalry was quickly routed by the disciplined heavy Illyrian infantry. The subsequent naval battle against the Atiolians and Achaians was an easy victory for the Ardiaei, who thus established their naval supremacy over the eastern Adriatic.
 
@@ -61,23 +61,23 @@ Only Roman intervention against Queen Teuta, wife and successor of Agron (who ha
 
 In line with the new Illyrian factions, we gave the Ardiaei a new symbol, based on coins minted in the city of Rhizon, probably the capital of Teuta.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856561110454312-1213856559898304552-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856561110454312-1213856559898304552-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856561110454312-1213856560791420968-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856561110454312-1213856560791420968-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856579707740201-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856579707740201-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856596376158368-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856596376158368-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856614537502830-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856614537502830-image.webp)
 
 Illyrian Slave Javelinmen: The Ardiaei had a huge slave population which they levied for their own armies. Those we represented as light infantry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856645180825691-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856645180825691-image.webp)
 
 Illyrian Slave Slingers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856679121395742-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856679121395742-image.webp)
 
 After what we have already said it should be no surprise that we next come to the Labeataian Kingdom. The realm emerged from the many smaller Illyrian tribes who inhabited Lake Labeatis, modern Lake Skhodra. The lake is likely what gave this kingdom its name. It gained notoriety under Skerdilaidas, the Illyrian commander of Teuta and Demetrios. He was a former ally of the Macedonian king Philip V, but betrayed him when the greedy Macedonian king would not give him his rightful share of the booty from a mutual campaign. When the Antigonid army suddenly rocked up on the shores of Illyria, Skerdialidas sought the support of Rome, Aitolia and, finally, his erstwhile enemy Dardania. Their joint campaigns led to the reconquest of some southern Illyrian holdings and the territory of the kingdom steadily expanded under his son Pleuratos and his grandson Genthios.
 
@@ -88,31 +88,31 @@ The Labeatai are represented by the ship symbols on the coins minted in their te
 1) A bronze coin bearing the legend ΛΑΒΙΑΤΑΝ (LABIATAN) and depicting an Illyrian lembus 
 2) A bronze coin bearing the legend ΣΚΟΔΡΙΝΩΝ, minted in Skodra.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856820544802866-1213856820133892176-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856820544802866-1213856820133892176-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856820544802866-1213856820360257597-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856820544802866-1213856820360257597-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856845203243109-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856845203243109-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856868615589960-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856868615589960-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856882725494824-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856882725494824-image.webp)
 
 Labeataean Infantry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856920918556763-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856920918556763-image.webp)
 
 A belt plate finding from Lake Labeatis, showing Celts marching to the left, also inspired two new units, Celts employed in Illyrian service and thus inspiring a change of equipment for the Labeataeans:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856948785778719-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856948785778719-image.webp)
 
 Illyrian Thureophoroi Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213856993257725952-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213856993257725952-image.webp)
 
 Labeataean Thureophoroi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857026288128011-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857026288128011-image.webp)
 
 The Dardanian Kingdom lies between Paionia to the south, Illyria to the west, the Skordiskoi to the north, and the Triballoi to the east. They first appear as neighbours to the Macedonians after the conquest of Paionia by Philip II, though hillforts and terraces have been found in their territory that can be dated as early as the 7th century BC. In 354 BC king Philip II of Macedon subdued them, though he likely had no interest in occupying their territory so far to the north, which is why they stayed relatively independent. In contrast to the Illyrian kings Kleitos and Glaukias, the Dardanians decided to keep a low-profile during Alexander’s succession and invasion of Persia. Unlike their Paionians and Thracian neighbours, the Dardanians thus avoided Macedonian invasions and occupations and even offered asylum to the Paionian prince Ariston, after his realm had been conquered by Lysimachos in 284 BC.
 
@@ -122,27 +122,27 @@ Perhaps only a year later, the Antigonid king Demetrios II tried to fend off the
 
 Their opposition to the Macedonians brought them into an alliance with the Romans during the Second Macedonian War (200-197 BC). Their king Bato cooperated with the Labeato-Illyrian king Skerdilaidas, exploiting the weakened border region of the Dassaretis to make incursions into Macedon. To stop their continued invasions, Philip V later invited the Germano-Celtic Bastarnai, who had recently crossed the Danube, to attack and conquer Dardania. Though the Bastarnai had initial success, they were eventually evicted from the kingdom and most of them drowned when they tried to cross the frozen Danube. Yet, the invasion left Dardania in a weakened state and from then on, their decline began. Like they once exploited a weakened Paionia, the Skordiskoi now expanded into their territory. In the 1st century BC, the Dardanians, together with the Skordiskoi and Maidoi, eventually started raiding Macedon again, now under Roman rule. Dardania was finally conquered by the Romans in 28 BC, their territory made part of the province of Moesia in the 1st century AD, until it became a separate province with its capital at Naissus (modern Niš).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857119426584636-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857119426584636-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857135985823824-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857135985823824-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857150993039461-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857150993039461-image.webp)
 
 Dardanian Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857176750391396-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857176750391396-image.webp)
 
 Dardanian Noble Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857223437066351-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857223437066351-image.webp)
 
 Dardanian Pikemen: This unit is based on an inscription of a dedication that was found in the acropolis of Lindos. Philip of Macedon (likely Philip V) gifted 10 helmets, 10 peltai, and 10 sarissai for his victory over the Dardanians and a foe, whose name is harder to decipher. We don’t know much about the Dardanian military, though what can be seen again and again is the discipline of their strong infantry formation. After one raid, despite being outmatched by Philip’s cavalry and having quite a few wounded, they retreated in such good order that no Dardanian was taken prisoner. This unit is more speculative than the others, but it can be unlocked via reform as a reward, if the Dardanians manage to take Macedon 😉
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857285013766155-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857285013766155-image.webp)
 
 Dardanian Light Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857334506291200-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857334506291200-image.webp)
 
 For our next faction we move back to the coast, towards the Delmatae. The Delmatae are a tribe occupying the eastern Adriatic coast and its hinterland, which was eventually named after them. Their capital Delmium/Delminium, which in turn gave the Delmatae their name, is located behind the Adrion Mountain, pointing towards an origin as a minor landlocked power. Already by the late 4th and early 3rd centuries BC though, they had conquered the local coastal tribes of the Hyllioi, Boulinoi and Nestoi. Somewhere around the same time, they must have fallen under the rulership of the Ardiaei, where they remained until their independence in the 2nd century BC. According to Strabo, they didn’t use money and redistributed their arable land every 7 years, perhaps as a form of religious purification, or to avoid conflicts between their clans over pasture grounds. In the sources, they are first attested by Polybios for the year 181 BC, as subjects to the Labeataian king Pleuratos III. After his death, the Delmatae revolted from the Illyrians and attacked the mainland holdings of Issa at Tragourion and Epetion. Additional complaints by the Daorsoi, a major Illyrian tribe and ally of Rome, located on the other side of the Naro river, finally pulled the Romans into the area. In the First Dalmatian War (156-155 BC) the Romans defeated the Delmatae and looted their capital Delminium, though wars between the two powers would continue to erupt repeatedly for the next one and a half centuries, with especially disastrous battles for the Romans during Caesar’s civil war in 48 BC. They were finally subdued by Octavian in 33 BC, but rose up again during the Great Illyrian Revolt in 6 AD that was put down with the surrender of the Daesitiates in 9 AD.
 
@@ -150,43 +150,43 @@ Several dozen pre-Roman hillforts have been identified in southern Croatia and B
 
 The Romans later named the land the Delmatae inhabited after them: Dalmatia. After the Delmatae were conquered and their revolts subdued, Dalmatia served Rome as a mass recruiting ground for their auxiliary cohorts and alae, who saw action in many major conflicts of the Roman Empire. They just never stopped loving war.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857446586613820-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857446586613820-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857462013132850-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857462013132850-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857481546268762-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857481546268762-image.webp)
 
 Northern Illyrian Bodyguard
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857508599533568-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857508599533568-image.webp)
 
 Northern Illyrian Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857544666226708-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857544666226708-image.webp)
 
 Dalmatian Thureophoroi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857585892167770-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857585892167770-image.webp)
 
 Dalmatian Footmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857622516699146-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857622516699146-image.webp)
 
 Next, we will continue with a perhaps more unknown tribe, the Daesitiates. In 270 BC, they inhabit the southwestern part of Pannonia behind the Delmatae. This position probably led to relatively late contacts with the Romans, who presumably fought the Daesitiates for the first time in 35 BC under Augustus, while Tiberius fought additional wars in Dalmatia and Pannonia from 14 to 8 BC. Initially, they may have been part of the large Autariatai tribe confederation in the 4th century BC, before it broke down under the pressure of the Celts, who had wandered through and occupied large parts of Pannonia and Illyria. The Daesitiates gained notoriety especially through their leader Bato, in the Great Illyrian Revolt (6-9 AD). According to Velleius Paterculus, who participated in the war, the rebellion counted around 800.000 people, with a fighting force of 200.000 infantry and 9.000 cavalry, experienced commanders who were versed in Latin, disciplined troops, and thought-out strategies to invade Roman territory. Whatever the true numbers of fighters, Rome’s response makes such a high count not unreasonable: 10 legions, more than 70 cohorts, ten alae, over 10.000 veterans. The conflict was of such magnitude that it took Rome’s entire attention away of Maroboduus in Germania, who the Romans wanted to operate against at first. In the revolt, the Daesitiates were the first to rise up in opposition to Rome though infighting, hunger, and Rome’s military response spooked most Pannonians and Dalmatians into a quick surrender. The Daesitiates were among the last to surrender. Along with the Breuci, they were perceived as the most powerful and warlike Pannonian peoples, though archaeologically, their identity as Pannonians is far from clear. Their geographic position though has been somewhat confirmed by gravestone inscriptions of Daesitiatian soldiers in the Roman army, with their main settlement of Hedum perhaps being located in Breza (Bosnia-Herzegovina).
 
 Not much else is known about the Daesitiates, though we wanted to represent the (Illyro-) Pannonian peoples through their presence. The inspiration for their symbol came from a stone relief found somewhat close to their territory depicting armed riders with swords – which has also given rise to a special unit.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857673158721536-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857673158721536-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857691080990762-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857691080990762-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857709259231282-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857709259231282-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857723612135444-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857723612135444-image.webp)
 
 Daesitiates Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857752955355166-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857752955355166-image.webp)
 
 Going further northwest, we come across the Iapodes. They have often been erroneously classified as Illyrians, mainly by the Romans, though they were probably a Indo-European group, whose existence is already attested in the 9th/8th centuries BC. They resided in the valleys of the Una River where an Iapodian sanctuary has been excavated, and in today’s Lika and Gorski Kotar in modern Croatia. Their tribes were the Monetini, Avendeati, and Asupini, their known cities were Montium, Avendo, Arupium, Terponos, Poesni and Metulum, which was their largest city until the Illyrian War of the early 1st century BC.
 
@@ -196,25 +196,25 @@ The Iapodes mostly developed their own local culture, though not completely with
 
 Stone urn from Ribić, 5th to 4th century BC
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857882790039622-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857882790039622-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857908081823795-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857908081823795-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857931074871426-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857931074871426-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857955653615637-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857955653615637-image.webp)
 
 Iapodian Elite Spearmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213857983834882120-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213857983834882120-image.webp)
 
 Iapodian Swordsmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858011010039808-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858011010039808-image.webp)
 
 Iapodian Skirmisher Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858044216086568-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858044216086568-image.webp)
 
 Controlling the northeastern coast of the Adriatic Sea are the Liburni, located between the Histrian Arsia and the Titius. The mountain ranges of Učka, Gorski Kotar and Velebit used to separate them from the Iapodes until the latter conquered a significant part of the coastal area. Archaeologically, they are already attested in the tenth century in the northern Dalmatian coast. In the 8th century BC, the Liburnians apparently held a thalassocracy over most of the Adriatic Sea, though this may be exaggeration. In the course of the centuries, their expansion drove them into Picenum, Daunia, and Apulia as well, where traces of their culture were still found even centuries later. They were considered excellent sailors and dangerous pirates, who raided the coastal areas with their small fast liburnae, which were aptly named after them. Their culture, political structure and economy is well attested by the sources: they engaged in livestock breeding, cheese and wool production, fishing, hunting, and agriculture. Some of their divinities were Latra, Sentona, Ica, Anzotica and Medaurus. Liburnian material culture is already attested during the Bronze Age, where they buried their uncremated dead in tumuli graves, a tradition they continued for the next centuries. Expensive jewellery in tombs indicate a wealthy social upper class. Warrior burials with weapons were found dating to the 8th century, but they became far less common thereafter. Pseudo-Scylax claims that their society was governed by women, which at least indicates that women played a much more prominent role in politics and public life, compared to their neighbours, the Greeks, or Italic peoples. They were only Illyrians in the eyes of later Roman administrations that organised the province of Illyria – Pseudo-Scylax, a Greek author of the 4th century BC, and therefore close to the RIS start, explicitly separated then from the Illyrians.
 
@@ -222,241 +222,241 @@ Their current holdings are Tarsaticus, Chersus, Curicum, Athyinites, Apsorrus, I
 
 Novilara stone stele depicting naval combat
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858108653183028-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858108653183028-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858131063480400-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858131063480400-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858142320861285-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858142320861285-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858166173859841-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858166173859841-image.webp)
 
 Liburnian Thureophoroi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858193361342545-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858193361342545-image.webp)
 
 Liburnian Pirates
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858223191236628-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858223191236628-image.webp)
 
 Last on our list of individual Illyrian factions are the Histri. The Histri were an Illyro-Venetic people inhabiting the eponymous, Histrian peninsula at least since the 11th century BC. Their forts were built on hills near the coast, securing the access to their lands by sea, especially against their numerous seafaring Illyrian and Italic neighbours. With the latter, the Histri came into early contact, trading as far as Daunia in Southern Italy. Etruscan and archaic Greek influence can be found in Histrian pottery, situla art and stone sculptures, though they were seen by the Romans as “poor people” (gens inops – well, according to the posh boy Livy anyway). They were made up of different tribes like the Menicaleni, the Fecusses, and the Rundictes. Their first contact to Rome likely happened in 221 BC, when their pirates raided Italic merchant vessels. Rome defeated them but did not follow up on their victory to occupy Histria. In 181 BC, however, Rome founded the colony of Aquilea in the Histrian hinterland, which extended Rome’s influence into their territory. The Histrian kingdom was finally conquered in 178/7 BC, with the defeat of their king Epulo, and the destruction of their cities Mutila, Faveria and Nesactium. Rome attached Histria to their Illyrian provice, though in 18/12 BC, the eastern border of Italy was moved further east to the Arsia, which led to the inclusion of Histria into Italy. Thus, the cities of Tergeste and Pola became Roman coloniae under Caesar, Parentium a colonia Iulia under Augustus, and Nesactium a municipium in the 1st century AD.
 
 Situla from a tomb in sanctuary “B” in Nesactium
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858302153334814-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858302153334814-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858328476909628-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858328476909628-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858345488752690-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858345488752690-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858364514238534-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858364514238534-image.webp)
 
 Histri Swordsmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858397888454686-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858397888454686-image.webp)
 
 Now, at the very end, we will take a look at all the minor Illyrian factions represented by the Illyrians. Again, we will start in the south and work our way up north.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858485247279124-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858485247279124-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858503245172776-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858503245172776-image.webp)
 
 Starting with the area between Epeiros and Illyria, we have two minor but significant tribes, the Amantes and Bylliones. They are already attested in the 4th century BC in a variety of sources though their identity is not always entirely clear. A lot of factors speak for them being Illyrian making them the most Hellenized tribes in Illyria. In their respective capitals of Byllis and Amantia, they minted their own independent coinage until the late 3rd century BC, when they organized themselves as koina and were integrated into the Epeirote League. Both tribes were bilingual, built buildings of Greek culture (theatres, stadiums, temples to Greek gods) and received sacred theoreoi, a sign that diplomatically they were treated as Greeks. Both tribes existed on opposite sides of the Aoos river (modern Vjosa), their land suitable for agriculture as well as livestock breeding on the pastures near the seashore. Several poleis and networks of fortifications were erected on their territories, the city of Nikaia by the Bylliones, and the city of Olympia by the Amantes respectively. In the 2nd century BC both supported Rome against the Illyrian kingdom, though Byllis eventually allied itself to Perseus of Macedon and was thus sacked. Amantia flourished under Roman rule, while Byllis’ destruction led to a decline in size and importance.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858539408199721-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858539408199721-image.webp)
 
 Next are the Penestai, a tribe bordering Illyria and Macedon. Located above Lake Lychnidos (Lake Ohrid), the Penestai occupied an important entry point from Illyria into the Macedonian heartland. Their capital of Hyskana was a city of interest to Perseus and the Romans during the Third Macedonian War in the early 2nd century BC, which at the time had 10.000 inhabitants. They were likely relatively powerful, as Livy mentions that they further had 13 fortresses, among them Draudakon and Oainaion. The latter, being of strategic importance to the Labeataians and Macedonians, was eventually captured by Perseus and the male population slaughtered. What happened to the Penestai as peoples thereafter is not really known, though they were likely integrated into Rome’s newly organized provinces after the Macedonian War.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858582118793286-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858582118793286-image.webp)
 
 Penestae Axemen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858610656972901-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858610656972901-image.webp)
 
 Bordering the Illyrian kingdom to the northeast, the Labeatai to the southeast and the Dardanoi to the west are the Kaouoi. They were a minor Illyrian tribe in the mountainous region east of Skodra that had settled on the left side of the Drilon, in a strategic position between southern Illyria and Dardania. During the Third Illyrian War, they were targeted by king Genthios of the Labeatai, who ordered his brother to take their two cities of Dournion and Karaouandis, the former surrendering, the latter shutting its gate against him. While Genthios’ men were plundering the countryside, they were met by the local peasantry and many of them killed. The quick mobilization of the Romans forced Genthios into a swift surrender. How the Kaouoi were treated after the peace treaty is not clear, since they are not mentioned among Rome’s Illyrian allies and peoples spared by the subsequent pillaging of the Illyrian countryside at the hands of the Romans.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858705808818236-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858705808818236-image.webp)
 
 Further northeast we placed the Autariatai, one of the better-known Illyrian tribes. In RIS, we decided to not give them their own faction, due to the political situation they were in by 270 BC, though we wanted to represent them anyway. The Autariatai were once among the most powerful tribes of the Illyrians and likely ruled a large part of the Illyrian inland away from the coast. They are already mentioned by Pseudo-Scylax in the 4th century BC, where they inhabited the hinterland of Narona. Scholarship believes that there the Autariatai fought against the Ardiaei over the salt springs, as mentioned by Strabo. By the time of Alexander the Great they were probably already in decline, as Alexander’s friend and ally Langaros of the Agrianes warns him of an attack by the Autariatai, but adds that they are not particularly warlike. The rise of the Ardiaei and the migration of the Celts into their lands had reduced their strength and holdings in eastern Illyria and they were likely almost completely under the rule of the Skordiskoi by the 3rd century BC. In various anecdotes, their people are found scattered throughout Dardania, Delmatia, Pannonia, the territories of the Skordiskoi, and the remaining settlements north of the Ardiaei. We decided to give them a settlement on the Tara River, which could have been their homeland, where some remaining Autariatai continue their traditional life.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858760464932964-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858760464932964-image.webp)
 
 Autariatai Nobles
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858785706381393-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858785706381393-image.webp)
 
 Autariatai Swordsmen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858820489486376-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858820489486376-image.webp)
 
 A minor tribe that accompanied the Ardiaei on their piratic raids were the Plerai. Not much is known of them except that they occupied the coastal strip between the Naro river and Epidauros as well as the peninsula opposite Korkyra Melaina, which encloses the Manios gulf. They were allies of the Ardiaei but were eventually conquered by Rome in the latter half of the 2nd century BC (represented by the settlement on the coast).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858853599313994-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858853599313994-image.webp)
 
 Slightly further north, this brings us to the Daorsoi though, a name some Total War players might recognize. They were a minor Illyrian tribe that settled in the hinterland of the Naro river, on a hillfort turned polis called Daorson. They were among the most Hellenized Illyrians, who imported a great number of Greek wares. Their access to the Naro allowed them to participate in Adriatic trade which was represented by ships on their independent coinage. After the fall of the Ardiaeian hegemony, the Daorsoi sought diplomatic connections to the Romans. It was not just the Issaians that were suffering under the Delmataean attacks, but also the Daorsoi, who subsequently sent a delegation to the Romans to ask for help. Shortly before the end of the Third Illyrian War, the Daorsoi, still allied to the Illyrian Kingdom of the Labeatai, quickly switched sides to the Romans and were thus granted immunity and spared the consequences of the post-war pillaging that the Romans conducted throughout Illyria. In the course of the 2nd or 1st century BC they must have lost that immunity as they were conquered by Augustus in 34-33 BC. Thus, they lost near to all significance during the imperial period.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858889754484778-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858889754484778-image.webp)
 
 The second to last Illyrian tribe represented by the Illyrians is strictly speaking a Pannonian tribe, called the Breuci. Though not much is known about them, they were probably conquered by the Romans between 12 and 10 BC, but gained notoriety through their participation in the Pannonian revolt of 6-9 AD under Bato and Pinnes. Bato betrayed Pinnes to the Romans and thus got the leadership of the Breuci only to then be murdered by the Daesitatian leader, also called Bato. After the revolt, the Romans recruited heavily from the Breuci and several auxiliary cohorts, the cohorts Breucorum, are epigraphically attested. They were known as brave and strong warriors, which likely made them attractive for conscription in the first place.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858927326793858-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858927326793858-image.webp)
 
 Pannonian Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858954329980938-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858954329980938-image.webp)
 
 Pannonian Warband
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213858983018766356-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858983018766356-image.webp)
 
 Last but not least, we have the Segestani, a tribe that inhabited the twin city of Segestica (or Segesta, the trade centre) and Siscia (the fortress). Its significance lied in its position at the confluence of three rivers, which not only made it hard to take in a siege, but also proved beneficial as a trade centre for the Pannonians, as the rivers allowed goods to flow between Italy, Illyria, and Pannonia. Archaeologically, Segestica is already attested during the Bronze Age, and existed continuously throughout the Hallstatt period and the Lat Tène period. The late iron age is marked by the burial of warrior elites in the area, additionally visually depicted on belt buckles, which helped us significantly in the unit-making process. Coin finding point towards good relations with the neighbouring Taurisci, Norici, and Skordiskoi. It was economically and militarily interesting to the Romans. They were confronted by the Segestani already during the 2nd century BC though not much is known of this conflict. Like most of independent Illyria and Pannonia though, it was eventually conquered by Augustus in 35 BC. Strategically, Segestica was in a great position to be the Roman base of operations against the Dacians, who had expanded towards the Roman border on the Danube during the first century BC. Under Vespasian, Segestica was made into a colonia and flourished under Roman rule, especially as a river port city for military and trading fleets.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859022466187294-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859022466187294-image.webp)
 
 Vače belt buckle (Slovenia), Archives of the Naturhistorisches Museum in Vienna, which served as an inspiration for the next two units:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859049188098208-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859049188098208-image.webp)
 
 Illyrian Axe Cavalry
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859086383325226-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859086383325226-image.webp)
 
 Illyrian Axemen
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859107547906079-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859107547906079-image.webp)
 
 Some action shots:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859242625470515-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859242625470515-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859243325915256-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859243325915256-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859244093341726-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859244093341726-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859244994986014-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859244994986014-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859245796368436-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859245796368436-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859246488293497-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859246488293497-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859247054528532-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859247054528532-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859247843184680-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859247843184680-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859248388440065-1213859248400891954-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859248388440065-1213859248400891954-image.webp)
 
 We have divided the new Illyrian factions into several new religions, based on the language groups they belonged to
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859287189954620-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859287189954620-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859335336362004-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859335336362004-image.webp)
 
 This concludes our Illyrian preview. Discussions can be had in the a channelas always 🙂
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213859460099870750-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859460099870750-image.webp)
 
 And here the shots of the images in all their higher resolution detail:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893026276179978-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893026276179978-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893027035222076-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893027035222076-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893027806838814-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893027806838814-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893028885041152-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893028885041152-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893029933621269-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893029933621269-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893030893854720-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893030893854720-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893031640436756-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893031640436756-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893032718630962-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893032718630962-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893033624473670-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893033624473670-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893035092475974-1213893034534768672-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893035092475974-1213893034534768672-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893492225609808-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893492225609808-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893493316132926-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893493316132926-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893494322626610-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893494322626610-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893495593631755-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893495593631755-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893496482701342-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893496482701342-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893497443192872-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893497443192872-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893498433179699-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893498433179699-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893499330764940-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893499330764940-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893500257697873-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893500257697873-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893502027571260-1213893501331181588-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893502027571260-1213893501331181588-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893938121932890-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893938121932890-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893939048747058-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893939048747058-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893939866902618-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893939866902618-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893940814680136-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893940814680136-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893941695356928-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893941695356928-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893942542598285-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893942542598285-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893943570341983-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893943570341983-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893944455331940-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893944455331940-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893945407311932-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893945407311932-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213893946892361728-1213893946443567104-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213893946892361728-1213893946443567104-image.webp)
 
 Winter wonderland shots:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894467027996713-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894467027996713-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894467870789692-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894467870789692-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894468718170162-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894468718170162-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894469498306640-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894469498306640-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894470274261083-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894470274261083-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894471041949746-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894471041949746-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894471947657318-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894471947657318-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894472992296991-1213894472614543430-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894472992296991-1213894472614543430-image.webp)
 
 and just a couple of specific details:
 1) La Tene Scabbards
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894803209854977-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894803209854977-image.webp)
 
 2) Striped elite crests:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213894897078239262-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213894897078239262-image.webp)
 
 3) Some of @Balbor.Valis 's awesome shield patterns:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213895086358921246-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213895086358921246-image.webp)
 
 4) The incredible curved blades of the Iapodian Skirmisher Cavalry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213895183083774044-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213895183083774044-image.webp)
 
 https://m.youtube.com/watch?v=QEBKG2QGLCs
 
 A final couple of Illyrian preview shots:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213924180085444680-1213924178345066556-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213924180085444680-1213924178345066556-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1213924180085444680-1213924179485663292-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213924180085444680-1213924179485663292-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Macedonian Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_macedonian_hoplites_info.png" alt="Mercenary Macedonian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_macedonian_hoplites.png" alt="Mercenary Macedonian Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_macedonian_hoplites_info.png" alt="Mercenary Macedonian Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_macedonian_hoplites.png" alt="Mercenary Macedonian Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -90,16 +90,16 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **17 regions**, at **3,056 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Dekapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dekapolis) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon)
+**Mercenary pools:** [Dekapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dekapolis) · [Macedon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-macedon)
 
-![Where Mercenary Macedonian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bc700d74f3cb.webp)
+![Where Mercenary Macedonian Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bc700d74f3cb.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 17 regions where this unit appears in a mercenary pool</summary>
 
-[Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Damashq](/Tarnholm/ris-wiki/wiki/regions-Damashq) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gadaris) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Peraia](/Tarnholm/ris-wiki/wiki/regions-Peraia) · [Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis)
+[Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Bisaltia-Krestonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Chrysorrhoas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chrysorrhoas) · [Damashq](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damashq) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Gadaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadaris) · [Lynkestis-Eordaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestis-Elimeia) · [Peraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peraia) · [Rabat Xaman](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rabat_Xaman) · [Sithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sithonia) · [Trachonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trachonitis)
 
 </details>
 

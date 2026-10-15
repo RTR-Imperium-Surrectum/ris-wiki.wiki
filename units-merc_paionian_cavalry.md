@@ -1,8 +1,8 @@
 # Mercenary Paionian Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paionian_cavalry_info.png" alt="Mercenary Paionian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paionian_cavalry.png" alt="Mercenary Paionian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paionian_cavalry_info.png" alt="Mercenary Paionian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paionian_cavalry.png" alt="Mercenary Paionian Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -90,18 +90,18 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **24 regions**, at **4,281–4,774 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Ankyra](/Tarnholm/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Paionia](/Tarnholm/ris-wiki/wiki/mercenaries-paionia)
+**Mercenary pools:** [Ankyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Macedon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-macedon) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paionia)
 
-![Where Mercenary Paionian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-79d21d82401b.webp)
+![Where Mercenary Paionian Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-79d21d82401b.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians).
+Some pools additionally restrict it to [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians).
 
 <details>
 <summary>The 24 regions where this unit appears in a mercenary pool</summary>
 
-[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
+[Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Bisaltia-Krestonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) · [Lynkestis-Eordaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Naissitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naissitania) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sithonia)
 
 </details>
 

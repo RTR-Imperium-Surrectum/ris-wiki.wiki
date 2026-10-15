@@ -2,7 +2,7 @@
 
 _2025-11-07 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436414960941928488-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new dev diary! 
 After the Italic faction teaser, a lot of you had already guessed which faction this would be. So today we’ll present to you the Etruscan faction of **Volsinii**. 
@@ -24,89 +24,89 @@ Thus, the Etruscan roster contains the following units.
 
 On the lowest tiers we can of course see the usual arrangement of skirmishers, including *Etruscan slingers* and *Etruscan Javelinmen*.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-1436416862706729192-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436416863314776085-1436416862706729192-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436416863314776085-1436416863201525780-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436416863314776085-1436416863201525780-image.webp)
 
 Next up, we have *Etruscan light swordsmen*, based on a bronze figurine from Telamon (now in the Florence Archaeological Museum no. 10646).
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436417017136676956-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436417017136676956-image.webp)
 
 *Etruscan Spearmen* represent the mass levy of the Etruscans, equipped with the most basic panoply, consisting of thureoi, spears and Montefortinos or the similarly cheap “Etrusco-Thracian” helmets.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436417158388387890-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436417158388387890-image.webp)
 
 Slightly better than these are the *Etruscan thureophoroi*, the equivalent to the Roman 2nd class in the old Servian centuria system. Their armour and greaves afford them better protection overall and they can certainly take on the younger classes of the Romans and Celts.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436417327750185221-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436417327750185221-image.webp)
 
 At the top are the *Etruscan elite swordsmen*. These are the strongest and most versatile soldiers you can field, well armed and armoured, they can take on any enemy infantry unit that is thrown at them.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436417451985473579-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436417451985473579-image.webp)
 
 Last but not certainly not least, among the infantry are the Etruscan hoplites, wearing somewhat conservative equipment of a better past. Though probably not entirely abandoned in the Hellenistic period, under Roman influence the Etruscan hoplite panoply has become a rare sight on the battlefield. Their equipment consists of a lot of bronze – not just in their armour but also in their large aspis shields, showing off their immense wealth with those expenses. If you manage to regrow Volsinii’s power and influence, who knows if this fighting style sees a well-deserved return.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436417796987813948-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436417796987813948-image.webp)
 
 Of course, we shall not forget Etruscan cavalry. Though our written sources show that cavalry was as unpopular in Etruscan city-states as it was in Greek ones, Etruscan sarcophagus and urn reliefs tell different stories.
 *Etruscan lancers* derive from these depictions, showing individual Etruscan nobles clinging to the idea of a heroic rider trampling his enemies under the hoofs of his trusty horse or piercing them with a lance. They are equipped in the basic cavalry panoply comparable to the average Greek Xystophoros and tend to be shown in the process of driving out naked Celtic foes.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418056669892619-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418056669892619-image.webp)
 
 Alternatively, the *Etruscan heavy cavalry* they may trade their long lance and deadly charge for the extra protection of a shield to engage in close combat for an extended period of time.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418198554542215-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418198554542215-image.webp)
 
 We hope that you use this roster to drive Rome out of your homeland and win back former Etruscan glory. Build an empire to rival the greatest powers in the Greek world.
 
 Now, at the end, we will show you some traits and ancillaries that will add a lot of flavour to your game:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418761853767795-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418761853767795-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418789355950165-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418789355950165-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418809740267652-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418809740267652-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418832561606818-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418832561606818-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418852878680235-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418852878680235-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436418872805687380-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436418872805687380-image.webp)
 
 Volsinii starting situation:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419176364507269-20251101211802-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419176364507269-20251101211802-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419239715016774-volsinii-banner-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419239715016774-volsinii-banner-2.webp)
 
 And finally, some action shots 😉
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419608914563164-20251030212742-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419608914563164-20251030212742-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419646030090401-20251030212752-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419646030090401-20251030212752-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419728888299583-20251030212956-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419728888299583-20251030212956-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419788531306527-20251030213024-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419788531306527-20251030213024-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419871188586769-20251030213443-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419871188586769-20251030213443-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419931942948975-20251030213625-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419931942948975-20251030213625-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436419988964507818-20251030213642-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436419988964507818-20251030213642-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436420033386643577-20251030213824-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436420033386643577-20251030213824-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436420091846721700-20251030214133-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436420091846721700-20251030214133-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436420168841429154-20251030215230-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436420168841429154-20251030215230-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436420202802970677-20251030214232-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436420202802970677-20251030214232-1.webp)
 
 This concludes our Volsinii dev diary. Feel free to discuss it in our a channel as always and see you for the next one!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436433176338895018-volsinii-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436433176338895018-volsinii-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1436433193065779205-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436433193065779205-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Babylonian Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers_info.png" alt="Mercenary Babylonian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_babylonian_horse_archers.png" alt="Mercenary Babylonian Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_babylonian_horse_archers_info.png" alt="Mercenary Babylonian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_babylonian_horse_archers.png" alt="Mercenary Babylonian Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,16 +84,16 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **6,916 dn** to hire and **3 experience**.
 
-**Mercenary pool:** [Babylonia](/Tarnholm/ris-wiki/wiki/mercenaries-babylonia)
+**Mercenary pool:** [Babylonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-babylonia)
 
-![Where Mercenary Babylonian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2e4774e60b07.webp)
+![Where Mercenary Babylonian Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2e4774e60b07.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Ankobaritis](/Tarnholm/ris-wiki/wiki/regions-Ankobaritis) · [Apolloniatis-Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) · [Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia) · [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene) · [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia) · [Dytike Apolloniatis](/Tarnholm/ris-wiki/wiki/regions-Dytike_Apolloniatis) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Nippour](/Tarnholm/ris-wiki/wiki/regions-Nippour) · [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe) · [Sittakene](/Tarnholm/ris-wiki/wiki/regions-Sittakene)
+[Ankobaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankobaritis) · [Apolloniatis-Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) · [Babylonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Babylonia) · [Boreia Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Sittakene) · [Chaldaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia) · [Dytike Apolloniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Apolloniatis) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Nippour](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nippour) · [Orchoe](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orchoe) · [Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sittakene)
 
 </details>
 

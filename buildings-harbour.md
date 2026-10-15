@@ -1,13 +1,13 @@
 # Harbour Improvement
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A single-level building: there is nothing to upgrade it into.
 
 
 ## Harbour Improvement
 
-![Harbour Improvement](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__harbour.png)
+![Harbour Improvement](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__harbour.png)
 
 **This building allows constructing one level above the max natural port level.**
 
@@ -33,18 +33,18 @@ This building allows constructing one level above the max natural port level. Se
 - Any one of these:
   - All of these:
     - The settlement is coastal
-    - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-    - [River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or a higher level is not built here
-    - No [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here
+    - Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+    - [River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or a higher level is not built here
+    - No [Harbour Improvement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-harbour) has been completed here
     - Not when:
-      - The region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) and [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+      - The region has [no natural harbour](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#no-natural-harbour) and [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
     - Not when:
-      - The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) and [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+      - The region has [natural harbour up to Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) and [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
     - Not when:
-      - The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) and [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
-    - The region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
-  - The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port), any level of [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-  - The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+      - The region has [natural harbour up to Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) and [Dockyard](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+    - The region has [no natural harbour](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#no-natural-harbour)
+  - The region has [natural harbour up to Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port), any level of [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) is built here and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+  - The region has [natural harbour up to Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 
 </details>
 
@@ -53,9 +53,9 @@ This building allows constructing one level above the max natural port level. Se
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport, only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
-- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1, only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
-- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2, only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
+- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport, only when the region has [no natural harbour](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#no-natural-harbour)
+- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1, only when the region has [natural harbour up to Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
+- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2, only when the region has [natural harbour up to Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 
 </details>
 

@@ -1,6 +1,6 @@
 # Mercenary Paeligni Skirmishers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,16 +93,16 @@ Despite their extensive military contributions, the Paeligni remained politicall
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **9 regions**, at **2,552 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Central Italy](/Tarnholm/ris-wiki/wiki/mercenaries-central_italy)
+**Mercenary pool:** [Central Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_italy)
 
-![Where Mercenary Paeligni Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c962afce92f0.webp)
+![Where Mercenary Paeligni Skirmishers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c962afce92f0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/Tarnholm/ris-wiki/wiki/regions-Frentania) · [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) · [Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) · [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia)
+[Ankon Petra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frentania) · [Latium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latium) · [Latium Novum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum) · [Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sabinia-Aequia)
 
 </details>
 

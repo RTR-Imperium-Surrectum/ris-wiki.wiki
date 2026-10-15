@@ -1,8 +1,8 @@
 # Mercenary Paphlagonian Light Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_light_cavalry_info.png" alt="Mercenary Paphlagonian Light Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_light_cavalry.png" alt="Mercenary Paphlagonian Light Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_light_cavalry_info.png" alt="Mercenary Paphlagonian Light Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_light_cavalry.png" alt="Mercenary Paphlagonian Light Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -89,18 +89,18 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **3,079–3,440 dn** to hire and **1–2 experience**.
 
-**Mercenary pools:** [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main)
+**Mercenary pools:** [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Paphlagonia Interior](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_interior) · [Paphlagonia Main](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_main)
 
-![Where Mercenary Paphlagonian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b83945bbd6c4.webp)
+![Where Mercenary Paphlagonian Light Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b83945bbd6c4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
+Some pools additionally restrict it to [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan).
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
 
-[Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) · [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) · [Paralia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) · [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+[Amastris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amastris) · [Boreia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kaukonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaukonia) · [Kimiatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimiatene) · [Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphlagonia) · [Paralia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salone) · [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)
 
 </details>
 

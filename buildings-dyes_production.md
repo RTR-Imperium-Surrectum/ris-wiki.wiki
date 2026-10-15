@@ -1,6 +1,6 @@
 # Dye Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_1.png" alt="" width="56"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_2.png" alt="" width="56"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__dyes_supply.png" alt="" width="56"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_1.png" alt="" width="56"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_2.png" alt="" width="56"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_supply.png" alt="" width="56"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Dyes Collectors (Urban)
 
-![Dyes Collectors (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__dyes_1.png)
+![Dyes Collectors (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__dyes_1.png)
 
 **Basic collection of natural dye ingredients, supporting the simple but essential dyeing of fabrics.**
 
@@ -41,10 +41,10 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Dyes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -53,7 +53,7 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 
 ## Dye Works (Urban)
 
-![Dye Works (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__dyes_2.png)
+![Dye Works (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__dyes_2.png)
 
 **A large dye industry is flourishing, meeting the demands of the wealthy and influential.**
 
@@ -74,9 +74,9 @@ Even the gods might envy the colours created within these walls, a vivid testame
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Dyes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -85,7 +85,7 @@ Even the gods might envy the colours created within these walls, a vivid testame
 
 ## Dye Exports (Urban)
 
-![Dye Exports (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__dyes_supply.png)
+![Dye Exports (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__dyes_supply.png)
 
 **A grand centre of dye exports, crafting refined hues for those with taste, and wealth, to match.**
 
@@ -101,10 +101,10 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Dyes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes)
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No [Dye Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
 
 **What it does**
 
@@ -118,13 +118,13 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Dyes Collectors (Urban) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Dyes Collectors (Urban) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Dyes Collectors (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Dyes Collectors (Urban) or above | +1 | 80% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Dye Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-d#dye-merchant) | Dyes Collectors (Urban) or above | 1% |
+| [Dye Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dye-merchant) | Dyes Collectors (Urban) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![The Knossian Treaty](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_2.png)
+![The Knossian Treaty](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_2.png)
 
 </div>
 
-**Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
+**Who gets it:** [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia)
 
 > Priest of Apollo: Assembly of Aitolia, welcome the envoy of Knossos!
 > 
@@ -18,7 +18,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) lies in the [Cretan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) recruitment area.
+It fires when a settlement held by [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) lies in the [Cretan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cretan) recruitment area.
 
 The game checks this at the end of every round.
 
@@ -28,6 +28,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
+| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

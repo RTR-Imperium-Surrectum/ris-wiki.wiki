@@ -1,8 +1,8 @@
 # Mercenary Sugambrian Wolf Warriors
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors_info.png" alt="Mercenary Sugambrian Wolf Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sugambrian_wolf_warriors.png" alt="Mercenary Sugambrian Wolf Warriors unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sugambrian_wolf_warriors_info.png" alt="Mercenary Sugambrian Wolf Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sugambrian_wolf_warriors.png" alt="Mercenary Sugambrian Wolf Warriors unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@ Tacitus has left the only known written description of Germanic warriors dressed
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **6 regions**, at **3,870 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Istuaeones](/Tarnholm/ris-wiki/wiki/mercenaries-istuaeones)
+**Mercenary pool:** [Istuaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-istuaeones)
 
-![Where Mercenary Sugambrian Wolf Warriors can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-619fba714c14.webp)
+![Where Mercenary Sugambrian Wolf Warriors can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-619fba714c14.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Minor) · [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Tubantia](/Tarnholm/ris-wiki/wiki/regions-Tubantia)
+[Bructeria Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bructeria_Minor) · [Marsia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mattiaca) · [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) · [Tubantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tubantia)
 
 </details>
 

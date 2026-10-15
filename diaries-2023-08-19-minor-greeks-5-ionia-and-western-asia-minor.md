@@ -19,27 +19,27 @@ That Kyzikos was able to retain its independence under Attalid protection as wel
 
 Gold Stater of Kyzikos, so called Kyzikan, 450-330 BC, with the Persian archer, the role model for Parthian coinage:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462571274842132-coin-of-cyzicus-minted-in-the-achaemenid-empire.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462571274842132-coin-of-cyzicus-minted-in-the-achaemenid-empire.webp)
 
 Stele of Demetrios, from Panderma near Kyzikos in the Propontis, ca. 370 BC (now in the Glyptothek in Munich) - the base for our Kyzikan Epibatai:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462662467399782-stele-demetrios-glyptothek-munich-522.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462662467399782-stele-demetrios-glyptothek-munich-522.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462738283626609-cyzicus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462738283626609-cyzicus.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462798815838218-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462798815838218-image.webp)
 
 Kyzikan Epibatai
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462888066437261-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462888066437261-image.webp)
 
 Kyzikan Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142462948229513288-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142462948229513288-image.webp)
 
 Kyzikan Aspidophoroi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463028042924091-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463028042924091-image.webp)
 
 Our second faction is **PRIENE**, a fairly small city on the Milesian Gulf, whose significance in the ancient world dwarfed its territory. Founded by Carians in almost pre-historic times, Priene was a Ionian city and a member of the Ionian League by the Archaid Period. The Panionion, the central sanctuary of all Ionians, was in fact located on Prienian territory, and the city was the home of one of the seven sages of Greece in the 6th century BC, Bias. Like the other Ionian cities, Priene fell under Lydian rule at this time, which was replaced by Persian rule in 546 BC, though Priene played a starring role during the Ionian revolt in the 490s. After the victories of the Greeks at Salamis and Plataiai, Priene joined Athen's Delian Leage, but only for a while. 
 In the 4th century, the Polis faced an existential crisis, as silting on the Maiandros river cut Priene's access to the sea. The Prienians, who had a reputation of being something like ancient communists, made a radical decisions: Supported by Mausolos, they moved their whole city to a new spot, on the southern side of the Mykale mountain range, which was well watered. Following a plan by Hippodamos of Miletos, the Prienians constructed the new settlement after a detailed, geometric plan. When Alexander the Great arrived at Priene, he acknowledged their radical, egalitarian democracy and left it untouched. However, Greeks are Greeks, and Samos was less happy with its new neighbour, which led to series of minor wars in the late 4th century BC. Though Priene later had to accept the formal overlordship of the Seleucid kings, they proved their independence and strength in 277 BC: For almost two years, the Galatians had been ravaging Asia Minor, and so far, neither the Ptolemaic or the Seleucid monarchs, nor any of the Greek or native cities in Asia Minor, had been able to defeat a Galatian force. Pergamon and Miletos, meanwhile, decided to hide behind their huge walls, watching the Galatians burn down their crops.
@@ -52,42 +52,42 @@ Priene remained free into the days of the Roman Empire, but the Maiandros struck
 
 Temple of Athena (4th century BC) and the Acropolis hill of new Priene
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463381173981204-1920px-priene-colline-colonne.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463381173981204-1920px-priene-colline-colonne.webp)
 
 The honourary seat in the theater of Priene on which Alexander the Great put his bum while visiting
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463464028241961-800px-ehrensessel-theater-priene.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463464028241961-800px-ehrensessel-theater-priene.webp)
 
 The horrible Maiandros river, known in English as Maeander, from which the expression "meandering" derives - the Prienians knew only too well what it meant
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463533829869568-1920px-miletus-bay-silting-evolution-map-en.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463533829869568-1920px-miletus-bay-silting-evolution-map-en.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463607708323880-priene.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463607708323880-priene.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463697130889337-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463697130889337-image.webp)
 
 Prienian Ephebes
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463796489748510-20230818001710-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463796489748510-20230818001710-1.webp)
 
 Prienian Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463887158030376-20230818002430-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463887158030376-20230818002430-1.webp)
 
 Prienian Epilektoi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142463997958951005-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142463997958951005-image.webp)
 
 Prienian Hippotrophoi
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464081471742083-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464081471742083-image.webp)
 
 Our final faction in this dev diary is the greatest city of Ionia, **MILETOS**. The city was located on a peninsula, later called Milesia, that guarded the entrance into the largest bay of Ionia. The strategic location allowed the Milesians to control both maritime and land trade between the Aegean and Western Asia Minor along the Maiandros river, and with Didyma on the southern side of Milesia, they controlled one of the most important sanctuaries in the Greek world. Due to its many advantages, the site was first settled in the 5th millennium BC, and by the 2nd millennium, it had become the most important Mycenean settlement in Asia: the Hittites called the thriving town, which lay in the centre of many wars during the 13th century BC, Millawa. 
 Yet, early Miletos suffered destruction in the Late Bronze Age, just like other Mycenean sites, and when it reappears in the Iliad, it is described as a city of the Carians. These mixed with the existing Mycenean population and Ionian immigrants and soon Miletos became known as the capital of the Ionians. The wealthy and powerful Milesians played a crucial role in Greek colonisation and may have followed a strategic design with their foundations: almost all of these *apoikiai*, among them Abydos, Istros, Olbia, Pantikapaion and Sinope, can be found on the Black Sea. And though the political ties between these colonies and their *metropolis* (mother city) were often only loose, the Black Sea did become a Milesian sea to a certain extent, as its local cults, philosophies, institutions and laws were established on all shores of the Pontos Euxeinos ("the friendly sea"), which was at times called Pontos Axeinos ("the unfriendly sea"). At the same time, Milesian merchants had established a foothold in Egypt and participated in the foundation of the Greek trading port Naukratis, while other Milesians served the pharaos as mercenaries.
 
 The colonies of Miletos by time of foundation (in Italian)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464219808288848-695px-colonies-of-miletus-es.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464219808288848-695px-colonies-of-miletus-es.webp)
 
 Around 600 BC, Miletos was arguably the largest, richest and most important Greek city. Accordingly, it was the first Polis to mint its own coins, and it resisted the attacks of both the wandering Cimmerians as well as the Lydians under king Gyges, whose fleet was utterly defeated by the Milesian navy. In the Archaic period, the city was under the rule of tyrants, and successful expeditions against Naxos and Priene, the smaller, but eternal rival of the Milesians, demonstrate that Miletos cemented its position among the Ionian cities whenever it was challenged. Thanks to its extraordinary position, Miletos also became the mother of Greek philosophy and science. It was here that Thales, Anaximandros or Anaximenes discussed mathematics, geography and physics in the 6th century BC, and later scholars like Herodotus or Socrates owed much to the so called Milesian School. This atmosphere continued under the official suzerainty of Kroisos of Lydia and Kyros the Great of Persia, but at the end of the 6th century, Miletos felt that Dareios planned to actually subjugate Miletos, like the Persians had already done with many other Greek cities.
 
@@ -101,50 +101,50 @@ After this long ride through Milesian history, it remains to be said that Mileto
 
 The grid plan of Miletos as designed by Hippodamos:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464629977665747-800px-miletos-stadsplan-400.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464629977665747-800px-miletos-stadsplan-400.webp)
 
 The Market gate of Miletos, now in the Pergamonmuseum, Berlin
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464726614421534-1920px-markttor-zu-milet-pergamonmuseum-2018.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464726614421534-1920px-markttor-zu-milet-pergamonmuseum-2018.webp)
 
 The theater of Miletos today
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464871322095786-1920px-the-theater-of-miletus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464871322095786-1920px-the-theater-of-miletus.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142464945871663134-miletus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142464945871663134-miletus.webp)
 
 Miletos is an Emergent faction from the Ptolemies
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465040461602937-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465040461602937-image.webp)
 
 Milesian Neo-Cretan Archers
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465130135830572-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465130135830572-image.webp)
 
 Milesian Horophylakes
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465195604725830-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465195604725830-image.webp)
 
 Milesian Hoplites
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465262331895828-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465262331895828-image.webp)
 
 There are also a couple of Greek AoR units in this showcase area!
 
 Smyrnaian Ephebes
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465436651368532-20230818003642-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465436651368532-20230818003642-1.webp)
 
 Ionian Epibatai
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465522240339968-20230818005118-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465522240339968-20230818005118-1.webp)
 
 Thus concludes our dev diary today, we have one more to show on our new Minor Greeks, and also, be on the lookout for the interview today between Red Zed @ Mausolos at 4PM BST!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142465797692858388-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465797692858388-unknown.webp)
 
 https://m.youtube.com/watch?v=Tl6sNmRQbvI
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1142478117659742260-deep-dive-on-the-29-new-greek-factions-ft-mausolos.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142478117659742260-deep-dive-on-the-29-new-greek-factions-ft-mausolos.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

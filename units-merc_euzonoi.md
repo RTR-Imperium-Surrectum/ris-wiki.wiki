@@ -1,8 +1,8 @@
 # Mercenary Euzonoi
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi_info.png" alt="Mercenary Euzonoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_euzonoi.png" alt="Mercenary Euzonoi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_euzonoi_info.png" alt="Mercenary Euzonoi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_euzonoi.png" alt="Mercenary Euzonoi unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -85,16 +85,16 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **14 regions**, at **3,323 dn** to hire and **2 experience**.
 
-**Mercenary pools:** [Dekapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dekapolis) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis)
+**Mercenary pools:** [Dekapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dekapolis) · [Seleukis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-seleukis)
 
-![Where Mercenary Euzonoi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4aebb09a410a.webp)
+![Where Mercenary Euzonoi can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4aebb09a410a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>
 
-[Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Belos](/Tarnholm/ris-wiki/wiki/regions-Belos) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Damashq](/Tarnholm/ris-wiki/wiki/regions-Damashq) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gadaris) · [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) · [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Peraia](/Tarnholm/ris-wiki/wiki/regions-Peraia) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis)
+[Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Belos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Belos) · [Chrysorrhoas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chrysorrhoas) · [Damashq](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damashq) · [Dolicheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dolicheia) · [Gadaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadaris) · [Khalab](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khalab) · [Kyrrhestike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Peraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peraia) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Rabat Xaman](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rabat_Xaman) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Trachonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trachonitis)
 
 </details>
 

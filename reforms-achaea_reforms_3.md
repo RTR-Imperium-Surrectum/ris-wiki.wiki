@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Adoption of Mounted Aspis Cavalry](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![Adoption of Mounted Aspis Cavalry](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
 
 </div>
 
-**Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+**Who gets it:** [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea)
 
 > Strategos of Achaia: We have bought Aspis shields to equip our horsemen with them. Any objections?
 > 
@@ -16,7 +16,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -26,6 +26,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

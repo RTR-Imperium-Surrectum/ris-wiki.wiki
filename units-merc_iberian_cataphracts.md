@@ -1,8 +1,8 @@
 # Mercenary Albanian Cataphracts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts_info.png" alt="Mercenary Albanian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iberian_cataphracts.png" alt="Mercenary Albanian Cataphracts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_iberian_cataphracts_info.png" alt="Mercenary Albanian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_iberian_cataphracts.png" alt="Mercenary Albanian Cataphracts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -83,16 +83,16 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **2 regions**, at **9,054 dn** to hire and **3 experience**.
 
-**Mercenary pool:** [Albania](/Tarnholm/ris-wiki/wiki/mercenaries-albania)
+**Mercenary pool:** [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-albania)
 
-![Where Mercenary Albanian Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ccc671d2a074.webp)
+![Where Mercenary Albanian Cataphracts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ccc671d2a074.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 2 regions where this unit appears in a mercenary pool</summary>
 
-[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)
+[Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania)
 
 </details>
 

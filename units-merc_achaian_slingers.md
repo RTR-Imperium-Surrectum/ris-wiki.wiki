@@ -1,8 +1,8 @@
 # Mercenary Achaian Slingers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_slingers_info.png" alt="Mercenary Achaian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_slingers.png" alt="Mercenary Achaian Slingers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_slingers_info.png" alt="Mercenary Achaian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_slingers.png" alt="Mercenary Achaian Slingers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -98,18 +98,18 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **7 regions**, at **5,266–5,872 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center)
+**Mercenary pools:** [Achaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lyktos_merc_center)
 
-![Where Mercenary Achaian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-04b25f5bf121.webp)
+![Where Mercenary Achaian Slingers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-04b25f5bf121.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos).
+Some pools additionally restrict it to [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos).
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia)
+[Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia) · [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Sikyonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikyonia)
 
 </details>
 

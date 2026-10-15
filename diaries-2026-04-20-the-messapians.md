@@ -2,7 +2,7 @@
 
 _2026-04-20 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495802295387029725-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495802295387029725-image.webp)
 
 Hello everyone, and welcome to our new Italic Developer Diary. Today, we present to you the Messapian faction. The Messapians are one of the few remaining factions that survived Roman expansion until 270 BC, though not for long. After supporting the intervention of Pyrrhos of Epeiros on behalf of the Tarentines, they became isolated in southeastern Italy as Rome wrestled down one Pyrrhic ally after the other. By 272 BC, with the triumphs of Spurius Carvilius Maximus and Lucius Papirius Cursor over the Samnites, Lucanians, Bruttians and Tarentines, all major resistance to Roman hegemony in Italy had been put down, only pockets of Italics outside the Roman “alliance” remaining, among them the Picentes, the Sarsinates and the Messapians (+Sallentinoi). In 267 BC, the Sallentinoi were defeated by Marcus Atilius Regulus and both they and the Messapians as a whole were conquered in 266 BC by the double-consular army of Numerius Fabius Pictor and Decius Junius Pera and added to the Roman “alliance.” So, how did we get here?
 The Messapians were part of a broader population which the Greeks called “Iapyges” located in southeastern Italy adjacent to the “heel” of the peninsula. Besides the Messapians, the other major peoples included in this category were the Apulii, which included the ones who the Greeks called “Daunioi” to the very north and the “Peuketioi” (alternatively also Podiculi) in-between. Strabo says that the “Messapioi”, as the Greeks called them, divided themselves into the Kalabrioi in the northern part of the heel and the Sallentinoi in the south, appropriately called the Sallentine promontory. But all of these terms were often used interchangeably or depending on the context, so the name *Messapioi* sometimes includes and sometimes excludes the Sallentinoi, *Iapyges* may sometimes refer only to those two peoples or used for everyone *but them*. For the following history section, this is important to keep in mind.
@@ -24,86 +24,86 @@ After Rome subdued the Messapians, they founded the Latin colony of Brundisium i
 
 The starting situation in 270 BC:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495803255501095082-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495803255501095082-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495803441149378624-messapians.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495803441149378624-messapians.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495803619696447569-standard-messapians-tga.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495803619696447569-standard-messapians-tga.webp)
 
 Messapian Javelinmen, derive from Thucydides mentioning the Messapian javelinmen that Artas contributed to the Athenian army, as well javelins being one of the most common weapons in Italic warfare:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495803755483107438-20260416224148-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495803755483107438-20260416224148-1.webp)
 
 Messapian Spearmen are the basic infantry unit of the Messapians. The thureos becomes a common shield type in the 4th century BC,regularly shown in the warrior depictions of Daunian polychrome pottery:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804463355658292-20260416224128-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804463355658292-20260416224128-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804463355658292-20260416224135-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804463355658292-20260416224135-1.webp)
 
 Messapian Thureophoroi are an upgrade of this type of infantry. Depictions of infantry include Greek style cuirasses, silvered (or iron) equipment and thureos shields:   
 
 Messapian Hoplites [included in the officer and action shots below] are based on plenty of Greek panoply items in South Italy as well as their depiction on Apulian red-figure pottery, Daunian polychrome pottery and Daunian-Messapian steles. The Greek fighting style had made its way into Iapygia in the Archaic period and items like the “Apulo-Corinthian helmet”, Argolic shields, xiphos swords, greaves and cuirasses are even more numerous in Italy than in Greece due to Italic burial culture
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804642892976208-20260416224047-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804642892976208-20260416224047-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804642892976208-20260416224055-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804642892976208-20260416224055-1.webp)
 
 Messapian Skirmisher Cavalry is inspired by the Tarentine cavalry type. Round thureos-like cavalry shields find their earliest and most common depictions in Southern Italy and are thus part of this unit's equipment:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804831158505504-20260416223857-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804831158505504-20260416223857-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495804831158505504-20260416223911-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495804831158505504-20260416223911-1.webp)
 
 Messapian Light Cavalry, often dubbed “ephebes” in analyses of Apulian pottery, they are lightly armed with several spears but lacking armour:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805220914073805-20260416223933-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805220914073805-20260416223933-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805220914073805-20260416223922-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805220914073805-20260416223922-1.webp)
 
 Messapian Lancers are based on the most commonly depicted type of warrior on Apulian red figure pottery and terracotta. The South Italic aristocracy idealized themselves as heroic cavalrymen, often fighting Amazons or going into the underworld, equipped with heavy armour, lances, swords and fancy helmets. Oscan-style armour, like kardiophylakes (i.e. pectoral cuirasses), Samno-Attic helmets and bronze belts are found plenty in the Iapygian region:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805355907747944-20260416223942-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805355907747944-20260416223942-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805355907747944-20260416224006-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805355907747944-20260416224006-1.webp)
 
 Messapian Heavy Cavalry: An elite cavalry unit protected by large shields and heavy armour:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805970209571027-20260416223956-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805970209571027-20260416223956-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495805970209571027-20260416224029-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495805970209571027-20260416224029-1.webp)
 
 Some more wonderful shots of the officers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416194907-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416194907-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416202029-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416202029-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416202214-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416202214-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416194946-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416194946-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416195038-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416195038-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416195043-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416195043-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416195126-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416195126-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495806409063927968-20260416195136-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495806409063927968-20260416195136-1.webp)
 
 And of course, finally, some action shots:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807131910275123-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807131910275123-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807135836274869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807135836274869-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807139237724323-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807139237724323-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807145713729627-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807145713729627-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807149933072565-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807149933072565-image.webp)
 
 This concludes our Messapian Dev Diary! Feel free to discuss it in out ⁠a channel as always and see you for the next one!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1495807431031390279-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807431031390279-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

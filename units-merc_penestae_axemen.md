@@ -1,8 +1,8 @@
 # Mercenary Penestae Axemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_penestae_axemen_info.png" alt="Mercenary Penestae Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_penestae_axemen.png" alt="Mercenary Penestae Axemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_penestae_axemen_info.png" alt="Mercenary Penestae Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_penestae_axemen.png" alt="Mercenary Penestae Axemen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -92,18 +92,18 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,742 dn** to hire and **1 experience**.
 
-**Mercenary pool:** [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+**Mercenary pool:** [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center)
 
-![Where Mercenary Penestae Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-fb1a29cc1f85.webp)
+![Where Mercenary Penestae Axemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fb1a29cc1f85.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
+[Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia)
+[Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia)
 
 </details>
 

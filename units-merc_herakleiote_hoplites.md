@@ -1,8 +1,8 @@
 # Mercenary Herakleiote Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_herakleiote_hoplites_info.png" alt="Mercenary Herakleiote Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_herakleiote_hoplites.png" alt="Mercenary Herakleiote Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_herakleiote_hoplites_info.png" alt="Mercenary Herakleiote Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_herakleiote_hoplites.png" alt="Mercenary Herakleiote Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -90,16 +90,16 @@ Hoplites’ principal weapon was the thrusting spear (dory), eight to nine feet 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **3,090 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia)
+**Mercenary pool:** [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-bithynia)
 
-![Where Mercenary Herakleiote Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fe6f757a4d6.webp)
+![Where Mercenary Herakleiote Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5fe6f757a4d6.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 4 regions where this unit appears in a mercenary pool</summary>
 
-[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)
+[Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bithynia) · [Hellenike Mariandynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hypios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hypios) · [Notia Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bithynia)
 
 </details>
 

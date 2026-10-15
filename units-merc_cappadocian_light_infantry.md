@@ -1,8 +1,8 @@
 # Mercenary Cappadocian Light Infantry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cappadocian_light_infantry_info.png" alt="Mercenary Cappadocian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cappadocian_light_infantry.png" alt="Mercenary Cappadocian Light Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cappadocian_light_infantry_info.png" alt="Mercenary Cappadocian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cappadocian_light_infantry.png" alt="Mercenary Cappadocian Light Infantry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,16 +93,16 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **8 regions**, at **3,179 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos)
+**Mercenary pool:** [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pontos)
 
-![Where Mercenary Cappadocian Light Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5b2f0b85c899.webp)
+![Where Mercenary Cappadocian Light Infantry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5b2f0b85c899.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Gadilonitis](/Tarnholm/ris-wiki/wiki/regions-Gadilonitis) · [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Saramene](/Tarnholm/ris-wiki/wiki/regions-Saramene) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)
+[Gadilonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadilonitis) · [Hieratikos Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Phanaroia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos) · [Saramene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saramene) · [Themiskyra Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Zelitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zelitis)
 
 </details>
 

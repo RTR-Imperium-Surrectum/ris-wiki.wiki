@@ -1,13 +1,13 @@
 # Government (homeland)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A single-level building: there is nothing to upgrade it into.
 
 
 ## Homeland
 
-![Homeland](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__gov4.png)
+![Homeland](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__gov4.png)
 
 **Homeland**
 
@@ -29,7 +29,7 @@ This form of government is only available in specific regions per factions, othe
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
+- The region is your faction's own [homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland)
 - Only one government building allowed
 
 **What it does**
@@ -41,7 +41,7 @@ This form of government is only available in specific regions per factions, othe
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 population growth, only when [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +1 population growth, only when [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -50,48 +50,48 @@ This form of government is only available in specific regions per factions, othe
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +16
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +16
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +16
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +16
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +16
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +16
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +16
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +16
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +16
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +16
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +16
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +16
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +16
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +16
-- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +16
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +16
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +16
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +16
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +16
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +16
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +16
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +16
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +16
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +16
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +16
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +16
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +16
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +16
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +16
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +16
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +16
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +16
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +16
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +16
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +16
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +16
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +16
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +16
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +16
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +16
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +16
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +16
+- [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +16
+- [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +16
+- [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +16
+- [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +16
+- [Assyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-assyrian) +16
+- [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) +16
+- [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian) +16
+- [Bosporan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bosporan) +16
+- [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cappadocian) +16
+- [Carian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-carian) +16
+- [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) +16
+- [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) +16
+- [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-cilician) +16
+- [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dardanian) +16
+- [Delmato-Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-delmato_pannonian) +16
+- [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +16
+- [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +16
+- [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +16
+- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +16
+- [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +16
+- [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +16
+- [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +16
+- [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +16
+- [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) +16
+- [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) +16
+- [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iranian) +16
+- [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) +16
+- [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-judaean) +16
+- [Liburnian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-liburnian) +16
+- [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) +16
+- [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-lycian) +16
+- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +16
+- [Mesopotamian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-mesopotamian) +16
+- [Northwest Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) +16
+- [Paeonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paeonian) +16
+- [Paphlagonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-paphlagonian) +16
+- [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) +16
+- [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-pisidian) +16
+- [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) +16
+- [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian) +16
+- [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian) +16
+- [Venetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) +16
 
 </details>
 
@@ -799,9 +799,9 @@ This form of government is only available in specific regions per factions, othe
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Massalian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) | Homeland | +1 | 100% |
-| [Phoenician Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) | Homeland | +1 | 100% |
-| [Rhodian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) | Homeland | +1 | 100% |
-| [Tyrian Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#tyrian-admiral) | Homeland | +1 | 5% |
+| [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) | Homeland | +1 | 100% |
+| [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) | Homeland | +1 | 100% |
+| [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) | Homeland | +1 | 100% |
+| [Tyrian Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#tyrian-admiral) | Homeland | +1 | 5% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

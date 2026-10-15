@@ -1,6 +1,6 @@
 # Military Industrial Complex
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_1.png" alt="" width="56"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_2.png" alt="" width="56"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_3.png" alt="" width="56"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__mic_4.png" alt="" width="56"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_1.png" alt="" width="56"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_2.png" alt="" width="56"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_3.png" alt="" width="56"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_4.png" alt="" width="56"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
 
 Costs in denarii, build time in turns.
 
 ## Training Grounds
 
-![Training Grounds](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__mic_1.png)
+![Training Grounds](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__mic_1.png)
 
 **Where recruits learn to march, wield arms, and become the heart of the Republic’s army.**
 
@@ -44,7 +44,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
@@ -60,7 +60,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 ## Basic Armoury
 
-![Basic Armoury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__mic_2.png)
+![Basic Armoury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__mic_2.png)
 
 **A fortified hub of training, providing Roman troops with superior arms and strategies for battlefield dominance.**
 
@@ -83,7 +83,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
@@ -99,7 +99,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 ## Barracks and Armoury
 
-![Barracks and Armoury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__mic_3.png)
+![Barracks and Armoury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__mic_3.png)
 
 **The heart of military excellence, crafting elite soldiers with the best Rome has to offer.**
 
@@ -122,7 +122,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
@@ -139,7 +139,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 ## Barracks and Foundry Complex
 
-![Barracks and Foundry Complex](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__mic_4.png)
+![Barracks and Foundry Complex](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__mic_4.png)
 
 **The height of Rome’s military power, producing elite troops and war machines to uphold the Republic’s honour and might.**
 
@@ -161,7 +161,7 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
@@ -171,9 +171,9 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- extra recruitment points +1, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is not built here
-- extra recruitment points +2, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
-- 1 additional recruitment point due to having a foundry in this city, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
+- extra recruitment points +1, only when [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) or a higher level is not built here
+- extra recruitment points +2, only when [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) or a higher level is built here
+- 1 additional recruitment point due to having a foundry in this city, only when [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) or a higher level is built here
 
 </details>
 
@@ -191,53 +191,53 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Armoury | +1 | 50% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Foundry Complex | +2 | 60% |
-| [Tamias](/Tarnholm/ris-wiki/wiki/traits-t#tamias) | Basic Armoury or above | +2 | 12% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Armoury | +1 | 50% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Foundry Complex | +2 | 60% |
+| [Tamias](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#tamias) | Basic Armoury or above | +2 | 12% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Barracks and Armoury or above | 1% |
-| [Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-a#armourer) | Barracks and Armoury or above | 2% |
-| [Beastmaster](/Tarnholm/ris-wiki/wiki/ancillaries-b#beastmaster) | Barracks and Armoury or above | 2% |
-| [Bodyguard](/Tarnholm/ris-wiki/wiki/ancillaries-b#bodyguard) | Barracks and Armoury or above | 2% |
-| [Cook](/Tarnholm/ris-wiki/wiki/ancillaries-c#cook) | Barracks and Armoury or above | 2% |
-| [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior) | Barracks and Armoury or above | 2% |
-| [Foodtaster](/Tarnholm/ris-wiki/wiki/ancillaries-f#foodtaster) | Barracks and Armoury or above | 2% |
-| [Galloper](/Tarnholm/ris-wiki/wiki/ancillaries-g#galloper) | Barracks and Armoury or above | 2% |
-| [Marcus Vitruvius Pollio](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio) | Basic Armoury or above | 40% |
-| [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers) | Basic Armoury or above | 1% |
-| [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers) | Barracks and Armoury or above | 2% |
-| [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse) | Barracks and Armoury or above | 2% |
-| [Military Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-engineer) | Basic Armoury or above | 4% |
-| [Mistress](/Tarnholm/ris-wiki/wiki/ancillaries-m#mistress) | Barracks and Armoury or above | 2% |
-| [Over-Protective Nanny](/Tarnholm/ris-wiki/wiki/ancillaries-o#over-protective-nanny) | Barracks and Armoury or above | 1% |
-| [Palatine Guard](/Tarnholm/ris-wiki/wiki/ancillaries-p#palatine-guard) | Barracks and Armoury | 3% |
-| [Priest of Aram](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priest of Dioscuri](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Hayk](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priest of Herakles](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Hermes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Khursun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
-| [Priest of Mars](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priest of Mehr](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
-| [Priest of Nemesis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priest of Tork Angegh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
-| [Priest of Zeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
-| [Priestess of Athena](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priestess of Eirene](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priestess of Hebe](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priestess of Hera](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Priestess of Persephone](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
-| [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) | Basic Armoury or above | 2% |
-| [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) | Barracks and Armoury or above | 2% |
-| [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout) | Barracks and Armoury or above | 2% |
-| [Steppe Archer](/Tarnholm/ris-wiki/wiki/ancillaries-s#steppe-archer) | Basic Armoury or above | 1% |
+| ["The Companion" Instructor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Barracks and Armoury or above | 1% |
+| [Armourer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#armourer) | Barracks and Armoury or above | 2% |
+| [Beastmaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#beastmaster) | Barracks and Armoury or above | 2% |
+| [Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bodyguard) | Barracks and Armoury or above | 2% |
+| [Cook](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cook) | Barracks and Armoury or above | 2% |
+| [Famous Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#famous-warrior) | Barracks and Armoury or above | 2% |
+| [Foodtaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#foodtaster) | Barracks and Armoury or above | 2% |
+| [Galloper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#galloper) | Barracks and Armoury or above | 2% |
+| [Marcus Vitruvius Pollio](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio) | Basic Armoury or above | 40% |
+| [Master of Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-archers) | Basic Armoury or above | 1% |
+| [Master of Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-archers) | Barracks and Armoury or above | 2% |
+| [Master of Horse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-horse) | Barracks and Armoury or above | 2% |
+| [Military Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#military-engineer) | Basic Armoury or above | 4% |
+| [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mistress) | Barracks and Armoury or above | 2% |
+| [Over-Protective Nanny](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#over-protective-nanny) | Barracks and Armoury or above | 1% |
+| [Palatine Guard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#palatine-guard) | Barracks and Armoury | 3% |
+| [Priest of Aram](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Ares](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Astarte](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Cybele](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Dioscuri](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Hayk](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Herakles](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Hermes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Khursun](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Mars](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Mehr](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Nemesis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Tork Angegh](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Zalmoxis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Zeus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priestess of Athena](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Eirene](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Hebe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Hera](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Persephone](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Quartermaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quartermaster) | Basic Armoury or above | 2% |
+| [Quartermaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quartermaster) | Barracks and Armoury or above | 2% |
+| [Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#scout) | Barracks and Armoury or above | 2% |
+| [Steppe Archer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#steppe-archer) | Basic Armoury or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

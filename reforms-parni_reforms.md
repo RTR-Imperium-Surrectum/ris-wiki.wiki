@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Parthian Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+![Parthian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
 
 </div>
 
-**Who gets it:** [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+**Who gets it:** [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni)
 
 > Hail, commander! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.
 

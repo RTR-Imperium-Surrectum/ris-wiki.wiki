@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Athenian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![Athenian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
 
 </div>
 
-**Who gets it:** [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+**Who gets it:** [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens)
 
 > Strategos Erechteus: Dear people of Athens! Hear me out! I know that you love your coins, but today you have to part with some of your drachmai, for we can strengthen our armies!
 > 
@@ -22,7 +22,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -32,7 +32,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
-| [Tarantine Cavalry](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
+| [Tarantine Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

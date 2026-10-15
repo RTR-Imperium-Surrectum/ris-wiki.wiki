@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Barcid Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+![Barcid Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
 
 </div>
 
-**Who gets it:** [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and [Gades](/Tarnholm/ris-wiki/wiki/factions-gades)
+**Who gets it:** [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) and [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades)
 
 > The Libyans have undergone major transformations during the course of the wars with the Romans, or the Punic Wars as they are often known. Under the influence of these repeated military encounters, many of their techniques (and much of their equipment) started to be 'borrowed' from their Roman foe. The Libyans moved more towards the Roman way of fighting, and although nowhere near a manipular army, they definitely separated more from the Greek influence of their predecessors. During Hannibal's Italian campaign, most famously, many of his soldiers were re-equiped with Roman weapons looted from the battlefield.
 > 
@@ -17,11 +17,11 @@
 It fires when **any one** of these holds:
 
 - the conditions below are met
-- the faction is [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) (not [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage)) and it is turn 122 (240 BC) or later
+- the faction is [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) (not [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage)) and it is turn 122 (240 BC) or later
 
-At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
+At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
 
-At least 5 settlements that lie in Sicily (17 regions) are held by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
+At least 5 settlements that lie in Sicily (17 regions) are held by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
 
 The game checks this at the end of every round.
 
@@ -31,7 +31,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [African Infantry](/Tarnholm/ris-wiki/wiki/units-african_infantry) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
-| [Carthaginian Lonchophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
+| [African Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-african_infantry) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
+| [Carthaginian Lonchophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

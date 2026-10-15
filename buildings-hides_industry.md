@@ -1,6 +1,6 @@
 # Hides Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_1.png" alt="" width="56"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_2.png" alt="" width="56"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_3.png" alt="" width="56"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__hides_supply.png" alt="" width="56"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_1.png" alt="" width="56"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_2.png" alt="" width="56"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_3.png" alt="" width="56"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_supply.png" alt="" width="56"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Tannery (Urban)
 
-![Tannery (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hides_1.png)
+![Tannery (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hides_1.png)
 
 **Turning hides into leather and holding our noses.**
 
@@ -40,10 +40,10 @@ This is where hides lose their former life and gain new purpose.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock)
 - Only one urban industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,7 +52,7 @@ This is where hides lose their former life and gain new purpose.
 
 ## Leatherworker (Urban)
 
-![Leatherworker (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hides_2.png)
+![Leatherworker (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hides_2.png)
 
 **Armour so flexible, you might forget you’re at war.**
 
@@ -71,9 +71,9 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -83,7 +83,7 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 
 ## Parchment Maker (Urban)
 
-![Parchment Maker (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hides_3.png)
+![Parchment Maker (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hides_3.png)
 
 **Where hides and history meet in thin sheets.**
 
@@ -102,11 +102,11 @@ The process may be laborious, but the results endure far beyond leather sandals 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) or a higher level is built here
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock)
+- [Small School (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) or a higher level is built here
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -117,7 +117,7 @@ The process may be laborious, but the results endure far beyond leather sandals 
 
 ## Parchment Exports (Urban)
 
-![Parchment Exports (Urban)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__hides_supply.png)
+![Parchment Exports (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__hides_supply.png)
 
 **Where thoughts become scrolls and wisdom lives on (for a price).**
 
@@ -133,12 +133,12 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- [Academy (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) or a higher level is built here
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- No [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) or [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) faction
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock)
+- [Academy (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) or a higher level is built here
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
+- No [Parchment Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
 
 **What it does**
 

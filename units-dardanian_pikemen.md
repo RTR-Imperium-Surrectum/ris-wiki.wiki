@@ -1,12 +1,12 @@
 # Dardanian Pikemen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_pikemen_info.png" alt="Dardanian Pikemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dardanian_pikemen.png" alt="Dardanian Pikemen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dardanian_pikemen_info.png" alt="Dardanian Pikemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dardanian_pikemen.png" alt="Dardanian Pikemen unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
-**Reforms:** Unlocked by [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform)
+**Reforms:** Unlocked by [Dardanian Pikemen Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-dardanian_reform)
 
 ## Description
 
@@ -91,16 +91,16 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+[Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/Tarnholm/ris-wiki/wiki/reforms-dardanian_reform) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-dardanian_reform) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-dardanian_reform) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dardanian Pikemen Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-dardanian_reform) |
 
 </details>
 

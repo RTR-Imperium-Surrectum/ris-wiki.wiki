@@ -1,6 +1,6 @@
 # RIS 0.1.0
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.0.0 (teaser)](/Tarnholm/ris-wiki/wiki/changelog-0.0.0) · newer: [0.1.1](/Tarnholm/ris-wiki/wiki/changelog-0.1.1)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.0.0 (teaser)](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.0.0) · newer: [0.1.1](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.1.1)
 
 ## What's Changed (v. 0.1.0)
 
@@ -12,7 +12,7 @@
    - The descriptions are either from RTR VII and Roma Surrectum 2 and provide more detailed history about most units.
 
 3. All Roman Legions and Auxilia are now represented.
-   - They can now be recruitable after the marian reforms and each legion has a designated area of recruitment ([AOR](/Tarnholm/ris-wiki/wiki/aor))
+   - They can now be recruitable after the marian reforms and each legion has a designated area of recruitment ([AOR](/RTR-Imperium-Surrectum/ris-wiki/wiki/aor))
 
 4. Unique Greek City-State or Regional Hoplites
    - They are available to the Greek Cities faction and can be recruited in their home region or city.

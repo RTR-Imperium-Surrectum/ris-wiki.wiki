@@ -1,8 +1,8 @@
 # Mercenary Thracian Noble Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_noble_cavalry_info.png" alt="Mercenary Thracian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_noble_cavalry.png" alt="Mercenary Thracian Noble Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thracian_noble_cavalry_info.png" alt="Mercenary Thracian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thracian_noble_cavalry.png" alt="Mercenary Thracian Noble Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -94,18 +94,18 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **26 regions**, at **7,623–8,484 dn** to hire and **3–4 experience**.
 
-**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Byzantium](/Tarnholm/ris-wiki/wiki/mercenaries-byzantium_merc_center) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+**Mercenary pools:** [Achaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-achaea) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-byzantium_merc_center) · [Macedon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-macedon) · [Troad Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-troad_mysia)
 
-![Where Mercenary Thracian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-da7f329dba1d.webp)
+![Where Mercenary Thracian Noble Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-da7f329dba1d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium).
+Some pools additionally restrict it to [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium).
 
 <details>
 <summary>The 26 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
+[Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Ano Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos) · [Bisaltia-Krestonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bosporos) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) · [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia) · [Lynkestis-Eordaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestis-Elimeia) · [Pityoussa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Propontis) · [Sikyonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikyonia) · [Sithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sithonia) · [Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troias)
 
 </details>
 

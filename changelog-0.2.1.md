@@ -1,6 +1,6 @@
 # RIS 0.2.1
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.2.0](/Tarnholm/ris-wiki/wiki/changelog-0.2.0) · newer: [0.2.2](/Tarnholm/ris-wiki/wiki/changelog-0.2.2)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.2.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.2.0) · newer: [0.2.2](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.2.2)
 
 ## What's Changed (v. 0.2.1)
 
@@ -18,11 +18,11 @@
 - Reduced darkness on night time campaign map.
 - Improved rain and snow visibility.
 - Reduced scripted garrison strength.
-- Fixed [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) infantry shoulder armour.
+- Fixed [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) infantry shoulder armour.
 - Fixed Celtic swordsman shield angle.
 - Fixed mercenary Celtic infantry description.
 - Modded descr_geography.db to increase ground terrain realism and diversity.
-- Fixed [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) and Thorakitai spear and shield angles.
+- Fixed [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) and Thorakitai spear and shield angles.
 
 ## The team!
 

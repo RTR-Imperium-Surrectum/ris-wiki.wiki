@@ -1,8 +1,8 @@
 # Mercenary Taurian Pirates
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_taurian_pirates_info.png" alt="Mercenary Taurian Pirates info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_taurian_pirates.png" alt="Mercenary Taurian Pirates unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_taurian_pirates_info.png" alt="Mercenary Taurian Pirates info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_taurian_pirates.png" alt="Mercenary Taurian Pirates unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -99,16 +99,16 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **5,621 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Taurike](/Tarnholm/ris-wiki/wiki/mercenaries-taurike)
+**Mercenary pool:** [Taurike](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-taurike)
 
-![Where Mercenary Taurian Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
+![Where Mercenary Taurian Pirates can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Taurike](/Tarnholm/ris-wiki/wiki/regions-Taurike)
+[Taurike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taurike)
 
 </details>
 

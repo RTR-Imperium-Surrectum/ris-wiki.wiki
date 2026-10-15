@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Integration of the Mysians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_1.png)
+![Integration of the Mysians](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_1.png)
 
 </div>
 
-**Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
+**Who gets it:** [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon)
 
 > Chaire, Basileios, your friends greet you! By Athena, you have done well to consolidate our kingdom. Our borders are now not just bound by the Kaikos river below Pergamon, but many of the Mysians also stand under your control. Accordingly, we have integrated light Mysian infantry into our army - they are now ready to be recruited from cities across the kingdom.
 
 ## How to get it
 
-It fires when at least 30 units are fielded by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) and [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) is at war with [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) at the start of its turn.
+It fires when at least 30 units are fielded by [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) and [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) is at war with [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) at the start of its turn.
 
 The game checks this at the end of every round.
 
@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Mysian Archers](/Tarnholm/ris-wiki/wiki/units-mysian_archers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Javelinmen](/Tarnholm/ris-wiki/wiki/units-mysian_javelineers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_archers) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_javelineers) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,8 +1,8 @@
 # Mercenary Gortynian Hippeis (Late)
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gortynian_hippeis_late_info.png" alt="Mercenary Gortynian Hippeis (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_gortynian_hippeis_late.png" alt="Mercenary Gortynian Hippeis (Late) unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gortynian_hippeis_late_info.png" alt="Mercenary Gortynian Hippeis (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_gortynian_hippeis_late.png" alt="Mercenary Gortynian Hippeis (Late) unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,18 +93,18 @@ During the wars of the 2nd century BC, Gortynian horsemen mainly fought as xysto
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **7,408 dn** to hire and **4 experience**.
 
-**Mercenary pool:** [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+**Mercenary pool:** [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pergamon_merc_center)
 
-![Where Mercenary Gortynian Hippeis (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-202aaacc0981.webp)
+![Where Mercenary Gortynian Hippeis (Late) can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-202aaacc0981.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
+[Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)
+[Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia)
 
 </details>
 

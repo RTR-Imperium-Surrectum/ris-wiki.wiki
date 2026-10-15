@@ -1,6 +1,6 @@
 # Indian
 
-[← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 **2** factions · **21** settlements at the start
 
@@ -10,8 +10,8 @@
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 15 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/Tarnholm/ris-wiki/wiki/religions-indian) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 6 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/Tarnholm/ris-wiki/wiki/religions-indian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 15 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 6 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
 
 ## What its factions believe
 
@@ -19,11 +19,11 @@ All 2 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/Tarnholm/ris-wiki/wiki/religions-indian) | 2 | Indians, Maurya Empire |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) | 2 | Indians, Maurya Empire |
 
 ## Buildings Indian factions cannot build
 
-[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health).
 
 ## Bonuses for being Indian
 
@@ -31,17 +31,17 @@ These bonuses apply in a settlement only when its owner is Indian.
 
 | Effect | Where |
 |---|---|
-| Indian belief +1 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-| Indian belief +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
+| Indian belief +1 | [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
+| Indian belief +2 | [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
 
 And these apply only when the owner is *not* Indian:
 
 | Effect | Where |
 |---|---|
-| public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-| public order (happiness) +6 | [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
-| public order (law) +2 to +3 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
-| public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
+| public order (law) +2 to +3 | [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
+| public order (happiness) +6 | [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) |
+| public order (law) +2 to +3 | [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
+| public order (happiness) +5 | [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) |
 
 ## Agents and forts
 

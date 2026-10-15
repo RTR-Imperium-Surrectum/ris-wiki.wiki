@@ -1,8 +1,8 @@
 # Mercenary Akarnanian Slingers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_akarnanian_slingers_info.png" alt="Mercenary Akarnanian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_akarnanian_slingers.png" alt="Mercenary Akarnanian Slingers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_akarnanian_slingers_info.png" alt="Mercenary Akarnanian Slingers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_akarnanian_slingers.png" alt="Mercenary Akarnanian Slingers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,18 +96,18 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **5,279–5,887 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Aitolia Akarnania](/Tarnholm/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center)
+**Mercenary pools:** [Aitolia Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Ambrakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ambrakia_merc_center)
 
-![Where Mercenary Akarnanian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3a6a6760b900.webp)
+![Where Mercenary Akarnanian Slingers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3a6a6760b900.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).
+Some pools additionally restrict it to [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus).
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)
+[Acheloos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akarnania) · [Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphilochia) · [Ozolia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ozolia_Lokris)
 
 </details>
 

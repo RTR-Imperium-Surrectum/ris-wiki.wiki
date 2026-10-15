@@ -1,8 +1,8 @@
 # Mercenary Aestian Clubmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen_info.png" alt="Mercenary Aestian Clubmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_aestian_clubmen.png" alt="Mercenary Aestian Clubmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aestian_clubmen_info.png" alt="Mercenary Aestian Clubmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aestian_clubmen.png" alt="Mercenary Aestian Clubmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,16 +82,16 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **16 regions**, at **3,102 dn** to hire and **0 experience**.
 
-**Mercenary pool:** [Balto-Slavic](/Tarnholm/ris-wiki/wiki/mercenaries-balto-slavic)
+**Mercenary pool:** [Balto-Slavic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-balto-slavic)
 
-![Where Mercenary Aestian Clubmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-58ed053d3fc1.webp)
+![Where Mercenary Aestian Clubmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58ed053d3fc1.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 16 regions where this unit appears in a mercenary pool</summary>
 
-[Aestia](/Tarnholm/ris-wiki/wiki/regions-Aestia) · [Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) · [Asaia](/Tarnholm/ris-wiki/wiki/regions-Asaia) · [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Carbonia-Salia](/Tarnholm/ris-wiki/wiki/regions-Carbonia-Salia) · [Careotaea-Stavania](/Tarnholm/ris-wiki/wiki/regions-Careotaea-Stavania) · [Finnia](/Tarnholm/ris-wiki/wiki/regions-Finnia) · [Galindia](/Tarnholm/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/Tarnholm/ris-wiki/wiki/regions-Igyllionia) · [Insula Osiorum](/Tarnholm/ris-wiki/wiki/regions-Insula_Osiorum) · [Melanchlainia](/Tarnholm/ris-wiki/wiki/regions-Melanchlainia) · [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) · [Neuria](/Tarnholm/ris-wiki/wiki/regions-Neuria) · [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) · [Veltaea](/Tarnholm/ris-wiki/wiki/regions-Veltaea) · [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)
+[Aestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aestia) · [Akibia-Sauaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akibia-Sauaria) · [Asaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Asaia) · [Borouskia-Pagyritaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Carbonia-Salia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carbonia-Salia) · [Careotaea-Stavania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Careotaea-Stavania) · [Finnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Finnia) · [Galindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Igyllionia) · [Insula Osiorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Osiorum) · [Melanchlainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanchlainia) · [Naskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naskia) · [Neuria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Neuria) · [Sudenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sudenia) · [Veltaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Veltaea) · [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)
 
 </details>
 

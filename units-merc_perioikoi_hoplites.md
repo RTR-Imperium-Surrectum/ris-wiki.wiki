@@ -1,8 +1,8 @@
 # Mercenary Perioikoi Hoplites
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_perioikoi_hoplites_info.png" alt="Mercenary Perioikoi Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_perioikoi_hoplites.png" alt="Mercenary Perioikoi Hoplites unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perioikoi_hoplites_info.png" alt="Mercenary Perioikoi Hoplites info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perioikoi_hoplites.png" alt="Mercenary Perioikoi Hoplites unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -92,16 +92,16 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **3,414 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia)
+**Mercenary pools:** [Aegean Islands](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aegean_islands) · [Laconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-laconia)
 
-![Where Mercenary Perioikoi Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f8af9e93787.webp)
+![Where Mercenary Perioikoi Hoplites can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4f8af9e93787.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) · [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) · [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
+[Anatolike Kyklades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Brasiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brasiai) · [Dytike Kyklades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Kyklades) · [Kalliste](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kalliste) · [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kythera) · [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Lemnos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lemnos) · [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia) · [Skyros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skyros)
 
 </details>
 

@@ -1,8 +1,8 @@
 # Mercenary Alanic Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers_info.png" alt="Mercenary Alanic Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_alanic_horse_archers.png" alt="Mercenary Alanic Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_alanic_horse_archers_info.png" alt="Mercenary Alanic Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_alanic_horse_archers.png" alt="Mercenary Alanic Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,16 +84,16 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **5,591 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Dahae](/Tarnholm/ris-wiki/wiki/mercenaries-dahae)
+**Mercenary pool:** [Dahae](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dahae)
 
-![Where Mercenary Alanic Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d16584dd867b.webp)
+![Where Mercenary Alanic Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d16584dd867b.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Apasiakaia](/Tarnholm/ris-wiki/wiki/regions-Apasiakaia) · [Attasia](/Tarnholm/ris-wiki/wiki/regions-Attasia) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Derbikia](/Tarnholm/ris-wiki/wiki/regions-Derbikia) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Massagetaia](/Tarnholm/ris-wiki/wiki/regions-Massagetaia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
+[Anatolike Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Apasiakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apasiakaia) · [Attasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Attasia) · [Boreia Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorasmene) · [Derbikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Derbikia) · [Hesperos Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Massagetaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massagetaia) · [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) · [Xandia-Paria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xandia-Paria)
 
 </details>
 

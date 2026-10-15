@@ -1,12 +1,12 @@
 # Bosporan Heavy Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bosporan_heavy_swordsmen_info.png" alt="Bosporan Heavy Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bosporan_heavy_swordsmen.png" alt="Bosporan Heavy Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_heavy_swordsmen_info.png" alt="Bosporan Heavy Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_heavy_swordsmen.png" alt="Bosporan Heavy Swordsmen unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Bosporan Military Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_3)
+**Reforms:** Unlocked by [Bosporan Military Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_3)
 
 ## Description
 
@@ -100,15 +100,15 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
+[Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Military Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_3) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Military Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_3) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Military Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_3) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Military Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_3) |
 
 </details>
 

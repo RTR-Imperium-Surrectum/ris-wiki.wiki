@@ -1,8 +1,8 @@
 # Mercenary Sinopian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sinopian_archers_info.png" alt="Mercenary Sinopian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sinopian_archers.png" alt="Mercenary Sinopian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sinopian_archers_info.png" alt="Mercenary Sinopian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sinopian_archers.png" alt="Mercenary Sinopian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -98,16 +98,16 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,526 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main)
+**Mercenary pool:** [Paphlagonia Main](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_main)
 
-![Where Mercenary Sinopian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a8564b408bd8.webp)
+![Where Mercenary Sinopian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a8564b408bd8.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) · [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) · [Paralia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) · [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+[Amastris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amastris) · [Kaukonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaukonia) · [Paralia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salone) · [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)
 
 </details>
 

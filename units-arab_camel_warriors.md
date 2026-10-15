@@ -1,8 +1,8 @@
 # Arab Camel Warriors
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors_info.png" alt="Arab Camel Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_camel_warriors.png" alt="Arab Camel Warriors unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_warriors_info.png" alt="Arab Camel Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_warriors.png" alt="Arab Camel Warriors unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** cavalry · **Men per unit:** 32
 
@@ -76,7 +76,7 @@
 
 A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
 
-[Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) · [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) · [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) · [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) · [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) · [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud)
+[Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-himyar) · [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) · [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) · [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) · [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) · [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) · [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) · [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud)
 
 Any faction holding one of the provinces below can field it.
 
@@ -85,20 +85,20 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arab area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arab area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Arab area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arab) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource camels or camels supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Arab area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arab) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
-![Where Arab Camel Warriors can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7b876aee93cf.webp)
+![Where Arab Camel Warriors can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b876aee93cf.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab) | 73 |
+| [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arab) | 73 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

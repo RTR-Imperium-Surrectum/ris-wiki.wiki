@@ -1,11 +1,11 @@
 # Cultural homelands
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 A homeland is the land a faction comes from. Every homeland does the same thing:
 
-- **Only the faction the homeland belongs to benefits, and only it can install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government there.** Anyone else holding the region gets nothing from it.
-- **In your own homeland you cannot build** [Abandon Settlement](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). It cannot be given a lesser government, made a colony, or given a local mint.
+- **Only the faction the homeland belongs to benefits, and only it can install the [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) government there.** Anyone else holding the region gets nothing from it.
+- **In your own homeland you cannot build** [Abandon Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation), [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Large Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint). It cannot be given a lesser government, made a colony, or given a local mint.
 
 | Homeland | Faction | Regions |
 |---|---|---:|
@@ -235,632 +235,632 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 ## Achaian
 
 The homeland of **Achaean League**.
-Regions: [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia)
+Regions: [Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia)
 
 ## Aeduian
 
 The homeland of **Aedui**.
-Regions: [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)
+Regions: [Aeduia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia_Occidentalis)
 
 ## Aitolian
 
 The homeland of **Aetolian League**.
-Region: [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)
+Region: [Aitolia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aitolia)
 
 ## Akarnanian
 
 The homeland of **Acarnanian League**.
-Regions: [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)
+Regions: [Acheloos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Acheloos) · [Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akarnania)
 
 ## Akragantine
 
 The homeland of **Acragas**.
-Region: [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)
+Region: [Akragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akragas)
 
 ## Albanian
 
 The homeland of **Albanians**.
-Regions: [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)
+Regions: [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania)
 
 ## Allobrogian
 
 The homeland of **Allobroges**.
-Regions: [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) · [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)
+Regions: [Allobrogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Allobrogia) · [Lemannus Inferior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lemannus_Inferior)
 
 ## Ambronian
 
 The homeland of **Ambrones**.
-Region: [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia)
+Region: [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia)
 
 ## Anartian
 
 The homeland of **Anartes**.
-Regions: [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis)
+Regions: [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)
 
 ## Aorsian
 
 The homeland of **Aorsi**.
-Regions: [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)
+Regions: [Ano Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aorsia)
 
 ## Apuanian
 
 The homeland of **Apuani**.
-Region: [Apuania](/Tarnholm/ris-wiki/wiki/regions-Apuania)
+Region: [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania)
 
 ## Aradian
 
 The homeland of **Arados**.
-Region: [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)
+Region: [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat)
 
 ## Ardiaian
 
 The homeland of **Ardiaei**.
-Regions: [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)
+Regions: [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia) · [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia)
 
 ## Arevacian
 
 The homeland of **Arevaci**.
-Regions: [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) · [Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis) · [Arevacia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Meridionalis) · [Arevacia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Occidentalis) · [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)
+Regions: [Arevacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia) · [Arevacia Centralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia_Centralis) · [Arevacia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia_Meridionalis) · [Arevacia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia_Occidentalis) · [Arevacia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia_Septentrionalis)
 
 ## Argive
 
 The homeland of **Argos**.
-Region: [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)
+Region: [Argolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Argolis)
 
 ## Armenian
 
 The homeland of **Armenia**.
-Regions: [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
+Regions: [Ano Araxes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Armenia) · [Sakasene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakasene) · [Taronitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taronitis)
 
 ## Arsetan
 
 The homeland of **Arse**.
-Region: [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia)
+Region: [Saguntia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saguntia)
 
 ## Arshian
 
 The homeland of **Arshi**.
-Region: [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)
+Region: [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni)
 
 ## Arvernian
 
 The homeland of **Arverni**.
-Regions: [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)
+Regions: [Arvernia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis)
 
 ## Astan
 
 The homeland of **Asta**.
-Region: [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)
+Region: [Hasta](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hasta)
 
 ## Astian
 
 The homeland of **Asti**.
-Region: [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)
+Region: [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia)
 
 ## Asturian
 
 The homeland of **Astures**.
-Regions: [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) · [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) · [Zoelaea](/Tarnholm/ris-wiki/wiki/regions-Zoelaea)
+Regions: [Asturia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Asturia) · [Asturia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Asturia_Septentrionalis) · [Zoelaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zoelaea)
 
 ## Athenian
 
 The homeland of **Athens**.
-Regions: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
+Regions: [Attike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Attike) · [Lemnos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lemnos) · [Peiraieus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peiraieus) · [Skyros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skyros)
 
 ## Atropatenian
 
 The homeland of **Atropatene**.
-Regions: [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)
+Regions: [Pedias Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedias_Atropatene) · [Tracheia Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tracheia_Atropatene)
 
 ## Aulercian
 
 The homeland of **Aulerci**.
-Regions: [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia) · [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)
+Regions: [Cenomania-Eburovicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania-Eburovicia) · [Diablintia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Diablintia)
 
 ## Axumite
 
 The homeland of **Axum**.
-Region: [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)
+Region: [Axoumitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axoumitis)
 
 ## Bactrian
 
 The homeland of **Bactria**.
-Regions: [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos)
+Regions: [Anatolike Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Baktriane) · [Mardyenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxos)
 
 ## Bastarnian
 
 The homeland of **Bastarnae**.
-Region: [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus)
+Region: [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus)
 
 ## Bastetanian
 
 The homeland of **Basti**.
-Region: [Bastetania](/Tarnholm/ris-wiki/wiki/regions-Bastetania)
+Region: [Bastetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania)
 
 ## Belgic
 
 The homeland of **Belgae**.
-Regions: [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) · [Atrebatia](/Tarnholm/ris-wiki/wiki/regions-Atrebatia) · [Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia) · [Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia) · [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua)
+Regions: [Ambiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambiana) · [Atrebatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atrebatia) · [Bellovacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellovacia) · [Suessionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Suessionia) · [Viromandua](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Viromandua)
 
 ## Bellian
 
 The homeland of **Belli**.
-Regions: [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) · [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis) · [Bellia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Septentrionalis)
+Regions: [Bellia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellia) · [Bellia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellia_Orientalis) · [Bellia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellia_Septentrionalis)
 
 ## Bessian
 
 The homeland of **Bessi**.
-Regions: [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike)
+Regions: [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) · [Diotike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Diotike)
 
 ## Bithynian
 
 The homeland of **Bithynia**.
-Regions: [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)
+Regions: [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bithynia) · [Notia Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bithynia) · [Salone](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salone)
 
 ## Biturigian
 
 The homeland of **Bituriges**.
-Regions: [Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia) · [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis) · [Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)
+Regions: [Biturigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia) · [Biturigia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia_Meridionalis) · [Biturigia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia_Occidentalis)
 
 ## Boian
 
 The homeland of **Boii, Cisalpine Boii**.
-Regions: [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)
+Regions: [Boia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Orientale)
 
 ## Boiotian
 
 The homeland of **Boeotians**.
-Regions: [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+Regions: [Boiotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boiotia) · [Poimandris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poimandris) · [Thebai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thebai)
 
 ## Bosporan
 
 The homeland of **Bosporans**.
-Regions: [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos)
+Regions: [Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Korokondamitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sindike) · [Stenopos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Stenopos)
 
 ## Breunian
 
 The homeland of **Breuni**.
-Region: [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)
+Region: [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia)
 
 ## Brigantian
 
 The homeland of **Brigantes**.
-Regions: [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) · [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) · [Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis) · [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium)
+Regions: [Brigantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia) · [Brigantia Centralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia_Centralis) · [Brigantia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia_Orientalis) · [Ituna Aestuarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ituna_Aestuarium)
 
 ## Bruttian
 
 The homeland of **Bruttians**.
-Regions: [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)
+Regions: [Bruttium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bruttium) · [Chonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chonia)
 
 ## Burian
 
 The homeland of **Buri**.
-Regions: [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)
+Regions: [Buridavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia_Meridionalis)
 
 ## Byzantine
 
 The homeland of **Byzantium**.
-Region: [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)
+Region: [Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bosporos)
 
 ## Cadurcian
 
 The homeland of **Cadurci**.
-Region: [Cadurcia](/Tarnholm/ris-wiki/wiki/regions-Cadurcia)
+Region: [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia)
 
 ## Caledonian
 
 The homeland of **Caledonii**.
-Region: [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)
+Region: [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia)
 
 ## Cantabrian
 
 The homeland of **Cantabri**.
-Regions: [Cantabria](/Tarnholm/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)
+Regions: [Cantabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria_Meridionalis)
 
 ## Cantiacian
 
 The homeland of **Cantiaci**.
-Regions: [Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia) · [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis)
+Regions: [Cantiacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantiacia) · [Cantiacia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantiacia_Orientalis)
 
 ## Cappadocian
 
 The homeland of **Cappadocia**.
-Regions: [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)
+Regions: [Garsaouritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garsaouritis) · [Kappadokia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Melitene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melitene) · [Saraouene-Laouiniasene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyanitis)
 
 ## Capuan
 
 The homeland of **Capua**.
-Region: [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)
+Region: [Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania)
 
 ## Carmonian
 
 The homeland of **Carmo**.
-Region: [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis)
+Region: [Turdetania Centralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdetania_Centralis)
 
 ## Carpetanian
 
 The homeland of **Carpetani**.
-Regions: [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania) · [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis) · [Carpetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Septentrionalis)
+Regions: [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania) · [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis) · [Carpetania Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Septentrionalis)
 
 ## Carthaginian
 
 The homeland of **Carthage**.
-Region: [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht)
+Region: [Qart-Khadasht](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qart-Khadasht)
 
 ## Catuvellaunian
 
 The homeland of **Catuvellauni**.
-Regions: [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) · [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) · [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)
+Regions: [Catuvellaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catuvellaunia) · [Catuvellaunia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) · [Catuvellaunia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)
 
 ## Celtician
 
 The homeland of **Celtici**.
-Regions: [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) · [Celticia Maritima](/Tarnholm/ris-wiki/wiki/regions-Celticia_Maritima) · [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Celticia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Occidentalis) · [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)
+Regions: [Celticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Celticia) · [Celticia Maritima](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Celticia_Maritima) · [Celticia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Celticia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Celticia_Occidentalis) · [Celticia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Celticia_Orientalis)
 
 ## Cenomanian
 
 The homeland of **Cenomani**.
-Regions: [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia) · [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) · [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis)
+Regions: [Athesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athesia) · [Cenomania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania) · [Cenomania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania_Meridionalis)
 
 ## Characenian
 
 The homeland of **Characene**.
-Regions: [Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) · [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene)
+Regions: [Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charakene) · [Notia Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Charakene)
 
 ## Chattian
 
 The homeland of **Chatti**.
-Regions: [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus)
+Regions: [Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus)
 
 ## Chaucian
 
 The homeland of **Chauci**.
-Regions: [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)
+Regions: [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor)
 
 ## Chersonesian
 
 The homeland of **Chersonesus**.
-Region: [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos)
+Region: [Mikra Chersonesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Chersonesos)
 
 ## Cheruscian
 
 The homeland of **Cherusci**.
-Region: [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)
+Region: [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia)
 
 ## Chian
 
 The homeland of **Chios**.
-Region: [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios)
+Region: [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chios)
 
 ## Chorasmian
 
 The homeland of **Chorasmia**.
-Regions: [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene)
+Regions: [Anatolike Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Boreia Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chorasmene)
 
 ## Chrysaorian
 
 The homeland of **Chrysaorian League**.
-Regions: [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+Regions: [Idrias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Idrias) · [Kalbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kalbia) · [Marsyas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsyas)
 
 ## Cilician
 
 The homeland of **Cilician Pirates**.
-Regions: [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis)
+Regions: [Hesperos Tracheiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Tracheiotis)
 
 ## Cimbrian
 
 The homeland of **Cimbri**.
-Region: [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)
+Region: [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria)
 
 ## Colchian
 
 The homeland of **Colchians**.
-Regions: [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)
+Regions: [Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kolchis) · [Notia Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Kolchis)
 
 ## Commagenian
 
 The homeland of **Commagene**.
-Regions: [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)
+Regions: [Kato Kommagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kommagene)
 
 ## Corsican
 
 The homeland of **Corsi**.
-Regions: [Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia)
+Regions: [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsicosardinia)
 
 ## Costobocian
 
 The homeland of **Costoboci**.
-Regions: [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)
+Regions: [Coisstobocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana)
 
 ## Crobyzian
 
 The homeland of **Crobyzi**.
-Region: [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)
+Region: [Krobyzia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Krobyzia)
 
 ## Daesitiate
 
 The homeland of **Daesitiates**.
-Region: [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)
+Region: [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia)
 
 ## Dalmatian
 
 The homeland of **Delmatae**.
-Region: [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)
+Region: [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia)
 
 ## Dardanian
 
 The homeland of **Dardania**.
-Regions: [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)
+Regions: [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria)
 
 ## Dentheletan
 
 The homeland of **Dentheletae**.
-Region: [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)
+Region: [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike)
 
 ## Dumnonian
 
 The homeland of **Dumnonii**.
-Regions: [Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia) · [Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis) · [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis)
+Regions: [Dumnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dumnonia) · [Dumnonia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dumnonia_Meridionalis) · [Dumnonia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dumnonia_Occidentalis)
 
 ## Durotrigian
 
 The homeland of **Durotriges**.
-Regions: [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia) · [Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis) · [Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis) · [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis)
+Regions: [Durotrigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Durotrigia) · [Durotrigia Centralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Durotrigia_Centralis) · [Durotrigia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Durotrigia_Occidentalis) · [Durotrigia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Durotrigia_Orientalis)
 
 ## Eburonian
 
 The homeland of **Eburones**.
-Regions: [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)
+Regions: [Eburonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eburonia_Orientalis)
 
 ## Edetanian
 
 The homeland of **Edeta**.
-Region: [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)
+Region: [Edetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania)
 
 ## Egyptian
 
 The homeland of **Egyptians**.
-Regions: [Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Apollonopolites-Latopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Hermopolites-Kynopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/Tarnholm/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Saites-Xoites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi)
+Regions: [Aidaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aidaia) · [Apollonopolites-Latopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boubastites-Arabia Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Hermopolites-Kynopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroopolites-Heliopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Koptites-Tentyrites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Ombites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Saites-Xoites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi)
 
 ## Elean
 
 The homeland of **Elis**.
-Region: [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis)
+Region: [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elis)
 
 ## Emporitan
 
 The homeland of **Emporion**.
-Region: [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)
+Region: [Emporitia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emporitia)
 
 ## Epirote
 
 The homeland of **Epirus**.
-Regions: [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) · [Chaonia](/Tarnholm/ris-wiki/wiki/regions-Chaonia) · [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) · [Molossia](/Tarnholm/ris-wiki/wiki/regions-Molossia) · [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) · [Tymphaia](/Tarnholm/ris-wiki/wiki/regions-Tymphaia)
+Regions: [Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Ano Chaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Chaonia) · [Chaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaonia) · [Hellas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellas) · [Molossia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Molossia) · [Thesprotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thesprotia) · [Tymphaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tymphaia)
 
 ## Eraviscian
 
 The homeland of **Eravisci**.
-Regions: [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) · [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) · [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis) · [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)
+Regions: [Eraviscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia) · [Eraviscia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Occidentalis) · [Eraviscia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Orientalis) · [Eraviscia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)
 
 ## Frisian
 
 The homeland of **Frisii**.
-Region: [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)
+Region: [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia)
 
 ## Gaditanian
 
 The homeland of **Gades**.
-Region: [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)
+Region: [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)
 
 ## Galatian
 
 The homeland of **Galatians**.
-Regions: [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+Regions: [Anatolike Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trokmia)
 
 ## Gallaecian
 
 The homeland of **Gallaeci**.
-Regions: [Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia) · [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) · [Lucensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Lucensia_Meridionalis)
+Regions: [Bracarensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bracarensia) · [Bracarensia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) · [Lucensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucensia_Meridionalis)
 
 ## Gallic venetic
 
 The homeland of **Veneti (Gauls)**.
-Region: [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica)
+Region: [Venetia-Aremorica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia-Aremorica)
 
 ## Garamantian
 
 The homeland of **Garamantes**.
-Regions: [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) · [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) · [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)
+Regions: [Garamantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia) · [Garamantia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia_Occidentalis) · [Garamantia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia_Orientalis)
 
 ## Gerrhaean
 
 The homeland of **Gerrha**.
-Regions: [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)
+Regions: [Chattenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattenia) · [Gerrhaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gerrhaia) · [Hesperos Chattenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chattenia)
 
 ## Getic
 
 The homeland of **Getae**.
-Regions: [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)
+Regions: [Getaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Getaia)
 
 ## Gortynian
 
 The homeland of **Gortyn**.
-Region: [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia)
+Region: [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia)
 
 ## Gothonic
 
 The homeland of **Gauts**.
-Regions: [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)
+Regions: [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) · [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum)
 
 ## Hadhramite
 
 The homeland of **Hadhramaut**.
-Regions: [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)
+Regions: [Adramitia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Lhabwat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lhabwat) · [Omana Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Raybun)
 
 ## Hasmonean
 
 The homeland of **Hasmonean Kingdom**.
-Region: [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia)
+Region: [Ioudaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ioudaia)
 
 ## Helvetian
 
 The homeland of **Helvetii**.
-Region: [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus)
+Region: [Helvetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Helvetia_Vetus)
 
 ## Heniochian
 
 The homeland of **Heniochi**.
-Region: [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)
+Region: [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia)
 
 ## Herakleiote
 
 The homeland of **Heraclea Pontica**.
-Region: [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia)
+Region: [Hellenike Mariandynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Mariandynia)
 
 ## Hermundurian
 
 The homeland of **Hermunduri**.
-Region: [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)
+Region: [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria)
 
 ## Himyarite
 
 The homeland of **Himyar**.
-Regions: [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)
+Regions: [Anatolike Homeritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Eudaimon Arabia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Homeritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Homeritis)
 
 ## Histrian
 
 The homeland of **Histri**.
-Regions: [Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) · [Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis)
+Regions: [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histria) · [Histria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histria_Septentrionalis)
 
 ## Iapodian
 
 The homeland of **Iapodes**.
-Region: [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)
+Region: [Iapodia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iapodia)
 
 ## Iazygian
 
 The homeland of **Iazyges**.
-Region: [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia)
+Region: [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia)
 
 ## Iberian
 
 The homeland of **Iberians**.
-Regions: [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia)
+Regions: [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia)
 
 ## Ilergetian
 
 The homeland of **Ilergetes**.
-Regions: [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) · [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)
+Regions: [Ilergetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ilergetia) · [Ilergetia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ilergetia_Orientalis)
 
 ## Ilician
 
 The homeland of **Ilici**.
-Region: [Contestania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Meridionalis)
+Region: [Contestania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Meridionalis)
 
 ## Illyrian kingdom
 
 The homeland of **Illyrian Kingdom**.
-Region: [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
+Region: [Taulantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taulantia)
 
 ## Indian
 
 The homeland of **Indians**.
-Regions: [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) · [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) · [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) · [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) · [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) · [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) · [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) · [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) · [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia) · [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) · [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) · [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) · [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene)
+Regions: [Abastania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agalassia) · [Arbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbia) · [Arsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsa) · [Audoumbaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Glausaia) · [Hydaspes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hydaspes) · [Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kounindia) · [Mallia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mallia) · [Mousikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mousikania) · [Oreitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oreitaia) · [Pandoouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Patalene) · [Portikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Portikania) · [Samboia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samboia) · [Sibia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syrastrene)
 
 ## Ingaunian
 
 The homeland of **Ingauni**.
-Region: [Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia)
+Region: [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia)
 
 ## Insubrian
 
 The homeland of **Insubres**.
-Regions: [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)
+Regions: [Insubria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria_Meridionalis)
 
 ## Issaian
 
 The homeland of **Issa**.
-Region: [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa)
+Region: [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issa)
 
 ## Istrian
 
 The homeland of **Histria**.
-Region: [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)
+Region: [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris)
 
 ## Italic
 
 The homeland of **Italics**.
-Region: [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica)
+Region: [Paelignia-Marsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paelignia-Marsica)
 
 ## Ivernian
 
 The homeland of **Iverni**.
-Region: [Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis)
+Region: [Ivernia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ivernia_Meridionalis)
 
 ## Kabylean
 
 The homeland of **Cabyle**.
-Region: [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)
+Region: [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia)
 
 ## Kian
 
 The homeland of **Cius**.
-Region: [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)
+Region: [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos)
 
 ## Knossian
 
 The homeland of **Knossos**.
-Region: [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)
+Region: [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa)
 
 ## Kuchean
 
 The homeland of **Kucha**.
-Region: [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan)
+Region: [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan)
 
 ## Kushite
 
 The homeland of **Kush**.
-Regions: [Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi) · [Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia) · [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) · [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) · [Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia) · [Notia Meroitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Meroitis) · [Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme) · [Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis)
+Regions: [Aborepi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aborepi) · [Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Euonymitaia) · [Medwi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Medwi) · [Napa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Napa) · [Notia Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Euonymitaia) · [Notia Meroitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Meroitis) · [Pedeme](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedeme) · [Sirtibis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirtibis)
 
 ## Kydonian
 
 The homeland of **Kydonia**.
-Region: [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)
+Region: [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis)
 
 ## Kyrenaean
 
 The homeland of **Cyrene**.
-Regions: [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke) · [Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai) · [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) · [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira)
+Regions: [Barke](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Barke) · [Euesperidai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Euesperidai) · [Kyrenaike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrenaike) · [Taucheira](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taucheira)
 
 ## Kyzikan
 
 The homeland of **Cyzicus**.
-Region: [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)
+Region: [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos)
 
 ## Labeataean
 
 The homeland of **Labeatae**.
-Regions: [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)
+Regions: [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia) · [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia)
 
 ## Lacetanian
 
 The homeland of **Lacetani**.
-Region: [Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania)
+Region: [Lacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lacetania)
 
 ## Langobardian
 
 The homeland of **Langobardi**.
-Region: [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia)
+Region: [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia)
 
 ## Lesser armenian
 
 The homeland of **Armenia Minor**.
-Regions: [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)
+Regions: [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) · [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis) · [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia)
 
 ## Liburnian
 
 The homeland of **Liburni**.
-Regions: [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)
+Regions: [Liburnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinus_Liburnicus)
 
 ## Libyan
 
@@ -870,476 +870,476 @@ No region is this homeland at the start of the campaign.
 ## Lihyanite
 
 The homeland of **Lihyan**.
-Regions: [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)
+Regions: [Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lechienia) · [Notia Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Lechienia)
 
 ## Lucanian
 
 The homeland of **Lucanians**.
-Regions: [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia)
+Regions: [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) · [Poseidonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poseidonia)
 
 ## Lugian
 
 The homeland of **Lugii**.
-Regions: [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)
+Regions: [Haria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haria) · [Helisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Helisia) · [Helveconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Helveconia) · [Manimia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Manimia) · [Naharvalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naharvalia)
 
 ## Lusitanian
 
 The homeland of **Lusitanians**.
-Regions: [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania) · [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) · [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis) · [Tagia](/Tarnholm/ris-wiki/wiki/regions-Tagia) · [Turdulorum Oppida](/Tarnholm/ris-wiki/wiki/regions-Turdulorum_Oppida)
+Regions: [Lusitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania) · [Lusitania Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania_Occidentalis) · [Lusitania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania_Orientalis) · [Tagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tagia) · [Turdulorum Oppida](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdulorum_Oppida)
 
 ## Lycian
 
 The homeland of **Lycian League**.
-Regions: [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
+Regions: [Arinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arinna) · [Lykia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykia) · [Myros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Myros) · [Telmessis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsenmure)
 
 ## Lysiad
 
 The homeland of **Lysiad Kingdom**.
-Region: [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)
+Region: [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia)
 
 ## Lyttian
 
 The homeland of **Lyttos**.
-Region: [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)
+Region: [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos)
 
 ## Macedonian
 
 The homeland of **Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels**.
-Regions: [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/Tarnholm/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
+Regions: [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Datos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Datos) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
 
 ## Maedian
 
 The homeland of **Maedi**.
-Region: [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia)
+Region: [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia)
 
 ## Mamertine
 
 The homeland of **Mamertines**.
-Region: [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)
+Region: [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina)
 
 ## Marcomannian
 
 The homeland of **Marcomanni**.
-Region: [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus)
+Region: [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus)
 
 ## Masaesylian
 
 The homeland of **Masaesyli**.
-Regions: [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) · [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan)
+Regions: [Masaesylia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) · [Shigan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Shigan)
 
 ## Massaliote
 
 The homeland of **Massalia**.
-Regions: [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)
+Regions: [Hellenike Arekomikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Segobrigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segobrigia)
 
 ## Massylian
 
 The homeland of **Massylii**.
-Regions: [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) · [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)
+Regions: [Tobgaxag](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tobgaxag) · [Zama Meizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zama_Meizon)
 
 ## Maurian
 
 The homeland of **Mauri**.
-Regions: [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) · [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) · [Mauretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis)
+Regions: [Mauretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mauretania) · [Mauretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mauretania_Meridionalis) · [Mauretania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Mauretania Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mauretania_Septentrionalis)
 
 ## Mauryan
 
 The homeland of **Maurya Empire**.
-Regions: [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
+Regions: [The Road to Methora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-The_Road_to_Palibothra)
 
 ## Megalopolitan
 
 The homeland of **Megalopolis**.
-Region: [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)
+Region: [Arkadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arkadia)
 
 ## Messapian
 
 The homeland of **Messapians**.
-Regions: [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) · [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia)
+Regions: [Calabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Calabria) · [Salentinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salentinia)
 
 ## Messenian
 
 The homeland of **Messene**.
-Region: [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia)
+Region: [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia)
 
 ## Milesian
 
 The homeland of **Miletus**.
-Region: [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos)
+Region: [Latmikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latmikos_Kolpos)
 
 ## Minaean
 
 The homeland of **Minaeans**.
-Regions: [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)
+Regions: [Boreia Minaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Minaia) · [Nagran](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nagran) · [Nalhan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nashaq) · [Qarnawu](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qarnawu) · [Yathil](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Yathil)
 
 ## Mossynoecian
 
 The homeland of **Mossynoeci**.
-Region: [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)
+Region: [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia)
 
 ## Musulamian
 
 The homeland of **Musulamii**.
-Regions: [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Melanogaetulia](/Tarnholm/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) · [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia)
+Regions: [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Melanogaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Musulamia) · [Nicivia-Suburburia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nicivia-Suburburia)
 
 ## Nabataean
 
 The homeland of **Nabataea**.
-Regions: [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)
+Regions: [Hesperos Arabia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Arabia) · [Raqemo](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Raqemo)
 
 ## Nasamonian
 
 The homeland of **Nasamones**.
-Region: [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)
+Region: [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia)
 
 ## Nervian
 
 The homeland of **Nervii**.
-Region: [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia)
+Region: [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia)
 
 ## Norician
 
 The homeland of **Norici**.
-Regions: [Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) · [Noricum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Occidentale) · [Noricum Septentrionale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Septentrionale)
+Regions: [Noricum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Noricum) · [Noricum Occidentale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Noricum_Occidentale) · [Noricum Septentrionale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Noricum_Septentrionale)
 
 ## Odrysian
 
 The homeland of **Odrysian Kingdom**.
-Regions: [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) · [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)
+Regions: [Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brenaia) · [Eumolpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eumolpia) · [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koilaletia) · [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia) · [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria)
 
 ## Olbian
 
 The homeland of **Olbia**.
-Region: [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)
+Region: [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana)
 
 ## Ordovician
 
 The homeland of **Ordovices**.
-Regions: [Mona](/Tarnholm/ris-wiki/wiki/regions-Mona) · [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia) · [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis)
+Regions: [Mona](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mona) · [Ordovicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ordovicia) · [Ordovicia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ordovicia_Meridionalis)
 
 ## Oretanian
 
 The homeland of **Oretani**.
-Regions: [Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Orientalis) · [Turdulia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Turdulia_Orientalis)
+Regions: [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Orientalis) · [Turdulia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdulia_Orientalis)
 
 ## Osismian
 
 The homeland of **Osismii**.
-Region: [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)
+Region: [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia)
 
 ## Osrhoenian
 
 The homeland of **Osrhoene**.
-Regions: [Anthemousia](/Tarnholm/ris-wiki/wiki/regions-Anthemousia) · [Kharranu](/Tarnholm/ris-wiki/wiki/regions-Kharranu) · [Osrhoene](/Tarnholm/ris-wiki/wiki/regions-Osrhoene)
+Regions: [Anthemousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anthemousia) · [Kharranu](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kharranu) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osrhoene)
 
 ## Paionian
 
 The homeland of **Paeonia**.
-Regions: [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)
+Regions: [Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia)
 
 ## Palmyrene
 
 The homeland of **Palmyra**.
-Region: [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)
+Region: [Palmyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Palmyrene)
 
 ## Paphlagonian
 
 The homeland of **Paphlagonia**.
-Regions: [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)
+Regions: [Boreia Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paphlagonia)
 
 ## Parnian
 
 The homeland of **Parni**.
-Regions: [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
+Regions: [Apauarktikene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apauarktikene) · [Komisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Komisene) · [Nisaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nisaia) · [Notia Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Parthia) · [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) · [Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthia) · [Rhagiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhagiane) · [Tapyria-Kyrtia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Xandia-Paria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xandia-Paria)
 
 ## Pentapolitan
 
 The homeland of **Pontic Pentapolis**.
-Regions: [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) · [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia) · [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)
+Regions: [Antheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Antheia) · [Kallatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kallatia) · [Mesambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesambria) · [Odessia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odessia) · [Tomea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tomea)
 
 ## Pergamene
 
 The homeland of **Pergamon**.
-Region: [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)
+Region: [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia)
 
 ## Persian
 
 The homeland of **Persis**.
-Regions: [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)
+Regions: [Pasargadaia-Kyrtia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Persia)
 
 ## Picentine
 
 The homeland of **Picentes**.
-Region: [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)
+Region: [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum)
 
 ## Pontic
 
 The homeland of **Pontus**.
-Regions: [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)
+Regions: [Phanaroia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pontos)
 
 ## Prienian
 
 The homeland of **Priene**.
-Region: [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale)
+Region: [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale)
 
 ## Qatabanian
 
 The homeland of **Qataban**.
-Regions: [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)
+Regions: [Haribut](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haribut) · [Kattabaneia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kattabaneia) · [Marda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marda)
 
 ## Quadian
 
 The homeland of **Quadi**.
-Region: [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)
+Region: [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus)
 
 ## Rhodian
 
 The homeland of **Rhodes**.
-Regions: [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)
+Regions: [Notios Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhodos)
 
 ## Rhoxolanian
 
 The homeland of **Rhoxolani**.
-Region: [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)
+Region: [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania)
 
 ## Roman
 
 The homeland of **Rome, Roman Rebels, Roman Rebels, The Roman Senate**.
-Region: [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)
+Region: [Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma)
 
 ## Royal sarmatian
 
 The homeland of **Royal Sarmatians**.
-Regions: [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)
+Regions: [Basilike Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sauromataia)
 
 ## Royal scythian
 
 The homeland of **Royal Scythians**.
-Regions: [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
+Regions: [Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Skythia) · [Megale Chersonesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
 
 ## Sabaean
 
 The homeland of **Saba**.
-Regions: [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)
+Regions: [Manahiytim](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sabaia) · [Swirwakh](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Swirwakh)
 
 ## Saka
 
 The homeland of **Saka**.
-Regions: [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)
+Regions: [Sakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaraulia)
 
 ## Salassian
 
 The homeland of **Salassi**.
-Regions: [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) · [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)
+Regions: [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia) · [Salassia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia_Meridionalis)
 
 ## Salluvian
 
 The homeland of **Salluvii**.
-Regions: [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) · [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)
+Regions: [Avaticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avaticia) · [Salluvia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salluvia)
 
 ## Samnite
 
 The homeland of **Samnites**.
-Regions: [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium)
+Regions: [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) · [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) · [Samnium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samnium)
 
 ## Sardinian
 
 The homeland of **Sardinians**.
-Regions: [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) · [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)
+Regions: [Balaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Balaria) · [Iliensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iliensia)
 
 ## Sarsinate
 
 The homeland of **Sarsinates**.
-Region: [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)
+Region: [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia)
 
 ## Scordiscian
 
 The homeland of **Scordisci**.
-Regions: [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)
+Regions: [Boreia Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skordiskia)
 
 ## Selgian
 
 The homeland of **Selge**.
-Region: [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)
+Region: [Eurymedoneia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eurymedoneia)
 
 ## Senonian
 
 The homeland of **Senones**.
-Regions: [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) · [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) · [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)
+Regions: [Senonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia) · [Senonia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia_Orientalis) · [Senonia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia_Septentrionalis)
 
 ## Sequanian
 
 The homeland of **Sequani**.
-Regions: [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) · [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) · [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)
+Regions: [Sequania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sequania) · [Sequania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sequania_Meridionalis) · [Sequania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sequania_Orientalis)
 
 ## Sidonian
 
 The homeland of **Sidon**.
-Region: [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
+Region: [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun)
 
 ## Silurian
 
 The homeland of **Silures**.
-Regions: [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) · [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)
+Regions: [Siluria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Siluria) · [Siluria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Siluria_Orientalis)
 
 ## Sinopian
 
 The homeland of **Sinope**.
-Region: [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+Region: [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)
 
 ## Siracian
 
 The homeland of **Siraces**.
-Regions: [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)
+Regions: [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia) · [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene)
 
 ## Sophenian
 
 The homeland of **Sophene**.
-Regions: [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)
+Regions: [Hesperos Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Sophene) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sophene)
 
 ## Sotiate
 
 The homeland of **Sotiates**.
-Region: [Sotiatia](/Tarnholm/ris-wiki/wiki/regions-Sotiatia)
+Region: [Sotiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sotiatia)
 
 ## Spartan
 
 The homeland of **Sparta**.
-Regions: [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)
+Regions: [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos)
 
 ## Suebian
 
 The homeland of **Semnones**.
-Region: [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)
+Region: [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)
 
 ## Sugambrian
 
 The homeland of **Sugambri**.
-Region: [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria)
+Region: [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria)
 
 ## Syracusan
 
 The homeland of **Syracuse**.
-Region: [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)
+Region: [Trinakria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinakria)
 
 ## Tarentine
 
 The homeland of **Taras**.
-Region: [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)
+Region: [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taras)
 
 ## Tauriscian
 
 The homeland of **Taurisci**.
-Regions: [Hercuniatia](/Tarnholm/ris-wiki/wiki/regions-Hercuniatia) · [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) · [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis) · [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis) · [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) · [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)
+Regions: [Hercuniatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hercuniatia) · [Tauriscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia) · [Tauriscia Centralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia_Centralis) · [Tauriscia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia_Meridionalis) · [Tauriscia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia_Occidentalis) · [Tauriscia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia_Orientalis)
 
 ## Tencterian
 
 The homeland of **Tencteri**.
-Region: [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus)
+Region: [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus)
 
 ## Teuriscian
 
 The homeland of **Teurisci**.
-Regions: [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) · [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)
+Regions: [Teuriscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Teuriscia) · [Teuriscia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Teuriscia_Occidentalis)
 
 ## Thamudean
 
 The homeland of **Thamud**.
-Region: [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)
+Region: [Thamoudaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thamoudaia)
 
 ## Thessalian
 
 The homeland of **Thessalian League**.
-Regions: [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis)
+Regions: [Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) · [Pelasgiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelasgiotis) · [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessaliotis)
 
 ## Timbuktuan
 
 The homeland of **Timbuktu**.
-Region: [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)
+Region: [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis)
 
 ## Trapezountine
 
 The homeland of **Trapezus**.
-Region: [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia)
+Region: [Hellenike Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Makronia)
 
 ## Treverian
 
 The homeland of **Treveri**.
-Regions: [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)
+Regions: [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis)
 
 ## Triballian
 
 The homeland of **Triballi**.
-Regions: [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) · [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia)
+Regions: [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia) · [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia)
 
 ## Trinovantian
 
 The homeland of **Trinovantes**.
-Regions: [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) · [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)
+Regions: [Trinobantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinobantia) · [Trinobantia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinobantia_Orientalis)
 
 ## Tylisian
 
 The homeland of **Tylis**.
-Region: [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)
+Region: [Tyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyle)
 
 ## Tyragetic
 
 The homeland of **Tyragetae**.
-Region: [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia)
+Region: [Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyragetia)
 
 ## Tyrian
 
 The homeland of **Tyre**.
-Region: [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
+Region: [Zur](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zur)
 
 ## Ubian
 
 The homeland of **Ubii**.
-Region: [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus)
+Region: [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus)
 
 ## Usipetan
 
 The homeland of **Usipetes**.
-Region: [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus)
+Region: [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus)
 
 ## Vaccaean
 
 The homeland of **Vaccaei**.
-Regions: [Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea) · [Vaccaea Durica](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Durica) · [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) · [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis)
+Regions: [Helmantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Helmantike) · [Vaccaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vaccaea) · [Vaccaea Durica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vaccaea_Durica) · [Vaccaea Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vaccaea_Meridionalis) · [Vaccaea Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vaccaea_Occidentalis)
 
 ## Vasconian
 
 The homeland of **Vascones**.
-Regions: [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia) · [Vasconia Maritima](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Maritima) · [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)
+Regions: [Vasconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia) · [Vasconia Maritima](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Maritima) · [Vasconia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Meridionalis)
 
 ## Venedic
 
 The homeland of **Venedae**.
-Region: [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)
+Region: [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)
 
 ## Venetic
 
 The homeland of **Veneti**.
-Regions: [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia) · [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis) · [Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis)
+Regions: [Venetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia) · [Venetia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia_Occidentalis) · [Venetia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia_Orientalis)
 
 ## Vettonian
 
 The homeland of **Vettones**.
-Regions: [Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia) · [Vettonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Meridionalis) · [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) · [Vettonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Septentrionalis)
+Regions: [Helmantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Helmantike) · [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia) · [Vettonia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Meridionalis) · [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana) · [Vettonia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Septentrionalis)
 
 ## Vindelician
 
 The homeland of **Vindelici**.
-Regions: [Brigantia-Alpes](/Tarnholm/ris-wiki/wiki/regions-Brigantia-Alpes) · [Catenatia](/Tarnholm/ris-wiki/wiki/regions-Catenatia) · [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia) · [Estionia](/Tarnholm/ris-wiki/wiki/regions-Estionia) · [Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia) · [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia)
+Regions: [Brigantia-Alpes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia-Alpes) · [Catenatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catenatia) · [Cosuanetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cosuanetia) · [Estionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Estionia) · [Licatia-Focunatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Licatia-Focunatia) · [Rucinatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rucinatia)
 
 ## Volcaean
 
 The homeland of **Volcae, Volcae (Gaul)**.
-Regions: [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) · [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia) · [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) · [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) · [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) · [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis)
+Regions: [Arecomicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arecomicia) · [Hercynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hercynia) · [Tectosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tectosagia) · [Volcaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea) · [Volcaea Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Orientalis) · [Volcaea Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Septentrionalis)
 
 ## Volsinian
 
 The homeland of **Volsinii**.
-Region: [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
+Region: [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

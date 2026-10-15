@@ -1,8 +1,8 @@
 # Mercenary Northern Illyrian Skirmishers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pannonian_warband_info.png" alt="Mercenary Northern Illyrian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pannonian_warband.png" alt="Mercenary Northern Illyrian Skirmishers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pannonian_warband_info.png" alt="Mercenary Northern Illyrian Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pannonian_warband.png" alt="Mercenary Northern Illyrian Skirmishers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **3,920 dn** to hire and **0 experience**.
 
-**Mercenary pools:** [Dalmatia](/Tarnholm/ris-wiki/wiki/mercenaries-dalmatia) · [North Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-north_illyria)
+**Mercenary pools:** [Dalmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dalmatia) · [North Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-north_illyria)
 
-![Where Mercenary Northern Illyrian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fb00ebc7c7a.webp)
+![Where Mercenary Northern Illyrian Skirmishers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5fb00ebc7c7a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 16 regions where this unit appears in a mercenary pool</summary>
 
-[Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)
+[Daorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epetia-Salonitis) · [Iapodia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iapodia) · [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issa) · [Liburnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Liburnonesoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia) · [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinus_Liburnicus) · [Tragouria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tragouria)
 
 </details>
 

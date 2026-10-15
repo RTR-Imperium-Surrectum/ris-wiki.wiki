@@ -1,6 +1,6 @@
 # Capital Treasury
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__treasury.png" alt="" width="56"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="56"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_treasury.png" alt="" width="56"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__imperial_treasury.png" alt="" width="56"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.png" alt="" width="56"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="56"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_treasury.png" alt="" width="56"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__imperial_treasury.png" alt="" width="56"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Small Treasury
 
-![Small Treasury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__treasury.png)
+![Small Treasury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__treasury.png)
 
 **This building represents the wealth this region has amassed. By capturing other factional treasuries, you will drastically hurt your enemies and cripple their economy.**
 
@@ -39,7 +39,7 @@ Every city requires a secure place to store its wealth, and this small treasury 
 **Requirements:** all of these must hold before this level can be built.
 
 - This settlement is your capital
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -55,7 +55,7 @@ Every city requires a secure place to store its wealth, and this small treasury 
 
 ## Treasury
 
-![Treasury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__large_treasury.png)
+![Treasury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__large_treasury.png)
 
 **This building represents the wealth this region has amassed. By capturing other factional treasuries, you will drastically hurt your enemies and cripple their economy.**
 
@@ -74,9 +74,9 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -92,7 +92,7 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 
 ## Great Treasury
 
-![Great Treasury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__great_treasury.png)
+![Great Treasury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__great_treasury.png)
 
 **This building represents the wealth this region has amassed. By capturing other factional treasuries, you will drastically hurt your enemies and cripple their economy.**
 
@@ -111,9 +111,9 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -129,7 +129,7 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 
 ## Imperial Treasury
 
-![Imperial Treasury](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__imperial_treasury.png)
+![Imperial Treasury](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__imperial_treasury.png)
 
 **This building represents the wealth this region has amassed. By capturing other factional treasuries, you will drastically hurt your enemies and cripple their economy.**
 
@@ -145,9 +145,9 @@ The Republic is no more; an Empire rises in its place. With provinces stretched 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- You play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -167,16 +167,16 @@ The Republic is no more; an Empire rises in its place. With provinces stretched 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Small Treasury | +1 | 25–100% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Imperial Treasury | +1, +2 | 25–100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Small Treasury | +1 | 25–100% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Imperial Treasury | +1, +2 | 25–100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant) | Treasury or above | 2% |
-| [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist) | Treasury or above | 1–2% |
-| [Procurator](/Tarnholm/ris-wiki/wiki/ancillaries-p#procurator) | Small Treasury or above | 3% |
-| [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer) | Small Treasury or above | 3% |
+| [Accountant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#accountant) | Treasury or above | 2% |
+| [Numismatist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#numismatist) | Treasury or above | 1–2% |
+| [Procurator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#procurator) | Small Treasury or above | 3% |
+| [Treasurer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#treasurer) | Small Treasury or above | 3% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

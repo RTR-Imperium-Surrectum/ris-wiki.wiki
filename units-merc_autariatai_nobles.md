@@ -1,8 +1,8 @@
 # Mercenary Autariatai Nobles
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_autariatai_nobles_info.png" alt="Mercenary Autariatai Nobles info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_autariatai_nobles.png" alt="Mercenary Autariatai Nobles unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_nobles_info.png" alt="Mercenary Autariatai Nobles info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_nobles.png" alt="Mercenary Autariatai Nobles unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -99,16 +99,16 @@ Despite having already been subjugated for some time, there is further evidence 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **8 regions**, at **4,967 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia)
+**Mercenary pool:** [Pannonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pannonia)
 
-![Where Mercenary Autariatai Nobles can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8a0b38fa9f77.webp)
+![Where Mercenary Autariatai Nobles can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8a0b38fa9f77.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
 
-[Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) · [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Maezaeia](/Tarnholm/ris-wiki/wiki/regions-Maezaeia) · [Savia](/Tarnholm/ris-wiki/wiki/regions-Savia)
+[Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) · [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autariataia) · [Breucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia) · [Hesperos Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Maezaeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maezaeia) · [Savia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Savia)
 
 </details>
 

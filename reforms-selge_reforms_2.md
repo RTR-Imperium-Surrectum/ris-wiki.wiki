@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Selgian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Selgian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
 
 </div>
 
-**Who gets it:** [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+**Who gets it:** [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge)
 
 > Esteemed council of Selge, today is a glorious day. Our officers have worked hard to make this day reality, and now here, in front of you, stand our first riders who can fight with a Hoplite shield from horseback. Selected as Ephebes when they were still young, they are now some of Pisidia's most renowned warriors, and they will terribly strike the enemy from their mounts. Protected by the great Greek round shield, they can deflect any missile the enemy can come up with. Selge is glorious!
 
 ## How to get it
 
-It fires when at least 20 battles have been fought by [Selge](/Tarnholm/ris-wiki/wiki/factions-selge), led by a general.
+It fires when at least 20 battles have been fought by [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge), led by a general.
 
 The game checks this at the end of every round.
 
@@ -22,12 +22,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

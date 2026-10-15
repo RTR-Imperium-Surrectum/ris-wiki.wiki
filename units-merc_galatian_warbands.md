@@ -1,8 +1,8 @@
 # Mercenary Galatian Warband
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_warbands_info.png" alt="Mercenary Galatian Warband info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_warbands.png" alt="Mercenary Galatian Warband unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_warbands_info.png" alt="Mercenary Galatian Warband info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_warbands.png" alt="Mercenary Galatian Warband unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -82,18 +82,18 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **16 regions**, at **2,923–3,273 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Mazaka](/Tarnholm/ris-wiki/wiki/mercenaries-mazaka_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia) · [Mazaka](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-mazaka_merc_center) · [Troad Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-troad_mysia)
 
-![Where Mercenary Galatian Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-42261b070b28.webp)
+![Where Mercenary Galatian Warband can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-42261b070b28.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 16 regions where this unit appears in a mercenary pool</summary>
 
-[Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+[Anatolike Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Ano Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kappadokia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokia) · [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) · [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pityoussa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Propontis) · [Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) · [Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troias) · [Trokmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trokmia)
 
 </details>
 

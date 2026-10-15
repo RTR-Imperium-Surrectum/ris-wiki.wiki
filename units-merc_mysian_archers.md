@@ -1,8 +1,8 @@
 # Mercenary Mysian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_archers_info.png" alt="Mercenary Mysian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_archers.png" alt="Mercenary Mysian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_archers_info.png" alt="Mercenary Mysian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_mysian_archers.png" alt="Mercenary Mysian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -96,18 +96,18 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **13 regions**, at **3,519–3,942 dn** to hire and **0–1 experience**.
 
-**Mercenary pools:** [Aiolis](/Tarnholm/ris-wiki/wiki/mercenaries-aiolis) · [Ankyra](/Tarnholm/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+**Mercenary pools:** [Aiolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aiolis) · [Ankyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Troad Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-troad_mysia)
 
-![Where Mercenary Mysian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0a41f46e5e95.webp)
+![Where Mercenary Mysian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0a41f46e5e95.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 13 regions where this unit appears in a mercenary pool</summary>
 
-[Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
+[Adramyttenos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Ano Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) · [Lydia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lydia) · [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis) · [Pityoussa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Propontis) · [Troias](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Troias)
 
 </details>
 

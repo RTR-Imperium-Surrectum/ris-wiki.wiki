@@ -1,6 +1,6 @@
 # RIS 0.6.4
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.6.3](/Tarnholm/ris-wiki/wiki/changelog-0.6.3) · newer: [0.6.5](/Tarnholm/ris-wiki/wiki/changelog-0.6.5)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.6.3](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.3) · newer: [0.6.5](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.5)
 
 ## What's changed (v. 0.6.4)
 
@@ -19,7 +19,7 @@
   - Fixed array errors of map possibly causing save corruption
   - Map and pathing fixes
 - Diplomacy, starting position, and other campaign updates
-  - Expanded historical family tree for [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), Antigonids, Seleucids, and Ptolemies
+  - Expanded historical family tree for [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), Antigonids, Seleucids, and Ptolemies
 - Starting movement points issue for agents fixed
 - Some new UI for Eastern and Western Hellenistic Cultures
 - Major Greek and Thracian names overhaul

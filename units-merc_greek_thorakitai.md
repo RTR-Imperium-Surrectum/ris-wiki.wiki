@@ -1,8 +1,8 @@
 # Mercenary Greek Thorakitai
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_thorakitai_info.png" alt="Mercenary Greek Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_thorakitai.png" alt="Mercenary Greek Thorakitai unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_greek_thorakitai_info.png" alt="Mercenary Greek Thorakitai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_greek_thorakitai.png" alt="Mercenary Greek Thorakitai unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -95,18 +95,18 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **4,789 dn** to hire and **3 experience**.
 
-**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Kyrene](/Tarnholm/ris-wiki/wiki/mercenaries-kyrene_merc_center)
+**Mercenary pools:** [Achaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-achaea) · [Kyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-kyrene_merc_center)
 
-![Where Mercenary Greek Thorakitai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f2a36d36404f.webp)
+![Where Mercenary Greek Thorakitai can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f2a36d36404f.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene)
+[Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene)
 
 <details>
 <summary>The 6 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia)
+[Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia) · [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia) · [Kyrenaike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrenaike) · [Sikyonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikyonia)
 
 </details>
 

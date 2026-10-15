@@ -1,16 +1,16 @@
 # Balaria
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Balaria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Balaria.webp)
+![Map of Balaria and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Balaria.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
+**Its settlement is [Cornus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cornus)**, held at the campaign start by [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians) ([Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Livestock ×2, Silver ×2, Copper
+**People:** [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Livestock ×2, Silver ×2, Copper
 
 </div>
 
@@ -20,22 +20,22 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/Tarnholm/ris-wiki/wiki/goods-livestock) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/Tarnholm/ris-wiki/wiki/goods-silver) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% |
-| Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
-| Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
-| Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
-| Port | [Natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 100% |
+| Fertility | [**6** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-6) |
+| Terrain | [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills) |
+| Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
+| Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [Natural harbour up to Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) |
 | Mine deposits | Copper (quantity 1), Silver (quantity 2) |
 
 <details>
@@ -45,8 +45,8 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Sardinian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian), [Gemina early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
-| Cultural homeland | [Sardinian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sardinian) |
+| Recruitment zones | [Sardinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Cultural homeland | [Sardinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#sardinian) |
 
 </details>
 
@@ -54,13 +54,13 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Balaria can raise this unit here. A faction with one of them on its own roster raises it that way instead.
 
-**[Sardinian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian)** (1 unit)
+**[Sardinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian)** (1 unit)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

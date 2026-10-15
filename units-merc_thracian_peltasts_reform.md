@@ -1,8 +1,8 @@
 # Mercenary Thracian Peltasts (Reform)
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_peltasts_reform_info.png" alt="Mercenary Thracian Peltasts (Reform) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_peltasts_reform.png" alt="Mercenary Thracian Peltasts (Reform) unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thracian_peltasts_reform_info.png" alt="Mercenary Thracian Peltasts (Reform) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_thracian_peltasts_reform.png" alt="Mercenary Thracian Peltasts (Reform) unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,16 +97,16 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **14 regions**, at **3,448 dn** to hire and **2 experience**.
 
-**Mercenary pools:** [Attica](/Tarnholm/ris-wiki/wiki/mercenaries-attica) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon)
+**Mercenary pools:** [Attica](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-attica) · [Macedon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-macedon)
 
-![Where Mercenary Thracian Peltasts (Reform) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ebd2cfd21ffc.webp)
+![Where Mercenary Thracian Peltasts (Reform) can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ebd2cfd21ffc.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>
 
-[Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Megaris](/Tarnholm/ris-wiki/wiki/regions-Megaris) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
+[Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Attike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Attike) · [Bisaltia-Krestonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Lynkestis-Eordaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Megaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megaris) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestis-Elimeia) · [Peiraieus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Peiraieus) · [Sithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sithonia)
 
 </details>
 

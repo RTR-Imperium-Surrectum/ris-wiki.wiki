@@ -1,12 +1,12 @@
 # Bactrian Epigonoi Hypaspists
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epigonoi_hypaspists_info.png" alt="Bactrian Epigonoi Hypaspists info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/epigonoi_hypaspists.png" alt="Bactrian Epigonoi Hypaspists unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/epigonoi_hypaspists_info.png" alt="Bactrian Epigonoi Hypaspists info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/epigonoi_hypaspists.png" alt="Bactrian Epigonoi Hypaspists unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
-**Reforms:** Unlocked by [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms)
+**Reforms:** Unlocked by [Baktrian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bactria_reforms)
 
 ## Description
 
@@ -91,15 +91,15 @@ At last, a few words on the word ‘hypaspistos’ itself. It can be presumed to
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+[Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Baktrian Reforms](/Tarnholm/ris-wiki/wiki/reforms-bactria_reforms) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Baktrian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bactria_reforms) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Baktrian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bactria_reforms) |
 
 </details>
 

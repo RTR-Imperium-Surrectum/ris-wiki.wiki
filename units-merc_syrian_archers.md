@@ -1,8 +1,8 @@
 # Mercenary Syrian Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_syrian_archers_info.png" alt="Mercenary Syrian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_syrian_archers.png" alt="Mercenary Syrian Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_syrian_archers_info.png" alt="Mercenary Syrian Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_syrian_archers.png" alt="Mercenary Syrian Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,16 +84,16 @@ These excellent archers come originally from Syria which has been famous for its
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **4,976 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Syria](/Tarnholm/ris-wiki/wiki/mercenaries-syria)
+**Mercenary pool:** [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-syria)
 
-![Where Mercenary Syrian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8bec319ea2fc.webp)
+![Where Mercenary Syrian Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8bec319ea2fc.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) · [Anatolike Chalybonitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chalybonitis) · [Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis) · [Bambyke](/Tarnholm/ris-wiki/wiki/regions-Bambyke) · [Emesene](/Tarnholm/ris-wiki/wiki/regions-Emesene) · [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Massyas Pedion](/Tarnholm/ris-wiki/wiki/regions-Massyas_Pedion) · [Nikephoreia](/Tarnholm/ris-wiki/wiki/regions-Nikephoreia) · [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) · [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia) · [Zeugma-Euphrates](/Tarnholm/ris-wiki/wiki/regions-Zeugma-Euphrates)
+[Abilene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Abilene) · [Anatolike Chalybonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chalybonitis) · [Auranitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auranitis) · [Bambyke](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bambyke) · [Emesene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emesene) · [Khamat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khamat) · [Massyas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massyas) · [Massyas Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massyas_Pedion) · [Nikephoreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nikephoreia) · [Palmyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Palmyrene) · [Zabadaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zabadaia) · [Zeugma-Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zeugma-Euphrates)
 
 </details>
 

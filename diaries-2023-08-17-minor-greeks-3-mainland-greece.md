@@ -12,59 +12,59 @@ As a conservative and mountainous region, Akarnania mainly produced Hoplites and
 
 The remains of the theatre of Stratos, Akarnania:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825391896571965-1280px-25ce259125cf258125cf258725ce25b125ce25af25ce25bf-25ce.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825391896571965-1280px-25ce259125cf258125cf258725ce25b125ce25af25ce25bf-25ce.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825469126299878-acarnania.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825469126299878-acarnania.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825505973256282-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825505973256282-image.webp)
 
 Akarnanian Slingers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825567642095703-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825567642095703-image.webp)
 
 Akarnanian Hoplites:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825606892400702-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825606892400702-image.webp)
 
 Our second addition in Greece is the THESSALIAN LEAGUE. Like Taras, Thessaly was occupied by a foreign power - in this case, Macedon - in 270 BC, but it can re-emerge during the campaign. While Thessaly, like Akarnania, was usually the object of imperial ambitions by neighbouring powers in its (ancient) history, it did enjoy a period of grand influence during the second quarter of the 4th century BC, when powerful tyrants such as Jason of Pherai commanded great armies that terrified their rivals and could defeat formidable foes such as the Boiotians, Macedonians or Athenians in major battles. The proudest arm of any Thessalian army was the heavy cavalry. Situated in central Greece inland from the Aegean, Thessaly boasted - and still boasts - the largest and widest plains in Greece and thus, the Thessalians developed a tradition of horse breeding. Although the period of important Thessalian tyrants ended and Thessaly fell under Macedonian control, its horsemen played a starring role in the army of Alexander the Great, and they were highly sought after by his successors.
 Though officially independent from Macedon, the Antigonid kings fulfilled the role of Thessalian Strategos in the Hellenistic period, and the foundation of Demetrias in 294 BC had planted an unassailable Macedonian stronghold into Thessaly. The new Thessalian capital was known as one of the "fetters of Greece" and was defended by a sizable Antigonid garrison, which helped to undermine Pyrrhos' plan to re-establish an independent Thessalian League. Instead, Thessaly remained Macedonian until the second Roman-Macedonian War, after which Rome reconstituted it. Yet, it never again became a powerful player in the region, and when Augustus was elected Strategos of the League in 27 BC, it was clear to everyone that Thessaly was now a Roman possession in everything but name.
 
 The plains of Thessaly
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825697741017219-thessaly-greece.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825697741017219-thessaly-greece.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825718276341934-thessalian-league-siler.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825718276341934-thessalian-league-siler.webp)
 
 The Thessalian League can spawn due to revolts.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825772097638460-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825772097638460-image.webp)
 
 Thessalian Lancers:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825810928517282-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825810928517282-image.webp)
 
 Perrhaibian Cavalry:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141825879354396783-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141825879354396783-image.webp)
 
 Faction number three brings us to the Peloponnese. In the Northwest of the peninsula, ELIS is famous for holding control over the Olympic Games. The city of Elis was only founded in the 5th century BC as the political centre of the landscape. Still, it quickly became an important regional power, claiming the hegemony over Olympia and the Pisatis in the south and Lepreon in Triphylia further down the coast. Originally a stout Spartan ally - and remaining unwalled for most of its history, like Sparta, Elis turned against its former master by the turn of the 4th century BC and then fought in various alliances, which led to some successes, but also the loss of Lepreon. In the early 3rd century BC, Elis sought an alliance with the Aitolians to regain Lepreon. The Aitolians equally profited from the coalition since the Elians contributed their famous Hoplites, who were made up of pairs of male lovers, just like in Thebes, and Aitolia lacked reliable heavy infantry. 
 In 245 BC, the Aitolians invaded Boiotia while Elis invaded Triphylia, and both attacks ended in brilliant successes. While the Boiotian League became subservient to the Aitolians for the next few years, Elis re-occupied Lepreon and may have officially joined the Aitolian League. Yet, in 219 BC, Philip V of Macedon launched a campaign against Elis and took Lepreon away from the Elians once more. The city was later forced to join the Achaian League, and Lepreon was only returned to Elis by the Romans in 146 BC. And though the city does not exist today, the region is still called Elis, including Triphylia.
 
 The Theater of Elis:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826375356006410-d1a632df-2322-4872-8d1a-67414569714d-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826375356006410-d1a632df-2322-4872-8d1a-67414569714d-2.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826106161365072-elis.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826106161365072-elis.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826446424289362-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826446424289362-image.webp)
 
 Elean Ephebes:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826502099476480-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826502099476480-image.webp)
 
 Elean Hoplites:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141826789384138762-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826789384138762-image.webp)
 
 The second new addition to the Peloponnese is MESSENE. Messenia was the home of Nestor in the Iliad. Still, most people will know it from the two Messenian wars in the Archaic period, during which the Spartans conquered Messenia and turned its inhabitants into Helots. Yet, after the Thebans crushed the Spartiates at the battle of Leuktra in 371 BC, Messenia regained its independence, with Messene its capital. The Messenians quickly introduced their own laws, weights, coins and standards and built one of the most impressive walls in Greece to protect their city. 
 The first and foremost goal for the Messenians always was to remain independent of Sparta. Successive alliances with Athens, Macedon and Aitolia eventually led to Messene joining the Aitolian League along with Elis in 245 BC. 
@@ -73,26 +73,26 @@ Are you confused yet? This is not the end: After the destruction of the Achaian 
 
 The walls of Messene
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827027536715776-messene-01.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827027536715776-messene-01.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827126811705495-messene.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827126811705495-messene.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827202795716700-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827202795716700-image.webp)
 
 Next up, we have two emergent factions on the Peloponnese as well. ARGOS will need no introduction, as it was one of the most significant Greek city-states and the arch-enemy of Sparta. Since the 5th century BC, Argos had been a bastion of democracy, and during the Peloponnesian War, it fought on the side of Athens. Yet, the home of the hero Perseus, which even managed to annex Corinth in 392 BC, had lost much of its former glory in the 4th century BC. The Argeads Philip II and Alexander - Macedonian kings of a dynasty that initially hailed from Argos, hence the name Argeads - and the diadochi had already interfered in Argive affairs regularly, but by 270 BC, Argos was under the rule of the tyrant Aristippos. He had been selected and installed by Antigonos Gonatas, king of Macedon, only two years before and was a loyal servant.
 Hence, Argos starts the RIS campaign under Antigonid control, and historically, it would remain under their influence until the end of the century, when the Achaians killed Aristippos homonymous grandson. His brother Aristomachos threw in his lot with the Achaian enemy and joined their league in 229 BC. The 220s were dominated by the Kleomenean War (228-222 BC) between Sparta and the Achaians. However, Aristomachos soon betrayed the Achaians to side with Sparta, thus regaining autonomy for Argos. The independence was short-lived, however, as the Achaians called Macedon for help, and the new coalition captured Argos and crushed Kleomenes III of Sparta in 223-222 BC. Aristomachos was executed, and Argos was re-integrated into the Achaian League. The elite Hoplite regiment of Argos, the Epilektoi, therefore, became a regiment of the Achaian army, one of its few professional units at the time. Only a few years later, however, Argos regained its effective independence once more and fought various wars with Sparta until returning to the Achaian League for good in 191 BC.
 
 The Greek theater of Argos:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827820104986654-ancient-argos-theatre-2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827820104986654-ancient-argos-theatre-2.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827840040505404-argos.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827840040505404-argos.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827896055431188-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827896055431188-image.webp)
 
 Argive Epilektoi:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141827975348760586-20230816192555-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141827975348760586-20230816192555-1.webp)
 
 The situation in MEGALOPOLIS in the central Peloponnese was similar. Megale Polis, the big city, had been founded by the Thebans/Boiotians after their victories over the Spartans in the period 371-362 BC to block any Spartan expansion into Arcadia in the North. However, the foundation soured relations with the remaining Arcadians, whose principal cities, Tegea, Mantineia and Orchomenos, felt disregarded by the victors. After the sudden demise of Theban hegemony in Greece, Megalopolis quickly decided to support Philip II of Macedon. Accordingly, it stayed loyal to Alexander during the so-called Mice War (334-331/330 BC), when the Peloponnesian cities and Athens rose up in revolt against the Macedonian king, who was far away in Asia. The rebels immediately besieged Megalopolis, but since the vast walls of the city could not easily be overcome, they lost valuable time, which gave Alexander's governor of Greece, Antipatros, the chance to defeat them. When Alexander received the message of Antipatros' victory after his own triumph at Gaugamela, he is said to have stated: "I am conquering the world, and Antipatros won a war against mice."
 Megalopolis continued its pro-Macedonian policy in the following decades and thus starts under Antigonid control, just like Argos. Aristodemos the Good was a loyal and friendly tyrant who successfully pushed back a Spartan invasion in 262 BC. Yet, a tyrant is a tyrant, and ten years later, two philosophers conspired to kill Aristodemos. Megalopolis returned to democracy and survived another Spartan attack in 249/248 BC before Lydiadas, a man of the people, seized power in 242 BC and erected a new tyranny. However, Lydiadas was as nice a despot as Aristodemos and abdicated in 234 BC in exchange for the office of strategos of the Achaian League. Now part of Achaia, Megalopolis was attacked by Kleomenes III of Sparta in 227 BC, and Lydiadas fell in battle.
@@ -100,22 +100,22 @@ Megalopolis remained part of the Achaian League, and the koinon's most famous St
 
 Statue of the hurt Philopoimen of Megalopolis (ca. 253-183 BC) by David d'Angers (1837), now in the Louvre:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141828186804592640-800px-philopoemen-david-angers-louvre-lp1556.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828186804592640-800px-philopoemen-david-angers-louvre-lp1556.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141828210246561955-megalopolis.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828210246561955-megalopolis.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141828248783831110-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828248783831110-image.webp)
 
 Megalopolitan Chalkaspides:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141828325652832356-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828325652832356-image.webp)
 
 Peloponnesian Hoplites, available as AOR in the region:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141828384708640869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828384708640869-image.webp)
 
 As you all can see, these additions flesh out Greece with plenty of factions and units, making for an entertaining regional campaign in the struggle for Hellenic Hegemony. Tell us about your favourites in a channel!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1141831526443651102-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141831526443651102-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

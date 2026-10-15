@@ -1,16 +1,16 @@
 # Venetium
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Venetia-Aremorica and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venetia-Aremorica.webp)
+![Map of Venetia-Aremorica and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Venetia-Aremorica.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica)**, held at the campaign start by [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
+The settlement of the region of **[Venetia-Aremorica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia-Aremorica)**, held at the campaign start by [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia) ([Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,200 · **Buildings:** 13
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,200 · **Buildings:** 13
 
 </div>
 
@@ -20,19 +20,19 @@ The settlement of the region of **[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/re
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="64"> | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="64"> | [Walls](/Tarnholm/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/Tarnholm/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="64"> | [Government (homeland)](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="64"> | [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="64"> | [Region Information](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__roads.png" alt="" width="64"> | [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__market.png" alt="" width="64"> | [Traders](/Tarnholm/ris-wiki/wiki/buildings-market) | [**Local Market**](/Tarnholm/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="64"> | [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__port.png" alt="" width="64"> | [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__salt_1.png" alt="" width="64"> | [Salt Extraction](/Tarnholm/ris-wiki/wiki/buildings-salt_production) | [**Saltworks (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-salt_production) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="64"> | [Forest Clearance Farming (crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) | [**Slash and Burn (Crops)**](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/barbarian__temple.png" alt="" width="64"> | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [**The Carnac Stones**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__loggers.png" alt="" width="64"> | [Lumber Industry](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="64"> | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__market.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Market**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__mic_2.png" alt="" width="64"> | [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_1.png" alt="" width="64"> | [Salt Extraction](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) | [**Saltworks (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="64"> | [Forest Clearance Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation) | [**Slash and Burn (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__temple.png" alt="" width="64"> | [Unique Buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | [**The Carnac Stones**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.png" alt="" width="64"> | [Lumber Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 
@@ -43,22 +43,22 @@ The settlement of the region of **[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_ambacti.png" alt="" width="41" height="56"> | [**Ambacti**](/Tarnholm/ris-wiki/wiki/units-arvernian_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,526 | 878 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/Tarnholm/ris-wiki/wiki/units-celtic_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,090 | 379 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/Tarnholm/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,889 | 722 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56"> | [**Celtic Dismounted General**](/Tarnholm/ris-wiki/wiki/units-arvernian_champions) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 13,750 | 179 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Celtic General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-gallic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,864 | 70 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Celtic Heavy Spearmen**](/Tarnholm/ris-wiki/wiki/units-gallic_heavy_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,333 | 811 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="" width="41" height="56"> | [**Celtic Heavy Swordsmen**](/Tarnholm/ris-wiki/wiki/units-gallic_ambacti) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,280 | 793 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gaesatae.png" alt="" width="41" height="56"> | [**Celtic Naked Warriors**](/Tarnholm/ris-wiki/wiki/units-gaesatae) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,891 | 658 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,019 | 1,155 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/Tarnholm/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 819 | 285 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/Tarnholm/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,569 | 546 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,604 | 558 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,539 | 535 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_ambacti.png" alt="" width="41" height="56"> | [**Ambacti**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,526 | 878 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/celtic_archers.png" alt="" width="41" height="56"> | [**Celtic Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-celtic_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,090 | 379 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,889 | 722 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56"> | [**Celtic Dismounted General**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 13,750 | 179 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gallic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Celtic General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gallic_royal_bodyguards) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,864 | 70 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gallic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Celtic Heavy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gallic_heavy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,333 | 811 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gallic_ambacti.png" alt="" width="41" height="56"> | [**Celtic Heavy Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gallic_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,280 | 793 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gallic_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gaesatae.png" alt="" width="41" height="56"> | [**Celtic Naked Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gaesatae) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,891 | 658 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 3,019 | 1,155 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/celtic_skirmishers.png" alt="" width="41" height="56"> | [**Celtic Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-celtic_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 819 | 285 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/celtic_slingers.png" alt="" width="41" height="56"> | [**Celtic Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-celtic_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 937 | 326 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bellovacian_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,569 | 546 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scordiscian_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,604 | 558 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,539 | 535 |
 
 </div>
 
@@ -70,8 +70,8 @@ The settlement of the region of **[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
 </div>
 
@@ -79,7 +79,7 @@ The settlement of the region of **[Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/re
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

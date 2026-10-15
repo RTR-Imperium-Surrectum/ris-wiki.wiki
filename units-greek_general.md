@@ -1,8 +1,8 @@
 # Greek General's Bodyguard
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_general_info.png" alt="Greek General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_general.png" alt="Greek General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_general_info.png" alt="Greek General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_general.png" alt="Greek General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
@@ -80,15 +80,15 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 A core roster unit for 28 factions, each able to raise it anywhere they hold the right building:
 
-[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) · [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) · [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia) · [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+[Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) · [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas) · [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) · [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) · [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) · [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) · [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa) · [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) · [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) · [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) · [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) · [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) · [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) · [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) · [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) · [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) · [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) · [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

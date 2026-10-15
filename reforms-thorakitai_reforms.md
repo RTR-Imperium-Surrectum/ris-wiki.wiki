@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks2_reform.png)
+![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks2_reform.png)
 
 </div>
 
-**Who gets it:** [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
+**Who gets it:** [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) and [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia)
 
 > Chairete, noble Greeks! I speak to you today in the hope of instituting much-needed reforms in our military. In this age of barbarism and endless war, brave citizens wielding aspis and spear no longer suffice to stem the tide of ruin. Gauls threaten the Greek cities of Asia, Roman barbarians already rule our brothers in the West, and Hellas itself is under the heel of Makedonian kings. We could be next. If our fair city is to survive, we MUST adapt!
 > 
@@ -32,6 +32,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) |
+| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria), [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

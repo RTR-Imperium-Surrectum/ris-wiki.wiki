@@ -54,7 +54,7 @@ Athens, once the city of light, the birthplace of democracy, is now a mere shado
 
 Surrounded by enemies, whether they be greedy Hellenistic Dynasts or rival city states and leagues, Athens finds itself in a precarious position. Will you change the legendary city state's fortune? Will the Athenians once more control the seas, Greece and more?
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932740623075799120-20220117185446-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932740623075799120-20220117185446-1.webp)
 
 Athens will ofc have some unique units and with those comes some great unit descriptions. Here is one that you can expect to play with in the 0.4.0 update:
 
@@ -67,21 +67,21 @@ Epibatai would not only fight on board of their own or enemy ships. They would a
 
 After its defeat in the Lamian War against Macedon in 322 BC, Athens ceased to be a naval power. However, in 281 BC, upon the death of Lysimachos, his conqueror Seleukos Nikator returned the island of Lemnos to the Athenians. Over a century later, the Romans passed Delos into the hands of Athens, and other small islands were controlled by the Athenians during this period. Therefore, a small squad of trieres must have existed and may have been extended - similarly to other parts of the armed forces - in the immediate prelude to the Chremonidean War (267-261 BC). Around the time of the Lamian War, larger troops carriers such as Tetreres and Penteres are also attested at Athens (IG II², 1632 (II, 812) a) and they, too, may have been built again for the renewed conflict against Antigonid Macedon."
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932740930795089970-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932740930795089970-unknown.webp)
 
 They will also get their own traits:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932741025070477322-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932741025070477322-unknown.webp)
 
 Our 2D artists have created some brilliant new banners and a new faction icon:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932741116762128444-athens.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932741116762128444-athens.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932741116762128444-standard-athens.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932741116762128444-standard-athens.webp)
 
 0.4.0 will also introduce a starting event for each faction with some general advice for players. As we add new mechanics they will most likely be added to these events.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/932741214367793162-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/932741214367793162-1.webp)
 
 That's it for this week. We hope you enjoyed seeing a little bit more about what's coming with the upcoming release of RIS 0.4.0.
 

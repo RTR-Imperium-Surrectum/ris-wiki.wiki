@@ -1,6 +1,6 @@
 # Pitch Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Tar Gatherer (Industry)
 
-![Tar Gatherer (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__trader.png)
+![Tar Gatherer (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__trader.png)
 
 _The game ships no picture of its own for this level and shows the Local Barter picture instead._
 
@@ -37,9 +37,9 @@ At this remote site workers gather the mysterious and usefull substances that ca
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
+- The region has [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch)
 - Only one heavy industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -47,7 +47,7 @@ At this remote site workers gather the mysterious and usefull substances that ca
 
 ## Pitch Rendering Kilns (Industry)
 
-![Pitch Rendering Kilns (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__market.png)
+![Pitch Rendering Kilns (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__market.png)
 
 _The game ships no picture of its own for this level and shows the Local Market picture instead._
 
@@ -64,9 +64,9 @@ The pitch that is gathered here was previously directly brought to town, but now
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -78,14 +78,14 @@ The pitch that is gathered here was previously directly brought to town, but now
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +10, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- construction cost bonus defensive +10, only when the region is in the [Babylonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 
 ## Pitch Exports (Industry)
 
-![Pitch Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__forum.png)
+![Pitch Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__forum.png)
 
 _The game ships no picture of its own for this level and shows the Forum picture instead._
 
@@ -101,10 +101,10 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
-- No [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch)
+- No [Pitch Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -117,8 +117,8 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +15, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- construction cost bonus defensive +15, only when the region is in the [Babylonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 

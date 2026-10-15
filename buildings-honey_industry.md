@@ -1,6 +1,6 @@
 # Beekeepers
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_2.png" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_3.png" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.png" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_3.png" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Beekepers (Rural)
 
-![Beekepers (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__honey_1.png)
+![Beekepers (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_1.png)
 
 **A hive of activity that sweetens life, despite the occasional sting. this modest honey-gathering operation, providing sweetness to the region.**
 
@@ -44,9 +44,9 @@ A small price to pay for such sweetness!
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- The region has [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -54,7 +54,7 @@ A small price to pay for such sweetness!
 
 ## Mead Brewer (Rural)
 
-![Mead Brewer (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__honey_2.png)
+![Mead Brewer (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_2.png)
 
 **Brewing honey into happiness (and a bit of tipsiness), this has become a significant honey production site, ensuring the region is dripping with sweetness.**
 
@@ -75,8 +75,8 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -86,7 +86,7 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 
 ## Wax Workshop (Rural)
 
-![Wax Workshop (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__honey_3.png)
+![Wax Workshop (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_3.png)
 
 **A large-scale honey operation, making this region famous for its sweet export.**
 
@@ -107,8 +107,8 @@ This has truly become a sweet empire of hives producing liquid gold that even th
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -119,7 +119,7 @@ This has truly become a sweet empire of hives producing liquid gold that even th
 
 ## Honey and Wax Exports (Rural)
 
-![Honey and Wax Exports (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__honey_supply.png)
+![Honey and Wax Exports (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_supply.png)
 
 **Exporting the taste of the gods and sweetening the empire, one sticky jar of honey at a time. - Honey is now being exported on a large scale, sweetening the region’s prosperity.**
 
@@ -141,10 +141,10 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
-- No [Honey and Wax Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey)
+- No [Honey and Wax Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -160,13 +160,13 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Beekepers (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Beekepers (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Beekepers (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Beekepers (Rural) or above | +1 | 80% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Mead Brewer (Rural) or above | 2% |
+| [Herbalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Mead Brewer (Rural) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,6 +1,6 @@
 # Dates Cultivation
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_3.png" alt="" width="56"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_3.png" alt="" width="56"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Date Palm Plantation (Rural)
 
-![Date Palm Plantation (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms_1.png)
+![Date Palm Plantation (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_1.png)
 
 _The game ships no picture of its own for this level and shows the Farms+1 picture instead._
 
@@ -43,9 +43,9 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- The region has [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -53,7 +53,7 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 
 ## Palm Wine Maker (Rural)
 
-![Palm Wine Maker (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms_2.png)
+![Palm Wine Maker (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_2.png)
 
 _The game ships no picture of its own for this level and shows the Farms+2 picture instead._
 
@@ -72,8 +72,8 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -83,15 +83,15 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth, only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- +2 population growth, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +1 population growth, only when the region's water source is not [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth, only when the region's water source is [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 
 ## Date & Palm Wine Market (Rural)
 
-![Date & Palm Wine Market (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms_3.png)
+![Date & Palm Wine Market (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_3.png)
 
 _The game ships no picture of its own for this level and shows the Farms+3 picture instead._
 
@@ -113,8 +113,8 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -124,9 +124,9 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth, only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- +2 population growth, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +1 population growth, only when the region's water source is not [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth, only when the region's water source is [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 
@@ -136,8 +136,8 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Date Palm Plantation (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Date Palm Plantation (Rural) or above | +1 | 80% |
-| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Date Palm Plantation (Rural) or above | +1 | 50% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Date Palm Plantation (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Date Palm Plantation (Rural) or above | +1 | 80% |
+| [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) | Date Palm Plantation (Rural) or above | +1 | 50% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

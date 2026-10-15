@@ -1,8 +1,8 @@
 # Armenian Cataphract Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers_info.png" alt="Armenian Cataphract Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="Armenian Cataphract Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/armenian_cataphract_archers_info.png" alt="Armenian Cataphract Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/armenian_cataphract_archers.png" alt="Armenian Cataphract Archers unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
@@ -83,15 +83,15 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 
 A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
 
-[Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) · [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) · [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) · [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) · [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) · [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
+[Albanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-albanians) · [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) · [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) · [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene) · [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) · [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/greeks3_reform.png)
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks3_reform.png)
 
 </div>
 
-**Who gets it:** [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) and [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+**Who gets it:** [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) and [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly)
 
 > Chairete, noble citizens! We have received word that other Greek cities have started equipping some of their cavalrymen with shields…
 > 
@@ -30,12 +30,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras), [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras), [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

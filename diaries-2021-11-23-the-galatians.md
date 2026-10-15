@@ -24,19 +24,19 @@ The Galatians were known as fearsome warriors and were thus often employed by th
 When not employed they often raided their neighbors and forced them into paying large sums of tribute. 
 Now that we know a little about the back story let's have a look at their starting situation in RIS:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912697896384725043-20211123131417-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912697896384725043-20211123131417-1.webp)
 
 Starting with the sole settlement of Ankyra and with enemies all around the Galatians are in for a tough start. Will, your first goal be the free city of Herakleia Pontike along the coast or will you head inland towards the city of Mazaka or maybe boldly bring war against the Pontus, Seleucids, and even the Ptolemies?  Some may even choose to return across the Bosphorus straits to Europe! Only one thing is certain and that is that you will have to fight to survive as the Galatians. Tone has as always created some amazing art for the faction. Here are the banner and faction symbol:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912697955331506237-captain-portrait-galatians.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912697955331506237-captain-portrait-galatians.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912697955331506237-galatians.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912697955331506237-galatians.webp)
 
 We also added some new traits for the Galatians:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912698423235444766-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912698423235444766-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/912698423235444766-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/912698423235444766-1.webp)
 
 We at RIS hope you all will enjoy playing as our new fearsome Celtic nation in our upcoming 0.3.0 release!
 

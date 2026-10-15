@@ -1,6 +1,6 @@
 # Grain Imports
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 7,500 | 1 | city | Huge Grain Import Network (Food trade) | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 7,500 | 1 | city | Huge Grain Import Network (Food trade) | Small Granary (Food trade) |
 |  | Huge Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
 
 Costs in denarii, build time in turns.
 
 ## Grain Imports (Food trade)
 
-![Grain Imports (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__grain.png)
+![Grain Imports (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain.png)
 
 **Grain imports boost population growth, though the extra mouths don’t do trade any favors.**
 
@@ -42,11 +42,11 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
-- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- No level of [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -60,7 +60,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 
 ## Large Grain Imports (Food trade)
 
-![Large Grain Imports (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__grain_1.png)
+![Large Grain Imports (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_1.png)
 
 **An expanded grain network increases population growth further, but at the expense of trade income.**
 
@@ -81,11 +81,11 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
-- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- No level of [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -99,7 +99,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 
 ## Grain Import Network (Food trade)
 
-![Grain Import Network (Food trade)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__grain_2.png)
+![Grain Import Network (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_2.png)
 
 **Vast grain imports increase the population growth, but trade suffers as food imports dominate resources.**
 
@@ -118,11 +118,11 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
-- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- No level of [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -148,11 +148,11 @@ As Rome grows the great numbers of the urban poor threaten to become a tool that
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
-- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
+- No level of [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port)
 
 **What it does**
 
@@ -170,17 +170,17 @@ As Rome grows the great numbers of the urban poor threaten to become a tool that
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Large Grain Imports (Food trade) | +1 | 5% |
-| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Huge Grain Import Network (Food trade) | +1 | 5% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Imports (Food trade) | +1 | 60% |
-| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Grain Import Network (Food trade) | +2 | 60% |
+| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Large Grain Imports (Food trade) | +1 | 5% |
+| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Huge Grain Import Network (Food trade) | +1 | 5% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Imports (Food trade) | +1 | 60% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Grain Import Network (Food trade) | +2 | 60% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Grain Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-merchant) | Large Grain Imports (Food trade) or above | 1–2% |
-| [Grain Speculator](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-speculator) | Large Grain Imports (Food trade) or above | 1% |
-| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Large Grain Imports (Food trade) or above | 1% |
+| [Grain Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-merchant) | Large Grain Imports (Food trade) or above | 1–2% |
+| [Grain Speculator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-speculator) | Large Grain Imports (Food trade) or above | 1% |
+| [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Large Grain Imports (Food trade) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

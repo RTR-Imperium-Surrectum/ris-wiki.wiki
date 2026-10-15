@@ -1,6 +1,6 @@
 # Olive Oil Production
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_1.png" alt="" width="56"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_2.png" alt="" width="56"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_3.png" alt="" width="56"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__olive_supply.png" alt="" width="56"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_1.png" alt="" width="56"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_2.png" alt="" width="56"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_3.png" alt="" width="56"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_supply.png" alt="" width="56"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 
 ## Olive Grove (Rural)
 
-![Olive Grove (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__olive_1.png)
+![Olive Grove (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__olive_1.png)
 
 **A small olive grove has taken root, where the future of olive oil begins, one olive at a time.**
 
@@ -42,9 +42,9 @@ Olive oil was common in ancient Greek, Punic and Roman cuisine. According to Her
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
+- The region has [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -52,7 +52,7 @@ Olive oil was common in ancient Greek, Punic and Roman cuisine. According to Her
 
 ## Olive Press (Rural)
 
-![Olive Press (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__olive_2.png)
+![Olive Press (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__olive_2.png)
 
 **A vast olive grove now dominates the landscape, producing olive oil fit for export and indulgence, but also for lamps, tables, and tales.**
 
@@ -69,8 +69,8 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -79,7 +79,7 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 
 ## Olive Oil Mill (Rural)
 
-![Olive Oil Mill (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__olive_3.png)
+![Olive Oil Mill (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__olive_3.png)
 
 **Olive oil production has become an industry of epic proportions, fueling trade and tales alike.**
 
@@ -100,8 +100,8 @@ Now, the demand from foreign lands, noble households, and the finest kitchens ke
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -110,7 +110,7 @@ Now, the demand from foreign lands, noble households, and the finest kitchens ke
 
 ## Olive Oil Exports (Rural)
 
-![Olive Oil Exports (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__olive_supply.png)
+![Olive Oil Exports (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__olive_supply.png)
 
 **Amphoras of olive oil are now shipped across the known world, bringing wealth and a taste of home to foreign lands.**
 
@@ -130,10 +130,10 @@ Whether it’s used to anoint kings or to make even the most barbarian of diets 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
-- No [Olive Oil Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil)
+- No [Olive Oil Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -148,14 +148,14 @@ Whether it’s used to anoint kings or to make even the most barbarian of diets 
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Olive Grove (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Olive Grove (Rural) or above | +1 | 80% |
-| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Olive Grove (Rural) or above | +1 | 50% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Olive Grove (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Olive Grove (Rural) or above | +1 | 80% |
+| [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) | Olive Grove (Rural) or above | +1 | 50% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Olive Grower](/Tarnholm/ris-wiki/wiki/ancillaries-o#olive-grower) | Olive Grove (Rural) or above | 1% |
+| [Olive Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#olive-grower) | Olive Grove (Rural) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

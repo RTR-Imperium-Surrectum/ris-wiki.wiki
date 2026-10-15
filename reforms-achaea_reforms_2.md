@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
 
 </div>
 
-**Who gets it:** [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea)
+**Who gets it:** [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea)
 
 > Philopoimen of Megalopolis: Assembly of the honourable Achaian Koinon, hear me!
 > 
@@ -30,7 +30,7 @@
 
 ## How to get it
 
-It fires when at least 15 settlements are held by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) and it is turn 66 (254 BC) or later.
+It fires when at least 15 settlements are held by [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) and it is turn 66 (254 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -40,26 +40,26 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian Epilektoi Phalangites](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi_phalangites) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Achaian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_peltophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Achaian Thureophoroi (Late)](/Tarnholm/ris-wiki/wiki/units-achaian_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Neocretan Ephebes](/Tarnholm/ris-wiki/wiki/units-neocretan_ephebes) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Epilektoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_epilektoi_phalangites) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_peltophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian Thureophoroi (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thureophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian Xystophoroi (Reformed)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_achaian_xystophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Neocretan Ephebes](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neocretan_ephebes) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
 
 **Units already in your armies are converted:**
 
 | Before | After |
 |---|---|
-| [Foreign Thureophoroi](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaian Thureophoroi (Late)](/Tarnholm/ris-wiki/wiki/units-achaian_thureophoroi) |
-| [Achaian Epilektoi](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Achaian Epilektoi Phalangites](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi_phalangites) |
-| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) |
+| [Foreign Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaian Thureophoroi (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thureophoroi) |
+| [Achaian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_epilektoi) | [Achaian Epilektoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_epilektoi_phalangites) |
+| [Achaian Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaian Xystophoroi (Reformed)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_achaian_xystophoroi) |
 
 **3 units can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian Epilektoi](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
-| [Foreign Thureophoroi](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_epilektoi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Foreign Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

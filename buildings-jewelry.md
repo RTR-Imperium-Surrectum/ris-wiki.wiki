@@ -1,6 +1,6 @@
 # Jeweller Industry
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Jewellery Crafter (Industry) | 2,500 | 3 | large town | Artisan Jeweller (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Artisan Jeweller (Industry) | 5,000 | 5 | city | Jewellers Quarter (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Jewellers Quarter (Industry) | 7,500 | 6 | large city | Jewellery Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | Jewellery Exports (Industry) | 12,500 | 9 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Jewellery Crafter (Industry) | 2,500 | 3 | large town | Artisan Jeweller (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Artisan Jeweller (Industry) | 5,000 | 5 | city | Jewellers Quarter (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Jewellers Quarter (Industry) | 7,500 | 6 | large city | Jewellery Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | Jewellery Exports (Industry) | 12,500 | 9 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Jewellery Crafter (Industry)
 
-![Jewellery Crafter (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__trader.png)
+![Jewellery Crafter (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__trader.png)
 
 _The game ships no picture of its own for this level and shows the Local Barter picture instead._
 
@@ -46,7 +46,7 @@ The cameo, a method of carving a layered gem with a raised relief of contrasting
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) or [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -55,18 +55,18 @@ The cameo, a method of carving a layered gem with a raised relief of contrasting
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +1 trade income, only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +1 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +2 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +1 trade income, only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +1 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +2 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
 
 </details>
 
 ## Artisan Jeweller (Industry)
 
-![Artisan Jeweller (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__market.png)
+![Artisan Jeweller (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__market.png)
 
 _The game ships no picture of its own for this level and shows the Local Market picture instead._
 
@@ -87,7 +87,7 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) or [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -97,18 +97,18 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 trade income, only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +3 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +4 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +3 trade income, only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +3 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +4 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
 
 </details>
 
 ## Jewellers Quarter (Industry)
 
-![Jewellers Quarter (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__forum.png)
+![Jewellers Quarter (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__forum.png)
 
 _The game ships no picture of its own for this level and shows the Forum picture instead._
 
@@ -131,7 +131,7 @@ The jeweller isn’t just making baubles; they’re making statements.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) or [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -141,18 +141,18 @@ The jeweller isn’t just making baubles; they’re making statements.
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +4 trade income, only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +4 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +5 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +4 trade income, only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +4 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +5 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
 
 </details>
 
 ## Jewellery Exports (Industry)
 
-![Jewellery Exports (Industry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__great_forum.png)
+![Jewellery Exports (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__great_forum.png)
 
 _The game ships no picture of its own for this level and shows the Large Forum picture instead._
 
@@ -174,7 +174,7 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, no [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built anywhere in your empire, Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Great Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here, no [Jewellery Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-jewelry) is built anywhere in your empire, Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) or [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -185,12 +185,12 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +5 trade income, only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +5 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- +7 trade income, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +5 trade income, only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +5 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- +7 trade income, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory), only when the region has none of [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass, only when the region has [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) or [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass)
 
 </details>
 
@@ -200,15 +200,15 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Jewellery Crafter (Industry) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Jewellery Crafter (Industry) or above | +1 | 80% |
-| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Jewellery Crafter (Industry) or above | +1 | 25–100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Jewellery Crafter (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Jewellery Crafter (Industry) or above | +1 | 80% |
+| [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) | Jewellery Crafter (Industry) or above | +1 | 25–100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Amber Trader](/Tarnholm/ris-wiki/wiki/ancillaries-a#amber-trader) | Jewellery Crafter (Industry) or above | 2% |
-| [Specialized Artisan](/Tarnholm/ris-wiki/wiki/ancillaries-s#specialized-artisan) | Artisan Jeweller (Industry) or above | 2% |
+| [Amber Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#amber-trader) | Jewellery Crafter (Industry) or above | 2% |
+| [Specialized Artisan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#specialized-artisan) | Artisan Jeweller (Industry) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -1,16 +1,16 @@
 # Karaly
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Karaly and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Karaly.webp)
+![Map of Karaly and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Karaly.webp)
 
 <div class="fmeta">
 
-**Its settlement is [Caralis](/Tarnholm/ris-wiki/wiki/settlements-Caralis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
+**Its settlement is [Caralis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Caralis)**, held at the campaign start by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) ([Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian)).
 
-**People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 40% · **Trade goods:** Copper ×2, Grain ×2, Olives ×2, Pottery
+**People:** [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% · **Trade goods:** Copper ×2, Grain ×2, Olives ×2, Pottery
 
 </div>
 
@@ -20,24 +20,24 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/Tarnholm/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/Tarnholm/ris-wiki/wiki/goods-grain) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | 2 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/Tarnholm/ris-wiki/wiki/goods-pottery) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery) | 1 |
 
-See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
+See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
 ## Resources and character
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 40% |
-| Fertility | [**8** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8) |
-| Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
-| Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
-| Port | [Natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
-| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% |
+| Fertility | [**8** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-8) |
+| Terrain | [River valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#river-valley) |
+| Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
+| Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [Natural harbour up to Dockyard](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
+| River trade | [Navigable river](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
 | Mine deposits | Copper (quantity 2) |
 
 <details>
@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Sardinian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian), [Gemina early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Sardinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
 
 </details>
 
@@ -55,13 +55,13 @@ What this region counts as for recruitment, homelands and building.
 
 Whoever holds Karaly can raise this unit here. A faction with one of them on its own roster raises it that way instead.
 
-**[Sardinian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian)** (1 unit)
+**[Sardinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian)** (1 unit)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

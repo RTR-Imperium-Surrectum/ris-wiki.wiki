@@ -1,8 +1,8 @@
 # Mercenary Iapodian Swordsmen
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iapodian_swordsmen_info.png" alt="Mercenary Iapodian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_iapodian_swordsmen.png" alt="Mercenary Iapodian Swordsmen unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_iapodian_swordsmen_info.png" alt="Mercenary Iapodian Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_iapodian_swordsmen.png" alt="Mercenary Iapodian Swordsmen unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -99,16 +99,16 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,312 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [North Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-north_illyria)
+**Mercenary pool:** [North Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-north_illyria)
 
-![Where Mercenary Iapodian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9e2f9e6a54f0.webp)
+![Where Mercenary Iapodian Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9e2f9e6a54f0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>
 
-[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) · [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)
+[Iapodia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iapodia) · [Liburnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Sinus Liburnicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinus_Liburnicus)
 
 </details>
 

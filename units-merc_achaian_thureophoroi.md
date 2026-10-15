@@ -1,8 +1,8 @@
 # Mercenary Achaian Thureophoroi (Late)
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_thureophoroi_info.png" alt="Mercenary Achaian Thureophoroi (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_achaian_thureophoroi.png" alt="Mercenary Achaian Thureophoroi (Late) unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_thureophoroi_info.png" alt="Mercenary Achaian Thureophoroi (Late) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_achaian_thureophoroi.png" alt="Mercenary Achaian Thureophoroi (Late) unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -97,18 +97,18 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **4,665 dn** to hire and **3 experience**.
 
-**Mercenary pool:** [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center)
+**Mercenary pool:** [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-rhodes_merc_center)
 
-![Where Mercenary Achaian Thureophoroi (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e258b3a7ab83.webp)
+![Where Mercenary Achaian Thureophoroi (Late) can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-e258b3a7ab83.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:
 
-[Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes)
+[Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes)
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)
+[Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhodos)
 
 </details>
 

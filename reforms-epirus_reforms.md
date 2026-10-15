@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Epirote Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/epirus_reform.png)
+![Epirote Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/epirus_reform.png)
 
 </div>
 
-**Who gets it:** [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+**Who gets it:** [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus)
 
 > Hail, Basileios! Over time, our soldiers have encountered and slain many foes. Among the barbarians we faced in Italy, we found cavalrymen hiding behind shields. Even if this practice was initially regarded as pure cowardice by our brave and noble warriors, over time we have come to see the merits of equipping our horsemen with an Aspis of their own. These new military strategies are represented by the Aspidophoroi, who have now become available for recruitment.
 
 ## How to get it
 
-It fires when a settlement held by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) is a [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) or larger.
+It fires when a settlement held by [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -22,12 +22,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

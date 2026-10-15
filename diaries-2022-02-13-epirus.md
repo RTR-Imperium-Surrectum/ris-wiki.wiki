@@ -2,7 +2,7 @@
 
 _2022-02-13 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942451143483732039-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942451143483732039-rtris-small-separator-small-wide.webp)
 
 "Pyrrhos, like Achilles could not endure idleness, but ate his heart away, remaining there, and pined for war-cry and battle." – Plutarch, Life of Pyrrhos (partially quoting Homer)
 
@@ -25,21 +25,21 @@ We are continuing our Dev Diaries with another of the fan favourites!
 The successors of Neoptolemos (the arrogant and cruel son of Achilles), the Aiakides have risen in the last 100 years from mere tribal prominence to one of the great dynasties of the Hellenistic world. The audacious king Pyrrhos had in his person combined the heroic nature of his ancient predecessor and the royal ideology of the hellenistic era, but ultimately failed in his unabating search for glory. 
 Now as his son Alexandros II rules, the tides of war are beginning to change and threaten the young kingdom's fortunes ...
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942451948525871146-symbol128-epirus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942451948525871146-symbol128-epirus.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942451948525871146-standard-epirus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942451948525871146-standard-epirus.webp)
 
 At the start of the game your only enemy are the Antigonids in Macedon, and you are somewhat isolated from the rest of Greece. Your initial army isn't very strong so you need to prepare a defence against the Antigonids. You are allied with the Aitolian League to the south, but you won't be able to count on them for much help. If you choose to advance north you will have to subjugate the Illyrian tribes.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942452297206755410-map.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942452297206755410-map.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942452297206755410-traits.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942452297206755410-traits.webp)
 
 The kingdom of Epirus finds itself in an uneasy situation: Greece is divided, local rivalries add fuel to the flames of war, but with the death of Pyrrhos Epirus has lost its great warrior-king. 
 Will the kingdom fall to obscurity, or can you lead it to greater glory than even the mighty king had?
 
 This is all we have prepared for today's Dev Diary, hope you have enjoyed it! Stay tuned for more updates in the coming days.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/942452421618192494-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942452421618192494-rtris-small-separator-small-wide.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

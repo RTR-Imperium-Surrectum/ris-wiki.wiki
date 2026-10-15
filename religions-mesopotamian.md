@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Mesopotamian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Mesopotamian
 
-[← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Part of the Mesopotamian group. Held in **17** of 1,305 regions · its people live in **18** · the state belief of **1** faction
 
@@ -17,14 +17,14 @@ Part of the Mesopotamian group. Held in **17** of 1,305 regions · its people li
 <details>
 <summary>Majority: 12 regions</summary>
 
-[Ankobaritis](/Tarnholm/ris-wiki/wiki/regions-Ankobaritis) · [Apolloniatis-Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) · [Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia) · [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene) · [Dytike Apolloniatis](/Tarnholm/ris-wiki/wiki/regions-Dytike_Apolloniatis) · [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Nippour](/Tarnholm/ris-wiki/wiki/regions-Nippour) · [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene) · [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe) · [Sittakene](/Tarnholm/ris-wiki/wiki/regions-Sittakene) · [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane)
+[Ankobaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankobaritis) · [Apolloniatis-Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) · [Babylonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Babylonia) · [Boreia Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Sittakene) · [Dytike Apolloniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Apolloniatis) · [Elymais](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymais) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Nippour](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nippour) · [Notia Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Charakene) · [Orchoe](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orchoe) · [Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sittakene) · [Sousiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sousiane)
 
 </details>
 
 <details>
 <summary>Minority: 5 regions</summary>
 
-[Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) · [Paralia Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Chaldaia)
+[Ano Persia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Persia) · [Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charakene) · [Kauchabenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kauchabenia) · [Ninawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ninawa) · [Paralia Chaldaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia_Chaldaia)
 
 </details>
 
@@ -37,28 +37,28 @@ Part of the Mesopotamian group. Held in **17** of 1,305 regions · its people li
 
 | Region | Share |
 |---|---:|
-| [Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia) | 100% |
-| [Dytike Apolloniatis](/Tarnholm/ris-wiki/wiki/regions-Dytike_Apolloniatis) | 100% |
-| [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene) | 90% |
-| [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe) | 85% |
-| [Ankobaritis](/Tarnholm/ris-wiki/wiki/regions-Ankobaritis) | 80% |
-| [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) | 80% |
-| [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | 75% |
-| [Nippour](/Tarnholm/ris-wiki/wiki/regions-Nippour) | 70% |
-| [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene) | 60% |
-| [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) | 50% |
-| [Sittakene](/Tarnholm/ris-wiki/wiki/regions-Sittakene) | 50% |
-| [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) | 40% |
-| [Apolloniatis-Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) | 35% |
-| [Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) | 35% |
-| [Paralia Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Chaldaia) | 30% |
-| [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) | 20% |
-| [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) | 10% |
-| [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia) | 10% |
+| [Babylonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Babylonia) | 100% |
+| [Dytike Apolloniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Apolloniatis) | 100% |
+| [Boreia Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Sittakene) | 90% |
+| [Orchoe](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orchoe) | 85% |
+| [Ankobaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankobaritis) | 80% |
+| [Sousiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sousiane) | 80% |
+| [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) | 75% |
+| [Nippour](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nippour) | 70% |
+| [Notia Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Charakene) | 60% |
+| [Elymais](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymais) | 50% |
+| [Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sittakene) | 50% |
+| [Ninawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ninawa) | 40% |
+| [Apolloniatis-Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) | 35% |
+| [Charakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charakene) | 35% |
+| [Paralia Chaldaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paralia_Chaldaia) | 30% |
+| [Kauchabenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kauchabenia) | 20% |
+| [Ano Persia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Persia) | 10% |
+| [Chaldaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia) | 10% |
 
 </details>
 
-In **1** region its people live but do not hold the belief: [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia).
+In **1** region its people live but do not hold the belief: [Chaldaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia).
 
 ## Who follows it
 
@@ -66,7 +66,7 @@ In **1** region its people live but do not hold the belief: [Chaldaia](/Tarnholm
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/characene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 4 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/characene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 4 |
 
 ## What builds it
 
@@ -74,20 +74,20 @@ These buildings strengthen the belief where it is already held. How much they ad
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
-| [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
-| [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
-| [**Indirect Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
+| [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | +4 | +8 | +12 | +16 |
+| [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | +2 | +4 | +6 | +8 |
+| [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | +3 | +6 | +9 | +12 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +10 | +10 | +10 | +10 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +2 | +4 | +6 | +8 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
 These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Mesopotamian belief +16 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Mesopotamian belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Mesopotamian belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Mesopotamian belief +8 |
 
 ### Other buildings that spread it
 
@@ -95,14 +95,14 @@ These also add the belief, depending on who owns the settlement, what government
 
 | Where | Amounts |
 |---|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
-| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
+| [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5, +7 |
+| [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
+| [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
 ## What it unlocks
 

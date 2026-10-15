@@ -1,12 +1,12 @@
 # Settlement sizes
 
-[← regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 Every settlement in RIS is one of **5** sizes. Its size decides three
 things: what it can build, what it can raise, and how large it is allowed to grow before
 overcrowding starts.
 
-[Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
+[Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) < [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) < [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) < [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) < [Huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city)
 
 ## The ladder
 
@@ -15,11 +15,11 @@ overcrowding starts. Both are the same for all 22 cultures.
 
 | | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 716 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/Tarnholm/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 89 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 47 | 1 | 15 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="" width="78"> | [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | 27,000 | 60,000 | 23 | — | 4 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 716 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 89 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 47 | 1 | 15 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="" width="78"> | [Huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) | 27,000 | 60,000 | 23 | — | 4 |
 
 
 
@@ -34,28 +34,28 @@ Culture is the owning faction's.
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 396 | 93 | 9 | 1 | — | 499 |
-| [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
-| [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
-| [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
-| [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 21 | 24 | 8 | — | — | 53 |
-| [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 22 | 14 | 8 | — | 1 | 45 |
-| [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 14 | 25 | 1 | 1 | — | 41 |
-| [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 19 | 11 | 1 | — | — | 31 |
-| [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 13 | 11 | — | — | — | 24 |
-| [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 9 | 15 | — | — | — | 24 |
-| [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 10 | 13 | — | — | — | 23 |
-| [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 11 | 12 | — | — | — | 23 |
-| [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 13 | 3 | 5 | — | — | 21 |
-| [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 9 | 11 | 1 | — | — | 21 |
-| [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 11 | 9 | — | — | — | 20 |
-| [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 7 | 13 | — | — | — | 20 |
-| [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
-| [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
-| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 6 | 6 | — | — | — | 12 |
-| [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
-| [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
-| [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 396 | 93 | 9 | 1 | — | 499 |
+| [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
+| [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
+| [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
+| [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 21 | 24 | 8 | — | — | 53 |
+| [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 22 | 14 | 8 | — | 1 | 45 |
+| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 25 | 1 | 1 | — | 41 |
+| [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 19 | 11 | 1 | — | — | 31 |
+| [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 13 | 11 | — | — | — | 24 |
+| [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 9 | 15 | — | — | — | 24 |
+| [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 10 | 13 | — | — | — | 23 |
+| [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) | 11 | 12 | — | — | — | 23 |
+| [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 13 | 3 | 5 | — | — | 21 |
+| [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 9 | 11 | 1 | — | — | 21 |
+| [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 11 | 9 | — | — | — | 20 |
+| [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 7 | 13 | — | — | — | 20 |
+| [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
+| [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
+| [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 6 | 6 | — | — | — | 12 |
+| [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
+| [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
+| [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
 | **All** | 716 | 481 | 89 | 15 | 4 | **1,305** |
 
 </div>

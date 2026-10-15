@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Xanthippos Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+![Xanthippos Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
 
 </div>
 
-**Who gets it:** [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) and [Gades](/Tarnholm/ris-wiki/wiki/factions-gades)
+**Who gets it:** [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) and [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades)
 
 > Carthage always to a large extent relied on mercenaries, strangers, to fight its wars. Over time, military innovations in the Greek world, such as the adoption of Thureos-bearing infantry, therefore also became reflected in its roster. This reform, situated in 255 BC, makes some of these new units available for recruitment, following the retraining of a Carthaginian army by Xanthippos the Spartan. Check the recruitment scroll to view their details.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Carthaginian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
+| [Carthaginian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

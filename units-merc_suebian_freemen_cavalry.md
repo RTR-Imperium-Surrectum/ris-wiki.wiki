@@ -1,8 +1,8 @@
 # Mercenary Suebian Freemen Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_suebian_freemen_cavalry_info.png" alt="Mercenary Suebian Freemen Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_suebian_freemen_cavalry.png" alt="Mercenary Suebian Freemen Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_suebian_freemen_cavalry_info.png" alt="Mercenary Suebian Freemen Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_suebian_freemen_cavalry.png" alt="Mercenary Suebian Freemen Cavalry unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -83,16 +83,16 @@ Even if the sources do not quite specify from which social group these cavalryme
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **5,497 dn** to hire and **2 experience**.
 
-**Mercenary pool:** [Hermiones](/Tarnholm/ris-wiki/wiki/mercenaries-hermiones)
+**Mercenary pool:** [Hermiones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hermiones)
 
-![Where Mercenary Suebian Freemen Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8b01993b2c40.webp)
+![Where Mercenary Suebian Freemen Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8b01993b2c40.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/Tarnholm/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) · [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) · [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia)
+[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Variscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Variscia) · [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia)
 
 </details>
 

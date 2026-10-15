@@ -1,12 +1,12 @@
 # Cappadocian Heavy Skirmisher Cavalry
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry_info.png" alt="Cappadocian Heavy Skirmisher Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry.png" alt="Cappadocian Heavy Skirmisher Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry_info.png" alt="Cappadocian Heavy Skirmisher Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cappadocian_heavy_skirmisher_cavalry.png" alt="Cappadocian Heavy Skirmisher Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
-**Reforms:** Unlocked by [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2)
+**Reforms:** Unlocked by [Cappadocian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_2)
 
 ## Description
 
@@ -98,16 +98,16 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 
 A core roster unit for one faction, which can raise it anywhere it holds the right building:
 
-[Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia)
+[Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_2) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Cappadocian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_2) |
 
 </details>
 

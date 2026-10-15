@@ -1,6 +1,6 @@
 # Camel Herd
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,15 +12,15 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_1.png" alt="" width="56"> | Camel Herd (Rural) | 1,000 | 2 | town | Large Camel Herd (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camels_2.png" alt="" width="56"> | Large Camel Herd (Rural) | 3,500 | 4 | large town | Camels Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__camel_supply.png" alt="" width="56"> | Camels Supply (Rural) | 7,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_1.png" alt="" width="56"> | Camel Herd (Rural) | 1,000 | 2 | town | Large Camel Herd (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_2.png" alt="" width="56"> | Large Camel Herd (Rural) | 3,500 | 4 | large town | Camels Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camel_supply.png" alt="" width="56"> | Camels Supply (Rural) | 7,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 
 ## Camel Herd (Rural)
 
-![Camel Herd (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__camels_1.png)
+![Camel Herd (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__camels_1.png)
 
 **A herd of humps, fit for desert duty and milk.**
 
@@ -37,9 +37,9 @@ The herd is a priceless resource to traders and travelers alike, while also prov
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
+- The region has [Camels](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-camels)
 - Only one rural industry building allowed
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -47,7 +47,7 @@ The herd is a priceless resource to traders and travelers alike, while also prov
 
 ## Large Camel Herd (Rural)
 
-![Large Camel Herd (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__camels_2.png)
+![Large Camel Herd (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__camels_2.png)
 
 **Raising camels, the desert’s true champions and milk givers.**
 
@@ -66,8 +66,8 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 **Requirements:** all of these must hold before this level can be built.
 
-- The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Camels](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-camels)
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -76,15 +76,15 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 trade income, only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- +2 trade income, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +1 trade income, only when the region's climate is not [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
+- +2 trade income, only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
+- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
 
 </details>
 
 ## Camels Supply (Rural)
 
-![Camels Supply (Rural)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__camel_supply.png)
+![Camels Supply (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__camel_supply.png)
 
 **Raising camels, the desert’s true champions and milk givers.**
 
@@ -102,10 +102,10 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
-- No [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
-- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Camels](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-camels)
+- No [Camels Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
+- Any Government except Dependency ([Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -115,9 +115,9 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 trade income, only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- +3 trade income, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +2 trade income, only when the region's climate is not [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
+- +3 trade income, only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
+- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid)
 
 </details>
 
@@ -127,7 +127,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Camel Herd (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Camel Herd (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Camel Herd (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Camel Herd (Rural) or above | +1 | 80% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

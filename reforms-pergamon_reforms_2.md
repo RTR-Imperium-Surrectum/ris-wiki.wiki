@@ -2,17 +2,17 @@
 
 <div class="reform-banner">
 
-![Pergamene Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/pergamon_reform_2.png)
+![Pergamene Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_2.png)
 
 </div>
 
-**Who gets it:** [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)
+**Who gets it:** [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon)
 
 > Chaire, Basileios, your friends greet you! How far we have come! When Athena raises her eyes to look across your realm, she sees bountiful valleys, bustling ports, mighty fortresses and flourishing cities. Many of the inhabitants of this kingdom are Mysians, and they have now adopted the equipment of our neighbours, the Seleucids. At the same time, we have created a new regiment of royal pikemen, the Agema, to further strengthen our forces. This new model army will be unstoppable, and your glory will stretch to the ends of Asia.
 
 ## How to get it
 
-It fires when at least 25 settlements are held by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).
+It fires when at least 25 settlements are held by [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon).
 
 The game checks this at the end of every round.
 
@@ -22,10 +22,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Cavalry](/Tarnholm/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
-| [Pergamene Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
-| [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Pergamene Agema Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Pergamene Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

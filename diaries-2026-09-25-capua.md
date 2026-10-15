@@ -2,7 +2,7 @@
 
 _2026-09-25 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553091386738348163-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091386738348163-image.webp)
 
 Hello everyone, and welcome to our new Italic Developer Diary. Today, we present to you the faction of Capua. Capua is the largest and richest city in Campania surrounded by a plain known to be the most celebrated land in Italy, for both fertility, beauty, and its excellent harbours for trading ports. Campania is protected by the sea from one side, and surrounded by lofty mountains all around, with only three passes leading in and out: one from Latium, one from Samnium and one from Hirpini lands (Polyb. III.91). The prosperity of their land made its citizens so wealthy that it led to the stereotype that living there lets you fall into habits of extravagance and decadence, even surpassing those of Croton and Sybaris (Polyb. Fr. VII.1, in: Ath. Diep. XII. 528 a).
 
@@ -19,7 +19,7 @@ Finally, there was Surrentum, a satellite to Nuceria, at the other end of the cr
 
 Map from: Michael Fronda: Between Rome and Carthage (2010), p.xxii.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553091562265649243-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091562265649243-image.webp)
 
 As you can tell, there are three major events connected to Campania that puts it into the spotlight of our sources. One is the Samnite invasion and takeover in the late 5th century BC. Capua was founded by the Etruscans, who owned the Phlegraean plains around it. Overall, the Etruscans are said to have created 12 major Campanian cities, mirroring the 12 great Etruscan city-states. Capua’s name – according to Livy’s ‘fanciful’ etymology – used to be Volturnum until it was taken by the Samnites and their leader Capys around 424 BC, whereafter it was renamed Capua and the area after the flatness (campestri) of the land (Liv. IV.37.1-2). The Samnites went on to conquer Cumae in 420 BC and the rest of Campania around the same time, except for Neapolis.  
 By the 4th century BC, Capua could be considered the most important city of Campania and one of the major cities in all of Italy. Livy (VII.31.1) calls it *urbs maxima opu lentissimaque Italiae* and later says it is the most powerful city after Rome, and the capital (*caput* - another word play) of Campania (XXIII.11.11). According to Zonaras, Capua was a great city in the late 3rd century BC (Zon. VIII.25); Florus claims that it was once considered one of the three greatest cities in the world (Flor. I.11.6) and both Pausanias and Strabo call it a metropolis (Paus. V.12.3; Strab. V.4.10; Fronda (2010), p. 121). Its dominance over Campania is demonstrated by the influence it had over its smaller “satellites” in the area, namely Atella, Calatia, Sabata and – to a degree – Casilinum. They minted similar coinage, and one of the Capuan leaders in 214 BC was named Cn. Magius Atellanus, indicating his family came from Atella, thus demonstrating the close ties of those cities (Fronda (2010), p. 122).
@@ -34,85 +34,85 @@ His relief ultimately failed (Polyb. IX.4.7-8; Liv. XXVI.7.1-5) and the city fin
 
 Capua's faction symbol, derived from its coinage from the 3rd century BC:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553091846652174367-capua.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091846652174367-capua.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553091891313254450-standard-capua-tga.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091891313254450-standard-capua-tga.webp)
 
 Capua's starting situation (unified Roman campaign):
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553091970375618710-20260923094805-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091970375618710-20260923094805-1.webp)
 
 The Campanian roster reflects the various visual and archaeological sources we have from Southern Italy and Campanian cities in particular. Capua and Nola produced very beautiful wall paintings for aristocratic tombs and a lot of pottery depicting Samnite and Greek arms was made in Campania and traded throughout Italy. 
 The most famous wall painting often associated and used for the Samnites in various books, magazines, videos and various other media actually comes from Nola and shows 3 warriors, one of them mounted, armed with kardiophylax (‘heart-protector) breastplates of the muscled variant, Samno-Attic helmets, adorned with feathers, spears and colourful tunics. Now in the Archaeological Museum of Naples:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092292523466846-scc3a8ne-du-retour-du-guerrier-carafa-di-noja2c-nola-musc3a9.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092292523466846-scc3a8ne-du-retour-du-guerrier-carafa-di-noja2c-nola-musc3a9.webp)
 
 Multiple others also come from Nola:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092384525520926-513974073-10237955720661271-2979210081561139788-n.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092384525520926-513974073-10237955720661271-2979210081561139788-n.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092384525520926-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092384525520926-image.webp)
 
 These two from Capua:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092734145790083-5706f6f293fe2d05e7deafdacfc9632f.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092734145790083-5706f6f293fe2d05e7deafdacfc9632f.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092734145790083-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092734145790083-image.webp)
 
 Or this one from Cumae:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092809555447950-doric-frieze-temple-340-bc.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092809555447950-doric-frieze-temple-340-bc.webp)
 
 Campanian Javelinmen are derived from one such wall painting from Capua. Javelin-based fighting was incredibly common among Italic peoples, particularly the Oscans and are thus the best (and only) unit for skirmishing.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553092959950606478-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553092959950606478-image.webp)
 
 Campanian thureophoroi are the basic line infantry that the Capuans rely on. Roman sources depict Campanian infantry as not being particularly good but definitely numerous.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093036014043247-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093036014043247-image.webp)
 
 Campanian hoplites have adopted the equipment of their Greek neighbours. Most depictions of Samnites are with the Argive shield (aspis) but that is likely selection bias from the Hellenized areas of Campania. Nonetheless, these hoplites will be among your most reliable infantry.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093192243744779-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093192243744779-image.webp)
 
 Cavalry is definitely where Capua and other Campanian cities shine. They had a wealthy and influential aristocracy and as you can see from Campanian wall paintings, had a lot of pride in their horsemanship, showing off the loot hanging from their javelins. Campanian cavalry also made an appearance at the battle of Sentinum in 295 BC and generally made up a large part of the Roman cavalry forces.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093286846144624-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093286846144624-image.webp)
 
 Campanian Heavy Cavalry is the Romanized version of the Campanian cavalry, armed and armoured in heavier equipment, especially with the fancy new mail shirts. The shield is derived from the Nola fresco I’ve shown above and was generally the common cavalry shield in Italy throughout the 3rd and 2nd centuries BC.
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093383701135360-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093383701135360-image.webp)
 
 Here are some amazing traits you can unlock when you play as Capua:
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093719501316136-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093724576157746-1553093719501316136-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093720033722398-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093724576157746-1553093720033722398-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093721841737810-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093724576157746-1553093721841737810-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093724576157746-1553093723460476938-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093724576157746-1553093723460476938-image.webp)
 
 And here are some amazing action shots of the units! Enjoy!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553093944659804342-20260916192013-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553093944659804342-20260916192013-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094071747215372-20260916193349-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094071747215372-20260916193349-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094129272229908-20260916210407-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094129272229908-20260916210407-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094175438798898-20260916211730-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094175438798898-20260916211730-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094251758489712-20260916191838-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094251758489712-20260916191838-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094333564063794-20260916222934-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094333564063794-20260916222934-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094417018134598-20260916224808-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094417018134598-20260916224808-1.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094518688194713-20260916231237-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094518688194713-20260916231237-1.webp)
 
 This concludes our Developer Diary for today! Discuss your thoughts and questions in ⁠developer-diary-discussion and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/1553094617505861734-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094617505861734-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

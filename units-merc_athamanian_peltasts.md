@@ -1,8 +1,8 @@
 # Mercenary Athamanian Peltasts
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_athamanian_peltasts_info.png" alt="Mercenary Athamanian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_athamanian_peltasts.png" alt="Mercenary Athamanian Peltasts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_athamanian_peltasts_info.png" alt="Mercenary Athamanian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_athamanian_peltasts.png" alt="Mercenary Athamanian Peltasts unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -93,18 +93,18 @@ While it is unclear in what style the Athamanian infantry fought, the military t
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **14 regions**, at **3,484–3,885 dn** to hire and **2–3 experience**.
 
-**Mercenary pools:** [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Central Greece](/Tarnholm/ris-wiki/wiki/mercenaries-central_greece) · [Epeiros](/Tarnholm/ris-wiki/wiki/mercenaries-epeiros)
+**Mercenary pools:** [Ambrakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Central Greece](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_greece) · [Epeiros](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-epeiros)
 
-![Where Mercenary Athamanian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0eea988c918c.webp)
+![Where Mercenary Athamanian Peltasts can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0eea988c918c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).
+Some pools additionally restrict it to [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus).
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>
 
-[Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) · [Athamania](/Tarnholm/ris-wiki/wiki/regions-Athamania) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) · [Chaonia](/Tarnholm/ris-wiki/wiki/regions-Chaonia) · [Dolopia-Oitaia](/Tarnholm/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) · [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) · [Molossia](/Tarnholm/ris-wiki/wiki/regions-Molossia) · [Opountia Lokris](/Tarnholm/ris-wiki/wiki/regions-Opountia_Lokris) · [Phokis-Doris](/Tarnholm/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) · [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia)
+[Achaia Phthiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Ano Chaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Chaonia) · [Athamania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athamania) · [Atintania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atintania) · [Chaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaonia) · [Dolopia-Oitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Hellas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellas) · [Kerkyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kerkyra) · [Molossia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Molossia) · [Opountia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Opountia_Lokris) · [Phokis-Doris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pytho) · [Thesprotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thesprotia)
 
 </details>
 

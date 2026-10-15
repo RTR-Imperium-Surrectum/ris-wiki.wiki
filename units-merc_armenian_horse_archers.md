@@ -1,8 +1,8 @@
 # Mercenary Armenian Horse Archers
 
-[← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_horse_archers_info.png" alt="Mercenary Armenian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_horse_archers.png" alt="Mercenary Armenian Horse Archers unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_horse_archers_info.png" alt="Mercenary Armenian Horse Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_horse_archers.png" alt="Mercenary Armenian Horse Archers unit card" width="164" height="224" align="right">
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
@@ -84,16 +84,16 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **15 regions**, at **4,316 dn** to hire and **1 experience**.
 
-**Mercenary pools:** [Armenia](/Tarnholm/ris-wiki/wiki/mercenaries-armenia) · [Commagene](/Tarnholm/ris-wiki/wiki/mercenaries-commagene)
+**Mercenary pools:** [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-armenia) · [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-commagene)
 
-![Where Mercenary Armenian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2a3fcd4eaa50.webp)
+![Where Mercenary Armenian Horse Archers can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2a3fcd4eaa50.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 15 regions where this unit appears in a mercenary pool</summary>
 
-[Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
+[Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis) · [Kato Kommagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kommagene) · [Lychnitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakasene) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sophene) · [Taronitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taronitis)
 
 </details>
 

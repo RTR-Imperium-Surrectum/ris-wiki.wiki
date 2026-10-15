@@ -1,22 +1,22 @@
 # RIS 0.3.2
 
-[← changelog](/Tarnholm/ris-wiki/wiki/changelog) · older: [0.3.1](/Tarnholm/ris-wiki/wiki/changelog-0.3.1) · newer: [0.3.3](/Tarnholm/ris-wiki/wiki/changelog-0.3.3)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.3.1](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.3.1) · newer: [0.3.3](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.3.3)
 
 ## What's Changed (v. 0.3.2)
 
-- [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) can recruit [Biremes](/Tarnholm/ris-wiki/wiki/units-naval_bireme)
+- [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) can recruit [Biremes](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-naval_bireme)
 - Trade fleets now available
 - Bosporan unit costs fixed
-- [Scythian Royal Infantry](/Tarnholm/ris-wiki/wiki/units-scythian_royal_infantry) don’t charge after shooting arrows
+- [Scythian Royal Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_royal_infantry) don’t charge after shooting arrows
 - Seleucid Elephants upkeep lowered
-- Seleucid capital moved to [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia)
+- Seleucid capital moved to [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seleucia)
 - Distance to capital penalty lowered
 - Rebalance of culture in eastern Seleucid regions to allow saving from revolt
 - Added Bactrian family tree to the seleucids
 - Upgraded many Seleucid gov buildings to annexation to earn more money
 - Fixed volcaean axemen ctd
 - Overhauled diplomacy based on historical records
-- [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) now settle in historical homelands instead of Mesopotamia
+- [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni) now settle in historical homelands instead of Mesopotamia
 - Rebalanced tax income and bonuses to prevent ai from blowing up and having death stacks everywhere
 - Removed all allied and occupation buildings from non Roman factions, building tree clearer now
 - Split Roman recruitment into two trees, cannot build both

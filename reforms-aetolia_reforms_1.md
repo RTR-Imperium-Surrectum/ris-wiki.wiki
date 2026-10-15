@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Aitolian Military Reforms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/aetolia_reform_1.png)
+![Aitolian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_1.png)
 
 </div>
 
-**Who gets it:** [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
+**Who gets it:** [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia)
 
 > Priest of Apollo: The Aitolian Assembly has assembled! To discuss: A proposal by the Kalydonians.
 > 
@@ -36,7 +36,7 @@
 
 ## How to get it
 
-It fires when a settlement held by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) is a [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) or larger.
+It fires when a settlement held by [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) is a [large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) or larger.
 
 The game checks this at the end of every round.
 
@@ -46,7 +46,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aitolian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
-| [Aitolian Thorakitai](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
+| [Aitolian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
+| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

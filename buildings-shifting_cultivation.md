@@ -1,6 +1,6 @@
 # Forest Clearance Farming (crops)
 
-[← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+[← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
@@ -12,17 +12,17 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="56"> | Slash and Burn (Crops) | 1,000 | 2 | town | Assart Clearings (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="56"> | Assart Clearings (Crops) | 2,000 | 3 | large town | Rotational Grove Fields (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__rotational_grove_fields.png" alt="" width="56"> | Rotational Grove Fields (Crops) | 3,000 | 4 | city | Lowland Deforestation (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__deforestation_efforts.png" alt="" width="56"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__reclaimed_estates.png" alt="" width="56"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="56"> | Slash and Burn (Crops) | 1,000 | 2 | town | Assart Clearings (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="56"> | Assart Clearings (Crops) | 2,000 | 3 | large town | Rotational Grove Fields (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__rotational_grove_fields.png" alt="" width="56"> | Rotational Grove Fields (Crops) | 3,000 | 4 | city | Lowland Deforestation (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__deforestation_efforts.png" alt="" width="56"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__reclaimed_estates.png" alt="" width="56"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 
 ## Slash and Burn (Crops)
 
-![Slash and Burn (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__shifting_cultivation_fields.png)
+![Slash and Burn (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__shifting_cultivation_fields.png)
 
 **Burning sections of forest to temporarily enrich the soil for farming before moving on**
 
@@ -49,10 +49,10 @@ Limited to: Tier 5: forest
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- The region's terrain is [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
 
 **What it does**
 
@@ -62,16 +62,16 @@ Limited to: Tier 5: forest
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
-- From tier 2 onwards this line will gain +1 farming due to resources: grain, elephants, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
+- From tier 2 onwards this line will gain +1 farming due to resources: grain, elephants, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
 ## Assart Clearings (Crops)
 
-![Assart Clearings (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__slash_and_burn.png)
+![Assart Clearings (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__slash_and_burn.png)
 
 **Clearing patches of forest for sustained cultivation and permanent settlement**
 
@@ -98,28 +98,28 @@ Limited to: Tier 5: forest
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- The region's terrain is [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
 
 **What it does**
 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +2 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- +3 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
-- Additional +1 farming due to resources: grain, elephants, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur), and the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- +2 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- +3 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
+- Additional +1 farming due to resources: grain, elephants, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when either [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire or the region has [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), and the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
 ## Rotational Grove Fields (Crops)
 
-![Rotational Grove Fields (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__rotational_grove_fields.png)
+![Rotational Grove Fields (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__rotational_grove_fields.png)
 
 **Sustained agriculture in forest clearings combined with rotated use of the remaining woodland**
 
@@ -146,16 +146,16 @@ Limited to: Tier 5: forest
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- The region's terrain is [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
 - Depends on your faction (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
 
-- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) (other than [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) and [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii), [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes), [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni), [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes), [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci), [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui), [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae), [Boii](/Tarnholm/ris-wiki/wiki/factions-boii), [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres), [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci), [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis), [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae), [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani), [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni), [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia), [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges), [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii), [Senones](/Tarnholm/ris-wiki/wiki/factions-senones), [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani), [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates), [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci), [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii), [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci), [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia), [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni), [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii), [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici), [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii), [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes), [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri), [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones), [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri), [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones), [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi), [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci), [Buri](/Tarnholm/ris-wiki/wiki/factions-buri), [Basti](/Tarnholm/ris-wiki/wiki/factions-basti), [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes), [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani), [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse), [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae), [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates), [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania), [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) or [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-germanics)), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) (other than [Belli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belli) and [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani)), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Caledonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-caledonii), [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes), [Iverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iverni), [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes), [Teurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-teurisci), [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui), [Belgae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belgae), [Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boii), [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres), [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci), [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis), [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae), [Apuani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-apuani), [Ingauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ingauni), [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia), [Bituriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bituriges), [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii), [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones), [Sequani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sequani), [Sotiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sotiates), [Aulerci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aulerci), [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii), [Cadurci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cadurci), [Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia), [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni), [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii), [Vindelici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vindelici), [Ubii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ubii), [Usipetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-usipetes), [Tencteri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tencteri), [Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones), [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri), [Ambrones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ambrones), [Corsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-corsi), [Costoboci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-costoboci), [Buri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-buri), [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-basti), [Ilergetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilergetes), [Lacetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lacetani), [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians), [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse), [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes), [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae), [Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates), [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania), [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces), [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia), [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians), [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene), [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene) or [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge)
 
 </details>
 
@@ -166,17 +166,17 @@ Limited to: Tier 5: forest
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +3 farming level, only when the region has none of [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +4 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
-- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- +3 farming level, only when the region has none of [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +4 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
+- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
 ## Lowland Deforestation (Crops)
 
-![Lowland Deforestation (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__deforestation_efforts.png)
+![Lowland Deforestation (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__deforestation_efforts.png)
 
 **Organized, large-scale clearing of forests to create permanent farmland in the lowlying areas.**
 
@@ -203,30 +203,30 @@ Limited to: Tier 5: forest
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Selge](/Tarnholm/ris-wiki/wiki/factions-selge), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
+- The region's terrain is [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
+- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians), [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene), [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene), [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge), [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) or [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +5 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire; or the region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- +6 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
-- +5 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +5 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire; or the region has [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- +6 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) or [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax)
+- +5 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) or [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
 ## Reclaimed Woodland Estates (Crops)
 
-![Reclaimed Woodland Estates (Crops)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__reclaimed_estates.png)
+![Reclaimed Woodland Estates (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__reclaimed_estates.png)
 
 **Vast farming estates built upon permanently cleared forest land.**
 
@@ -252,11 +252,11 @@ Limited to: Tier 5: forest
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one farm building allowed
-- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Selge](/Tarnholm/ris-wiki/wiki/factions-selge), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
+- The region's terrain is [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
+- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia), [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians), [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians), [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene), [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene), [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge), [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) or [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
@@ -266,13 +266,13 @@ Limited to: Tier 5: forest
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +7 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire; or the region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
-- +8 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +2 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
-- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
-- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +7 farming level, only when the region has neither [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) nor [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) and no [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire; or the region has [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants)
+- +8 farming level, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) or [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax)
+- +10 taxable income, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, elephants, sulphur, only when the region has [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) or [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax, only when the region has [Fruits](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) or [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -282,18 +282,18 @@ Limited to: Tier 5: forest
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Assart Clearings (Crops) or above | +1 | 30% |
-| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Assart Clearings (Crops) or above | +1 | 100% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Assart Clearings (Crops) or above | +1 | 30% |
+| [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) | Assart Clearings (Crops) or above | +1 | 100% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Assart Clearings (Crops) or above | 1% |
-| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Assart Clearings (Crops) or above | 2% |
-| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Rotational Grove Fields (Crops) or above | 1–2% |
-| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Assart Clearings (Crops) or above | 2% |
-| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Slash and Burn (Crops) or above | 2% |
-| [Pious Aristocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-aristocrat) | Slash and Burn (Crops) or above | 2% |
+| [Agricultural Expert](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Assart Clearings (Crops) or above | 1% |
+| [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist) | Assart Clearings (Crops) or above | 2% |
+| [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist) | Rotational Grove Fields (Crops) or above | 1–2% |
+| [Gardener](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gardener) | Assart Clearings (Crops) or above | 2% |
+| [Overseer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#overseer) | Slash and Burn (Crops) or above | 2% |
+| [Pious Aristocrat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pious-aristocrat) | Slash and Burn (Crops) or above | 2% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

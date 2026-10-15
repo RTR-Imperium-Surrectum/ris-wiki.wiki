@@ -2,11 +2,11 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thureos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/reform-images/massalia_reform_1.png)
+![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/massalia_reform_1.png)
 
 </div>
 
-**Who gets it:** [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
+**Who gets it:** [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia)
 
 > Strategos: Hear me, assembly of the six hundred noblest men of Massalia!
 > 
@@ -28,7 +28,7 @@
 
 ## How to get it
 
-It fires when at least 10 battles have been fought by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), led by a general.
+It fires when at least 10 battles have been fought by [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia), led by a general.
 
 The game checks this at the end of every round.
 
@@ -38,7 +38,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
-| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
+| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
