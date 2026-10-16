@@ -38,15 +38,15 @@ Albanians begins with **2 settlements** and **4,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Chabala](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chabala) **(capital)** | [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) | large town | 2,300 | 11 buildings |
-| [Chadacha](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chadacha) | [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania) | town | 2,000 | 5 buildings |
+| [Chabala](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chabala) **(capital)** | [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) | large town | 2,300 | 10 buildings |
+| [Chadacha](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chadacha) | [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania) | town | 2,000 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chabala](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chabala), in [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Chabala](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chabala), in [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Chadacha](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chadacha), in [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
+**[Chadacha](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chadacha), in [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

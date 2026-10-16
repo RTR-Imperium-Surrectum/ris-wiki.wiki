@@ -21,14 +21,14 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 544 dn | `███·······` 27% |
+| Upkeep per turn | 544 dn | `███·······` 26% |
 
 </div>
 

@@ -22,7 +22,7 @@
 - **0** settlements
 - **0** characters
 - **[16 faction units](#faction-units)**
-- **[432 regional units](#regional-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -58,7 +58,7 @@ For every faction: [Military innovations have arrived!](/RTR-Imperium-Surrectum/
 
 ## Units you can recruit
 
-Thessalian League can recruit **448** unit types: 16 faction units and 432 regional.
+Thessalian League can recruit **447** unit types: 16 faction units and 431 regional.
 
 What you need to recruit each unit.
 
@@ -90,7 +90,7 @@ What you need to recruit each unit.
 ### Regional units
 
 <details>
-<summary><strong>Show all 432 regional units</strong></summary>
+<summary><strong>Show all 431 regional units</strong></summary>
 
 <div class="rtab nodeal">
 
@@ -527,7 +527,6 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Marrucinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#marrucinian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-euzonoi) | [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-euzonoi) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Euzonoi area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) · not [Thessalian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thessalian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

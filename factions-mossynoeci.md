@@ -38,12 +38,12 @@ Mossynoeci begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Mossynoikon Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mossynoikon_Metropolis) **(capital)** | [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) | large town | 2,400 | 9 buildings |
+| [Mossynoikon Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mossynoikon_Metropolis) **(capital)** | [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) | large town | 2,400 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mossynoikon Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Mossynoikon Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

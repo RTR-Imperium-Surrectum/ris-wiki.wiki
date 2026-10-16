@@ -38,15 +38,15 @@ Oretani begins with **2 settlements** and **8,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo) **(capital)** | [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis) | city | 5,600 | 12 buildings |
-| [Oretum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oretum) | [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) | town | 3,000 | 3 buildings |
+| [Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo) **(capital)** | [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis) | city | 5,600 | 11 buildings |
+| [Oretum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oretum) | [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) | town | 3,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo), in [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Deep Mining Complex (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo), in [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Deep Mining Complex (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Oretum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oretum), in [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Oretum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oretum), in [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

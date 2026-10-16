@@ -21,7 +21,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

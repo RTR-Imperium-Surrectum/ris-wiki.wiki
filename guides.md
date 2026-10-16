@@ -99,7 +99,7 @@ Military
 
 See 'Recruitment System' for an in-depth explanation of unit recruitment. Apart from recruitment, garrisons are a major, though expensive, source of law, a stat that combats corruption. As garrisons represent the presence of your military more than a building, other factions' garrisons are destroyed when you capture a region.
 
-[Farms](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms)
+Farms
 
 There are 10 different farming building chains, 5 crop options and 5 animal husbandry options, but regions will only ever have 2 of them available to choose from, 1 crop and 1 husbandry farm (though some regions with a climate hostile to crops will only have the husbandry option). Which ones are available out of the 10 variants is determined by the local terrain, climate, water availability and your faction's agricultural knowledge. You can check the terrain, climate and water availability in the 'Region Information Scroll' building. Note that fertility does not give any growth in RIS; a region's natural suitability for growth is modelled through the farming and sanitation buildings. Generally, the crop variants offer better growth and the animal husbandry variants offer better income. The terrain not only determines what options you have available in a region but also how far it can be upgraded, so it is worth looking at the building browser before choosing. All farms can also be further boosted by the resources present, which is shown in text under the building effects, meaning what is best in one region may not necessarily be best everywhere. All additional bonuses from resources and such are already included in the effects listed, so a +5 farming figure can be made up of +4 base and +1 from a resource.
 
@@ -145,7 +145,7 @@ These are required for recruiting your own troops in foreign lands. Besides this
 
 Civic
 
-Civic buildings are powerful buildings that only unlock at city level. Many provide law, a powerful stat as it combats corruption, and academies greatly improve your characters. Note that construction bonuses for civic buildings refers to the base game 'civic' category and not just to these civic buildings, civic construction bonuses affect all buildings that are not walls, military (mic/garrison), temples.
+Civic buildings are powerful buildings that only unlock at city level. Many provide law, a powerful stat as it combats corruption, and academies greatly improve your characters. Note that 'civilian buildings' construction bonuses are not limited to these civic buildings: they affect all buildings that are not walls, military (mic/garrison) or temples.
 
 Leisure
 

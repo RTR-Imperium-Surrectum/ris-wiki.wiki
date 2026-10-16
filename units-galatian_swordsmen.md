@@ -21,7 +21,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -102,10 +102,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Galatian Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23f9e5c3fc5c.webp)
+![Where Galatian Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

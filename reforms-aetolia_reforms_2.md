@@ -28,6 +28,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
+| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

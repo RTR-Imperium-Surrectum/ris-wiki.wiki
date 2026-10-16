@@ -56,7 +56,7 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

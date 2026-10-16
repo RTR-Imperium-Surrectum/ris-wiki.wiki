@@ -58,7 +58,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -7 / -2 |
+| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

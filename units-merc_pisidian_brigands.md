@@ -19,7 +19,7 @@ The protagonists of history.
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 25% |

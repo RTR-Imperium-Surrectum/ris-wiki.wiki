@@ -22,13 +22,13 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Freedmen Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freedmen_phalangites) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_aspidophoroi) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_chalkaspides) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_general) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic Guards](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_guards) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic Hetairoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_hetairoi) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Pontic Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_thorakitai) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
+| [Freedmen Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freedmen_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_chalkaspides) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic Guards](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_guards) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic Hetairoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_hetairoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pontic Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pontic_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -40,7 +40,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
+| [Cappadocian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

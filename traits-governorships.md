@@ -310,6 +310,7 @@ losing the city takes it away. A governor can hold only one city title.
 | **Archon of Carteia** | +1 Management |
 | **Archon of Carthage** | +1 Influence, +1 Management |
 | **Archon of Carystum** | +1 Management |
+| **Archon of Castrum Anartorum** | +1 Management |
 | **Archon of Castrum Bardyetarum** | +1 Management |
 | **Archon of Castrum Bergium** | +1 Management |
 | **Archon of Castrum Bigerrorum** | +1 Management |
@@ -899,7 +900,6 @@ losing the city takes it away. A governor can hold only one city title.
 | **Archon of Opone** | +1 Management |
 | **Archon of Opous** | +1 Management |
 | **Archon of Oppidum Albocensum** | +1 Management |
-| **Archon of Oppidum Anartorum** | +1 Management |
 | **Archon of Oppidum Contestanorum** | +1 Management |
 | **Archon of Oppidum Eburonum** | +1 Management |
 | **Archon of Oppidum Eraviscorum** | +1 Management |

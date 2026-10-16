@@ -24,6 +24,6 @@ Comes after: [The Cilician Pirate Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | Unit | Who can raise it |
 |---|---|
-| [Cilician Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cilician_thureophoroi) | [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) |
+| [Cilician Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cilician_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

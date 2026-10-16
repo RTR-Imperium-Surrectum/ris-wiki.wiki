@@ -29,7 +29,7 @@ Despite their extensive military contributions, the Paeligni remained politicall
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 48% |

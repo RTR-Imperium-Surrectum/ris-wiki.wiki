@@ -27,14 +27,15 @@
 **32** sites on the map, 44 in total quantity, across **32** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (18 factions)</summary>
+<summary>Who holds those regions at the campaign start (19 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 12 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 11 |
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3 |
 | [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) | 2 |
 | [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui) | 1 |
+| [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) | 1 |
 | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) | 1 |
 | [Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) | 1 |
 | [Belgae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belgae) | 1 |
@@ -70,6 +71,7 @@
 | [Thesprotia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thesprotia) | 2 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
 | [Volcaea Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Septentrionalis) | 2 | [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae) |
 | [Albocensia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albocensia_Orientalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Anatolike Amyrgia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Amyrgia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Ano Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Euphrates) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Apteraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apteraia) | 1 | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
@@ -87,7 +89,6 @@
 | [Mlaundos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mlaundos) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania) | 1 | [Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani) |
 | [Sulky](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sulky) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
-| [Teuriohaemum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Teuriohaemum) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Vellavia-Eleutetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vellavia-Eleutetia) | 1 | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) |
 
 </details>

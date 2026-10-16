@@ -27,7 +27,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | is a family member · over 90% of his movement left · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon · does not belong to Seleucid Empire · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a family member · over 90% of his movement left · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon · does not belong to Seleucid Empire · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -46,10 +46,10 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · someone in the world already has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · Rome holds above 80 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · someone in the world already has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · Rome holds above 80 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -68,9 +68,9 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -89,7 +89,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · is a general · no one in his faction has [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -136,7 +136,7 @@ Acquisition is tied to traits: [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · the settlement has Tavern (Leisure) or better · is a general · Command 4 or more · has [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#proudly-scarred) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · the settlement has Tavern (Leisure) or better · is a general · Command 4 or more · has [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#proudly-scarred) |
 
 </details>
 
@@ -180,8 +180,8 @@ Acquisition is tied to traits: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Likes Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-olives) · over 90% of his movement left · the settlement has Olive Grove (Rural) or better · of Phoenician culture |
-| ending a turn in a settlement | 1% | has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) at level 2 or higher · over 90% of his movement left · the settlement has Olive Grove (Rural) or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Likes Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-olives) · over 90% of his movement left · the settlement has Olive Grove (Rural) or better · of Phoenician culture |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) at level 2 or higher · over 90% of his movement left · the settlement has Olive Grove (Rural) or better |
 
 </details>
 
@@ -209,13 +209,13 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 3 or higher (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Delphoi |
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Dodona |
-| ending a turn in a settlement | 2% | has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Brewing Quarter (Urban) or better |
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
-| ending a turn in a settlement | 2% | has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Acropolis of Athens or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 3 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Delphoi |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Dodona |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Brewing Quarter (Urban) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Acropolis of Athens or better |
 
 </details>
 
@@ -243,11 +243,11 @@ Acquisition is tied to traits: [Political General](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · the settlement has Imperial Palace or better |
-| ending a turn in a settlement | 3% | over 90% of his movement left · the settlement has Imperial Palace or better (plus hidden conditions) |
-| ending a turn in a settlement | 3% | has [Political General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#political-general) · over 90% of his movement left · the settlement has Imperial Palace or better |
-| ending a turn in a settlement | 3% | has [Aspiring Politician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher · over 90% of his movement left · the settlement has Imperial Palace or better |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Plato's Academy · 10% chance · is a general |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Imperial Palace or better (plus hidden conditions) |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · has [Political General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#political-general) · over 90% of his movement left · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · has [Aspiring Politician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher · over 90% of his movement left · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Plato's Academy · 10% chance · is a general |
 
 </details>
 
@@ -276,7 +276,7 @@ Acquisition is tied to the trait: [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki
 | When | Chance | Conditions |
 |---|---:|---|
 | on coming of age | 7% | his father has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) at level 2 or higher |
-| at the end of the character's turn | 1% | ended the turn in a settlement · over 90% of his movement left · the settlement has Barracks and Armoury or better · 10% chance · is a general |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Barracks and Armoury or better · 10% chance · is a general |
 
 </details>
 
@@ -325,13 +325,13 @@ Acquisition is tied to traits: [Strict Governor](/RTR-Imperium-Surrectum/ris-wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Slash and Burn (Crops) or better · has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) |
-| ending a turn in a settlement | 2% | has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
-| ending a turn in a settlement | 2% | has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
-| ending a turn in a settlement | 2% | has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Contour Furrows (Crops) or better |
-| ending a turn in a settlement | 2% | has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Marsh Drainage Channels (Crops) or better |
-| ending a turn in a settlement | 2% | has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
-| ending a turn in a settlement | 2% | has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Slash and Burn (Crops) or better · has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Contour Furrows (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Marsh Drainage Channels (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Insensitive Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
 
 </details>
 

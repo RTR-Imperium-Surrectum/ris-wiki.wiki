@@ -23,7 +23,7 @@
 - capital **[Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium)**
 - **3,500** manpower
 - **[2 characters](#starting-characters)**
-- **[20 faction units](#faction-units)**
+- **[19 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
 
 </div>
@@ -38,12 +38,12 @@ Nervii begins with **1 settlement** and **3,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium) **(capital)** | [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia) | large town | 3,500 | 10 buildings |
+| [Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium) **(capital)** | [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia) | large town | 3,500 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium), in [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium), in [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -74,7 +74,7 @@ Open to every faction: [Military innovations have arrived!](/RTR-Imperium-Surrec
 
 ## Units you can recruit
 
-Nervii can recruit **450** unit types: 20 faction units and 430 regional.
+Nervii can recruit **449** unit types: 19 faction units and 430 regional.
 
 What you need to recruit each unit.
 
@@ -84,7 +84,6 @@ What you need to recruit each unit.
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_ambacti.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_ambacti) | [Ambacti](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_ambacti) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | [Celtic Dismounted General](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Celtic Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_noble_cavalry) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Ballistas](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | **[Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith)** · Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) |

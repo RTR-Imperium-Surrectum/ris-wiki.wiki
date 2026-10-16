@@ -21,9 +21,9 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 16% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
+| Total | 19 | — |
 | Armour | 1 | — |
-| Defence skill | 15 | — |
+| Defence skill | 16 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

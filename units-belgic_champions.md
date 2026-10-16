@@ -25,7 +25,7 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

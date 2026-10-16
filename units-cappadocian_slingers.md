@@ -42,8 +42,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 935 dn | `█·········` 3% |
-| Upkeep per turn | 342 dn | `█·········` 11% |
+| Recruitment cost | 936 dn | `█·········` 3% |
+| Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -58,7 +58,7 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

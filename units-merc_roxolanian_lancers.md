@@ -23,7 +23,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 1 | `██········` 24% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -59,7 +59,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -27,10 +27,10 @@ Acquisition is tied to traits: [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | over 90% of his movement left · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes |
-| ending a turn in a settlement | 2% | over 90% of his movement left · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) |
-| ending a turn in a settlement | 2% | has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) · over 90% of his movement left · the settlement has Stadion (Leisure) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes · is a general |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) · over 90% of his movement left · the settlement has Stadion (Leisure) or better |
 
 </details>
 
@@ -58,7 +58,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · the settlement has Pro-Consul's Palace or better · the settlement has Public Baths (Sanitation) or better · over 90% of his movement left |
+| ending a turn in a settlement | 4% | does not belong to Free Peoples · has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · the settlement has Pro-Consul's Palace or better · the settlement has Public Baths (Sanitation) or better · over 90% of his movement left |
 | ending a turn in a settlement | 4% | has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 1502 on · belongs to Rome or Roman Rebels |
 | ending a turn in a settlement | 4% | has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 1502 on · belongs to Rome or Roman Rebels |
 
@@ -81,11 +81,11 @@ Acquisition is tied to traits: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -106,11 +106,11 @@ Acquisition is tied to traits: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -131,11 +131,11 @@ Acquisition is tied to traits: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
-| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -187,8 +187,8 @@ Acquisition is tied to traits: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | is a diplomat · over 90% of his movement left · the settlement has Great Academy (Civic) or better |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · is a diplomat |
+| ending a turn in a settlement | 4% | does not belong to Free Peoples · is a diplomat · over 90% of his movement left · the settlement has Great Academy (Civic) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better · is a diplomat |
 
 </details>
 
@@ -238,7 +238,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left (plus hidden conditions) |
 
 </details>
 
@@ -346,7 +346,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher (plus hidden conditions) |
 
 </details>
 
@@ -374,7 +374,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 5 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 5 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) |
 
 </details>
 
@@ -402,7 +402,7 @@ Acquisition is tied to traits: [Rational Concerns](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Armourer (Industry) or better · does not belong to Sparta · does not belong to Pergamon · does not belong to Greek City States · does not belong to Seleucid Empire · does not belong to Antigonid Kingdom · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Armourer (Industry) or better · does not belong to Sparta · does not belong to Pergamon · does not belong to Greek City States · does not belong to Seleucid Empire · does not belong to Antigonid Kingdom · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
 
 </details>
 
@@ -429,8 +429,8 @@ Acquisition is tied to traits: [Rational Concerns](/RTR-Imperium-Surrectum/ris-w
 | When | Chance | Conditions |
 |---|---:|---|
 | after a battle | 3% | did not rout · won the battle · is a general |
-| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Public Baths (Sanitation) or better · 10% chance · is a general |
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Stadion (Leisure) or better · 10% chance |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Public Baths (Sanitation) or better · 10% chance · is a general |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Stadion (Leisure) or better · 10% chance |
 
 </details>
 

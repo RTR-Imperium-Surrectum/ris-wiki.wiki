@@ -37,13 +37,13 @@ The reader may still have one question, though: why slings? According to the int
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 35 | `██████····` 57% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,973 dn | `█████·····` 48% |
-| Upkeep per turn | 722 dn | `███████···` 69% |
+| Recruitment cost | 1,965 dn | `█████·····` 48% |
+| Upkeep per turn | 719 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -60,7 +60,7 @@ The reader may still have one question, though: why slings? According to the int
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 27 | — |
+| Ammunition | 31 | — |
 
 ### Defence
 

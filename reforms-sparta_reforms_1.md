@@ -14,7 +14,7 @@
 
 ## How to get it
 
-It fires when it is turn 48 (259 BC) or later and at least 1 battle has been fought by [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
+It fires when it is turn 96 (247 BC) or later and at least 1 battle has been fought by [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 The game checks this at the end of every round.
 
@@ -24,10 +24,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Neodamodeis Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neodamodeis_phalangites) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
-| [Perioikoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-perioikoi_phalangites) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
-| [Spartan Cavalry Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_cavalry_bodyguard) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
-| [Spartan Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_euzonoi) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
+| [Neodamodeis Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neodamodeis_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Perioikoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-perioikoi_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Spartan Cavalry Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_cavalry_bodyguard) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Spartan Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_euzonoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -40,8 +40,8 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Perioikoi Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-perioikoi_hoplites) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
-| [Spartan General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_general) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
-| [Spartan Homoioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_homoioi) | [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) |
+| [Perioikoi Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-perioikoi_hoplites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Spartan General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Spartan Homoioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-spartan_homoioi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

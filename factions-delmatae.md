@@ -38,15 +38,15 @@ Delmatae begins with **2 settlements** and **4,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Delmium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Delmium) **(capital)** | [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia) | large town | 3,100 | 10 buildings |
-| [Promona](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Promona) | [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia) | town | 1,800 | 4 buildings |
+| [Delmium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Delmium) **(capital)** | [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia) | large town | 3,100 | 9 buildings |
+| [Promona](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Promona) | [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia) | town | 1,800 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Delmium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
+**[Delmium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
 
-**[Promona](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Promona), in [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia)**: [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Promona](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Promona), in [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

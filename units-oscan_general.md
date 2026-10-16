@@ -21,7 +21,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 23 | `████████··` 80% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 4 | `█████·····` 48% |
@@ -64,7 +64,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

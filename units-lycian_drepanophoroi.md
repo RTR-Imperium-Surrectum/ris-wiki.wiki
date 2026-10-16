@@ -33,7 +33,7 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

@@ -46,7 +46,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aitolian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
-| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
+| [Aitolian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

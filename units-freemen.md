@@ -59,7 +59,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -102,7 +103,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Freemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3bdcf80e3fb5.webp)
+![Where Freemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
 
 | Zone | Provinces |
 |---|---:|

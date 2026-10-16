@@ -23,12 +23,12 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 938 dn | `█·········` 4% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 

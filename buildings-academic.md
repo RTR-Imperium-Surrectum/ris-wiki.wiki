@@ -2,9 +2,9 @@
 
 [← all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-6 levels, each replacing the one before it: you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Small School (Civic) → Academy (Civic) → Great Academy (Civic) → Mouseion and the Great Library → Library of Pergamum → Plato's Academy**
+**Small School (Civic) → Academy (Civic) → Great Academy (Civic) → Mouseion and the Great Library → Plato's Academy**
 
 
 
@@ -16,7 +16,6 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__scriptorium.png" alt="" width="56"> | Academy (Civic) | 8,000 | 6 | large city | Great Academy (Civic) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="56"> | Great Academy (Civic) | 12,000 | 8 | huge city | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp1.png" alt="" width="56"> | [Mouseion and the Great Library](#mouseion-and-the-great-library) | 14,000 | 5 | city | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp2.png" alt="" width="56"> | [Library of Pergamum](#library-of-pergamum) | 12,000 | 5 | city | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp3.png" alt="" width="56"> | Plato's Academy | 10,000 | 5 | city | — |
 
 Costs in denarii, build time in turns.
@@ -301,41 +300,6 @@ This building complex can be improved as the settlement grows in size and import
 
 - [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +3
 
-## Library of Pergamum
-
-![Library of Pergamum](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__scriptorium_sp2.png)
-
-Pergamum was home to a library said to house approximately 200,000 volumes, according to the writings of Plutarch. Built by Eumenes II and situated at the northern end of the Acropolis, it became one of the most important ancient libraries. Historical accounts claim that the library possessed a large main reading room, lined with many shelves. An empty space was left between the outer walls and the shelves to allow for air circulation. This was intended to prevent the library from becoming overly humid in the warm climate of Anatolia and can be seen as an early attempt at library preservation. Manuscripts were written on parchment, rolled, and then stored on these shelves. A statue of Athena, the goddess of wisdom, stood in the main reading room. Pergamum is credited with being the home and namesake of parchment (charta pergamena). Prior to the creation of parchment, manuscripts were transcribed on papyrus, which was produced only in Alexandria. When the Ptolemies of Egypt refused to export any more papyrus to Pergamum, King Eumenes II commanded that an alternative source be found. This led to the production of parchment, which is made out of a thin sheet of sheep or goat skin. Parchment reduced the Roman Empire's dependency on Egyptian papyrus and allowed for the increased dissemination of knowledge throughout Europe and Asia. The introduction of parchment also greatly expanded the holdings of the Library of Pergamum.
-
-| | |
-|---|---|
-| Cost | 12,000 denarii |
-| Build time | 5 turns |
-| Minimum settlement | city |
-
-**Requirements:** _no faction you can play is able to build this level._
-
-**What it does**
-
-- taxable income -14 to -10, depending on how many settlements your empire holds
-- Gives access to various traits and followers
-
-<details>
-<summary>Show 6 effects that apply only in some circumstances</summary>
-
-- +3 public order (law), only when the region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
-- +1 public order (law), only when the region has no [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus) and neither [Papyrus Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
-- allows recruiting Diplomats, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction and [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
-- up to 1 Diplomat can be recruited in this settlement, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
-- up to 4 Diplomats can be recruited in this settlement, only when you play a [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab), [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
-- Law bonus due to paper resource: papyrus or parchment (livestock), only when the region has [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
-
-</details>
-
-**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
-
-- [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) +2
-
 ## Plato's Academy
 
 ![Plato's Academy](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__scriptorium_sp3.png)
@@ -452,7 +416,7 @@ This building complex can be improved as the settlement grows in size and import
 ### Retinue
 
 <details>
-<summary>All the retinue members (253)</summary>
+<summary>All the retinue members (243)</summary>
 
 | Member | Building |Chance |
 |---|---|---:|
@@ -483,13 +447,11 @@ This building complex can be improved as the settlement grows in size and import
 | [Aristophanes - Comedies of Demosthenes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aristophanes-comedies-of-demosthenes) | Small School (Civic) or above | 1% |
 | [Aristotle - Nicomachic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aristotle-nicomachic) | Small School (Civic) or above | 1% |
 | [Aristotle - Organon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aristotle-organon) | Small School (Civic) or above | 1% |
-| [Armourer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#armourer) | Library of Pergamum | 2% |
 | [Artapanus of Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria) | Small School (Civic) or above | 5% |
 | [Asclepiades](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#asclepiades) | Academy (Civic) or above | 40% |
 | [Asclepiodotus the Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#asclepiodotus-the-philosopher) | Great Academy (Civic) or above | 40% |
 | [Astrologer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astrologer) | Small School (Civic) or above | 5% |
 | [Astrologer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astrologer) | Mouseion and the Great Library or above | 2% |
-| [Astrologer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astrologer) | Library of Pergamum | 2% |
 | [Astronomy Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astronomy-scholar) | Small School (Civic) or above | 1% |
 | [Astronomy Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astronomy-scholar) | Great Academy (Civic) or above | 1% |
 | [Astronomy Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#astronomy-scholar) | Mouseion and the Great Library | 1% |
@@ -500,7 +462,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Berossus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#berossus) | Small School (Civic) or above | 40% |
 | [Biographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#biographer) | Small School (Civic) or above | 1–2% |
 | [Bion of Borysthenes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bion-of-borysthenes) | Small School (Civic) or above | 40% |
-| [Blacksmith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#blacksmith) | Library of Pergamum | 2% |
 | [Caius Gracchus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#caius-gracchus) | Academy (Civic) or above | 40–80% |
 | [Callimachus of Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#callimachus-of-cyrene) | Small School (Civic) or above | 20–80% |
 | [Callistratus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#callistratus) | Academy (Civic) or above | 40% |
@@ -517,7 +478,7 @@ This building complex can be improved as the settlement grows in size and import
 | [Cleitarchus - Histories](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cleitarchus-histories) | Small School (Civic) or above | 1% |
 | [Colotes of Lampsacus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus) | Small School (Civic) or above | 40% |
 | [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian) | Plato's Academy or above | 2% |
-| [Crates of Mallus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#crates-of-mallus) | Library of Pergamum or above | 40% |
+| [Crates of Mallus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#crates-of-mallus) | Plato's Academy or above | 40% |
 | [Critolaus of Phaselis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#critolaus-of-phaselis) | Academy (Civic) or above | 40% |
 | [Ctesibius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#ctesibius) | Small School (Civic) or above | 20–80% |
 | [Decimus Silanus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#decimus-silanus) | Academy (Civic) or above | 40% |
@@ -550,14 +511,12 @@ This building complex can be improved as the settlement grows in size and import
 | [Geographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geographer) | Small School (Civic) or above | 2% |
 | [Geographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geographer) | Great Academy (Civic) | 2% |
 | [Geographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geographer) | Mouseion and the Great Library | 2% |
-| [Geographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geographer) | Library of Pergamum | 2% |
 | [Geography Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geography-scholar) | Small School (Civic) or above | 2% |
 | [Geography Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geography-scholar) | Great Academy (Civic) or above | 1% |
 | [Geography Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geography-scholar) | Mouseion and the Great Library | 1% |
 | [Geography Scholar](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geography-scholar) | Plato's Academy or below | 1% |
 | [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) | Small School (Civic) or above | 2% |
 | [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) | Academy (Civic) or above | 2–3% |
-| [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) | Library of Pergamum | 2% |
 | [Geometer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geometer) | Academy (Civic) or above | 2–3% |
 | [Geometer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geometer) | Mouseion and the Great Library | 2% |
 | [Geometer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geometer) | Plato's Academy or above | 2% |
@@ -603,7 +562,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Marcus Terentius Varro](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro) | Great Academy (Civic) or above | 40% |
 | [Marcus Terentius Varro - Rerum rusticarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro-rerum-rusticarum) | Small School (Civic) or above | 1% |
 | [Marcus Tullius Cicero](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marcus-tullius-cicero) | Academy (Civic) or above | 40–80% |
-| [Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-smith) | Library of Pergamum | 2% |
 | [Mathematician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mathematician) | Small School (Civic) or above | 1% |
 | [Mathematician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mathematician) | Mouseion and the Great Library | 2% |
 | [Mathematician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mathematician) | Plato's Academy or above | 2% |
@@ -612,7 +570,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Military Treatise](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#military-treatise) | Small School (Civic) or above | 1% |
 | [Mining Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mining-engineer) | Small School (Civic) or above | 2% |
 | [Mining Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mining-engineer) | Academy (Civic) or above | 2% |
-| [Mining Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mining-engineer) | Library of Pergamum | 2% |
 | [Natural Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#natural-philosopher) | Great Academy (Civic) | 3% |
 | [Orator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#orator) | Plato's Academy | 1% |
 | [Panaetius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#panaetius) | Small School (Civic) or above | 20–80% |
@@ -633,7 +590,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Plato - Statesman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#plato-statesman) | Academy (Civic) or above | 1% |
 | [Plato - Symposion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#plato-symposion) | Small School (Civic) or above | 1% |
 | [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) | Academy (Civic) or above | 3% |
-| [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) | Library of Pergamum or above | 2% |
 | [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) | Plato's Academy or above | 2% |
 | [Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poet) | Small School (Civic) or above | 2% |
 | [Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poet) | Mouseion and the Great Library or above | 2% |
@@ -645,7 +601,7 @@ This building complex can be improved as the settlement grows in size and import
 | [Porcius Cato](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#porcius-cato) | Great Academy (Civic) or above | 40% |
 | [Posidippus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#posidippus) | Small School (Civic) or above | 40% |
 | [Posidonius of Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#posidonius-of-rhodes) | Academy (Civic) or above | 20–80% |
-| [Priestess of Athena](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Library of Pergamum or above | 2% |
+| [Priestess of Athena](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Plato's Academy or above | 2% |
 | [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Great Academy (Civic) or above | 1% |
 | [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Mouseion and the Great Library | 1% |
 | [Publius Clodius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#publius-clodius) | Small School (Civic) or above | 40–80% |
@@ -662,7 +618,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Scribe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#scribe) | Mouseion and the Great Library or above | 2% |
 | [Scribe Steward](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#scribe-steward) | Small School (Civic) or above | 3% |
 | [Sculptor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sculptor) | Small School (Civic) or above | 2% |
-| [Sculptor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sculptor) | Library of Pergamum | 2% |
 | [Seleucus of Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#seleucus-of-seleucia) | Small School (Civic) or above | 40% |
 | [Sempronius Gracchus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sempronius-gracchus) | Academy (Civic) or above | 40–80% |
 | [Siege Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#siege-engineer) | Small School (Civic) or above | 2% |
@@ -695,9 +650,8 @@ This building complex can be improved as the settlement grows in size and import
 | [Tutor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tutor) | Small School (Civic) or above | 1% |
 | [Valerius Catullus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#valerius-catullus) | Academy (Civic) or above | 20–80% |
 | [Virgilius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#virgilius) | Academy (Civic) or above | 20–80% |
-| [Weaponsmith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#weaponsmith) | Library of Pergamum | 2% |
 | [Wise Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-man) | Mouseion and the Great Library or above | 2% |
-| [Wise Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-man) | Library of Pergamum or above | 2% |
+| [Wise Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-man) | Plato's Academy or above | 2% |
 | [Wise Mentor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-mentor) | Small School (Civic) or above | 1% |
 | [Wrestler](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wrestler) | Plato's Academy or above | 2% |
 | [Xenophon - Anabasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) | Small School (Civic) or above | 1% |

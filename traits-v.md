@@ -1021,7 +1021,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/R
 | when offered for marriage | +1 | 100% | belongs to Histri |
 | when offered for adoption as a man of the hour | +1 | 100% | belongs to Histri |
 | on accepting a bribe | +1 | 100% | belongs to Histri (plus hidden conditions) |
-| at the start of the character's turn | +1 | 100% | belongs to Histri (plus hidden conditions) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Histri (plus hidden conditions) |
 
 </details>
 
@@ -1103,13 +1103,13 @@ Appears on every character, agents included · pulls against [Deep Sleeper](/RTR
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
-| at the end of the character's turn | +1 | 2% | has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
-| at the end of the character's turn | +1 | 1% | has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
-| at the end of the character's turn | +1 | 1% | has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
-| at the end of the character's turn | +1 | 1% | has [Lively](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lively) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
-| at the end of the character's turn | +1 | 5% | has [Nervous General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nervous-general) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
-| at the end of the character's turn | +1 | 5% | has [Alone in the Dark](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#alone-in-the-dark) at level 2 or higher · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the start of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Anxious under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Lively](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lively) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · has [Nervous General](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nervous-general) · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · has [Alone in the Dark](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#alone-in-the-dark) at level 2 or higher · does not have [Vigilant Watcher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vigilant-watcher) |
 
 </details>
 

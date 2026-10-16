@@ -50,15 +50,15 @@ Massylii begins with **2 settlements** and **5,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Thugga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thugga) **(capital)** | [Tobgaxag](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tobgaxag) | large town | 3,000 | 11 buildings |
-| [Zama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Zama) | [Zama Meizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zama_Meizon) | town | 2,000 | 4 buildings |
+| [Thugga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thugga) **(capital)** | [Tobgaxag](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tobgaxag) | large town | 3,000 | 10 buildings |
+| [Zama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Zama) | [Zama Meizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zama_Meizon) | town | 2,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Thugga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tobgaxag)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Thugga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tobgaxag)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Zama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Zama), in [Zama Meizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zama_Meizon)**: [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Zama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Zama), in [Zama Meizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zama_Meizon)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

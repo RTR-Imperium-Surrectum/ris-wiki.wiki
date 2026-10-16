@@ -43,7 +43,7 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -80,8 +80,8 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -6 / -2 |
+| Mount | hetairoi horse |
+| Ground: scrub / sand / forest / snow | -4 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

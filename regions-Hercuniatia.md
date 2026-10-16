@@ -10,7 +10,7 @@
 
 **Its settlement is [Scarbantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Scarbantia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Amber ×2, Gold, Grain
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Amber ×2, Sheep ×2, Gold, Grain
 
 </div>
 
@@ -21,6 +21,7 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/amber.png" alt="" width="48"> | [**Amber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | 1 |
 

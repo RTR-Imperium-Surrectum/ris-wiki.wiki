@@ -64,7 +64,7 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -22,12 +22,12 @@ These numbers are the same for every culture.
 
 ## What it unlocks
 
-### Building levels first buildable here (76)
+### Building levels first buildable here (73)
 
-**76** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **203** building levels are available at this size.
+**73** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **198** building levels are available at this size.
 
 <details>
-<summary>The 76 levels</summary>
+<summary>The 73 levels</summary>
 
 | | Level | Chain |
 |:-:|---|---|
@@ -49,9 +49,7 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__mines_1.png" alt="" width="64"> | [**Deep Mining Complex (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines) | [Mines](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines) |
 |  | [**Drainage Pumps (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) | [Marshland Reclamation Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) |
 |  | [**Dye Works (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dyes_production) | [Dye Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dyes_production) |
-|  | [**Execution Square**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) | [Execution Square](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__market.png" alt="" width="64"> | [**Extensive Sulphur Mine (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) | [Sulphur Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sulphur_industry) |
-|  | [**Farms+2**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) | [Farms](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) |
 |  | [**Feasting Hall (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns) | [Taverns](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns) |
 |  | [**Fine Horses Exports (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer) | [Horse Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="64"> | [**Forum**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
@@ -67,7 +65,6 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_temple.png" alt="" width="64"> | [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | [Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) |
 |  | [**Lead Exports (Special exports)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-lead_industry) | [Lead Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-lead_industry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_2.png" alt="" width="64"> | [**Leatherworker (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) | [Hides Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) |
-|  | [**Library of Pergamum**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | [Academies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__academy.png" alt="" width="64"> | [**Local Mint (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint) | [Local Mint](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="64"> | [**Magistrates' Court (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | [Justice System](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
 |  | [**Managed Wetland Pastures (Adaptive husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism) | [Wetland Pastoralism (adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism) |
@@ -99,7 +96,7 @@ These numbers are the same for every culture.
 |  | [**Stone Exports (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) | [Stone Quarry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="64"> | [**Stone Wall**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
 |  | [**Subterranean Aquaducts (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) | [Qanat Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) |
-|  | [**Temple of Herakles-Melqart at Gades**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__awesome_temple.png" alt="" width="64"> | [**Temple of Herakles-Melqart at Gades**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_2.png" alt="" width="64"> | [**Textile Factory (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) | [Textile Production](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) |
 |  | [**Timber Exports (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) | [Lumber Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) |
 |  | [**Tin Exports (Special exports)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-tin_industry) | [Tin Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-tin_industry) |
@@ -122,7 +119,7 @@ These numbers are the same for every culture.
 
 ## At the campaign start
 
-At the start of the campaign **89** of the 1,305 settlements are this size, 6.8% of them. 31 of those are a faction's capital.
+At the start of the campaign **89** of the 1,307 settlements are this size, 6.8% of them. 31 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (38 factions)</summary>
@@ -175,94 +172,94 @@ At the start of the campaign **89** of the 1,305 settlements are this size, 6.8%
 
 | Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
-| [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Acragas) ★ | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas) | 5,200 | 15 |
-| [Agedincum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Agedincum) ★ | [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones) | 5,100 | 12 |
+| [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Acragas) ★ | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas) | 5,200 | 14 |
+| [Agedincum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Agedincum) ★ | [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones) | 5,100 | 11 |
 | [Alexandreia-Arachosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Arachosia) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 3,300 | 9 |
-| [Alexandreia-Ariane](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Ariane) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,800 | 12 |
-| [Alexandreia-Kaukasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Kaukasia) | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 3,200 | 12 |
-| [Alexandreia-Troas](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,600 | 14 |
-| [Amphipolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Amphipolis) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 6,000 | 14 |
-| [Antiocheia-Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Mygdonia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,500 | 12 |
-| [Antiocheia-Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,600 | 14 |
+| [Alexandreia-Ariane](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Ariane) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,800 | 10 |
+| [Alexandreia-Kaukasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Kaukasia) | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 3,200 | 11 |
+| [Alexandreia-Troas](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandreia-Troas) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,600 | 12 |
+| [Amphipolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Amphipolis) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 6,000 | 12 |
+| [Antiocheia-Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Mygdonia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,500 | 10 |
+| [Antiocheia-Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Persis) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,600 | 12 |
 | [Apollonia-Epeiros](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apollonia-Epeiros) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 5,100 | 9 |
-| [Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos) ★ | [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) | 3,600 | 12 |
-| [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Argos) ★ | [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) | 4,400 | 14 |
+| [Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos) ★ | [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) | 3,600 | 11 |
+| [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Argos) ★ | [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) | 4,400 | 13 |
 | [Aristobathra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Aristobathra) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 4,900 | 9 |
-| [Arsinoe-Krokodeilon Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arsinoe-Krokodeilon_Polis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 12 |
-| [Arvernium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arvernium) ★ | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) | 6,100 | 13 |
-| [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asta) ★ | [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta) | 6,000 | 15 |
-| [Athribis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Athribis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,800 | 12 |
-| [Baktra-Zariaspa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Baktra-Zariaspa) ★ | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 4,400 | 15 |
-| [Baktrias Basileion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Baktrias_Basileion) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 2,900 | 11 |
-| [Bononia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bononia) ★ | [Cisalpine Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cisalpine_boii) | 6,800 | 13 |
-| [Boubastis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Boubastis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,100 | 12 |
-| [Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava) ★ | [Buri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-buri) | 5,600 | 12 |
-| [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Capua) ★ | [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) | 9,000 | 15 |
-| [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carmo) ★ | [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo) | 6,400 | 13 |
-| [Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo) ★ | [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) | 5,600 | 12 |
-| [Corinth](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Corinth) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 7,500 | 15 |
+| [Arsinoe-Krokodeilon Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arsinoe-Krokodeilon_Polis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 11 |
+| [Arvernium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arvernium) ★ | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) | 6,100 | 12 |
+| [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asta) ★ | [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta) | 6,000 | 14 |
+| [Athribis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Athribis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,800 | 11 |
+| [Baktra-Zariaspa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Baktra-Zariaspa) ★ | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 4,400 | 13 |
+| [Baktrias Basileion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Baktrias_Basileion) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 2,900 | 10 |
+| [Bononia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bononia) ★ | [Cisalpine Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cisalpine_boii) | 6,800 | 12 |
+| [Boubastis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Boubastis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,100 | 11 |
+| [Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava) ★ | [Buri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-buri) | 5,600 | 11 |
+| [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Capua) ★ | [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) | 9,000 | 14 |
+| [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carmo) ★ | [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo) | 6,400 | 12 |
+| [Castulo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castulo) ★ | [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) | 5,600 | 11 |
+| [Corinth](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Corinth) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 7,500 | 13 |
 | [Cuphe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cuphe) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 4,800 | 7 |
-| [Damascus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Damascus) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,400 | 12 |
-| [Darapsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Darapsa) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 2,400 | 13 |
+| [Damascus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Damascus) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,400 | 11 |
+| [Darapsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Darapsa) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 2,400 | 12 |
 | [Durocortorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Durocortorum) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 6,200 | 9 |
-| [Ebusus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ebusus) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 4,800 | 14 |
-| [Ekbatana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ekbatana) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,500 | 15 |
-| [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades) ★ | [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | 7,800 | 13 |
-| [Gaza](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gaza) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,600 | 11 |
-| [Hadrumetum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hadrumetum) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6,400 | 15 |
-| [Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Halikarnassos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,500 | 14 |
-| [Hekatompylos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hekatompylos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,800 | 12 |
-| [Herakleia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Herakleia-Pontos) ★ | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) | 6,200 | 12 |
-| [Hermou Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hermou_Polis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 6,400 | 14 |
-| [Jerusalem](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Jerusalem) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 7,000 | 12 |
-| [Kallatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kallatis) ★ | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | 4,200 | 12 |
-| [Kassandreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kassandreia) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,200 | 14 |
-| [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
-| [Kyzikos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyzikos) ★ | [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) | 4,500 | 14 |
-| [Lampsakos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lampsakos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,600 | 14 |
-| [Laodikeia-Paralos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Laodikeia-Paralos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,000 | 13 |
-| [Larissa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Larissa) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,100 | 15 |
-| [Lilybaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lilybaion) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6,000 | 14 |
-| [Lysimacheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lysimacheia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,300 | 15 |
-| [Marib](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marib) ★ | [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) | 5,800 | 13 |
-| [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Massalia) ★ | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) | 6,200 | 13 |
-| [Mediolanum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mediolanum) ★ | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | 6,400 | 13 |
-| [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Megalopolis) ★ | [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) | 4,400 | 13 |
-| [Mendes-Thmouis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,400 | 11 |
-| [Mytilene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
-| [Nagara-Nysa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 2,100 | 13 |
-| [Napata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Napata) | [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 3,000 | 12 |
+| [Ebusus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ebusus) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 4,800 | 13 |
+| [Ekbatana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ekbatana) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,500 | 13 |
+| [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades) ★ | [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | 7,800 | 12 |
+| [Gaza](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gaza) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,600 | 10 |
+| [Hadrumetum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hadrumetum) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6,400 | 13 |
+| [Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Halikarnassos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,500 | 13 |
+| [Hekatompylos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hekatompylos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,800 | 10 |
+| [Herakleia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Herakleia-Pontos) ★ | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) | 6,200 | 11 |
+| [Hermou Polis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hermou_Polis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 6,400 | 12 |
+| [Jerusalem](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Jerusalem) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 7,000 | 11 |
+| [Kallatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kallatis) ★ | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | 4,200 | 11 |
+| [Kassandreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kassandreia) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,200 | 13 |
+| [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 12 |
+| [Kyzikos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyzikos) ★ | [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) | 4,500 | 13 |
+| [Lampsakos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lampsakos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,600 | 13 |
+| [Laodikeia-Paralos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Laodikeia-Paralos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,000 | 12 |
+| [Larissa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Larissa) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,100 | 14 |
+| [Lilybaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lilybaion) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6,000 | 12 |
+| [Lysimacheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lysimacheia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,300 | 13 |
+| [Marib](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marib) ★ | [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) | 5,800 | 12 |
+| [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Massalia) ★ | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) | 6,200 | 12 |
+| [Mediolanum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mediolanum) ★ | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | 6,400 | 12 |
+| [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Megalopolis) ★ | [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) | 4,400 | 12 |
+| [Mendes-Thmouis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,400 | 10 |
+| [Mytilene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 12 |
+| [Nagara-Nysa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 2,100 | 12 |
+| [Napata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Napata) | [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 3,000 | 10 |
 | [Narbo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Narbo) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 6,100 | 10 |
-| [Nemausus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia) | 6,000 | 13 |
-| [Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) | 6,900 | 12 |
-| [Oxyrhynchos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oxyrhynchos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,600 | 15 |
-| [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pantikapaion) ★ | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | 5,000 | 14 |
-| [Paphos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Paphos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,900 | 13 |
+| [Nemausus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia) | 6,000 | 12 |
+| [Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) | 6,900 | 11 |
+| [Oxyrhynchos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oxyrhynchos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 4,600 | 13 |
+| [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pantikapaion) ★ | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | 5,000 | 13 |
+| [Paphos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Paphos) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,900 | 12 |
 | [Patala](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patala) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 6,700 | 10 |
-| [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pella) ★ | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,100 | 16 |
-| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon) ★ | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | 4,800 | 15 |
-| [Persepolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Persepolis) ★ | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | 3,200 | 14 |
-| [Pimprama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pimprama) | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 8,000 | 12 |
-| [Prophthasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Prophthasia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 2,600 | 11 |
-| [Ptolemais-Hermeiou](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ptolemais-Hermeiou) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 13 |
-| [Ptolemais-Kyrenaike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ptolemais-Kyrenaike) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 4,000 | 14 |
-| [Salamis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salamis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,600 | 16 |
-| [Seleukeia-Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seleukeia-Pieria) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,600 | 15 |
-| [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sidon) ★ | [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) | 6,400 | 12 |
-| [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope) ★ | [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) | 6,800 | 12 |
-| [Sirynx-Tambrax](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sirynx-Tambrax) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,100 | 14 |
-| [Sittake](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sittake) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 1,800 | 11 |
-| [Smyrna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,900 | 13 |
-| [Soloi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Soloi) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,800 | 13 |
-| [Tarentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tarentum) ★ | [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) | 6,400 | 15 |
-| [Tarsos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tarsos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,000 | 15 |
+| [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pella) ★ | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,100 | 15 |
+| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon) ★ | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | 4,800 | 14 |
+| [Persepolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Persepolis) ★ | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | 3,200 | 13 |
+| [Pimprama](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pimprama) | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 8,000 | 10 |
+| [Prophthasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Prophthasia) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 2,600 | 9 |
+| [Ptolemais-Hermeiou](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ptolemais-Hermeiou) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,000 | 12 |
+| [Ptolemais-Kyrenaike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ptolemais-Kyrenaike) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 4,000 | 13 |
+| [Salamis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salamis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,600 | 14 |
+| [Seleukeia-Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seleukeia-Pieria) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,600 | 14 |
+| [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sidon) ★ | [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) | 6,400 | 11 |
+| [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope) ★ | [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) | 6,800 | 11 |
+| [Sirynx-Tambrax](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sirynx-Tambrax) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 4,100 | 12 |
+| [Sittake](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sittake) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 1,800 | 9 |
+| [Smyrna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Smyrna) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,900 | 12 |
+| [Soloi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Soloi) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 2,800 | 12 |
+| [Tarentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tarentum) ★ | [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) | 6,400 | 14 |
+| [Tarsos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tarsos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,000 | 13 |
 | [Tegea](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tegea) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 2,800 | 6 |
-| [The Road to Methora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-The_Road_to_Methora) | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 9,500 | 13 |
-| [The Road to Palibothra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-The_Road_to_Palibothra) ★ | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 11,000 | 13 |
-| [Thebes-Megale Diospolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,200 | 16 |
-| [Thessalonike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thessalonike) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,400 | 15 |
-| [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyre) ★ | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | 6,000 | 14 |
-| [Utica](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Utica) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 5,900 | 14 |
+| [The Road to Methora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-The_Road_to_Methora) | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 9,500 | 12 |
+| [The Road to Palibothra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-The_Road_to_Palibothra) ★ | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 11,000 | 12 |
+| [Thebes-Megale Diospolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thebes-Megale_Diospolis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 8,200 | 14 |
+| [Thessalonike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thessalonike) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 4,400 | 14 |
+| [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyre) ★ | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | 6,000 | 13 |
+| [Utica](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Utica) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 5,900 | 13 |
 | [Venellium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venellium) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 6,100 | 7 |
 
 </details>

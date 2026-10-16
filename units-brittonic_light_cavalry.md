@@ -21,7 +21,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -60,7 +60,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

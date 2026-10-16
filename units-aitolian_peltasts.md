@@ -40,7 +40,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,407 dn | `█·········` 14% |
+| Recruitment cost | 1,407 dn | `█·········` 13% |
 | Upkeep per turn | 515 dn | `██········` 23% |
 | Turns to recruit | 3 |  |
 

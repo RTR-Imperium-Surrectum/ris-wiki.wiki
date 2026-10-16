@@ -59,7 +59,7 @@ Appears on admirals.
 |---|---|---:|---|
 | after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
 | after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
 | when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
 
 </details>
@@ -81,7 +81,7 @@ Appears on admirals.
 |---|---|---:|---|
 | after a battle | +1 | 15% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
 | after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
 | when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
 
 </details>
@@ -101,7 +101,7 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
 | when selected | loses 1 | 100% | has [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) |
 | after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
 | after a battle | +1 | 7% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
@@ -206,7 +206,7 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 20% | is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 · does not have [Emergency Repairs Needed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
+| at the start of the character's turn | +1 | 5% | does not belong to Free Peoples · is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 · does not have [Emergency Repairs Needed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
 | when selected | +1 | 100% | is an admiral · has [Emergency Repairs Needed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
 
 </details>
@@ -342,7 +342,7 @@ Appears on admirals · at most **2** characters may hold it.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · belongs to Carthage · does not have [Hired Slaves](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 |
-| at the end of the character's turn | loses 1 | 100% | is an admiral · belongs to Carthage |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Carthage |
 
 </details>
 
@@ -420,7 +420,7 @@ Retinue whose arrival is tied to this trait: [Crew Specialist](/RTR-Imperium-Sur
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
 | when the admiral is appointed | +1 | 100% | is an admiral |
 | after a battle | +1 | 100% | is an admiral · has less than level 5 of [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) · won the battle |
 
@@ -461,7 +461,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Massalia · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -537,7 +537,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Athens · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Athenians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-athenians) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Athens · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Athenians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-athenians) |
 
 </details>
 
@@ -556,7 +556,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Carthage · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Carthaginian fleet](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-carthaginian-fleet) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Carthage · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Carthaginian fleet](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-carthaginian-fleet) |
 
 </details>
 
@@ -575,7 +575,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Chrysaorian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Chrysaorians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-chrysaorians) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Chrysaorian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Chrysaorians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-chrysaorians) |
 
 </details>
 
@@ -594,7 +594,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Lycian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Lycians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-lycians) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Lycian League · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Lycians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-lycians) |
 
 </details>
 
@@ -613,7 +613,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Antigonid Kingdom · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Makedonians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-makedonians) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Antigonid Kingdom · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Makedonians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-makedonians) |
 
 </details>
 
@@ -632,7 +632,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Ptolemaic Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Ptolemaics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-ptolemaics) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Ptolemaic Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Ptolemaics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-ptolemaics) |
 
 </details>
 
@@ -651,7 +651,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Rhodes · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Rhodians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-rhodians) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Rhodes · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Rhodians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-rhodians) |
 
 </details>
 
@@ -670,7 +670,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Seleucid Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Seleukids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-seleukids) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Seleucid Empire · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Seleukids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-seleukids) |
 
 </details>
 
@@ -689,7 +689,7 @@ Appears on admirals · at most **1** character may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Syracuse · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Syracusans](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-syracusans) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is an admiral · belongs to Syracuse · has [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Syracusans](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#nauarchos-of-the-syracusans) |
 
 </details>
 
@@ -731,31 +731,31 @@ Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cann
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +5 | 100% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the start of the character's turn | +1 | 50% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the start of the character's turn | +1 | 25% | is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | +4 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
-| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
-| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
-| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
-| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
+| at the start of the character's turn | +5 | 100% | does not belong to Free Peoples · is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 25% | does not belong to Free Peoples · is an admiral · does not have [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | +4 | 100% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +2 | 100% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +2 | 100% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · over 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
 | when selected | +5 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
 | when selected | +3 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
 | when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
 | when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
 | when selected | +1 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
 | at the end of the character's turn | loses 1 | 100% | in his own faction's lands · under 60% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
-| at the end of the character's turn | loses 1 | 50% | in his own faction's lands · under 40% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
-| at the end of the character's turn | loses 1 | 20% | outside his own faction's lands · under 50% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher |
-| at the end of the character's turn | +1 | 40% | outside his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | loses 1 | 40% | in his own faction's lands · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
-| at the end of the character's turn | loses 1 | 20% | in his own faction's lands · is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 |
+| at the end of the character's turn | loses 1 | 30% | in his own faction's lands · under 40% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher |
+| at the end of the character's turn | loses 1 | 15% | does not belong to Free Peoples · outside his own faction's lands · under 50% of his movement left · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher |
+| at the end of the character's turn | +1 | 40% | does not belong to Free Peoples · outside his own faction's lands · is an admiral · has less than level 4 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | loses 1 | 20% | in his own faction's lands · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | loses 1 | 10% | in his own faction's lands · is an admiral · has [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 |
 | when the admiral is appointed | +6 | 100% | is an admiral |
 | when the admiral is appointed | +1 | 75% | is an admiral |
 | when the admiral is appointed | +1 | 20% | is an admiral |
@@ -816,7 +816,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Carthage · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -905,7 +905,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Rhodes · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 4 or 5 |
 
 </details>
 
@@ -1046,7 +1046,7 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/RTR-Imperium
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 10% | in his own faction's lands · is an admiral · has less than level 3 of [Out of Supplies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#out-of-supplies) |
-| at the end of the character's turn | +1 | 50% | is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | +1 | 50% | does not belong to Free Peoples · is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
 | after a battle | +1 | 100% | is an admiral · did not win the battle · battle odds above 1.2 (his strength against the enemy's) |
 
 </details>
@@ -1101,7 +1101,7 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Ships Damaged by Storm](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
 | at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 4 of [Good Sailor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
 | at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · has less than level 3 of [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance |
 
@@ -1231,7 +1231,7 @@ Appears on admirals · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is an admiral · has [Unpaid Crew](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · has [Unpaid Crew](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
 | at the end of the character's turn | +1 | 1% | in his own faction's lands · is an admiral · does not have [Unpaid Crew](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 |
 
 </details>

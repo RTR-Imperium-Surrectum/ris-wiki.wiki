@@ -31,7 +31,7 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 14 | `████████··` 78% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |

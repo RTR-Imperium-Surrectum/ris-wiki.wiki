@@ -38,12 +38,12 @@ Crobyzi begins with **1 settlement** and **2,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kapidaua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kapidaua) **(capital)** | [Krobyzia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Krobyzia) | large town | 2,700 | 10 buildings |
+| [Kapidaua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kapidaua) **(capital)** | [Krobyzia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Krobyzia) | large town | 2,700 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kapidaua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Krobyzia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Kapidaua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Krobyzia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 

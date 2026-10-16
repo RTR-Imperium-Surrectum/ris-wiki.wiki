@@ -22,12 +22,12 @@ These numbers are the same for every culture.
 
 ## What it unlocks
 
-### Building levels first buildable here (47)
+### Building levels first buildable here (45)
 
-**47** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **250** building levels are available at this size.
+**45** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **243** building levels are available at this size.
 
 <details>
-<summary>The 47 levels</summary>
+<summary>The 45 levels</summary>
 
 | | Level | Chain |
 |:-:|---|---|
@@ -42,7 +42,6 @@ These numbers are the same for every culture.
 |  | [**Crop Rotation (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming) | [Rainfed Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dockyard.png" alt="" width="64"> | [**Dockyard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
 |  | [**Dye Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dyes_production) | [Dye Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dyes_production) |
-|  | [**Farms+3**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) | [Farms](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) |
 |  | [**Fine Pottery Factory (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-pottery_production) | [Pottery Production](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-pottery_production) |
 |  | [**Foundry (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | [Weaponsmiths](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) |
 |  | [**Garum Factory (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish) | [Fish Salting Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish) |
@@ -70,7 +69,6 @@ These numbers are the same for every culture.
 |  | [**Parchment Maker (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) | [Hides Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry) |
 |  | [**Purple Dye Factory (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production) | [Purple Dye Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production) |
 |  | [**River Diversion Dyke (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) | [Marshland Reclamation Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) |
-|  | [**Secret Police HQ**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) | [Execution Square](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) |
 |  | [**Silk Market (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-silk_trader) | [Silk Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-silk_trader) |
 |  | [**Slave Trading Hub (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) | [Slave Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) |
 |  | [**Spices Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-spices_trading) | [Spices Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-spices_trading) |
@@ -91,7 +89,7 @@ These numbers are the same for every culture.
 
 ## At the campaign start
 
-At the start of the campaign **15** of the 1,305 settlements are this size, 1.1% of them. 5 of those are a faction's capital.
+At the start of the campaign **15** of the 1,307 settlements are this size, 1.1% of them. 5 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (9 factions)</summary>
@@ -115,21 +113,21 @@ At the start of the campaign **15** of the 1,305 settlements are this size, 1.1%
 
 | Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
-| [Antiocheia-Margiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,500 | 14 |
-| [Apameia-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apameia-Syria) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,600 | 13 |
-| [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Athens) ★ | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) | 9,500 | 16 |
-| [Babylon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,400 | 15 |
-| [Ephesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ephesos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 10,000 | 16 |
-| [Kyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyrene) ★ | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 7,400 | 16 |
-| [Marakanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marakanda) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 7,300 | 15 |
-| [Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 13,000 | 16 |
-| [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhodes) ★ | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) | 8,600 | 13 |
-| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rome) ★ | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 12,500 | 16 |
-| [Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sardis) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 11,000 | 13 |
-| [Susa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susa) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 8,500 | 16 |
-| [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Syracuse) ★ | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | 11,000 | 18 |
+| [Antiocheia-Margiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Margiane) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,500 | 12 |
+| [Apameia-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apameia-Syria) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,600 | 12 |
+| [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Athens) ★ | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) | 9,500 | 15 |
+| [Babylon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Babylon) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 6,400 | 14 |
+| [Ephesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ephesos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 10,000 | 15 |
+| [Kyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyrene) ★ | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 7,400 | 15 |
+| [Marakanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marakanda) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 7,300 | 13 |
+| [Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 13,000 | 14 |
+| [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhodes) ★ | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) | 8,600 | 12 |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rome) ★ | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 12,500 | 15 |
+| [Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sardis) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 11,000 | 11 |
+| [Susa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susa) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 8,500 | 14 |
+| [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Syracuse) ★ | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | 11,000 | 17 |
 | [Taxila](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Taxila) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 8,300 | 12 |
-| [Uruk](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uruk) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,500 | 14 |
+| [Uruk](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uruk) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 5,500 | 13 |
 
 </details>
 

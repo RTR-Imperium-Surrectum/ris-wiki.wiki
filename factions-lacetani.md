@@ -38,12 +38,12 @@ Lacetani begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Iesso](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iesso) **(capital)** | [Lacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lacetania) | large town | 2,400 | 11 buildings |
+| [Iesso](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iesso) **(capital)** | [Lacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lacetania) | large town | 2,400 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Iesso](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iesso), in [Lacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lacetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Iesso](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iesso), in [Lacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lacetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

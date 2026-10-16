@@ -38,12 +38,12 @@ Apuani begins with **1 settlement** and **2,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Apua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apua) **(capital)** | [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania) | large town | 2,800 | 10 buildings |
+| [Apua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apua) **(capital)** | [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania) | large town | 2,800 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Apua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apua), in [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Apua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Apua), in [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

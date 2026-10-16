@@ -17,7 +17,7 @@
 It fires when **any one** of these holds:
 
 - the conditions below are met
-- the faction is [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) (not [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage)) and it is turn 122 (240 BC) or later
+- the faction is [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) (not [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage)) and it is turn 242 (210 BC) or later
 
 At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
 
@@ -31,7 +31,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [African Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-african_infantry) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
-| [Carthaginian Lonchophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
+| [African Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-african_infantry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Carthaginian Lonchophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

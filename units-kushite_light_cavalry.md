@@ -17,7 +17,7 @@
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -56,7 +56,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

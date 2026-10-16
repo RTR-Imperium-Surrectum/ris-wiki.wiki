@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Mysian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_archers) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_javelineers) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_archers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Mysian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_javelineers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

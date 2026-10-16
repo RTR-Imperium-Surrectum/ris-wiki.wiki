@@ -23,15 +23,15 @@ It fires when the conditions below are met.
 For 2 turns, counted at the start of each turn, all of these hold:
 
 - at some point, checked at the end of a faction's turn, all of these hold:
-  - it is turn 120 (241 BC) or later
-  - [The Gracchan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has happened
+  - it is turn 240 (211 BC) or later
+  - `italic_gracchi` = 1
   - at least 20 of these buildings stand in settlements held by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii): **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony** or **Large Colony**
   - a 35% chance each time it is checked
 - the faction [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) has been destroyed
 
 The game checks this at the end of every round.
 
-Comes after: [The Gracchan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform), [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
+Comes after: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 
@@ -39,8 +39,8 @@ Comes after: [The Gracchan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reform
 
 | Unit | Who can raise it |
 |---|---|
-| [Legionary Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legionary_cohort) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Leves Armaturae](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_leves_armaturae) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Legionary Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legionary_cohort) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Leves Armaturae](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_leves_armaturae) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -60,13 +60,13 @@ Comes after: [The Gracchan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reform
 
 | Unit | Who can raise it |
 |---|---|
-| [Equites (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_equites) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Hastati (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_hastati) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Principes (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_principes) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Socii Cavalry Extraordinarii](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_cavalry_ext) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Socii Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_cohort) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Socii Extraordinarii](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_extraordinarii) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Triarii (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_triarii) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Velites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_velite_remastered) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Equites (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_equites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Hastati (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_hastati) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Principes (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_principes) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Socii Cavalry Extraordinarii](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_cavalry_ext) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Socii Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_cohort) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Socii Extraordinarii](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_socii_extraordinarii) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Triarii (Polybian)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_polybian_triarii) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Velites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_velite_remastered) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

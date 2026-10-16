@@ -31,14 +31,14 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 27 | `████······` 35% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 402 dn | `██········` 15% |
+| Upkeep per turn | 403 dn | `██········` 15% |
 
 </div>
 
@@ -46,7 +46,7 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 4 |
+| Attack | 11 | 3 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -59,9 +59,9 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
+| Total | 28 | — |
 | Armour | 10 | — |
-| Defence skill | 15 | — |
+| Defence skill | 16 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -69,8 +69,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / -1 / 6 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

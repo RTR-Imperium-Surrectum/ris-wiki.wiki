@@ -26,7 +26,7 @@ The sling was a common missile weapon used throughout the Celtic world. While Ga
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ The sling was a common missile weapon used throughout the Celtic world. While Ga
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 
@@ -101,10 +101,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Galatian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23f9e5c3fc5c.webp)
+![Where Galatian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

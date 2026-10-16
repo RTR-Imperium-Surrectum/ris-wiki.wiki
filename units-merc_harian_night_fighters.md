@@ -21,7 +21,7 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 29 | `████······` 40% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
@@ -59,7 +59,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

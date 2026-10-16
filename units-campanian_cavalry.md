@@ -15,7 +15,7 @@
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
@@ -56,7 +56,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

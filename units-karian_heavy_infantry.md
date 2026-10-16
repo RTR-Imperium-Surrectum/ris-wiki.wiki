@@ -29,7 +29,7 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

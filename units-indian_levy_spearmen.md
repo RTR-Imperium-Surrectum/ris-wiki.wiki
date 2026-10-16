@@ -17,7 +17,7 @@
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
@@ -55,7 +55,7 @@
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

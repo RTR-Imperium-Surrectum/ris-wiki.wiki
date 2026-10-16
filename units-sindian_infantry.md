@@ -37,13 +37,13 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,564 dn | `██········` 21% |
-| Upkeep per turn | 544 dn | `███·······` 27% |
+| Upkeep per turn | 544 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>

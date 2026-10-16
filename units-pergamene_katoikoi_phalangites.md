@@ -19,7 +19,7 @@ Before the Peace of Apameia in 188 BC the military power of the Attalid kingdom 
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 19 | `█████████·` 92% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 3 | `████······` 37% |
@@ -56,7 +56,7 @@ Before the Peace of Apameia in 188 BC the military power of the Attalid kingdom 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

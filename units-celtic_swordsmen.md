@@ -21,7 +21,7 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -104,7 +104,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Sword Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f53577034b5e.webp)
+![Where Sword Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
 
 | Zone | Provinces |
 |---|---:|

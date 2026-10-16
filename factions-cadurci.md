@@ -38,12 +38,12 @@ Cadurci begins with **1 settlement** and **2,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Uxellodunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uxellodunum) **(capital)** | [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia) | large town | 2,800 | 10 buildings |
+| [Uxellodunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uxellodunum) **(capital)** | [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia) | large town | 2,800 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Uxellodunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uxellodunum), in [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Uxellodunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Uxellodunum), in [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

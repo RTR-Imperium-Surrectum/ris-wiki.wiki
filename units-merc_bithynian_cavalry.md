@@ -31,9 +31,9 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 24 | `████████··` 81% |
-| Defence | 29 | `████······` 40% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -72,7 +72,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

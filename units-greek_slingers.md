@@ -26,7 +26,7 @@ Commoners who eked out a living as farmers and pastoralists were typically skill
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ Commoners who eked out a living as farmers and pastoralists were typically skill
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

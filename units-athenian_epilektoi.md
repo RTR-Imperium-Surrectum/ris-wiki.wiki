@@ -26,7 +26,7 @@ The Epilektoi were small in number (possibly only 1000 men), but permanently kep
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,149 dn | `██████····` 55% |
+| Recruitment cost | 2,149 dn | `██████····` 56% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 

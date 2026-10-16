@@ -31,7 +31,7 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | Charge bonus | 11 | `████······` 38% |
 | Defence | 35 | `██████····` 57% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
@@ -66,7 +66,7 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

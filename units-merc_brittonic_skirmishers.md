@@ -21,9 +21,9 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 19 | `██········` 17% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 19 | — |
+| Total | 20 | — |
 | Armour | 1 | — |
-| Defence skill | 14 | — |
+| Defence skill | 15 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

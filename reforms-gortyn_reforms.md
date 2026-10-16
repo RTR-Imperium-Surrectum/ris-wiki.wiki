@@ -28,10 +28,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Gortynian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
-| [Gortynian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_general_late) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
-| [Gortynian Hippeis (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_hippeis_late) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
-| [Gortynian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_thureophoroi) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Gortynian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_general_late) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Gortynian Hippeis (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_hippeis_late) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Gortynian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -44,7 +44,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Gortynian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_general) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
-| [Gortynian Hippeis](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_hippeis) | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Gortynian Hippeis](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gortynian_hippeis) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -19,7 +19,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | Men per unit | 32 | `██········` 23% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 17 | `██████████` 96% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
@@ -59,7 +59,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

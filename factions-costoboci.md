@@ -38,18 +38,18 @@ Costoboci begins with **3 settlements** and **5,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Vibantarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vibantarium) **(capital)** | [Coisstobocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia) | large town | 2,000 | 9 buildings |
-| [Patridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patridava) | [Coisstobocia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) | town | 1,900 | 3 buildings |
-| [Coisstobocum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Coisstobocum) | [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana) | town | 1,600 | 3 buildings |
+| [Vibantarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vibantarium) **(capital)** | [Coisstobocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia) | large town | 2,000 | 8 buildings |
+| [Patridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patridava) | [Coisstobocia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) | town | 1,900 | 2 buildings |
+| [Coisstobocum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Coisstobocum) | [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana) | town | 1,600 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vibantarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Vibantarium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Patridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patridava), in [Coisstobocia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Patridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patridava), in [Coisstobocia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Coisstobocum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Coisstobocum), in [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Coisstobocum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Coisstobocum), in [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

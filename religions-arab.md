@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Arab group. Held in **83** of 1,305 regions · its people live in **83** · the state belief of **10** factions
+Part of the Arab group. Held in **83** of 1,307 regions · its people live in **83** · the state belief of **10** factions
 
 
 ## Where it is on the map
 
-**83** of the 1,305 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**83** of the 1,307 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|

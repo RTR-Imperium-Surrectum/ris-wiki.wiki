@@ -59,7 +59,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -87,7 +88,7 @@ offered by **7 pools** covering **61 regions**, at **3,445 dn** to hire and **0 
 
 **Mercenary pools:** [Gothic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gothic) · [Hermiones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hermiones) · [Inguaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-inguaeones) · [Istuaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-istuaeones) · [Nordic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-nordic) · [Peucini](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-peucini) · [Przeworsk](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-przeworsk)
 
-![Where Mercenary Freemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ec23c3846df1.webp)
+![Where Mercenary Freemen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-96926d3dd8cf.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 

@@ -68,7 +68,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

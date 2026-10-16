@@ -27,9 +27,9 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 21 | `████████··` 76% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -68,7 +68,7 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

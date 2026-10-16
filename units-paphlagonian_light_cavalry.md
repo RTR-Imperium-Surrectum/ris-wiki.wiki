@@ -27,7 +27,7 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 25 | `████████··` 82% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -64,7 +64,7 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -6 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -38,12 +38,12 @@ Cius begins with **1 settlement** and **3,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kios) **(capital)** | [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) | large town | 3,600 | 11 buildings |
+| [Kios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kios) **(capital)** | [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) | large town | 3,600 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Kios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

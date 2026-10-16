@@ -22,10 +22,10 @@
 
 ## Where it is found
 
-**283** sites on the map, 465 in total quantity, across **283** regions.
+**282** sites on the map, 464 in total quantity, across **282** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (112 factions)</summary>
+<summary>Who holds those regions at the campaign start (111 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -57,7 +57,6 @@
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | 1 |
 | [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui) | 1 |
 | [Allobroges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-allobroges) | 1 |
-| [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) | 1 |
 | [Aorsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aorsi) | 1 |
 | [Apuani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-apuani) | 1 |
 | [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei) | 1 |
@@ -145,7 +144,7 @@
 </details>
 
 <details>
-<summary>Every region that has it (283)</summary>
+<summary>Every region that has it (282)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -306,7 +305,6 @@
 | [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) | 1 | [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) |
 | [Albocensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albocensia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Allobrogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Allobrogia) | 1 | [Allobroges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-allobroges) |
-| [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Anatolike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Skythia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Angrivaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Angrivaria) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Anthemousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anthemousia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |

@@ -38,7 +38,7 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,149 dn | `██████····` 55% |
+| Recruitment cost | 2,149 dn | `██████····` 56% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 

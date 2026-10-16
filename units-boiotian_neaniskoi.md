@@ -19,7 +19,7 @@ These young men make up for their lack of experience with their enthusiasm and l
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
@@ -59,7 +59,7 @@ These young men make up for their lack of experience with their enthusiasm and l
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

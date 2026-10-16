@@ -38,12 +38,12 @@ Breuni begins with **1 settlement** and **3,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Veldidena](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Veldidena) **(capital)** | [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia) | large town | 3,500 | 9 buildings |
+| [Veldidena](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Veldidena) **(capital)** | [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia) | large town | 3,500 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Veldidena](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Veldidena), in [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Veldidena](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Veldidena), in [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

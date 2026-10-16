@@ -32,8 +32,8 @@ There are, nonetheless, a few mentions that indicate the sling being used in war
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 933 dn | `█·········` 3% |
-| Upkeep per turn | 341 dn | `█·········` 10% |
+| Recruitment cost | 934 dn | `█·········` 3% |
+| Upkeep per turn | 342 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,7 +48,7 @@ There are, nonetheless, a few mentions that indicate the sling being used in war
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

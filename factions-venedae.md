@@ -38,12 +38,12 @@ Venedae begins with **1 settlement** and **2,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Venedium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venedium) **(capital)** | [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia) | large town | 2,300 | 11 buildings |
+| [Venedium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venedium) **(capital)** | [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia) | large town | 2,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Venedium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venedium), in [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Venedium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venedium), in [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

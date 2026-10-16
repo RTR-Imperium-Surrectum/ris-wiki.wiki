@@ -27,7 +27,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 20 | `███████···` 74% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 2 | `███·······` 25% |
@@ -68,7 +68,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

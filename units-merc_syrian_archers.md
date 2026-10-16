@@ -21,7 +21,7 @@ These excellent archers come originally from Syria which has been famous for its
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |

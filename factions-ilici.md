@@ -38,12 +38,12 @@ Ilici begins with **1 settlement** and **3,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ilici) **(capital)** | [Contestania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Meridionalis) | large town | 3,000 | 12 buildings |
+| [Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ilici) **(capital)** | [Contestania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Meridionalis) | large town | 3,000 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ilici), in [Contestania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Meridionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ilici), in [Contestania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Meridionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

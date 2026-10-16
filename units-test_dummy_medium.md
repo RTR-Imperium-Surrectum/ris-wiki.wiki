@@ -19,7 +19,7 @@ Immobile unit used as target practice for tests
 | Charge bonus | 11 | `████······` 38% |
 | Defence | 36 | `██████····` 61% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

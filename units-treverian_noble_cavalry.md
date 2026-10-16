@@ -19,7 +19,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 5 | `██████····` 57% |
@@ -60,7 +60,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -105,7 +105,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f53577034b5e.webp)
+![Where Celtic Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
 
 | Zone | Provinces |
 |---|---:|

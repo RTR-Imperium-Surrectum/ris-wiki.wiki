@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 50 (258 BC) or later and at least 5 settlements have been captured by [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia).
+It fires when it is turn 100 (246 BC) or later and at least 5 settlements have been captured by [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia).
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian Heavy Skirmisher Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian Heavy Skirmisher Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

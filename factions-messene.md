@@ -48,12 +48,12 @@ Messene begins with **1 settlement** and **3,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messene) **(capital)** | [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia) | large town | 3,800 | 13 buildings |
+| [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messene) **(capital)** | [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia) | large town | 3,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messene), in [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messene), in [Messenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Messenia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

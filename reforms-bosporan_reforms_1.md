@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

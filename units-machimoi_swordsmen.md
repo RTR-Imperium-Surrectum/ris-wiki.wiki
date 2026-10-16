@@ -33,7 +33,7 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 41 | `████████··` 76% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

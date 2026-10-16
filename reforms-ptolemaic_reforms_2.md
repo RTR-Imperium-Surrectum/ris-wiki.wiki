@@ -24,7 +24,7 @@ Comes after: [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | Unit | Who can raise it |
 |---|---|
-| [Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Machimoi Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Machimoi Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_swordsmen) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

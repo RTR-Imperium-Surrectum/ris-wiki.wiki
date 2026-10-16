@@ -37,15 +37,15 @@ Musulamii begins with **2 settlements** and **3,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum) **(capital)** | [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | large town | 2,000 | 9 buildings |
-| [Miglis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Miglis) | [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | town | 1,900 | 5 buildings |
+| [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum) **(capital)** | [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | large town | 2,000 | 8 buildings |
+| [Miglis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Miglis) | [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | town | 1,900 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Miglis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Date Palm Plantation (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation)
+**[Miglis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Date Palm Plantation (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation)
 
 </details>
 

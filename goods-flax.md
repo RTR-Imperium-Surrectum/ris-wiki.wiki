@@ -139,7 +139,7 @@
 | [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna) | 2 | [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) |
 | [Venetia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venetia_Orientalis) | 2 | [Veneti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti) |
 | [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) | 1 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) |
-| [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
+| [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Arevacia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arevacia_Septentrionalis) | 1 | [Arevaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arevaci) |
 | [Artabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Artabria) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis) | 1 | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) |

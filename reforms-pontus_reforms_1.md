@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Galato-Pontic Epibatai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galato_pontic_epibatai) | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
+| [Galato-Pontic Epibatai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galato_pontic_epibatai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

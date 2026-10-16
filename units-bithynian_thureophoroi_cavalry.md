@@ -35,9 +35,9 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `███████···` 72% |
 | Charge bonus | 21 | `████████··` 76% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
@@ -76,7 +76,7 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

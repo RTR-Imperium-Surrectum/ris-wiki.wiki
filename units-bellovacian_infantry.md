@@ -59,7 +59,7 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -104,12 +104,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Spearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d1644676bc66.webp)
+![Where Celtic Spearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7f3a92eb46e3.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Belgic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

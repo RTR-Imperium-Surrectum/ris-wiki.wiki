@@ -27,15 +27,15 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 26 | `███·······` 31% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,313 dn | `█·········` 10% |
-| Upkeep per turn | 481 dn | `██········` 19% |
+| Recruitment cost | 1,319 dn | `█·········` 10% |
+| Upkeep per turn | 483 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 4 |
+| Attack | 8 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -56,9 +56,9 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 24 | — |
+| Total | 26 | — |
 | Armour | 8 | — |
-| Defence skill | 16 | — |
+| Defence skill | 18 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -66,8 +66,8 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

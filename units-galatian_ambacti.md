@@ -21,7 +21,7 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

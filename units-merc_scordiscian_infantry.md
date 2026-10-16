@@ -21,7 +21,7 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 72% |
 | Charge bonus | 16 | `███████···` 69% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 5 | `██████····` 57% |
@@ -83,22 +83,22 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **6 pools** covering **243 regions**, at **3,394–3,801 dn** to hire and **0–1 experience**.
+offered by **6 pools** covering **242 regions**, at **3,394–3,801 dn** to hire and **0–1 experience**.
 
 **Mercenary pools:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-celtic) · [Dacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-dacia) · [Lissos](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-lissos_merc_center) · [Northern Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-northern_italy) · [Pannonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pannonia) · [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-syracuse_merc_center)
 
-![Where Mercenary Celtic Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bcc8e1c1c3d7.webp)
+![Where Mercenary Celtic Swordsmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a3515bab8d26.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei) · [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) · [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse).
 
 <details>
-<summary>The 243 regions where this unit appears in a mercenary pool</summary>
+<summary>The 242 regions where this unit appears in a mercenary pool</summary>
 
 [Aeduia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia_Occidentalis) · [Ager Gallicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ager_Gallicus) · [Alaunia-Genaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Alaunia-Genaunia) · [Albocensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albocensia) · [Albocensia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albocensia_Orientalis) · [Allobrogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Allobrogia) · [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) · [Ambarria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambarria) · [Ambiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambiana) · [Ambidravia-Ambilicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambidravia-Ambilicia) · [Ambilatria-Andecavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambilatria-Andecavia) · [Ambisontia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambisontia) · [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia) · [Anagnutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anagnutia) · [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis) · [Anartophractia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartophractia) · [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) · [Andosinia-Aerenosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andosinia-Aerenosia) · [Ankon Petra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankon_Petra) · [Ansamenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ansamenia) · [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania) · [Apula](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apula) · [Arecomicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arecomicia) · [Arpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arpia) · [Arvernia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis) · [Athesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athesia) · [Atrebatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atrebatia) · [Auscia-Gatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auscia-Gatia) · [Autariataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autariataia) · [Avaticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avaticia) · [Bellovacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellovacia) · [Betasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Betasia) · [Biephia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biephia) · [Biessia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biessia) · [Bigerrionia-Bargusia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bigerrionia-Bargusia) · [Biturigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia)
 
-_…and 203 more._
+_…and 202 more._
 
 </details>
 

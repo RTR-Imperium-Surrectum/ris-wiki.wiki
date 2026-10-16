@@ -26,7 +26,7 @@ The Pisidian Slingers are slingers.
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,300 dn | `█·········` 10% |
+| Recruitment cost | 1,301 dn | `█·········` 10% |
 | Upkeep per turn | 476 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ The Pisidian Slingers are slingers.
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

@@ -38,12 +38,12 @@ Timbuktu begins with **1 settlement** and **4,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis) **(capital)** | [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | large town | 4,300 | 9 buildings |
+| [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis) **(capital)** | [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | large town | 4,300 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis), in [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis), in [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

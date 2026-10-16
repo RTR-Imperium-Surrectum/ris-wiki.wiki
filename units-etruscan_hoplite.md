@@ -73,7 +73,7 @@ One element of armour that stands out in relation to its equipment is the famous
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

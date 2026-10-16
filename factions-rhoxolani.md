@@ -38,12 +38,12 @@ Rhoxolani begins with **1 settlement** and **2,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Hygreis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hygreis) **(capital)** | [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania) | large town | 2,900 | 12 buildings |
+| [Hygreis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hygreis) **(capital)** | [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania) | large town | 2,900 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Hygreis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Hygreis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

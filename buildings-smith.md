@@ -199,7 +199,7 @@ So flax (linen), livestock (leather), copper (bronze) all provide armour, and at
 | [Celtic Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#celtic-master-smith) | Armourer (Industry) or above | 1–2% |
 | [Iberian Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#iberian-master-smith) | Armourer (Industry) or above | 1–2% |
 | [Labrys Maker](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#labrys-maker) | Blacksmith (Industry) or above | 2% |
-| [Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-smith) | Armourer (Industry) or above | 1–2% |
+| [Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-smith) | Armourer (Industry) or above | 1% |
 | [Military Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#military-engineer) | Armourer (Industry) or above | 2–4% |
 | [Priest of Vahagan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Armourer (Industry) or above | 7% |
 | [Rune Engraver](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#rune-engraver) | Armourer (Industry) or above | 1% |

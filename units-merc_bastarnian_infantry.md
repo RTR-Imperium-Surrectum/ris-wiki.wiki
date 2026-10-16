@@ -21,7 +21,7 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |

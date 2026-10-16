@@ -38,12 +38,12 @@ Frisii begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Frisium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Frisium) **(capital)** | [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia) | large town | 2,400 | 10 buildings |
+| [Frisium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Frisium) **(capital)** | [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia) | large town | 2,400 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Frisium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Frisium), in [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Frisium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Frisium), in [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

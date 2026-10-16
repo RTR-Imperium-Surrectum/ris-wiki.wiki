@@ -21,7 +21,7 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 69% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |
@@ -58,7 +58,7 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

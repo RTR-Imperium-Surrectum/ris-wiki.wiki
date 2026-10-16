@@ -38,18 +38,18 @@ Dardania begins with **3 settlements** and **7,100** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Dardanopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanopolis) **(capital)** | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) | large town | 3,000 | 9 buildings |
-| [Dardanon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) | town | 2,100 | 4 buildings |
-| [Galabrion Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) | town | 2,000 | 3 buildings |
+| [Dardanopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanopolis) **(capital)** | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) | large town | 3,000 | 8 buildings |
+| [Dardanon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) | town | 2,100 | 3 buildings |
+| [Galabrion Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galabrion_Teichos) | [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) | town | 2,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Dardanopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Dardanopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Dardanon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market)
+**[Dardanon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market)
 
-**[Galabrion Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galabrion_Teichos), in [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Galabrion Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galabrion_Teichos), in [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

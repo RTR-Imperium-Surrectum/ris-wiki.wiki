@@ -190,7 +190,7 @@ The Greeks have admittedly brought the world many things, not least of which is 
 
 **What it does**
 
-- taxable income -12 to -8, depending on how many settlements your empire holds
+- taxable income -10 to -6, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
@@ -274,7 +274,7 @@ The artform of drama and music have long since stopped to be the sole province o
 
 **What it does**
 
-- taxable income -13 to -9, depending on how many settlements your empire holds
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>

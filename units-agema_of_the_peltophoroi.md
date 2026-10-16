@@ -29,7 +29,7 @@ Those who proved especially able in the fight with the Sarissa were elected into
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |
@@ -66,7 +66,7 @@ Those who proved especially able in the fight with the Sarissa were elected into
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

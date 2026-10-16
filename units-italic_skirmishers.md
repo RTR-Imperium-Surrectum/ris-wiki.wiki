@@ -13,9 +13,9 @@
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |

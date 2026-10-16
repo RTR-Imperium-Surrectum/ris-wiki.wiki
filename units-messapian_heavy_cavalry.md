@@ -17,7 +17,7 @@
 | Charge bonus | 31 | `█████████·` 93% |
 | Defence | 35 | `██████····` 57% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |

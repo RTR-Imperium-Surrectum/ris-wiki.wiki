@@ -27,7 +27,7 @@ Many (often votive) decorated round bronze shields of Urartian monarchs have bee
 | Charge bonus | 14 | `██████····` 60% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

@@ -26,8 +26,8 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,304 dn | `█·········` 10% |
-| Upkeep per turn | 453 dn | `██········` 17% |
+| Recruitment cost | 1,305 dn | `█·········` 10% |
+| Upkeep per turn | 454 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -42,7 +42,7 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

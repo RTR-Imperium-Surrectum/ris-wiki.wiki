@@ -22,10 +22,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Ptolemaic General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_therapeia_cavalry) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Ptolemaic Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_peltasts) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Ptolemaic Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_thorakitai) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_therapeia_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_peltasts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -37,6 +37,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Ptolemaic General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_cavalry_of_the_court) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_cavalry_of_the_court) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

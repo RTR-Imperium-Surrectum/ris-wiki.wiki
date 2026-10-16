@@ -15,7 +15,7 @@
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 32% |
+| Defence | 26 | `███·······` 31% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 4 | `█████·····` 48% |
@@ -55,7 +55,7 @@
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

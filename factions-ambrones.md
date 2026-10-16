@@ -38,12 +38,12 @@ Ambrones begins with **1 settlement** and **2,100** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Carrodunum-Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carrodunum-Ambronia) **(capital)** | [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia) | large town | 2,100 | 9 buildings |
+| [Carrodunum-Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carrodunum-Ambronia) **(capital)** | [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia) | large town | 2,100 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Carrodunum-Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carrodunum-Ambronia), in [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Carrodunum-Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carrodunum-Ambronia), in [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

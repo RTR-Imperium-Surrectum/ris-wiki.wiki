@@ -26,7 +26,7 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 
@@ -101,7 +101,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f53577034b5e.webp)
+![Where Celtic Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
 
 | Zone | Provinces |
 |---|---:|

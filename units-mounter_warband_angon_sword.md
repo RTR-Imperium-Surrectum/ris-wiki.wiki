@@ -23,7 +23,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Charge bonus | 31 | `█████████·` 93% |
 | Defence | 43 | `████████··` 84% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

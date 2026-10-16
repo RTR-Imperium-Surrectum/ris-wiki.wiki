@@ -54,7 +54,7 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

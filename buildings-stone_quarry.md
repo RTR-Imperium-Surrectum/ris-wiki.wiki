@@ -49,14 +49,15 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **What it does**
 
-- construction cost bonus military +5
 - construction time bonus other +15
 - construction cost bonus other +5
 - -1 public order (happiness)
 
 <details>
-<summary>Show 5 effects that apply only in some circumstances</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +5, only when [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is built here
+- Military buildings const. cost reduction: -5%, only when [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is not built here
 - construction time bonus defensive +15, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - construction cost bonus defensive +10, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - +2 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
@@ -97,14 +98,15 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **What it does**
 
-- construction cost bonus military +10
 - construction time bonus other +20
 - construction cost bonus other +15
 - -2 public order (happiness)
 
 <details>
-<summary>Show 5 effects that apply only in some circumstances</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +10, only when [Stone Cutter (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is built here
+- Military buildings const. cost reduction: -10%, only when [Stone Cutter (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is not built here
 - construction time bonus defensive +25, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - construction cost bonus defensive +15, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - +4 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
@@ -147,7 +149,6 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **What it does**
 
-- construction cost bonus military +10
 - construction time bonus other +30
 - construction cost bonus other +15
 - +1 trade income
@@ -155,8 +156,10 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - (Capital) +1 construction point (faster construction) at the cost of a 10% tax penalty
 
 <details>
-<summary>Show 5 effects that apply only in some circumstances</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +10, only when [Stone Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is built here
+- Military buildings const. cost reduction: -10%, only when [Stone Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) or a higher level is not built here
 - construction time bonus defensive +35, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 - +5 taxable income, only when the region has no [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire

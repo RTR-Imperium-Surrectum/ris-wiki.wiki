@@ -33,7 +33,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 12 | `███████···` 69% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

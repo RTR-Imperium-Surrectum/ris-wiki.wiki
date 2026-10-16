@@ -41,7 +41,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 | Mine deposits | Gold (quantity 1), Lead (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
 What this region counts as for recruitment, homelands and building.
 
@@ -49,7 +49,6 @@ What this region counts as for recruitment, homelands and building.
 |---|---|
 | Recruitment zones | [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#macedonian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
 | Specialty recruitment | [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
-| Cultural homeland | [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#macedonian) |
 
 </details>
 

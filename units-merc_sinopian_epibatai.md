@@ -39,15 +39,15 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC, despit
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 29 | `████······` 40% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,799 dn | `████████··` 79% |
-| Upkeep per turn | 683 dn | `██████····` 63% |
+| Recruitment cost | 2,787 dn | `████████··` 79% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -64,7 +64,7 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC, despit
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 27 | — |
+| Ammunition | 31 | — |
 
 ### Defence
 

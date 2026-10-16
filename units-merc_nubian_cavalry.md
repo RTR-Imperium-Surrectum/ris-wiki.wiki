@@ -21,9 +21,9 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 13% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

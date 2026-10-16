@@ -38,12 +38,12 @@ Picentes begins with **1 settlement** and **3,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum) **(capital)** | [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum) | large town | 3,900 | 12 buildings |
+| [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum) **(capital)** | [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum) | large town | 3,900 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum), in [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum), in [Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

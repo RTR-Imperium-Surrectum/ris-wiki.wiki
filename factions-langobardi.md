@@ -38,12 +38,12 @@ Langobardi begins with **1 settlement** and **2,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Marionis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marionis) **(capital)** | [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia) | large town | 2,300 | 11 buildings |
+| [Marionis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marionis) **(capital)** | [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia) | large town | 2,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Marionis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marionis), in [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Marionis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Marionis), in [Langobardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Langobardia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

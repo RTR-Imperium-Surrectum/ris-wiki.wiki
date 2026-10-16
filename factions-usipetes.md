@@ -38,12 +38,12 @@ Usipetes begins with **1 settlement** and **3,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Melocabus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Melocabus) **(capital)** | [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus) | large town | 3,000 | 11 buildings |
+| [Melocabus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Melocabus) **(capital)** | [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus) | large town | 3,000 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Melocabus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Melocabus), in [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Melocabus](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Melocabus), in [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

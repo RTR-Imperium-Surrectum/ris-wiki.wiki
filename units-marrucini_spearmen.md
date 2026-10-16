@@ -73,7 +73,7 @@ With the end of the Social War, the Marrucini were increasingly romanized, with 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

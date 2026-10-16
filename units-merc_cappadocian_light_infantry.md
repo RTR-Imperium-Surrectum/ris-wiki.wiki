@@ -29,7 +29,7 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 29 | `████······` 40% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 2 | `███·······` 25% |
@@ -67,7 +67,7 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -37,13 +37,13 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,878 dn | `████······` 43% |
-| Upkeep per turn | 687 dn | `██████····` 64% |
+| Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
 
 </div>

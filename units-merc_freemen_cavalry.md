@@ -21,9 +21,9 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -61,7 +61,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +7 · chariot +7 · camel +7 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -88,7 +88,7 @@ offered by **7 pools** covering **61 regions**, at **4,952 dn** to hire and **2 
 
 **Mercenary pools:** [Gothic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gothic) · [Hermiones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hermiones) · [Inguaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-inguaeones) · [Istuaeones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-istuaeones) · [Nordic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-nordic) · [Peucini](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-peucini) · [Przeworsk](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-przeworsk)
 
-![Where Mercenary Freemen Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ec23c3846df1.webp)
+![Where Mercenary Freemen Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-96926d3dd8cf.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 

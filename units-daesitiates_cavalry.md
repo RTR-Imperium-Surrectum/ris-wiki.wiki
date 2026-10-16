@@ -39,7 +39,7 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | Charge bonus | 13 | `█████·····` 52% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |

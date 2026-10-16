@@ -60,7 +60,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -82,9 +82,9 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 
 ## Who can recruit it
 
-A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
 
-[Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) · [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis)
+[Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis)
 
 Any faction holding one of the provinces below can field it.
 
@@ -102,10 +102,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Galatian Noble Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23f9e5c3fc5c.webp)
+![Where Galatian Noble Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

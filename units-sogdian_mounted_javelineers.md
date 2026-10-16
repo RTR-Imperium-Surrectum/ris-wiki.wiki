@@ -19,9 +19,9 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 16 | `███████···` 69% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -60,7 +60,7 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

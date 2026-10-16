@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Bosporan Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bosporan_cataphracts) | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) |
+| [Bosporan Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bosporan_cataphracts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

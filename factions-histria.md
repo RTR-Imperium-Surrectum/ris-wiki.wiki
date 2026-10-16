@@ -38,12 +38,12 @@ Histria begins with **1 settlement** and **3,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Istrie](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Istrie) **(capital)** | [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris) | large town | 3,900 | 11 buildings |
+| [Istrie](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Istrie) **(capital)** | [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris) | large town | 3,900 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Istrie](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Istrie), in [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
+**[Istrie](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Istrie), in [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kadousia)**, held at the campaign start by [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 8
+**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 7
 
 </div>
 
@@ -21,7 +21,6 @@ The settlement of the region of **[Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wi
 | | Building chain | Level |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__gov1.png" alt="" width="64"> | [Government (dependency)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | [**Dependency**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
@@ -31,18 +30,9 @@ The settlement of the region of **[Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/persian_foot_archers.png" alt="" width="41" height="56"> | [**Asian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-persian_foot_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | 1,154 | 422 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_light_spearmen.png" alt="" width="41" height="56"> | [**Asian Light Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_light_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | 1,480 | 542 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_skirmishers.png" alt="" width="41" height="56"> | [**Asian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_skirmishers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | 814 | 298 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_slingers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | 937 | 343 |
-
-</div>
-
-**10 more units once the building is up**, greyed out, with what each needs.
+**7 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
@@ -52,26 +42,9 @@ The settlement of the region of **[Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wi
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56"> | [**Greek Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,647 | 603 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 937 | 343 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 938 | 343 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-prodromoi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
 
 </div>
 

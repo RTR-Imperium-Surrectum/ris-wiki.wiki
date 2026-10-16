@@ -38,12 +38,12 @@ Arse begins with **1 settlement** and **6,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arse) **(capital)** | [Saguntia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saguntia) | large town | 6,200 | 12 buildings |
+| [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arse) **(capital)** | [Saguntia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saguntia) | large town | 6,200 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arse), in [Saguntia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saguntia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arse), in [Saguntia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Saguntia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

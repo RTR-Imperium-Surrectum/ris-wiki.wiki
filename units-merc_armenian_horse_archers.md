@@ -23,7 +23,7 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

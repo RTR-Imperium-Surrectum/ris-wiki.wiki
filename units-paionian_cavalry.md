@@ -29,7 +29,7 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -65,7 +65,7 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

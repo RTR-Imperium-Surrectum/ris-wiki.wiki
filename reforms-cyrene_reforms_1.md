@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Libyan Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-libyan_phalangites) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) |
+| [Libyan Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-libyan_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

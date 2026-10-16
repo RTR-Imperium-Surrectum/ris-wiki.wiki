@@ -38,12 +38,12 @@ Maedi begins with **1 settlement** and **2,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Iamphorynna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iamphorynna) **(capital)** | [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) | large town | 2,700 | 11 buildings |
+| [Iamphorynna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iamphorynna) **(capital)** | [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) | large town | 2,700 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Iamphorynna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iamphorynna), in [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Iamphorynna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iamphorynna), in [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

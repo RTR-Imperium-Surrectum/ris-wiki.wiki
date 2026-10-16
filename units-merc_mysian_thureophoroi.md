@@ -37,7 +37,7 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -75,7 +75,7 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

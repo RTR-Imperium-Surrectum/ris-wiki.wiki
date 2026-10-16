@@ -79,9 +79,9 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 
 ## Who can recruit it
 
-A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
 
-[Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
+[Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
 
 Any faction holding one of the provinces below can field it.
 

@@ -38,12 +38,12 @@ Corsi begins with **1 settlement** and **2,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Venicum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venicum) **(capital)** | [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica) | large town | 2,300 | 11 buildings |
+| [Venicum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venicum) **(capital)** | [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica) | large town | 2,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Venicum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venicum), in [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Venicum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venicum), in [Corsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Corsica)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

@@ -73,7 +73,7 @@ These Italiote Hoplites are armed with militaria common for Southern Italy. Thei
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

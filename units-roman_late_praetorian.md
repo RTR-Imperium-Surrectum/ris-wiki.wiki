@@ -23,7 +23,7 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

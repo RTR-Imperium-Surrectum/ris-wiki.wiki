@@ -10,7 +10,7 @@
 
 **Its settlement is [Euphranta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Euphranta)**, held at the campaign start by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) ([Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian)).
 
-**People:** [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 80%, [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) 20% · **Trade goods:** Fish
+**People:** [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 80%, [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) 20% · **Trade goods:** Fish, Gemstones
 
 </div>
 
@@ -21,6 +21,7 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/fish.png" alt="" width="48"> | [**Fish**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

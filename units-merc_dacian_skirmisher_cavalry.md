@@ -60,7 +60,7 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

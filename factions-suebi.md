@@ -60,12 +60,12 @@ Semnones begins with **1 settlement** and **4,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata) **(capital)** | [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | large town | 4,600 | 11 buildings |
+| [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata) **(capital)** | [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | large town | 4,600 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

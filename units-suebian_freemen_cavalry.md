@@ -61,7 +61,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

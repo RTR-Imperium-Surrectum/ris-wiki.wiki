@@ -38,7 +38,7 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,302 dn | `█·········` 10% |
+| Recruitment cost | 1,303 dn | `█·········` 10% |
 | Upkeep per turn | 477 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
@@ -54,7 +54,7 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

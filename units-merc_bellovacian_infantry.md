@@ -59,7 +59,7 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -83,20 +83,20 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **4 pools** covering **254 regions**, at **3,281 dn** to hire and **0 experience**.
+offered by **4 pools** covering **253 regions**, at **3,281 dn** to hire and **0 experience**.
 
 **Mercenary pools:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-celtic) · [Northern Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-northern_italy) · [Pannonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pannonia) · [Thrace](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-thrace)
 
-![Where Mercenary Celtic Spearmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1a09a921b796.webp)
+![Where Mercenary Celtic Spearmen can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2f18002b5bd0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
-<summary>The 254 regions where this unit appears in a mercenary pool</summary>
+<summary>The 253 regions where this unit appears in a mercenary pool</summary>
 
 [Aeduia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia_Occidentalis) · [Ager Gallicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ager_Gallicus) · [Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Aigyssia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aigyssia) · [Alaunia-Genaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Alaunia-Genaunia) · [Allobrogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Allobrogia) · [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) · [Ambarria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambarria) · [Ambiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambiana) · [Ambidravia-Ambilicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambidravia-Ambilicia) · [Ambilatria-Andecavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambilatria-Andecavia) · [Ambisontia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambisontia) · [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia) · [Anagnutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anagnutia) · [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis) · [Anartophractia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartophractia) · [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) · [Andosinia-Aerenosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andosinia-Aerenosia) · [Ankon Petra](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ankon_Petra) · [Antheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Antheia) · [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania) · [Arecomicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arecomicia) · [Artakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Artakia) · [Arvernia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis) · [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia) · [Athesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athesia) · [Atrebatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atrebatia) · [Auscia-Gatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auscia-Gatia) · [Autariataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autariataia) · [Avaticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avaticia) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Bellovacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellovacia) · [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) · [Betasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Betasia) · [Bigerrionia-Bargusia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bigerrionia-Bargusia) · [Biturigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia)
 
-_…and 214 more._
+_…and 213 more._
 
 </details>
 

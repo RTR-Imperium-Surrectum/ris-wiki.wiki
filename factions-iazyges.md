@@ -38,12 +38,12 @@ Iazyges begins with **1 settlement** and **2,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kremnoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kremnoi) **(capital)** | [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia) | large town | 2,900 | 9 buildings |
+| [Kremnoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kremnoi) **(capital)** | [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia) | large town | 2,900 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kremnoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kremnoi), in [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Kremnoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kremnoi), in [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

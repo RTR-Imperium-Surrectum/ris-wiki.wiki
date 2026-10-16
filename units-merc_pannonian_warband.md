@@ -33,7 +33,7 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 4 | `█████·····` 48% |

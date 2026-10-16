@@ -14,7 +14,9 @@
 > 
 > This assassination marked a dark turning point in Roman history. The sacred immunity of the tribunate has been violated, opening the door to a terrifying era of political violence in Rome. 
 > 
-> Tiberius land reforms survived his death; family allies, including his younger brother Gaius, took places on the land commission set up by the law and distributed land over the next few years. A decade later, Gaius too became Tribune of the Plebs and proposed much more wide-ranging reforms, such as the famous 'Bread Dole', subject of popular acclaim, which also led to his death.
+> Tiberius land reforms survived his death; family allies, including his younger brother Gaius, took places on the land commission set up by the law and distributed land over the next few years. A decade later, Gaius too became Tribune of the Plebs and proposed much more wide-ranging reforms, such as the famous 'Bread Dole', subject of popular acclaim, which also led to his death. 
+> 
+> Rome seems set for a devastating civil war. Be sure to prepare a large treasury and a strong army to face the new threats from inside the Republic!
 
 ## How to get it
 
@@ -22,7 +24,7 @@ It fires when the conditions below are met.
 
 Checked at the start of each turn, all of these hold:
 
-- it is turn 100 (246 BC) or later
+- it is turn 200 (221 BC) or later
 - a 35% chance each time it is checked
 - [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) has happened
 - at least 5 of these buildings stand in settlements held by [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
@@ -32,12 +34,12 @@ The game checks this at the end of every round.
 
 Comes after: [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms).
 
-Opens the way to: [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms), [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
+Opens the way to: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 
 **Message only.** It unlocks, retires and converts no units.
 
-Its only effect is that [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) and [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics) wait for it.
+Its only effect is that [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-italics) waits for it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

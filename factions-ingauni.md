@@ -38,12 +38,12 @@ Ingauni begins with **1 settlement** and **2,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Ingaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ingaunum) **(capital)** | [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia) | large town | 2,600 | 12 buildings |
+| [Ingaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ingaunum) **(capital)** | [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia) | large town | 2,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ingaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ingaunum), in [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Ingaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ingaunum), in [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

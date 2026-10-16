@@ -31,7 +31,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |

@@ -38,8 +38,8 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,896 dn | `████······` 44% |
-| Upkeep per turn | 694 dn | `███████···` 65% |
+| Recruitment cost | 1,898 dn | `████······` 44% |
+| Upkeep per turn | 695 dn | `███████···` 65% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -54,7 +54,7 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

@@ -80,9 +80,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 ## Who can recruit it
 
-A core roster unit for one faction, which can raise it anywhere it holds the right building:
+A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
 
-[Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba)
+[Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-himyar) · [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) · [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) · [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

@@ -37,7 +37,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Charge bonus | 31 | `█████████·` 93% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
@@ -74,7 +74,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

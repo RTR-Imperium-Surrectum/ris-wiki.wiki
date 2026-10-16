@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 30 (263 BC) or later.
+It fires when it is turn 60 (256 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Carthaginian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) |
+| [Carthaginian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

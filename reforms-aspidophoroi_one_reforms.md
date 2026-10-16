@@ -20,7 +20,7 @@
 
 ## How to get it
 
-It fires when it is turn 70 (253 BC) or later.
+It fires when it is turn 140 (236 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -30,12 +30,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos), [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis), [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa), [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis), [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos), [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis), [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa), [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis), [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

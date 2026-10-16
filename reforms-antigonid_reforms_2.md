@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 100 (246 BC) or later and at least 50 battles have been fought by [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
+It fires when it is turn 200 (221 BC) or later and at least 50 battles have been fought by [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Kestros Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kestros_slingers) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
+| [Kestros Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kestros_slingers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

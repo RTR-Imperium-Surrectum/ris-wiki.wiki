@@ -59,7 +59,7 @@ The Iberian heavy spearmen were so named for their large oval scutarii shields a
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

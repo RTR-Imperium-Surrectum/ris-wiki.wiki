@@ -54,7 +54,7 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

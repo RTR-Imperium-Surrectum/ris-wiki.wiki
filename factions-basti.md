@@ -38,12 +38,12 @@ Basti begins with **1 settlement** and **3,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Basti) **(capital)** | [Bastetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania) | large town | 3,400 | 12 buildings |
+| [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Basti) **(capital)** | [Bastetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania) | large town | 3,400 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Basti), in [Bastetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Basti), in [Bastetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

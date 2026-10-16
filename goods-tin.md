@@ -73,12 +73,12 @@
 | [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) | 1 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) |
 | [Arachosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arachosia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis) | 1 | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) |
+| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Etruria Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Etruria_Occidentalis) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Ivernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ivernia_Septentrionalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Lusitania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania_Orientalis) | 1 | [Lusitanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lusitani) |
 | [Namnetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Namnetia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Notia Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Parthia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
-| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Paropamisadai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paropamisadai) | 1 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
 | [Sakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaia) | 1 | [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) |
 | [Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdiane) | 1 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |

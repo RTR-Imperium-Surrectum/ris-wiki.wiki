@@ -21,7 +21,7 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

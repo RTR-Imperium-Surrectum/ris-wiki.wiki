@@ -28,7 +28,7 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 800 | 2 | large town | — |
-|  | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -533,6 +533,10 @@ This building complex can be improved as the settlement grows in size and import
 No direct effects.
 
 ## Temple of Herakles-Melqart at Gades
+
+![Temple of Herakles-Melqart at Gades](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__awesome_temple.png)
+
+_The game ships no picture of its own for this level and shows the Awesome Temple picture instead._
 
 **The great temple at the end of the world, honored by all.**
 

@@ -33,7 +33,7 @@ Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,896 dn | `████······` 44% |
-| Upkeep per turn | 694 dn | `███████···` 65% |
+| Upkeep per turn | 694 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 
 </div>

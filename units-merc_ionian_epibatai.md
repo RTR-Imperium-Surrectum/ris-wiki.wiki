@@ -40,7 +40,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 732 dn | `███████···` 70% |
+| Upkeep per turn | 729 dn | `███████···` 70% |
 
 </div>
 
@@ -56,7 +56,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 27 | — |
+| Ammunition | 31 | — |
 
 ### Defence
 

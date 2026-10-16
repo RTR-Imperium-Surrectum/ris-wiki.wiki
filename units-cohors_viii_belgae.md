@@ -85,7 +85,7 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -2 / -1 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -4 / -2 |
 | Charge distance | 30 |
 | Formations | Square |
 

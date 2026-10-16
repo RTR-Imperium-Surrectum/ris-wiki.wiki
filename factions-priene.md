@@ -38,12 +38,12 @@ Priene begins with **1 settlement** and **6,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Priene) **(capital)** | [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale) | large town | 6,000 | 11 buildings |
+| [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Priene) **(capital)** | [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale) | large town | 6,000 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Priene), in [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Priene), in [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

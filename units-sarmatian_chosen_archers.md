@@ -19,7 +19,7 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |

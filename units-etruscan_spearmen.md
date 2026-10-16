@@ -27,7 +27,7 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 32% |
+| Defence | 26 | `███·······` 31% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 5 | `██████····` 57% |
@@ -67,7 +67,7 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

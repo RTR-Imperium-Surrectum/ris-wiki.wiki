@@ -60,7 +60,7 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 |---|---|
 | Hit points | 1 |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square · Schiltrom |
 

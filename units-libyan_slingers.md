@@ -26,7 +26,7 @@ Libyan Slingers were highly skilled missile troops but were at a huge disadvanta
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 936 dn | `█·········` 3% |
+| Recruitment cost | 937 dn | `█·········` 3% |
 | Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ Libyan Slingers were highly skilled missile troops but were at a huge disadvanta
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

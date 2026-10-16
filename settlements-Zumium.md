@@ -4,11 +4,11 @@
 
 <div class="fhead">
 
-![Map of Zumia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Zumia.webp)
+![Map of Zumia-Marsignia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Zumia-Marsignia.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
+The settlement of the region of **[Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,300 · **Buildings:** 2
 

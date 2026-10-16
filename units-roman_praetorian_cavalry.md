@@ -60,7 +60,7 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

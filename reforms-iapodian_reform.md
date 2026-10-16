@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Iapodian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iapodian_swordsmen) | [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) |
+| [Iapodian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iapodian_swordsmen) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

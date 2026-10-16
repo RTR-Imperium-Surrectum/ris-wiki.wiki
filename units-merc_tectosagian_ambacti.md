@@ -104,10 +104,10 @@ A further 5 factions can raise it in the provinces below.
 
 ### Areas of recruitment
 
-![Where Mercenary Galatians can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23f9e5c3fc5c.webp)
+![Where Mercenary Galatians can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

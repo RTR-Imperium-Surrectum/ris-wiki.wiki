@@ -23,7 +23,7 @@
 - capital **[Bylazora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bylazora)**
 - **5,300** manpower
 - **[2 characters](#starting-characters)**
-- **[16 faction units](#faction-units)**
+- **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
 
 </div>
@@ -38,15 +38,15 @@ Paeonia begins with **2 settlements** and **5,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Bylazora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bylazora) **(capital)** | [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) | large town | 3,000 | 11 buildings |
-| [Stoboi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stoboi) | [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) | town | 2,300 | 3 buildings |
+| [Bylazora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bylazora) **(capital)** | [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) | large town | 3,000 | 10 buildings |
+| [Stoboi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stoboi) | [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) | town | 2,300 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bylazora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Bylazora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Stoboi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stoboi), in [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Stoboi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stoboi), in [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -83,7 +83,7 @@ For every faction: [Military innovations have arrived!](/RTR-Imperium-Surrectum/
 
 ## Units you can recruit
 
-Paeonia can recruit **448** unit types: 16 faction units and 432 regional.
+Paeonia can recruit **447** unit types: 15 faction units and 432 regional.
 
 What you need to recruit each unit.
 
@@ -105,7 +105,6 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_infantry_guard.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_infantry_guard) | [Thracian Infantry Guard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_infantry_guard) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_noble_cavalry) | [Thracian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_noble_cavalry) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_peltasts_reform.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts_reform) | [Thracian Peltasts (Reform)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts_reform) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Thracian Royal Bodyguards](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_royal_bodyguards) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_shieldbearers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_shieldbearers) | [Thracian Shieldbearers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_shieldbearers) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_skirmisher_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Thracian Hippakontistai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_slingers) | [Thracian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_slingers) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |

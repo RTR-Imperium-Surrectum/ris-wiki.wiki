@@ -21,9 +21,9 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 19 | `██········` 17% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -36,7 +36,7 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 3 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -48,9 +48,9 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 19 | — |
+| Total | 20 | — |
 | Armour | 3 | — |
-| Defence skill | 16 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,8 +58,8 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

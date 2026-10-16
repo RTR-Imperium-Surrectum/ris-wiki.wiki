@@ -59,7 +59,7 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

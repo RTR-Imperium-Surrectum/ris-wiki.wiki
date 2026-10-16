@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Reedland Pasturing (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms.png)
 
-_The game ships no picture of its own for this level and shows the Farms OLD picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **Allowing livestock to graze freely within the wetlands**
 
@@ -67,7 +67,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 ![Seasonal Pasture Rotation (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_1.png)
 
-_The game ships no picture of its own for this level and shows the Farms+1 picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **Seasonally rotating between grazing areas taking adavantage of natural resources along the way**
 
@@ -116,7 +116,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 ![Managed Wetland Pastures (Adaptive husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_2.png)
 
-_The game ships no picture of its own for this level and shows the Farms+2 picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **Effectively managing the marsh ecosystem for sustainable pastoralism**
 

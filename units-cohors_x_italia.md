@@ -59,7 +59,7 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -2 / -1 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -4 / -2 |
 | Charge distance | 30 |
 | Formations | Square |
 

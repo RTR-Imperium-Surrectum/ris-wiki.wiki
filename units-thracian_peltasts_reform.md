@@ -35,7 +35,7 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

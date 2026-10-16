@@ -48,12 +48,12 @@ Parni begins with **1 settlement** and **4,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Parnon Taphai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Parnon_Taphai) **(capital)** | [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) | large town | 4,400 | 9 buildings |
+| [Parnon Taphai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Parnon_Taphai) **(capital)** | [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) | large town | 4,400 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Parnon Taphai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Parnon Taphai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

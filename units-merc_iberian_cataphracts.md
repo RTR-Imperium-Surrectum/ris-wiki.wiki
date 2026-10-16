@@ -23,7 +23,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Charge bonus | 31 | `█████████·` 93% |
 | Defence | 34 | `██████····` 55% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -58,7 +58,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -38,12 +38,12 @@ Bessi begins with **1 settlement** and **3,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Keirpara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Keirpara) **(capital)** | [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) | large town | 3,400 | 10 buildings |
+| [Keirpara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Keirpara) **(capital)** | [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) | large town | 3,400 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Keirpara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Keirpara), in [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Keirpara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Keirpara), in [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

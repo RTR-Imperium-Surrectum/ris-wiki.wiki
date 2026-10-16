@@ -60,7 +60,7 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -2 / -5 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

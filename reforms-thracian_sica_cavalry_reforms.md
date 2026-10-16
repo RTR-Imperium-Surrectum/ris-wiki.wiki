@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 78 (251 BC) or later.
+It fires when it is turn 150 (233 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Mercenary Thracian Sica Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_thracian_sica_cavalry) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Thracian Sica Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_sica_cavalry) | [Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti), [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi), [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae), [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle), [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians), [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi) |
+| [Mercenary Thracian Sica Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_thracian_sica_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thracian Sica Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_sica_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -38,12 +38,12 @@ Axum begins with **1 settlement** and **3,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Auxoume](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Auxoume) **(capital)** | [Axoumitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axoumitis) | large town | 3,000 | 10 buildings |
+| [Auxoume](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Auxoume) **(capital)** | [Axoumitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axoumitis) | large town | 3,000 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Auxoume](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Auxoume), in [Axoumitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axoumitis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Auxoume](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Auxoume), in [Axoumitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axoumitis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

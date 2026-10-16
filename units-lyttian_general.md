@@ -21,7 +21,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
@@ -59,8 +59,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -6 / -2 |
+| Mount | hetairoi horse |
+| Ground: scrub / sand / forest / snow | -4 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

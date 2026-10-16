@@ -33,7 +33,7 @@ Despite these events, the main association attached to "Aitolian infantry" remai
 | Charge bonus | 11 | `████······` 38% |
 | Defence | 37 | `██████····` 64% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |

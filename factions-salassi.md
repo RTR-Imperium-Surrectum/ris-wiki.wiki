@@ -38,15 +38,15 @@ Salassi begins with **2 settlements** and **3,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Salassium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salassium) **(capital)** | [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia) | large town | 2,000 | 9 buildings |
-| [Eporedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Eporedia) | [Salassia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia_Meridionalis) | town | 1,900 | 3 buildings |
+| [Salassium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salassium) **(capital)** | [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia) | large town | 2,000 | 8 buildings |
+| [Eporedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Eporedia) | [Salassia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia_Meridionalis) | town | 1,900 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Salassium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salassium), in [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Salassium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Salassium), in [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Eporedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Eporedia), in [Salassia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Eporedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Eporedia), in [Salassia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

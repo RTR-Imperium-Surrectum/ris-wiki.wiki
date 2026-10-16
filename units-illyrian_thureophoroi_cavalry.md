@@ -31,7 +31,7 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
@@ -70,7 +70,7 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

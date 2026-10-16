@@ -38,12 +38,12 @@ Arshi begins with **1 settlement** and **3,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arshi) **(capital)** | [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni) | large town | 3,200 | 9 buildings |
+| [Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arshi) **(capital)** | [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni) | large town | 3,200 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arshi), in [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arshi), in [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

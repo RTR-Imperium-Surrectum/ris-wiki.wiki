@@ -38,15 +38,15 @@ Vascones begins with **2 settlements** and **3,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Pompelo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pompelo) **(capital)** | [Vasconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia) | large town | 1,800 | 9 buildings |
-| [Andelos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Andelos) | [Vasconia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Meridionalis) | town | 2,000 | 3 buildings |
+| [Pompelo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pompelo) **(capital)** | [Vasconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia) | large town | 1,800 | 8 buildings |
+| [Andelos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Andelos) | [Vasconia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Meridionalis) | town | 2,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pompelo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pompelo), in [Vasconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Pompelo](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pompelo), in [Vasconia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
-**[Andelos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Andelos), in [Vasconia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Andelos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Andelos), in [Vasconia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vasconia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

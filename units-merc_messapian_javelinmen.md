@@ -17,14 +17,14 @@
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 15 | `█·········` 8% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 272 dn | `█·········` 7% |
+| Upkeep per turn | 273 dn | `█·········` 7% |
 
 </div>
 
@@ -32,7 +32,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -45,9 +45,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 15 | — |
+| Total | 17 | — |
 | Armour | 1 | — |
-| Defence skill | 14 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -55,8 +55,8 @@
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

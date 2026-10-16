@@ -58,7 +58,7 @@ The Roman army possessed many units raised in Thrace, both before and after the 
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -7 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

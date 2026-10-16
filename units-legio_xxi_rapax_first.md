@@ -21,7 +21,7 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

@@ -23,7 +23,7 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 42 | `████████··` 80% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -61,7 +61,7 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

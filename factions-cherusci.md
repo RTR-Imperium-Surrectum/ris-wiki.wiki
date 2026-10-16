@@ -38,12 +38,12 @@ Cherusci begins with **1 settlement** and **2,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Ascalingium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ascalingium) **(capital)** | [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) | large town | 2,900 | 9 buildings |
+| [Ascalingium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ascalingium) **(capital)** | [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) | large town | 2,900 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ascalingium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ascalingium), in [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Ascalingium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ascalingium), in [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

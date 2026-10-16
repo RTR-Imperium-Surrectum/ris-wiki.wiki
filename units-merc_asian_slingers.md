@@ -42,7 +42,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

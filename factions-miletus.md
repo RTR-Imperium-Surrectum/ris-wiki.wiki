@@ -14,7 +14,7 @@
 
 <div class="fcard-facts">
 
-**This faction does not exist at the start of the campaign.** It only comes to life through [The Revolt of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-miletus).
+**This faction does not exist at the start of the campaign.** It only comes to life through [The Hellenistic Rebellions](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-hellenistic_rebellions).
 
 - difficulty **Very Difficult**
 - **[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek)** culture
@@ -75,7 +75,7 @@ For every faction: [Military innovations have arrived!](/RTR-Imperium-Surrectum/
 
 ## Revolts
 
-- [The Revolt of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-miletus)
+- [The Hellenistic Rebellions](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-hellenistic_rebellions)
 
 ## Units you can recruit
 

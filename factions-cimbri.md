@@ -50,12 +50,12 @@ Cimbri begins with **1 settlement** and **2,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Cimbrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cimbrium) **(capital)** | [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria) | large town | 2,800 | 9 buildings |
+| [Cimbrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cimbrium) **(capital)** | [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria) | large town | 2,800 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Cimbrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cimbrium), in [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Cimbrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cimbrium), in [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

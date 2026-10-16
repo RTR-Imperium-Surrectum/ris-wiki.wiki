@@ -29,7 +29,7 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |

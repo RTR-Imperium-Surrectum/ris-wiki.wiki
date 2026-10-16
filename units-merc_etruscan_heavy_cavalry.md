@@ -37,7 +37,7 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 36 | `██████····` 61% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

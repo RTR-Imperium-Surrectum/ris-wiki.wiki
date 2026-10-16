@@ -10,7 +10,7 @@
 
 **Its settlement is [Thurii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Thurii)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
-**People:** [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 80%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 20% · **Trade goods:** Grain ×2, Grapes ×2, Salt
+**People:** [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 80%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 20% · **Trade goods:** Grain ×2, Salt, Grapes
 
 </div>
 
@@ -21,8 +21,8 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

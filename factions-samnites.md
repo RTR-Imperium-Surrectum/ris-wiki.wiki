@@ -38,15 +38,15 @@ Samnites begins with **2 settlements** and **4,100** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum) **(capital)** | [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) | large town | 2,300 | 9 buildings |
-| [Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa) | [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) | town | 1,800 | 3 buildings |
+| [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum) **(capital)** | [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) | large town | 2,300 | 8 buildings |
+| [Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa) | [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) | town | 1,800 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum), in [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum), in [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa), in [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa), in [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

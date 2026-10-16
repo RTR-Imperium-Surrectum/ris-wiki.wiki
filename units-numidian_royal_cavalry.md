@@ -21,7 +21,7 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 36 | `██████····` 61% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -56,7 +56,7 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

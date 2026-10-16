@@ -22,13 +22,13 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
-| [Mercenary Trallian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_trallian_infantry) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Mercenary Trallian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_trallian_infantry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

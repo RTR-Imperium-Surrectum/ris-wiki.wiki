@@ -21,14 +21,14 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 16 | `█·········` 10% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 684 dn | `██████····` 63% |
+| Upkeep per turn | 697 dn | `███████···` 65% |
 
 </div>
 
@@ -36,10 +36,10 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 9 |
-| Charge bonus | 15 | 15 |
+| Attack | 11 | 7 |
+| Charge bonus | 15 | 21 |
 | Type | missile · archery | melee · blade |
-| Damage | piercing | slashing |
+| Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
@@ -48,9 +48,9 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 16 | — |
+| Total | 17 | — |
 | Armour | 3 | — |
-| Defence skill | 13 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -59,7 +59,7 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

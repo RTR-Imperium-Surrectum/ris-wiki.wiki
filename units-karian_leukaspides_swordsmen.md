@@ -39,7 +39,7 @@ Our Leukaspides are conceptualised as the elite troops of the cities of (Chrysao
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

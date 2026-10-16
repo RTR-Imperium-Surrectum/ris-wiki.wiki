@@ -38,15 +38,15 @@ Vettones begins with **2 settlements** and **4,000** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Vettonium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vettonium) **(capital)** | [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana) | large town | 1,800 | 11 buildings |
-| [Mirobriga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mirobriga) | [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia) | town | 2,200 | 4 buildings |
+| [Vettonium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vettonium) **(capital)** | [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana) | large town | 1,800 | 10 buildings |
+| [Mirobriga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mirobriga) | [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia) | town | 2,200 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vettonium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vettonium), in [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Vettonium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Vettonium), in [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Mirobriga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mirobriga), in [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Mirobriga](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mirobriga), in [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

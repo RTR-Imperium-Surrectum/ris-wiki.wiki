@@ -39,7 +39,7 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,247 dn | `█·········` 9% |
-| Upkeep per turn | 456 dn | `██········` 18% |
+| Upkeep per turn | 456 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
 </div>

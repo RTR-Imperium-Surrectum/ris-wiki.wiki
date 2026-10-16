@@ -21,7 +21,7 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 19 | `█████████·` 92% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 12 | `███████···` 69% |
 |   · defence skill | 12 | `█·········` 9% |
 |   · shield | 3 | `████······` 37% |
@@ -29,7 +29,7 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,876 dn | `████······` 43% |
-| Upkeep per turn | 687 dn | `██████····` 64% |
+| Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -58,7 +58,7 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

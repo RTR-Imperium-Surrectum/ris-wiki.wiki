@@ -29,7 +29,7 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,486 dn | `██········` 16% |
-| Upkeep per turn | 544 dn | `███·······` 27% |
+| Upkeep per turn | 544 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -58,7 +58,7 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / 0 / -6 / 0 |
+| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

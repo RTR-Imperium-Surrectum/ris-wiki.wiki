@@ -21,7 +21,7 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

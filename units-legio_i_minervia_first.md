@@ -21,7 +21,7 @@ Legio I Minervia was levied by emperor Domitian in 82, for the campaign against 
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 52 | `██████████` 98% |
 |   · armour | 17 | `██████████` 96% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

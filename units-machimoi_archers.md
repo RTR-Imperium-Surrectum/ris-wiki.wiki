@@ -31,7 +31,7 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

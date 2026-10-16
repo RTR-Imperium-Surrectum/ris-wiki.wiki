@@ -35,7 +35,7 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

@@ -21,14 +21,14 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 26 | `███·······` 32% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 668 dn | `██████····` 59% |
+| Upkeep per turn | 669 dn | `██████····` 59% |
 
 </div>
 
@@ -36,7 +36,7 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 5 |
+| Attack | 12 | 4 |
 | Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -48,9 +48,9 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
+| Total | 27 | — |
 | Armour | 9 | — |
-| Defence skill | 17 | — |
+| Defence skill | 18 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,8 +58,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

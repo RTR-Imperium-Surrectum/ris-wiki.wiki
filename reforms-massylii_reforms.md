@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 100 (246 BC) or later.
+It fires when it is turn 200 (221 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Numidian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_infantry) | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli), [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii), [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri), [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii), [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes), [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones), [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) |
+| [Numidian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-numidian_infantry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

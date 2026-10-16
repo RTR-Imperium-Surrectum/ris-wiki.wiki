@@ -19,7 +19,7 @@ Armed with long Sarissa pikes, colourful Pelte shields, Macedonian style helmets
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 22 | `██████████` 99% |
 | Charge bonus | 6 | `███·······` 28% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 69% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |
@@ -56,7 +56,7 @@ Armed with long Sarissa pikes, colourful Pelte shields, Macedonian style helmets
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

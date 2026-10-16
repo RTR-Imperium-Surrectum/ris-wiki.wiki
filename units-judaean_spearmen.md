@@ -21,7 +21,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

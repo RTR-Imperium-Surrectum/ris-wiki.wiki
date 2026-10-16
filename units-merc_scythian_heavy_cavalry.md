@@ -23,7 +23,7 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 35 | `██████····` 57% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

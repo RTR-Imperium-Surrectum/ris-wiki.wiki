@@ -19,9 +19,9 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 27 | `█████████·` 85% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

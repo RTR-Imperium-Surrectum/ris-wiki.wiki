@@ -21,7 +21,7 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 | Charge bonus | 31 | `█████████·` 93% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 19 | `██████████` 99% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -8 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

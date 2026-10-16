@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Dalmatian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dalmatian_thureophoroi) | [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) |
+| [Dalmatian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-dalmatian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

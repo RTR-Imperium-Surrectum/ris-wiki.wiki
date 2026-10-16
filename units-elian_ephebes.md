@@ -35,14 +35,14 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 27 | `████······` 35% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 21 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,529 dn | `██········` 19% |
+| Recruitment cost | 1,530 dn | `██········` 19% |
 | Upkeep per turn | 560 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
 
@@ -52,7 +52,7 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 4 |
+| Attack | 12 | 3 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -65,9 +65,9 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
+| Total | 28 | — |
 | Armour | 1 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -75,8 +75,8 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

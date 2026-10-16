@@ -70,7 +70,7 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

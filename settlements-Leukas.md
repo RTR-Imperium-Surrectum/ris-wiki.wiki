@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Leukas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leukas)**, held at the campaign start by [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) ([Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,500 · **Buildings:** 13
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,500 · **Buildings:** 11
 
 </div>
 
@@ -20,10 +20,8 @@ The settlement of the region of **[Leukas](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__colony_2.png" alt="" width="64"> | [Colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__gov3.png" alt="" width="64"> | [Government (direct rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__hospital_1.png" alt="" width="64"> | [Healing](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) | [**Local Healer (Healing)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) |
@@ -36,36 +34,21 @@ The settlement of the region of **[Leukas](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/akarnanian_hoplites.png" alt="" width="41" height="56"> | [**Akarnanian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-akarnanian_hoplites) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,619 | 593 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/akarnanian_slingers.png" alt="" width="41" height="56"> | [**Akarnanian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-akarnanian_slingers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,896 | 694 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 807 | 295 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,082 | 396 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,054 | 386 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,346 | 542 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1,743 | 638 |
-
-</div>
-
-**3 more units once the building is up**, greyed out, with what each needs.
+**7 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/akarnanian_hoplites.png" alt="" width="41" height="56"> | [**Akarnanian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-akarnanian_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,619 | 593 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/akarnanian_slingers.png" alt="" width="41" height="56"> | [**Akarnanian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-akarnanian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,898 | 695 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 807 | 295 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,054 | 386 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-prodromoi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,346 | 542 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,743 | 638 |
 
 </div>
 

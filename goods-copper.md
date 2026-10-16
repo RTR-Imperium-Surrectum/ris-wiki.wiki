@@ -124,7 +124,6 @@
 | [Ceutronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ceutronia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) | 2 | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) |
 | [Conia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Conia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia) | 2 | [Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) |
 | [Daraea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daraea) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Deceanglia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deceanglia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -150,6 +149,7 @@
 | [Omanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Omanitis) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Onuba](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Onuba) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Oreitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oreitaia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Phanaroia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanaroia) | 2 | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
 | [Pharanitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pharanitaia) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria) | 2 | [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) |

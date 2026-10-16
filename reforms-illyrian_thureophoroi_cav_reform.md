@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri), [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni), [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae), [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae), [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom), [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania), [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes), [Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) |
+| [Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -41,7 +41,7 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 40 | `███████···` 74% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -77,7 +77,7 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

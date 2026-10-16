@@ -95,10 +95,10 @@ This form of government is only available in specific regions per factions, othe
 
 </details>
 
-**Recruitment:** unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 690 units</summary>
+<summary>Show the 689 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -140,7 +140,6 @@ This form of government is only available in specific regions per factions, othe
 - Arab Camel Archers
 - Arab Camel Warriors
 - Arab Elite Archers
-- Arab General's Bodyguard
 - Arab Infantry
 - Arab Levy Spearmen
 - Arab Skirmishers
@@ -167,7 +166,6 @@ This form of government is only available in specific regions per factions, othe
 - Asian Skirmishers
 - Asian Slingers
 - Aspidophoroi
-- Athamanian Peltasts
 - Athenian Epibatai
 - Athenian Epilektoi
 - Athenian General
@@ -619,6 +617,7 @@ This form of government is only available in specific regions per factions, othe
 - Picentine Light Spearmen
 - Picentine Skirmishers
 - Picentine Swordsmen
+- Pisidian General
 - Pisidian Javelinmen
 - Pisidian Thureophoroi
 - Pontic Aspidophoroi

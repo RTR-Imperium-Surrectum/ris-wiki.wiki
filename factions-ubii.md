@@ -38,12 +38,12 @@ Ubii begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Arctaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arctaunum) **(capital)** | [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus) | large town | 2,400 | 9 buildings |
+| [Arctaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arctaunum) **(capital)** | [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus) | large town | 2,400 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arctaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arctaunum), in [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Arctaunum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arctaunum), in [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

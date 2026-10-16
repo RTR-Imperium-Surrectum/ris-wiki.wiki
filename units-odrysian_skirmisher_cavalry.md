@@ -25,7 +25,7 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 3 | `████······` 37% |

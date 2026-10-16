@@ -21,7 +21,7 @@ Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, fr
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

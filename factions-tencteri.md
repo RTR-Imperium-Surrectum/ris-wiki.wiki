@@ -38,12 +38,12 @@ Tencteri begins with **1 settlement** and **3,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Tencterium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tencterium) **(capital)** | [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus) | large town | 3,300 | 11 buildings |
+| [Tencterium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tencterium) **(capital)** | [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus) | large town | 3,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tencterium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tencterium), in [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Tencterium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tencterium), in [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

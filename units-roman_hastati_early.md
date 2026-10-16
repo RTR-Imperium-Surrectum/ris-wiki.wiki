@@ -29,7 +29,7 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 14 | `██████····` 60% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 5 | `██████····` 57% |
@@ -69,7 +69,7 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

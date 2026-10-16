@@ -49,7 +49,7 @@ There is no doubt that Koans, Knidians, Rhodians or Carians, Doric and Ionian Gr
 | Charge bonus | 13 | `█████·····` 52% |
 | Defence | 37 | `██████····` 64% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |

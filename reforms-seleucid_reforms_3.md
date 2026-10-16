@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Seleucid Argyraspides (Reform Swordsmen)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-argyraspides_reformed) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Argyraspides (Reform Swordsmen)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-argyraspides_reformed) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -36,9 +36,9 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Knossian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_aspidophoroi) | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
-| [Knossian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_general_late) | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
-| [Knossian Hippeis (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_hippeis_late) | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
+| [Knossian Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Knossian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_general_late) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Knossian Hippeis (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_hippeis_late) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -51,7 +51,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Knossian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_general) | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
-| [Knossian Hippeis](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_hippeis) | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) |
+| [Knossian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Knossian Hippeis](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-knossian_hippeis) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

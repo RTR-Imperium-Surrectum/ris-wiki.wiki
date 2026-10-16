@@ -38,12 +38,12 @@ Osismii begins with **1 settlement** and **6,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium) **(capital)** | [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia) | city | 6,900 | 12 buildings |
+| [Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium) **(capital)** | [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia) | city | 6,900 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium), in [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
+**[Osismium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Osismium), in [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 

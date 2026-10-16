@@ -91,6 +91,7 @@
 | [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) | 2 | [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) |
 | [Boreia Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Baktriane) | 2 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
 | [Cadurcia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cadurcia) | 2 | [Cadurci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cadurci) |
+| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dassaretia) | 2 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) | 2 | [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) |
 | [Dirphysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dirphysia) | 2 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
@@ -106,7 +107,6 @@
 | [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia) | 2 | [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) |
 | [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) | 2 | [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) |
 | [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) | 2 | [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) |
-| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Paropamisadai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paropamisadai) | 2 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
 | [Predavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Predavensia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike) | 2 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |

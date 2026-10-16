@@ -8,9 +8,9 @@
 
 <div class="fmeta">
 
-**Its settlement is [Asanca](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asanca)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
+**Its settlement is [Parienna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Parienna)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 75%, [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 25% · **Trade goods:** Copper ×2, Honey, Timber
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Silver ×2, Wild Animals ×2, Gold, Tin
 
 </div>
 
@@ -20,9 +20,10 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/gold.png" alt="" width="48"> | [**Gold**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/tin.png" alt="" width="48"> | [**Tin**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-tin) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -30,12 +31,12 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 75%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 25% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% |
 | Fertility | [**3** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-3) |
-| Terrain | [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills) |
+| Terrain | [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental) |
-| Water source | [Springs](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#springs) |
-| Mine deposits | Copper (quantity 2) |
+| Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
+| Mine deposits | Gold (quantity 1), Silver (quantity 2), Tin (quantity 1) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (1)</summary>

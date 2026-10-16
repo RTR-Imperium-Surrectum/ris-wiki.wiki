@@ -37,7 +37,7 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 29 | `████······` 40% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |

@@ -6,7 +6,7 @@
 
 With 0.7, RIS greatly expands and revamps the whole base game:
 
-- A completely overhauled [map](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html) with 1,305 [settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions).
+- A completely overhauled [map](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html) with 1,307 [settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions).
 - 230 playable [factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions), many of which [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) for v0.7.
 - 1,218 new [units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units), many of which remastered for v0.7.
 - 22 unique [cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions), for more diverse governance and recruitment.
@@ -44,14 +44,14 @@ Pointers for first time players:
 For anything you want to sort or search rather than read:
 
 - [Unit roster](https://rtr-imperium-surrectum.github.io/ris-wiki/units-sortable.html): all 1,218 units, sortable by any stat
-- [Regions](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,305, sortable and searchable
+- [Regions](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,307, sortable and searchable
 - [Factions](https://rtr-imperium-surrectum.github.io/ris-wiki/factions-sortable.html): sortable by what each starts with
 
 ### The world
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**Regions and settlements**](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) | 1,305 | Settlements by size, the land tags, and every region in a [sortable list](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html). A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, manpower, who holds it, what is built, what can be raised |
+| [**Regions and settlements**](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) | 1,307 | Settlements by size, the land tags, and every region in a [sortable list](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html). A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, manpower, who holds it, what is built, what can be raised |
 | [**Settlement sizes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes) | 5 | The settlement size feature is a campaign progression mechanic where crossing specific population thresholds unlocks upgraded government buildings, which in turn allow you to construct higher-tier military and economic structures. |
 | [**Trade goods**](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | 42 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | **Region tags** | 10 | What a region's [terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain), [climate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate), [water source](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation), [harbour](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports), [recruitment zones](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones), [homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland) and [fertility](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility) each decide |
@@ -61,7 +61,7 @@ For anything you want to sort or search rather than read:
 | | Pages | What is on them |
 |---|---:|---|
 | [**Factions**](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ingauni.png" alt="" width="26"> | 231 | Grouped by culture: what each starts with, its roster, its characters, its territory |
-| [**Cultures**](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) | 22 | Who is in each, what its settlements are drawn with, and what the mod gates on being it |
+| [**Cultures**](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) | 23 | Who is in each, what its settlements are drawn with, and what the mod gates on being it |
 | [**Beliefs**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="22"> | 51 | Where each is on the map and at what strength, whose people it is, who follows it |
 | [**Traits**](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) | 30 | Every visible trait: its levels, effects, how it is gained, and the traits that pull against it |
 | [**Retinue**](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="24"> | 27 | The followers, keepsakes and offices a character gathers, and the traits that attract them |
@@ -72,8 +72,8 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,218 | Stats, cards, who can recruit each one and what they need to build first |
-| [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
+| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_balearic_slingers_info.png" alt="" width="34"> | 1,218 | Stats, cards, who can recruit each one and what they need to build first |
+| [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 80 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team
 

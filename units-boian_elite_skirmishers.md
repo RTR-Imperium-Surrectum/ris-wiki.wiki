@@ -19,15 +19,15 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 33 | `█████·····` 52% |
+| Defence | 35 | `██████····` 57% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,305 dn | `█·········` 10% |
-| Upkeep per turn | 454 dn | `██········` 17% |
+| Recruitment cost | 1,318 dn | `█·········` 10% |
+| Upkeep per turn | 458 dn | `██········` 18% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 6 |
+| Attack | 13 | 5 |
 | Charge bonus | 7 | 7 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
+| Total | 35 | — |
 | Armour | 11 | — |
-| Defence skill | 18 | — |
+| Defence skill | 20 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / -1 / 6 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

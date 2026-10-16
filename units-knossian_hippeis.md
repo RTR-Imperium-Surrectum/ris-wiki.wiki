@@ -39,9 +39,9 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `███████···` 72% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
@@ -80,7 +80,7 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

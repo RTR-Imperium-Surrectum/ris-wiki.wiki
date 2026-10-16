@@ -19,8 +19,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -197,7 +197,7 @@ Appears on diplomats · **3** levels · pulls against [Tolerant](/RTR-Imperium-S
 |---|---|---:|---|
 | when the agent is trained | +2 | 20% | is a diplomat · distance to the capital 80 or more |
 | when the agent is trained | +4 | 20% | is a diplomat · distance to the capital 80 or more |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Cultural Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#cultural-beliefs) · has less than level 2 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · distance to the capital below 50 |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · is a diplomat · has less than level 3 of [Cultural Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#cultural-beliefs) · has less than level 2 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · distance to the capital below 50 |
 
 </details>
 
@@ -257,8 +257,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · does not have [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a diplomat · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · does not have [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · is a diplomat · has [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) |
 
 </details>
 
@@ -331,8 +331,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 60% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 15% | is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
+| at the end of the character's turn | +1 | 60% | does not belong to Free Peoples · is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | does not belong to Free Peoples · is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
 
 </details>
 
@@ -404,16 +404,16 @@ Appears on diplomats · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 100% | is a diplomat |
-| at the end of the character's turn | +1 | 100% | is a diplomat · does not have [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 35% | is a diplomat · the settlement has Academy (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Great Academy (Civic) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 20% | is a diplomat · over 85% of his movement left · the settlement has Small School (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · over 85% of his movement left · the settlement has Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 40% | is a diplomat · over 85% of his movement left · the settlement has Great Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 30% | is a diplomat · the settlement has Small School (Civic) · Negotiation above 6 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 10% | is a diplomat · the settlement has Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
-| ending a turn in a settlement | +1 | 15% | is a diplomat · the settlement has Great Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · does not have [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | does not belong to Free Peoples · is a diplomat · the settlement has Small School (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 35% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 10% | does not belong to Free Peoples · is a diplomat · the settlement has Great Academy (Civic) · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 20% | does not belong to Free Peoples · is a diplomat · over 85% of his movement left · the settlement has Small School (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | does not belong to Free Peoples · is a diplomat · over 85% of his movement left · the settlement has Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 40% | does not belong to Free Peoples · is a diplomat · over 85% of his movement left · the settlement has Great Academy (Civic) · Negotiation above 3 · Negotiation below 7 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 30% | does not belong to Free Peoples · is a diplomat · the settlement has Small School (Civic) · Negotiation above 6 · has less than level 2 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 10% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
+| ending a turn in a settlement | +1 | 15% | does not belong to Free Peoples · is a diplomat · the settlement has Great Academy (Civic) · Negotiation above 6 · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) |
 | on a diplomatic mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
 | on a bribery mission | +1 | 100% | the mission succeeded · has less than level 3 of [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) · is a diplomat |
 
@@ -653,7 +653,7 @@ Appears on diplomats · pulls against [Retired Ambassador](/RTR-Imperium-Surrect
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 100% | is a diplomat · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · over 75% of his movement left |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · is a diplomat · does not have [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · over 75% of his movement left |
 
 </details>
 
@@ -672,8 +672,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 40% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
+| at the end of the character's turn | +1 | 40% | does not belong to Free Peoples · is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
 
 </details>
 
@@ -711,8 +711,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · Influence below 4 · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · Influence below 4 · does not have [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -731,8 +731,8 @@ Appears on diplomats · at most **3** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | is a diplomat · does not have [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · is a diplomat · does not have [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
 
 </details>
 
@@ -833,8 +833,8 @@ Appears on diplomats · **2** levels · at most **4** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a diplomat · has less than level 2 of [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) · does not have [Damaged Reputation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#damaged-reputation) · does not have [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · is a diplomat · has [Object of Rumors](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#object-of-rumors) |
 
 </details>
 
@@ -868,7 +868,7 @@ Appears on diplomats · **3** levels.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +3 | 15% | is a diplomat |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) |
 | on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · has less than level 3 of [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) |
 
 </details>
@@ -914,7 +914,7 @@ Appears on diplomats · at most **4** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | the settlement has plague · does not have [Plague Survivor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plague-survivor) · is a general |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · the settlement has plague · does not have [Plague Survivor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plague-survivor) · is a general |
 
 </details>
 
@@ -949,8 +949,8 @@ Appears on diplomats · **3** levels · pulls against [Strong Language](/RTR-Imp
 |---|---|---:|---|
 | on coming of age | +1 | 20% | his father has [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) |
 | on a bribery mission | +1 | 30% | the mission succeeded |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has less than level 3 of [Plausible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#plausible) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
 
 </details>
 
@@ -1002,11 +1002,11 @@ Appears on diplomats · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 100% | is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
 
 </details>
 
@@ -1025,8 +1025,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 45% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 15% | is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
+| at the end of the character's turn | +1 | 45% | does not belong to Free Peoples · is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | does not belong to Free Peoples · is a diplomat · has [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) |
 
 </details>
 
@@ -1098,7 +1098,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) |
 | on a diplomatic mission | +1 | 5% | the mission succeeded · is a diplomat · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) · does not have [Liar](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#liar) |
 | on a diplomatic mission | +1 | 3% | is a diplomat · does not have [Respected Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#respected-advisor) |
 
@@ -1119,7 +1119,7 @@ Appears on diplomats · pulls against [Local Ambassador](/RTR-Imperium-Surrectum
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is a diplomat · ended the turn outside a settlement · has [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · ended the turn outside a settlement · has [Local Ambassador](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#local-ambassador) |
 
 </details>
 
@@ -1138,8 +1138,8 @@ Appears on diplomats · at most **5** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -1185,9 +1185,9 @@ Appears on diplomats · at most **2** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) · does not have [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · has [Sickly Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#sickly-wife) |
 
 </details>
 
@@ -1318,13 +1318,13 @@ Appears on diplomats · **3** levels · at most **5** characters may hold it.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has less than level 4 of [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 1 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
-| at the start of the character's turn | +1 | 100% | is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · has [Married](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#married) · does not have [Admirable Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#admirable-wife) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Revered Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#revered-wife) · has less than level 4 of [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) · does not have [Manipulative Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#manipulative-wife) · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 1 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 2 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a diplomat · has [Suggestive Wife](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#suggestive-wife) at level 3 · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 
@@ -1367,8 +1367,8 @@ Appears on diplomats · **5** levels · pulls against [Bland Negotiator](/RTR-Im
 | on a diplomatic mission | +1 | 100% | the mission succeeded · with the "gradual trait loss" setting off |
 | on a diplomatic mission | +1 | 100% | the mission succeeded · does not have [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) · with the "gradual trait loss" setting on |
 | on a diplomatic mission | loses 1 | 15% | the mission failed · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) · with the "gradual trait loss" setting on |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Small School (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 5 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Small School (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 3 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · has less than level 5 of [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -1435,7 +1435,7 @@ Appears on diplomats · **2** levels.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a diplomat · has less than level 2 of [Talks Over Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#talks-over-wine) · has [Outgoing](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#outgoing) · has [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) |
 
 </details>
 
@@ -1496,8 +1496,8 @@ Appears on diplomats · **3** levels · pulls against [Cultural Beliefs](/RTR-Im
 |---|---|---:|---|
 | when the agent is trained | +2 | 20% | is a diplomat · distance to the capital 80 or more |
 | when the agent is trained | +4 | 15% | is a diplomat · distance to the capital 80 or more |
-| at the end of the character's turn | +1 | 2% | is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · has [Bilingual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bilingual) · distance to the capital 50 or more |
-| at the end of the character's turn | +1 | 1% | is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · distance to the capital 100 or more |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · has [Bilingual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bilingual) · distance to the capital 50 or more |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · is a diplomat · has less than level 3 of [Tolerant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tolerant) · distance to the capital 100 or more |
 
 </details>
 
@@ -1535,7 +1535,7 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Bland Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#bland-negotiator) |
 
 </details>
 
@@ -1555,7 +1555,7 @@ Appears on diplomats.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the agent is trained | +1 | 15% | is a diplomat |
-| at the end of the character's turn | +1 | 3% | is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · is a diplomat · does not have [Virtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#virtuous-emissary) · does not have [Unvirtuous Emissary](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#unvirtuous-emissary) · has [Tactful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#tactful) |
 
 </details>
 
@@ -1608,7 +1608,7 @@ Retinue whose arrival is tied to this trait: [Translator](/RTR-Imperium-Surrectu
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · is a diplomat · the settlement has Academy (Civic) or better · has [Fresh Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#fresh-diplomat) at level 2 or higher · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) |
 | on a diplomatic mission | +1 | 10% | the mission succeeded · is a diplomat · does not have [Well-informed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#well-informed) · does not have [Uninformed Diplomat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#uninformed-diplomat) |
 
 </details>
@@ -1628,8 +1628,8 @@ Appears on diplomats.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 20% | is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 5% | is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
+| at the end of the character's turn | +1 | 20% | does not belong to Free Peoples · is a diplomat · does not have [Proud Father!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#proud-father) · does not have [Father of a Girl!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#father-of-a-girl) · does not have [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) · does not have [Lost baby](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#lost-baby) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a diplomat · has [Wife Died During Childbirth](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-agents#wife-died-during-childbirth) |
 
 </details>
 

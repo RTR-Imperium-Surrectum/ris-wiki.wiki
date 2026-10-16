@@ -27,7 +27,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 48% |

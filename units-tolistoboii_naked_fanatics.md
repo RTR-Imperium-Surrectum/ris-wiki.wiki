@@ -19,9 +19,9 @@ These men disdain the use of armour, preferring instead to place their lives in 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 31 | `█████████·` 93% |
-| Defence | 28 | `████······` 38% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

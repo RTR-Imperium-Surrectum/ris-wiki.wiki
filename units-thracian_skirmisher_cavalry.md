@@ -39,7 +39,7 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,352 dn | `█·········` 11% |
-| Upkeep per turn | 544 dn | `███·······` 27% |
+| Upkeep per turn | 544 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
 
 </div>

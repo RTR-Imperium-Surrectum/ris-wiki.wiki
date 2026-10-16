@@ -31,7 +31,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | Men per unit | 32 | `██········` 23% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 23 | `████████··` 80% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -71,7 +71,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

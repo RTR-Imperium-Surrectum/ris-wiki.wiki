@@ -24,7 +24,7 @@
 - **2,200** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
-- **[437 regional units](#regional-units)**
+- **[436 regional units](#regional-units)**
 
 </div>
 
@@ -38,12 +38,12 @@ Caledonii begins with **1 settlement** and **2,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Castrum Caledoniorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Caledoniorum) **(capital)** | [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia) | large town | 2,200 | 11 buildings |
+| [Castrum Caledoniorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Caledoniorum) **(capital)** | [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia) | large town | 2,200 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Caledoniorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Castrum Caledoniorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -74,7 +74,7 @@ Open to every faction: [Military innovations have arrived!](/RTR-Imperium-Surrec
 
 ## Units you can recruit
 
-Caledonii can recruit **450** unit types: 13 faction units and 437 regional.
+Caledonii can recruit **449** unit types: 13 faction units and 436 regional.
 
 What you need to recruit each unit.
 
@@ -89,7 +89,7 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_bodyguards.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_bodyguards) | [Brittonic General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_bodyguards) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_chariots.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_chariots) | [Brittonic Chariots](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_chariots) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_chariots) | [Brittonic Heavy Chariots](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_chariots) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Brittonic Heavy Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Brittonic Naked Warriors](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_light_cavalry) | [Brittonic Light Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_light_cavalry) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | [Brittonic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | [Brittonic Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
@@ -103,7 +103,7 @@ What you need to recruit each unit.
 ### Regional units
 
 <details>
-<summary><strong>Show all 437 regional units</strong></summary>
+<summary><strong>Show all 436 regional units</strong></summary>
 
 <div class="rtab nodeal">
 
@@ -545,7 +545,6 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Marrucinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#marrucinian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Brittonic Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Brittonic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) · not [Caledonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#caledonian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

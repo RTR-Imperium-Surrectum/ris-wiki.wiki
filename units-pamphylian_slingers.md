@@ -34,8 +34,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,392 dn | `█·········` 12% |
-| Upkeep per turn | 509 dn | `██········` 21% |
+| Recruitment cost | 1,393 dn | `█·········` 12% |
+| Upkeep per turn | 510 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

@@ -23,7 +23,7 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

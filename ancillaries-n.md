@@ -27,8 +27,8 @@ Acquisition is tied to traits: [Understands Natural Philosophy](/RTR-Imperium-Su
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Understands Natural Philosophy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
-| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 3 or higher |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Understands Natural Philosophy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 3 or higher |
 
 </details>
 
@@ -49,7 +49,7 @@ Acquisition is tied to the trait: [Junior Admiral](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | is an admiral · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · ended the turn in an enemy's zone of control |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · is an admiral · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · ended the turn in an enemy's zone of control |
 
 </details>
 
@@ -98,7 +98,7 @@ Acquisition is tied to the trait: [Junior Admiral](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 5% | under 40% of his movement left · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
+| at the end of the character's turn | 5% | does not belong to Free Peoples · under 40% of his movement left · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
 | when the admiral is appointed | 1% | the settlement has Awesome Temple or better |
 
 </details>
@@ -127,7 +127,7 @@ Acquisition is tied to the trait: [Junior Admiral](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 5% | under 40% of his movement left · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
+| at the end of the character's turn | 5% | does not belong to Free Peoples · under 40% of his movement left · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
 
 </details>
 
@@ -160,6 +160,8 @@ _Granted by events._
 
 > This skilled negotiator can turn a bad deal into a good one and a good deal into an excellent one. With him at your side, you’ll never leave the negotiation table empty-handed.
 
+Acquisition is tied to the trait: [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader).
+
 <details>
 <summary>Cultures that never receive it (9)</summary>
 
@@ -172,7 +174,7 @@ _Granted by events._
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Forum or better · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Forum or better · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) |
 
 </details>
 
@@ -226,8 +228,8 @@ Acquisition is tied to traits: [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 442 on · before turn 644 · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 442 on · before turn 644 · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 442 on · before turn 644 · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 442 on · before turn 644 · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) |
 
 </details>
 
@@ -248,7 +250,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/RTR-Imperium-Surr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · has [Skilled Cavalry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-cavalry-commander) at level 2 or higher |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · has [Skilled Cavalry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-cavalry-commander) at level 2 or higher |
 
 </details>
 
@@ -302,7 +304,7 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 15 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 15 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -330,7 +332,7 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 30 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 30 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -358,7 +360,7 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 45 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 45 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -386,7 +388,7 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 60 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 60 settlements · no one in his faction has [Nomarch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nomarch-nomarch4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -471,11 +473,11 @@ Acquisition is tied to traits: [Mints New Coins](/RTR-Imperium-Surrectum/ris-wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Large Forum or better · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Mints New Coins](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mints-new-coins) · over 90% of his movement left · the settlement has Large Forum or better (plus hidden conditions) |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Treasury or better (plus hidden conditions) |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has State Mint (Civic) (plus hidden conditions) |
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Treasury or better · the settlement has Forum or better · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Large Forum or better · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Mints New Coins](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mints-new-coins) · over 90% of his movement left · the settlement has Large Forum or better (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Treasury or better (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has State Mint (Civic) (plus hidden conditions) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Treasury or better · the settlement has Forum or better · 10% chance |
 | on coming of age | 10% | has [Educated in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#educated-in-carthage) at level 1 · 10% chance |
 
 </details>

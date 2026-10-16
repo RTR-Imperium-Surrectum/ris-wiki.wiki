@@ -38,12 +38,12 @@ Chios begins with **1 settlement** and **4,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chios) **(capital)** | [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chios) | large town | 4,200 | 14 buildings |
+| [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chios) **(capital)** | [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chios) | large town | 4,200 | 13 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chios)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry), [Vineyard (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Chios)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry), [Vineyard (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

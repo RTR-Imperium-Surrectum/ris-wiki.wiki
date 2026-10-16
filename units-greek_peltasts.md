@@ -19,9 +19,9 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 23 | `███·······` 25% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
+| Total | 24 | — |
 | Armour | 3 | — |
-| Defence skill | 17 | — |
+| Defence skill | 18 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -83,9 +83,9 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 ## Who can recruit it
 
-A core roster unit for 32 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 31 factions, each able to raise it anywhere they hold the right building:
 
-[Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) · [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) · [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) · [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) · [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) · [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) · [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa) · [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) · [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) · [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos) · [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) · [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) · [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) · [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus)
+[Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) · [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) · [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) · [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) · [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) · [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) · [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) · [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) · [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos) · [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) · [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) · [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) · [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus)
 
 Any faction holding one of the provinces below can field it.
 

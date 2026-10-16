@@ -23,7 +23,7 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 | Charge bonus | 11 | `████······` 38% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |

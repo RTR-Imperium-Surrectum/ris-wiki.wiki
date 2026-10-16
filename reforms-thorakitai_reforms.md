@@ -22,7 +22,7 @@
 
 ## How to get it
 
-It fires when it is turn 50 (258 BC) or later.
+It fires when it is turn 100 (246 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -32,6 +32,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria), [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) |
+| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

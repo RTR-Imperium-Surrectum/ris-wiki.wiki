@@ -50,15 +50,15 @@ Siraces begins with **2 settlements** and **5,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Seraka](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seraka) **(capital)** | [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene) | large town | 3,600 | 10 buildings |
-| [Ouspe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ouspe) | [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia) | town | 2,100 | 3 buildings |
+| [Seraka](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seraka) **(capital)** | [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene) | large town | 3,600 | 9 buildings |
+| [Ouspe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ouspe) | [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia) | town | 2,100 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seraka](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Seraka](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Ouspe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ouspe), in [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Ouspe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ouspe), in [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

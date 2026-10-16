@@ -21,7 +21,7 @@ Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

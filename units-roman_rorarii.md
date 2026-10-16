@@ -33,14 +33,14 @@ There have also been attempts to connect the infantry types of the manipular bat
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 20 | `██········` 19% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 809 dn | `█·········` 1% |
+| Recruitment cost | 808 dn | `█·········` 1% |
 | Upkeep per turn | 296 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
@@ -50,7 +50,7 @@ There have also been attempts to connect the infantry types of the manipular bat
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -63,9 +63,9 @@ There have also been attempts to connect the infantry types of the manipular bat
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 20 | — |
+| Total | 21 | — |
 | Armour | 1 | — |
-| Defence skill | 17 | — |
+| Defence skill | 18 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -73,8 +73,8 @@ There have also been attempts to connect the infantry types of the manipular bat
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -36,7 +36,7 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,815 dn | `████······` 39% |
+| Recruitment cost | 1,815 dn | `████······` 38% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
 

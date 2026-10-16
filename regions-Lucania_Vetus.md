@@ -10,7 +10,7 @@
 
 **Its settlement is [Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
-**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Sheep ×2, Sulphur, Timber, Wild Animals
+**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Sheep ×2, Wild Animals ×2, Sulphur, Timber
 
 </div>
 
@@ -21,9 +21,9 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sulphur.png" alt="" width="48"> | [**Sulphur**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="48"> | [**Wild Animals**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -33,7 +33,7 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,000 dn | `█████·····` 50% |
-| Upkeep per turn | 732 dn | `███████···` 70% |
+| Upkeep per turn | 732 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -62,7 +62,7 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

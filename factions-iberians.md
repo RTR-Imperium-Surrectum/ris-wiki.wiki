@@ -38,15 +38,15 @@ Iberians begins with **2 settlements** and **4,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Harmozike-Seusamora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Harmozike-Seusamora) **(capital)** | [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) | large town | 2,600 | 10 buildings |
-| [Iberopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iberopolis) | [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) | town | 2,000 | 4 buildings |
+| [Harmozike-Seusamora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Harmozike-Seusamora) **(capital)** | [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) | large town | 2,600 | 9 buildings |
+| [Iberopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iberopolis) | [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) | town | 2,000 | 3 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Harmozike-Seusamora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Harmozike-Seusamora), in [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Harmozike-Seusamora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Harmozike-Seusamora), in [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Iberopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iberopolis), in [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Iberopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iberopolis), in [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

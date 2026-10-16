@@ -24,7 +24,7 @@
 - **7,500** manpower
 - **[4 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
-- **[435 regional units](#regional-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -56,15 +56,15 @@ Pergamon begins with **2 settlements** and **7,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon) **(capital)** | [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) | city | 4,800 | 15 buildings |
-| [Kyme](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyme) | [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis) | large town | 2,700 | 11 buildings |
+| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon) **(capital)** | [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia) | city | 4,800 | 14 buildings |
+| [Kyme](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyme) | [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis) | large town | 2,700 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon), in [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Small School (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Leatherworker (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pergamon), in [Kaikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaikia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Small School (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Leatherworker (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hides_industry), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Kyme](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyme), in [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), Indirect Rule, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Kyme](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kyme), in [Phrykonis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phrykonis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -129,7 +129,7 @@ For every faction: [Military innovations have arrived!](/RTR-Imperium-Surrectum/
 
 ## Units you can recruit
 
-Pergamon can recruit **456** unit types: 21 faction units and 435 regional.
+Pergamon can recruit **455** unit types: 21 faction units and 434 regional.
 
 What you need to recruit each unit.
 
@@ -166,7 +166,7 @@ What you need to recruit each unit.
 ### Regional units
 
 <details>
-<summary><strong>Show all 435 regional units</strong></summary>
+<summary><strong>Show all 434 regional units</strong></summary>
 
 <div class="rtab nodeal">
 
@@ -606,7 +606,6 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Marrucinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#marrucinian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_sica_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_sica_cavalry) | [Thracian Sica Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_sica_cavalry) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Thracian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
 
 </div>
 

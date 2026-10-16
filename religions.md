@@ -6,7 +6,7 @@ RIS replaces the base game's handful of religions with **51** local beliefs, one
 enough. In each region a belief is either the **majority** or a **minority** held alongside a
 larger one.
 
-**51** of the 51 are on the map at the campaign start, across 1,305 regions. 
+**51** of the 51 are on the map at the campaign start, across 1,307 regions. 
 
 ## What a belief does, and what it does not
 
@@ -108,11 +108,11 @@ belief, so a faction with forty provinces counts once.
 |---|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-caucasian) | 27 | 8 | 5 |
 
-### Celtic group · 1 belief · 354 regions
+### Celtic group · 1 belief · 353 regions
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 300 | 54 | 63 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 299 | 54 | 63 |
 
 ### Egyptian group · 1 belief · 29 regions
 

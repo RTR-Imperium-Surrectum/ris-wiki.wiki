@@ -19,7 +19,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 23 | `████████··` 80% |
-| Defence | 27 | `████······` 35% |
+| Defence | 27 | `███·······` 34% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |

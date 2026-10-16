@@ -63,7 +63,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

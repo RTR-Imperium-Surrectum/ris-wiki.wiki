@@ -10,7 +10,7 @@
 
 **Its settlement is [Castrum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Anartorum)**, held at the campaign start by [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) ([Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Honey, Livestock
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Flax, Gemstones, Honey, Horses
 
 </div>
 
@@ -20,8 +20,10 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/flax.png" alt="" width="48"> | [**Flax**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

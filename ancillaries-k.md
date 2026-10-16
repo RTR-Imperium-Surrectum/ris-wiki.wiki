@@ -20,8 +20,8 @@ Acquisition is tied to traits: [Fond of Linguistics](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Fond of Linguistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-linguistics) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 84 on · before turn 1844 |
-| ending a turn in a settlement | 1% | has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 84 on · before turn 1844 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Fond of Linguistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-linguistics) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 84 on · before turn 1844 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 84 on · before turn 1844 |
 
 </details>
 
@@ -64,7 +64,7 @@ Acquisition is tied to the trait: [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) at level 2 or higher · over 90% of his movement left · the settlement has Public Baths (Sanitation) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 242 on · before turn 364 |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) at level 2 or higher · over 90% of his movement left · the settlement has Public Baths (Sanitation) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 242 on · before turn 364 |
 
 </details>
 
@@ -92,7 +92,7 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · of Thracian culture · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · Influence above 2 (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · of Thracian culture · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · Influence above 2 (plus hidden conditions) |
 
 </details>
 

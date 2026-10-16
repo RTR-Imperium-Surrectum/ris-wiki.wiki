@@ -21,7 +21,7 @@ Legio II Augusta was levied by Gaius Vibius Pansa Caetronianus in 43 BC, and sti
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

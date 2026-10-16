@@ -22,7 +22,7 @@ Slaves come from enslaving the people of a settlement you capture. They are shar
 
 ## Where it is found
 
-**1,306** sites on the map, 1,306 in total quantity, across **1,305** regions.
+**1,308** sites on the map, 1,308 in total quantity, across **1,307** regions.
 
 It is on **every region on the map**, so its presence says nothing about a region; only a surplus does. 1 region has more than one, and a region page lists it only where there is a surplus.
 
@@ -31,7 +31,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 499 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 501 |
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 115 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 84 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 41 |
@@ -255,7 +255,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 </details>
 
 <details>
-<summary>Every region that has it (1305)</summary>
+<summary>Every region that has it (1307)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -764,6 +764,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Haemodae](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haemodae) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Halikarnassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halikarnassia) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Halmyris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Halmyris) | 1 | [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) |
+| [Han Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Han_Region) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Haria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haria) | 1 | [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) |
 | [Haribut](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haribut) | 1 | [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) |
 | [Harudia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Harudia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -1028,7 +1029,6 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Marmarike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marmarike) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Marrucinia-Vestinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marrucinia-Vestinia) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Marsia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsia_Vetus) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsignia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Marsyas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsyas) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Martenia-Orchenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Martenia-Orchenia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) |
@@ -1338,6 +1338,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Segobrigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segobrigia) | 1 | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) |
 | [Segusiavia-Ambivaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segusiavia-Ambivaretia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Segusinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segusinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Rebels 2 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Rebels Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) |
 | [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) | 1 | [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni) |
 | [Senonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia) | 1 | [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones) |
@@ -1560,7 +1562,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Zidun](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zidun) | 1 | [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) |
 | [Ziz](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ziz) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Zoelaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zoelaea) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Zur](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zur) | 1 | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) |
 | [Zygantia-Zauecia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zygantia-Zauecia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Zygia-Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zygia-Achaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

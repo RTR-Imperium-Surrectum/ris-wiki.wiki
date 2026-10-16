@@ -29,7 +29,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
@@ -70,7 +70,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

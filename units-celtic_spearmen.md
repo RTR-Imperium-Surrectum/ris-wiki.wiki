@@ -19,9 +19,9 @@ Celtic armies were formed from among nobles, warriors and commoners. The spearme
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 28 | `████······` 38% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -99,7 +99,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Spear Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f53577034b5e.webp)
+![Where Spear Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
 
 | Zone | Provinces |
 |---|---:|

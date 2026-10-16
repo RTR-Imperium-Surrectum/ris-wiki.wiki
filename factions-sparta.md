@@ -24,7 +24,7 @@
 - **8,800** manpower
 - **[5 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
-- **[441 regional units](#regional-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -52,18 +52,18 @@ Sparta begins with **3 settlements** and **8,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sparta) **(capital)** | [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia) | large town | 4,200 | 11 buildings |
-| [Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gytheion) | [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos) | town | 2,900 | 5 buildings |
-| [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kythera) | [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kythera) | town | 1,700 | 5 buildings |
+| [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sparta) **(capital)** | [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia) | large town | 4,200 | 10 buildings |
+| [Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gytheion) | [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos) | town | 2,900 | 4 buildings |
+| [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kythera) | [Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kythera) | town | 1,700 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sparta), in [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sparta), in [Lakonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
-**[Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gytheion), in [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
+**[Gytheion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gytheion), in [Lakonikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lakonikos_Kolpos)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
 
-**[Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kythera)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
+**[Kythera](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kythera)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -119,7 +119,7 @@ For every faction: [Military innovations have arrived!](/RTR-Imperium-Surrectum/
 
 ## Units you can recruit
 
-Sparta can recruit **457** unit types: 16 faction units and 441 regional.
+Sparta can recruit **456** unit types: 16 faction units and 440 regional.
 
 What you need to recruit each unit.
 
@@ -151,7 +151,7 @@ What you need to recruit each unit.
 ### Regional units
 
 <details>
-<summary><strong>Show all 441 regional units</strong></summary>
+<summary><strong>Show all 440 regional units</strong></summary>
 
 <div class="rtab nodeal">
 
@@ -597,7 +597,6 @@ What you need to recruit each unit.
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venetic_skirmishers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scordiscian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vestini_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Marrucinian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#marrucinian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-euzonoi) | [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-euzonoi) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Euzonoi area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) · not [Thessalian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thessalian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

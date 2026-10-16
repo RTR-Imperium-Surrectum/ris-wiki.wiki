@@ -58,7 +58,7 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

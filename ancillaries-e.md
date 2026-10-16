@@ -216,7 +216,7 @@ Acquisition is tied to the trait: [Disgraced Family](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | is the faction leader · the settlement has Great Forum or better · over 90% of his movement left · Influence 4 or more |
+| ending a turn in a settlement | 4% | does not belong to Free Peoples · is the faction leader · the settlement has Great Forum or better · over 90% of his movement left · Influence 4 or more |
 | ending a turn in a settlement | 1% | has [Disgraced Family](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced-family) at level 5 or higher · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Rome or Roman Rebels |
 
 </details>
@@ -236,7 +236,7 @@ Acquisition is tied to the trait: [Disgraced Family](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is the faction heir · over 90% of his movement left · the settlement has something above Pro-Consul's Palace |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is the faction heir · over 90% of his movement left · the settlement has something above Pro-Consul's Palace |
 
 </details>
 
@@ -257,7 +257,7 @@ Acquisition is tied to the trait: [Elephant Enthusiast](/RTR-Imperium-Surrectum/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · has [Elephant Enthusiast](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#elephant-enthusiast) (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · has [Elephant Enthusiast](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#elephant-enthusiast) (plus hidden conditions) |
 
 </details>
 
@@ -314,7 +314,7 @@ Acquisition is tied to traits: [Archon of Sardis](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 100% | is a general · is not the faction leader · is not the faction heir · belongs to Seleucid Empire · has [Archon of Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-governorships#the-traits) · has [Seleucid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#seleucid) · in Sardis · Apameia-Kelainai is held by Seleucid Empire · Ikonion is held by Seleucid Empire · Sagalassos is held by Seleucid Empire · Ephesos is held by Seleucid Empire · no one in his faction has [Epi ton epekeina tou Taurou pragmaton](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epi-ton-epekeina-tou-taurou-pragmaton) · Training Animal Units below 1 |
+| ending a turn in a settlement | 100% | does not belong to Free Peoples · is a general · is not the faction leader · is not the faction heir · belongs to Seleucid Empire · has [Archon of Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-governorships#the-traits) · has [Seleucid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#seleucid) · in Sardis · Apameia-Kelainai is held by Seleucid Empire · Ikonion is held by Seleucid Empire · Sagalassos is held by Seleucid Empire · Ephesos is held by Seleucid Empire · no one in his faction has [Epi ton epekeina tou Taurou pragmaton](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epi-ton-epekeina-tou-taurou-pragmaton) · Training Animal Units below 1 |
 
 </details>
 
@@ -342,9 +342,9 @@ Acquisition is tied to traits: [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) · belongs to Trinovantes · is a general |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Great Academy (Civic) · has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Feasting Hall (Leisure) · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 4 or higher |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) · belongs to Trinovantes · is a general |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) · is a general |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Feasting Hall (Leisure) · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 4 or higher |
 
 </details>
 
@@ -363,8 +363,8 @@ Acquisition is tied to traits: [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · in Carthage · Influence above 4 · from turn 364 on · before turn 642 |
-| ending a turn in a settlement | 1% | belongs to Carthage · in Syracuse · Influence above 4 · from turn 364 on · before turn 642 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Carthage · Influence above 4 · from turn 364 on · before turn 642 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Syracuse · Influence above 4 · from turn 364 on · before turn 642 |
 
 </details>
 
@@ -392,8 +392,8 @@ Acquisition is tied to traits: [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Vanquisher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Vanquisher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
 
 </details>
 
@@ -414,7 +414,7 @@ Acquisition is tied to the trait: [Gate Breaker](/RTR-Imperium-Surrectum/ris-wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 4 on · before turn 44 · has [Gate Breaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gate-breaker) |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 4 on · before turn 44 · has [Gate Breaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gate-breaker) |
 
 </details>
 
@@ -442,9 +442,9 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 40% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 10 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -472,9 +472,9 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 25 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates2) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -502,9 +502,9 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 40 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates3) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -532,9 +532,9 @@ Acquisition is tied to the trait: [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
-| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is a general · is not the faction heir · is not the faction leader · Command above 3 · Antigonid Kingdom holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Seleucid Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Seleucid Empire holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
+| at the end of the character's turn | 10% | does not belong to Free Peoples · belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Command above 3 · Ptolemaic Empire holds above 55 settlements · no one in his faction has [Epistates](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#epistates-epistates4) · has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -620,8 +620,8 @@ Acquisition is tied to the trait: [Punisher Judge](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 138 on · before turn 364 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 124 · has [Punisher Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#punisher-judge) |
+| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 138 on · before turn 364 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 124 · has [Punisher Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#punisher-judge) |
 
 </details>
 
@@ -649,8 +649,8 @@ Acquisition is tied to the trait: [Philosophically Inclined](/RTR-Imperium-Surre
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 58 on · before turn 308 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 98 on · before turn 348 · has [Philosophically Inclined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#philosophically-inclined) |
+| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 58 on · before turn 308 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 98 on · before turn 348 · has [Philosophically Inclined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#philosophically-inclined) |
 
 </details>
 
@@ -699,8 +699,8 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · belongs to Volsinii |
-| at the end of the character's turn | 2% | ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · belongs to Volsinii |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
 
 </details>
 
@@ -728,8 +728,8 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
-| at the end of the character's turn | 1% | ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
 
 </details>
 
@@ -757,8 +757,8 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
-| at the end of the character's turn | 1% | ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · ended the turn in an enemy's zone of control · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · belongs to Volsinii |
 
 </details>
 
@@ -779,10 +779,10 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
 
 </details>
 
@@ -803,10 +803,10 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
 
 </details>
 
@@ -827,10 +827,10 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 40% chance (plus hidden conditions) |
 
 </details>
 
@@ -849,7 +849,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 44 · Influence above 4 |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 44 · Influence above 4 |
 
 </details>
 
@@ -903,7 +903,7 @@ Acquisition is tied to the trait: [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | belongs to Seleucid Empire · is the faction leader · from turn 102 on · before turn 284 · has [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Seleucid Empire · is the faction leader · from turn 102 on · before turn 284 · has [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout) |
 
 </details>
 
@@ -924,7 +924,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · over 90% of his movement left · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · the settlement has Small School (Civic) or better · no one in his faction has [Euripides - Tragedies](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#euripides-tragedies) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · over 90% of his movement left · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · the settlement has Small School (Civic) or better · no one in his faction has [Euripides - Tragedies](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#euripides-tragedies) |
 
 </details>
 
@@ -973,8 +973,8 @@ Acquisition is tied to the trait: [War Chief](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | is a general · someone in the world already has [Marian Legion Instructor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#marian-legion-instructor) · the settlement has Pro-Consul's Palace or better · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 2 or higher · belongs to Semnones |
-| ending a turn in a settlement | 3% | is a general · someone in the world already has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · the settlement has Pro-Consul's Palace or better · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 2 or higher · belongs to Semnones |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · is a general · someone in the world already has [Legion Instructor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#legion-instructor) · the settlement has Pro-Consul's Palace or better · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 2 or higher · belongs to Semnones |
+| ending a turn in a settlement | 3% | does not belong to Free Peoples · is a general · someone in the world already has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · the settlement has Pro-Consul's Palace or better · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 2 or higher · belongs to Semnones |
 
 </details>
 
@@ -1022,7 +1022,7 @@ Acquisition is tied to the trait: [No Enemies](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · in Carthage · Influence above 4 · 5% chance · is a general |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Carthage · Influence above 4 · 5% chance · is a general |
 
 </details>
 
@@ -1050,7 +1050,7 @@ Acquisition is tied to the trait: [Self Publicist](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) at level 2 or higher · over 90% of his movement left · the settlement has Great Forum or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Self Publicist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#self-publicist) at level 2 or higher · over 90% of his movement left · the settlement has Great Forum or better |
 
 </details>
 

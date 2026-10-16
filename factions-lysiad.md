@@ -38,12 +38,12 @@ Lysiad Kingdom begins with **1 settlement** and **3,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Synnada](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Synnada) **(capital)** | [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia) | large town | 3,600 | 11 buildings |
+| [Synnada](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Synnada) **(capital)** | [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia) | large town | 3,600 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Synnada](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Synnada), in [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Synnada](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Synnada), in [Synnadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Synnadia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Marble Pit (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

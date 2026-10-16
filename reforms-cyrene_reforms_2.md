@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Kyrenaian Agema](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kyrenaian_agema_phalangites) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) |
-| [Kyrenaian Hypaspists](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kyrenaian_hypaspists) | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) |
+| [Kyrenaian Agema](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kyrenaian_agema_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Kyrenaian Hypaspists](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kyrenaian_hypaspists) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

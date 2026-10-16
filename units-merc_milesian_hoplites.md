@@ -48,7 +48,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 694 dn | `███████···` 65% |
+| Upkeep per turn | 694 dn | `██████····` 64% |
 
 </div>
 

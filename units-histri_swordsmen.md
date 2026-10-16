@@ -45,7 +45,7 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 34 | `██████····` 55% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

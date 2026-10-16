@@ -65,7 +65,7 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |

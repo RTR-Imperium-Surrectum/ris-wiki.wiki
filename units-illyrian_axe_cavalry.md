@@ -27,9 +27,9 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 18 | `███████···` 72% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
@@ -90,9 +90,9 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 
 ## Who can recruit it
 
-A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
 
-[Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) · [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) · [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni)
+[Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) · [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes)
 
 Any faction holding one of the provinces below can field it.
 

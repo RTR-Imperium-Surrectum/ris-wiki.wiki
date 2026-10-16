@@ -21,7 +21,7 @@ Pisidian Cavalry.
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

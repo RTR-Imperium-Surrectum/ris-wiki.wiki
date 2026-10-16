@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Hellenic group. Held in **137** of 1,305 regions · its people live in **180** · the state belief of **10** factions
+Part of the Hellenic group. Held in **137** of 1,307 regions · its people live in **182** · the state belief of **10** factions
 
 
 ## Where it is on the map
 
-**137** of the 1,305 regions hold this belief, **10.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**137** of the 1,307 regions hold this belief, **10.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,10 +30,10 @@ Part of the Hellenic group. Held in **137** of 1,305 regions · its people live 
 
 ## The people it belongs to
 
-**Macedonian** people live in **180** regions, and are the majority in 29 of them. The share is of each region's population.
+**Macedonian** people live in **182** regions, and are the majority in 31 of them. The share is of each region's population.
 
 <details>
-<summary>Where its people live (180)</summary>
+<summary>Where its people live (182)</summary>
 
 | Region | Share |
 |---|---:|
@@ -42,6 +42,8 @@ Part of the Hellenic group. Held in **137** of 1,305 regions · its people live 
 | [Lynkestis-Eordaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lynkestis-Eordaia) | 100% |
 | [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) | 100% |
 | [Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria) | 100% |
+| [Seleucid Rebels 2 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 100% |
+| [Seleucid Rebels Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 100% |
 | [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) | 90% |
 | [Mlaundos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mlaundos) | 85% |
 | [Anatolike Chalybonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chalybonitis) | 80% |
@@ -220,7 +222,7 @@ Part of the Hellenic group. Held in **137** of 1,305 regions · its people live 
 
 </details>
 
-In **43** regions its people live but do not hold the belief: [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia), [Kardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kardia), [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike), [Poltymbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poltymbria), [Sapaia-Bistonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sapaia-Bistonia), [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia), [Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos), [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia), [Pessinountis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pessinountis), [Charonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charonia), [Petnelissos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Petnelissos), [Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykaonia), and 31 more.
+In **45** regions its people live but do not hold the belief: [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia), [Kardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kardia), [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike), [Poltymbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poltymbria), [Sapaia-Bistonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sapaia-Bistonia), [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia), [Ambrakikos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambrakikos_Kolpos), [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia), [Pessinountis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pessinountis), [Charonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Charonia), [Petnelissos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Petnelissos), [Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykaonia), and 33 more.
 
 ## Who follows it
 
@@ -268,7 +270,7 @@ These also add the belief, depending on who owns the settlement, what government
 |---|---|
 | [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
 | [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
-| [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Mouseion and the Great Library**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Library of Pergamum**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic), [**Mouseion and the Great Library**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
 | [**Racing Course (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | +2, +3, +5 |
 | [**Town Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
 | [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | +1, +2 |

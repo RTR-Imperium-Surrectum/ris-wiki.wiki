@@ -23,7 +23,7 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

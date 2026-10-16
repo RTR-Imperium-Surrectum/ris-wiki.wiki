@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_cavalry_info.png" alt="Caetrati Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_cavalry.png" alt="Caetrati Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 32
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -21,7 +21,7 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 1 | `██········` 24% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
@@ -60,7 +60,7 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

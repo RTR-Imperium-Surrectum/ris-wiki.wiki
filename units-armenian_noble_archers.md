@@ -26,7 +26,7 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,799 dn | `████······` 38% |
+| Recruitment cost | 1,799 dn | `████······` 37% |
 | Upkeep per turn | 658 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
 

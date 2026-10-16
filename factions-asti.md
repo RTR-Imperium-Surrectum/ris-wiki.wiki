@@ -38,12 +38,12 @@ Asti begins with **1 settlement** and **3,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Bizye](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bizye) **(capital)** | [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia) | large town | 3,200 | 11 buildings |
+| [Bizye](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bizye) **(capital)** | [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia) | large town | 3,200 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bizye](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bizye), in [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Bizye](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bizye), in [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

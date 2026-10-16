@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vaccaea Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vaccaea_Occidentalis)**, held at the campaign start by [Vaccaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vaccaei) ([Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 11
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 10
 
 </div>
 
@@ -22,7 +22,6 @@ The settlement of the region of **[Vaccaea Occidentalis](/RTR-Imperium-Surrectum
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="64"> | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="64"> | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/celtiberian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
@@ -34,34 +33,19 @@ The settlement of the region of **[Vaccaea Occidentalis](/RTR-Imperium-Surrectum
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,708 | 688 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,563 | 572 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,322 | 484 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,481 | 542 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,507 | 552 |
-
-</div>
-
-**3 more units once the building is up**, greyed out, with what each needs.
+**5 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_cavalry.png" alt="" width="41" height="56"> | [**Caetrati Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,708 | 688 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_swordsmen.png" alt="" width="41" height="56"> | [**Caetrati Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,563 | 572 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,324 | 485 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,481 | 542 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-caetrati) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,507 | 552 |
 
 </div>
 

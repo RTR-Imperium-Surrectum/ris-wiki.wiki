@@ -19,7 +19,7 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -58,7 +58,7 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

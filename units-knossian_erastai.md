@@ -53,15 +53,15 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 26 | `███·······` 31% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,389 dn | `█·········` 12% |
-| Upkeep per turn | 508 dn | `██········` 21% |
+| Recruitment cost | 1,390 dn | `█·········` 12% |
+| Upkeep per turn | 509 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -70,7 +70,7 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 4 |
+| Attack | 9 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -82,9 +82,9 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 25 | — |
+| Total | 26 | — |
 | Armour | 7 | — |
-| Defence skill | 16 | — |
+| Defence skill | 17 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -92,8 +92,8 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

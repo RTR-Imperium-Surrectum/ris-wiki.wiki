@@ -31,9 +31,9 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 69% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -68,7 +68,7 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +2 · camel +2 |
+| Modifier against mounts | horse +3 · elephant +3 · camel +3 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |

@@ -102,7 +102,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Outsider Skirmish Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3bdcf80e3fb5.webp)
+![Where Outsider Skirmish Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
 
 | Zone | Provinces |
 |---|---:|

@@ -38,15 +38,15 @@ Lyttos begins with **2 settlements** and **5,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lyktos) **(capital)** | [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) | large town | 3,600 | 11 buildings |
-| [Lato](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lato) | [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) | town | 2,100 | 5 buildings |
+| [Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lyktos) **(capital)** | [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) | large town | 3,600 | 10 buildings |
+| [Lato](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lato) | [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia) | town | 2,100 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lyktos), in [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry)
+**[Lyktos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lyktos), in [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry)
 
-**[Lato](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lato), in [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
+**[Lato](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Lato), in [Latia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Latia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

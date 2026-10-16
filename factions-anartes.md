@@ -20,7 +20,7 @@
 - **[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
-- capital **[Oppidum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Anartorum)**
+- capital **[Asanca](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asanca)**
 - **8,700** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
@@ -38,28 +38,28 @@ Anartes begins with **3 settlements** and **8,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Oppidum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Anartorum) **(capital)** | [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | large town | 3,000 | 9 buildings |
-| [Castrum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | town | 1,800 | 3 buildings |
-| [Anartium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Anartium) | [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis) | large town | 3,900 | 11 buildings |
+| [Asanca](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asanca) **(capital)** | [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | large town | 3,000 | 8 buildings |
+| [Castrum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | town | 1,800 | 2 buildings |
+| [Anartium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Anartium) | [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis) | large town | 3,900 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Oppidum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Anartorum), in [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Asanca](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asanca), in [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Castrum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Anartorum), in [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Castrum Anartorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Anartorum), in [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Anartium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Anartium), in [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Anartium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Anartium), in [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
 ## Homeland
 
-Anartes's homeland is **3** regions. Only there can it install the [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#anartian)).
+Anartes's homeland is **2** regions. Only there can it install the [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#anartian)).
 
-![Homeland of Anartes](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/homeland-maps/area-dbf037eda66f.webp)
+![Homeland of Anartes](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/homeland-maps/area-71371c7f8e2a.webp)
 
-[Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)
+[Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)
 
 ## Starting diplomacy
 

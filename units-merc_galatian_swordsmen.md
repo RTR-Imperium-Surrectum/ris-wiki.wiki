@@ -23,7 +23,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |

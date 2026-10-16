@@ -31,7 +31,7 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

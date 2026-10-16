@@ -20,7 +20,7 @@
 
 ## How to get it
 
-It fires when it is turn 74 (252 BC) or later.
+It fires when it is turn 148 (234 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -30,12 +30,12 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras), [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **1 unit can no longer be recruited:**
 
 | Unit | Who can raise it |
 |---|---|
-| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras), [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) |
+| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

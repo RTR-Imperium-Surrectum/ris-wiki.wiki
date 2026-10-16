@@ -59,7 +59,7 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

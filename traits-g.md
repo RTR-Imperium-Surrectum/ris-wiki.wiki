@@ -2,7 +2,7 @@
 
 [← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**38** traits whose display name begins with **G**.
+**41** traits whose display name begins with **G**.
 [A](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f) · **G** · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-z)
 
 ### Galabrioi
@@ -95,12 +95,12 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/RTR-Imperium
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands |
-| at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | when offered for adoption | +6 | 15% | always |
 | on coming of age | +6 | 4% | always |
-| at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Understanding of Strategy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
 | on capturing a settlement | +1 | 30% | is a general (plus hidden conditions) |
 | on capturing a settlement | +1 | 80% | is a general (plus hidden conditions) |
 | on capturing a settlement | +1 | 80% | not of Roman culture · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture |
@@ -148,14 +148,14 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/RTR-Imperium
 | on capturing a settlement | +1 | 100% | in Ekbatana · does not have [Conqueror of Ekbatana!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-ekbatana) |
 | on capturing a settlement | +1 | 100% | in Samos · does not have [Conqueror of Samos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-samos) |
 | on capturing a settlement | +2 | 100% | in Dodona · does not have [Conqueror of Dodona!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-dodona) |
-| on capturing a settlement | +2 | 100% | in Miletos · does not have [Conqueror of Miletos!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-miletos) |
+| on capturing a settlement | +2 | 100% | in Miletos · does not have [Conqueror of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-miletos) |
+| on capturing a settlement | +2 | 100% | in Damascus · does not have [Conqueror of Damascus!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-damascus) |
+| on capturing a settlement | +2 | 100% | in Marakanda · does not have [Conqueror of Marakanda!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-marakanda) |
+| on capturing a settlement | +2 | 100% | in Baktra-Zariaspa · does not have [Conqueror of Baktra-Zariaspa!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-baktra-zariaspa) |
 | on capturing a settlement | +2 | 100% | in Messene · does not have [Conqueror of Messene!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-messene) |
-| on capturing a settlement | +2 | 100% | in Lysimacheia · does not have [Conqueror of Lysimacheia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-lysimacheia) |
-| on capturing a settlement | +2 | 100% | in Seuthopolis · does not have [Conqueror of Seuthopolis!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-seuthopolis) |
-| on capturing a settlement | +2 | 100% | in Ambrakia · does not have [Conqueror of Ambrakia!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-ambrakia) |
-| on capturing a settlement | +2 | 100% | in Gades · does not belong to Carthage · does not have [Conqueror of Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-gades-gades-captured) |
-| on capturing a settlement | +2 | 100% | in Seleucia · does not have [Avenger of Ptolemaic Honour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#avenger-of-ptolemaic-honour) · belongs to Ptolemaic Empire |
-| _…and 38 more ways_ | | | |
+| on capturing a settlement | +2 | 100% | in Mesembria · does not have [Conqueror of Mesembria!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-mesembria) |
+| on capturing a settlement | +2 | 100% | in Pantikapaion · does not have [Conqueror of Pantikapaion!](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#conqueror-of-pantikapaion) |
+| _…and 46 more ways_ | | | |
 
 </details>
 
@@ -193,9 +193,9 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 |---|---|---:|---|
 | on coming of age | +1 | 2% | hidden conditions only |
 | on coming of age | +1 | 3% | hidden conditions only |
-| at the end of the character's turn | +1 | 2% | under siege · Command above 2 |
-| at the end of the character's turn | +1 | 3% | under siege · Command above 2 (plus hidden conditions) |
-| at the end of the character's turn | +1 | 2% | under siege · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · Command above 2 |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · under siege · Command above 2 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · under siege · Command above 2 (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · under siege · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · Command above 2 |
 
 </details>
 
@@ -221,13 +221,13 @@ Appears on family members (generals, governors, leaders) · pulls against [Disgr
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 4 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Carthaginian Aristocrat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · Command above 1 · has less than level 2 of [Inept Politician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#inept-politician) |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · Command above 1 |
-| at the end of the character's turn | +1 | 3% | does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · Command above 1 |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 4 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Carthaginian Aristocrat](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · Command above 1 · has less than level 2 of [Inept Politician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#inept-politician) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · has [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · has [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · has [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · the faction leader has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · has [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · Command above 1 |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · does not have [Second General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#second-general-of-the-army) · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · Influence 3 or more · has [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · does not have [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · Command above 1 |
 
 </details>
 
@@ -246,7 +246,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | has [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · has [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) |
 | after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 5% chance (plus hidden conditions) |
 
 </details>
@@ -289,24 +289,24 @@ Appears on every character, agents included · **3** levels · pulls against [It
 | when offered for marriage | +1 | 100% | of Germanic culture |
 | on accepting a bribe | +1 | 100% | of Germanic culture (plus hidden conditions) |
 | on coming of age | +1 | 100% | belongs to Semnones |
-| at the start of the character's turn | +1 | 100% | belongs to Semnones (plus hidden conditions) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Semnones (plus hidden conditions) |
 | on refusing a bribe | +3 | 30% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
 | after a battle | +1 | 2% | is a general · won the battle · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
 | on capturing a settlement | +1 | 30% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
 | when his faction destroys another | +2 | 100% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Confident Attacker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#confident-attacker) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Axebitten](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#axebitten) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
-| at the end of the character's turn | +1 | 5% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#proudly-scarred) at level 3 or higher |
-| at the end of the character's turn | +2 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Chancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#chancer) at level 2 or higher |
-| at the end of the character's turn | +1 | 4% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Bloody](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bloody) |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Eagle Taker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Confident Attacker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#confident-attacker) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Axebitten](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#axebitten) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#proudly-scarred) at level 3 or higher |
+| at the end of the character's turn | +2 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Chancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#chancer) at level 2 or higher |
+| at the end of the character's turn | +1 | 4% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Bloody](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bloody) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#pillager) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Germanic Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#germanic-culture) · has [Eagle Taker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
 
 </details>
 
@@ -332,7 +332,7 @@ Appears on family members (generals, governors, leaders) · at most **28** chara
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 4% | is a general · has [Spartiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartiates) · has [Krypteia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#krypteia) · has [Ephor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#ephor) at level 3 or higher |
+| at the end of the character's turn | +1 | 4% | does not belong to Free Peoples · is a general · has [Spartiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartiates) · has [Krypteia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#krypteia) · has [Ephor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#ephor) at level 3 or higher |
 
 </details>
 
@@ -365,8 +365,8 @@ Appears on family members (generals, governors, leaders) · **3** levels · at m
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) · 20% chance |
-| at the end of the character's turn | +1 | 1% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 7 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) · 20% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 7 or higher · has less than level 3 of [Getting Senile](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#getting-senile) |
 
 </details>
 
@@ -393,9 +393,9 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) |
-| at the end of the character's turn | +1 | 5% | is a general · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
-| at the end of the character's turn | +1 | 5% | is a diplomat · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
-| at the end of the character's turn | +1 | 5% | is an admiral · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a general · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is a diplomat · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · is an admiral · belongs to Carthage · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Hannonid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
 | on coming of age | +1 | 100% | belongs to Carthage · his father has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) |
 
 </details>
@@ -434,7 +434,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a general · belongs to Carthage · is not the faction leader · the faction leader has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · has [Giscon](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#giscon) · does not have [Neutral Stance](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Barcid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid) · does not have [Magonnid](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid) · does not have [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour) |
 
 </details>
 
@@ -539,8 +539,8 @@ Retinue whose arrival is tied to this trait: [Leech](/RTR-Imperium-Surrectum/ris
 | on coming of age | +1 | 5% | his father has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · has [Nostalgic Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#nostalgic-governor) · has less than level 3 of [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · 10% chance |
-| at the end of the character's turn | +1 | 1% | has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) |
-| at the end of the character's turn | +1 | 1% | has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scant-trust) |
 
 </details>
 
@@ -575,22 +575,22 @@ Retinue whose arrival is tied to this trait: [Master Hunter](/RTR-Imperium-Surre
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands |
-| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · of Roman culture · 5% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · outside his own faction's lands · is a general · of Roman culture · 5% chance |
 | after a battle | +1 | 5% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
 | after a battle | +1 | 5% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#inferior-commander) |
 | after a battle | +1 | 100% | was the attacker · won the battle · a successful ambush |
 | on coming of age | +2 | 30% | his father has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) |
 | on coming of age | +3 | 5% | always |
-| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
-| at the end of the character's turn | +1 | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Promising Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#promising-commander) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Promising Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#promising-commander) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
 
 </details>
 
@@ -672,7 +672,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · at m
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · of Greek culture · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has less than level 2 of [Good Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-patron) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · of Greek culture · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has less than level 2 of [Good Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-patron) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -707,15 +707,15 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/RTR-Imperium-Surrec
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands · 50% chance |
 | after a battle | +1 | 10% | was the defender · is a general · won the battle · the outcome was clear · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
 | after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | on withdrawing before battle | +1 | 2% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
 | on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
-| at the end of the character's turn | +1 | 4% | ended the turn outside a settlement · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · 10% chance |
-| at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · under 50% of his movement left · has less than level 3 of [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 4% | does not belong to Free Peoples · ended the turn outside a settlement · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 3 or higher · 10% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · ended the turn outside a settlement · under 50% of his movement left · has less than level 3 of [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) · 10% chance (plus hidden conditions) |
 | after a battle | +1 | 60% | was the attacker · won the battle · a successful ambush |
 | on coming of age | +2 | 10% | always |
 | on coming of age | +2 | 4% | of Gallic culture |
@@ -723,10 +723,10 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/RTR-Imperium-Surrec
 | on coming of age | +1 | 10% | has [Natural Command Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#natural-command-talent) at level 2 or higher |
 | on coming of age | +1 | 25% | has [Natural Command Talent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#natural-command-talent) at level 3 or higher |
 | on coming of age | +2 | 8% | of Scythian culture |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 2% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · the settlement has Small School (Civic) or better · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · has less than level 3 of [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) · 10% chance · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Curious Cartographer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
 
 </details>
 
@@ -759,8 +759,8 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands |
-| at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
 | after a battle | +1 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 100% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | after a battle | +1 | 40% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
@@ -831,8 +831,8 @@ Retinue whose arrival is tied to this trait: [Gourmand's Chef](/RTR-Imperium-Sur
 |---|---|---:|---|
 | on coming of age | +2 | 4% | always |
 | on coming of age | +2 | 4% | of Roman culture |
-| at the end of the character's turn | +1 | 1% | has [Gourmand](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmand) |
-| ending a turn in a settlement | +1 | 2% | treasury above 90,000 (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Gourmand](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmand) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · treasury above 90,000 (plus hidden conditions) |
 
 </details>
 
@@ -876,23 +876,23 @@ Retinue whose arrival is tied to this trait: [Colotes of Lampsacus](/RTR-Imperiu
 |---|---|---:|---|
 | on coming of age | +1 | 25% | his father has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
 | on coming of age | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Great Bathhouse (Sanitation) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Theatre (Leisure) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
-| ending a turn in a settlement | +1 | 1% | treasury above 105,000 · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 150,000 · has less than level 2 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | treasury above 200,000 · has less than level 3 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Great Bathhouse (Sanitation) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Theatre (Leisure) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Silk Caravan (Urban) or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · treasury above 105,000 · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · treasury above 150,000 · has less than level 2 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · has less than level 2 of [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) · Management below 6 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · treasury above 200,000 · has less than level 3 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · treasury above 200,000 · has less than level 3 of [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · has less than level 3 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · Management below 8 · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) at level 2 or higher · 5% chance (plus hidden conditions) |
 | on holding games | +1 | 1% | not of Roman culture |
 | on holding games | +1 | 1% | has less than level 3 of [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) · belongs to Rome or Roman Rebels |
-| ending a turn in a settlement | +1 | 1% | has less than level 2 of [Seduced by Campanian Luxuries](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#seduced-by-campanian-luxuries) · has less than level 2 of [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) · does not have [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · does not belong to Capua · in Capua |
-| ending a turn in a settlement | +1 | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
-| ending a turn in a settlement | +1 | 2% | has [Wealthy Chieftain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |
-| at the end of the character's turn | +1 | 5% | has [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has less than level 2 of [Seduced by Campanian Luxuries](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#seduced-by-campanian-luxuries) · has less than level 2 of [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) · does not have [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) · does not have [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#stern) · does not belong to Capua · in Capua |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Wealthy Chieftain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · has [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) |
 
 </details>
 
@@ -913,10 +913,10 @@ Retinue whose arrival is tied to this trait: [Hunting Dog](/RTR-Imperium-Surrect
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | does not have [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Homesick Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#homesick-administrator) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · over 75% of his movement left (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · does not have [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Homesick Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#homesick-administrator) · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher · does not have [Governor-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governor-hunter) · does not have [Resolute Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resolute-governor) · does not have [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · does not have [Doubtful Courage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#doubtful-courage) · does not have [Rather Lazy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rather-lazy) · has [Unwilling to Learn](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Taste for Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · over 75% of his movement left (plus hidden conditions) |
 
 </details>
 
@@ -942,12 +942,43 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) at level 2 or higher · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) at level 2 or higher · 10% chance (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Punisher Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#punisher-judge) · 10% chance (plus hidden conditions) |
-| at the end of the character's turn | loses 1 | 100% | has [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · distance to the capital below 150 · is not the faction leader · is not the faction heir |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) at level 2 or higher · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) at level 2 or higher · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · has [Punisher Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#punisher-judge) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · has [Governs for Himself](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#governs-for-himself) · distance to the capital below 150 · is not the faction leader · is not the faction heir |
 
 </details>
+
+---
+
+### Grain Crisis in Rome
+
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
+
+**Effects:** no stat effects
+
+> Disrupted grain shipments from Sicily have created shortages and panic in the markets as the people starve. Greedy merchant guilds and speculators have locked their warehouses, hoarding wheat to drive bread prices to exorbitant levels.
+
+<details>
+<summary>How it is gained: at the end of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the end of the character's turn | +1 | 100% | in his own faction's lands · 3% chance · belongs to Rome or Roman Rebels · has [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#consul) · does not have [Grain Crisis in Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grain-crisis-in-rome) · does not have [Grain Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grain-patron) · does not have [Favours Monopolies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favours-monopolies) · has [Winter](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#winter) · while the event "The Gracchan Reforms" is active · treasury above 50,000 |
+
+</details>
+
+---
+
+### Grain Extorter
+
+Appears on family members (generals, governors, leaders).
+
+**Effects:** +15 Tax Collection, +1 Influence, +2 Unrest
+
+> This man has accomplished his duties before the Carthaginian elders and collected half of the local Libyan harvest, as was expected from him. He's now seen positively in Carthage and praised for his competence, but the locals aren't happy about the extortion done to them...
+
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -955,9 +986,9 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 
 Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
-**Effects:** +1 Local Popularity
+**Effects:** +2 Local Popularity
 
-> This man has taken a personal interest in the grain supply of the settlements under his care, ensuring that granaries are kept full and prices within reach of ordinary citizens. It is not a matter of policy for him so much as reputation, for the people remember who fed them, and who did not.
+> This man has taken a personal interest in the grain supply of the settlements under his care and, by seizing grain stockpiles and enforcing price caps during times of famine, he has proved his willingness to champion the plebeian cause over the profits of wealthy merchant guilds.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -966,14 +997,7 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 
 </details>
 
-<details>
-<summary>How it is gained: when a building completes in the governed city</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| when a building completes in the governed city | +1 | 50% | the building completed is Grain Export Port (Food trade) · belongs to Rome or Roman Rebels |
-
-</details>
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -1074,10 +1098,29 @@ Appears on family members (generals, governors, leaders) · never on 21 of the c
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on capturing a settlement | +1 | 25% | has [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) at level 3 or higher · belongs to Rome or Roman Rebels · does not have [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) · has less than level 3 of [Senatorial Suspicion](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#senatorial-suspicion) · the target faction is Free Peoples |
-| at the end of the character's turn | +2 | 15% | has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · Influence below 5 · does not have [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
-| at the end of the character's turn | +1 | 100% | has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · has [Vanquisher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher · 20% chance |
-| ending a turn in a settlement | loses 1 | 100% | in Rome · has [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
+| at the end of the character's turn | +2 | 15% | does not belong to Free Peoples · has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · Influence below 5 · does not have [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · has [Imperator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#imperator) · has [Vanquisher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher · 20% chance |
+| ending a turn in a settlement | loses 1 | 100% | does not belong to Free Peoples · in Rome · has [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
 | when selected | loses 1 | 100% | has [Granted Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#granted-ovation) · distance to the capital below 3 · has less than level 3 of [Ovation](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#ovation) |
+
+</details>
+
+---
+
+### Great Conqueror of Seleukeia
+
+Appears on family members (generals, governors, leaders).
+
+**Effects:** +1 Influence
+
+> Great Strategos! Once more, you have expanded our mighty empire, reclaiming Seleukeia from those who dared to steal it. Ptolemaios Soter generously allowed Seleukos to keep Babylon, but he grew too greedy, seizing more than he was owed. Now, the tables have turned. The riches of Seleukeia shall be the first of many reparations, paid in full to the rightful heirs of Alexandros’ legacy!
+
+<details>
+<summary>How it is gained: on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| on capturing a settlement | +1 | 100% | in Seleucia · does not have [Great Conqueror of Seleukeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#great-conqueror-of-seleukeia) · belongs to Ptolemaic Empire |
 
 </details>
 
@@ -1119,7 +1162,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/R
 | when offered for marriage | +1 | 30% | belongs to Bactria · the faction leader does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · the faction leader does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · the faction leader does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · the faction leader does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) |
 | when offered for marriage | +1 | 100% | belongs to Bactria · the faction leader has [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Greco-Bactrian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#greco-bactrian-culture) · does not have [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#indian) · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) · does not have [Scythian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#scythian-culture) |
 | on coming of age | +1 | 100% | belongs to Bactria · does not have [Iranian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#iranian-culture) |
-| at the start of the character's turn | +1 | 100% | belongs to Bactria (plus hidden conditions) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Bactria (plus hidden conditions) |
 
 </details>
 
@@ -1164,7 +1207,7 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/RTR-Imperium-S
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when selected | +1 | 100% | does not have [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) · is a general |
-| at the end of the character's turn | +1 | 30% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
+| at the end of the character's turn | +1 | 30% | does not belong to Free Peoples · outside his own faction's lands · is a general · in enemy lands · 50% chance |
 | when offered for adoption | +1 | 100% | always |
 | when offered for adoption | +1 | 25% | always |
 | when offered for adoption | +2 | 20% | always |
@@ -1175,7 +1218,7 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/RTR-Imperium-S
 | when offered for marriage | +3 | 15% | always |
 | when offered for marriage | +5 | 5% | always |
 | after a battle | +1 | 100% | is a general · has less than level 6 of [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
-| at the end of the character's turn | +1 | 100% | is a general · does not have [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is a general · does not have [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
 | on devastating land | +1 | 100% | is a general · has less than level 2 of [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
 | on coming of age | +1 | 100% | always |
 | when offered for adoption | +1 | 100% | always |
@@ -1225,17 +1268,17 @@ Retinue whose arrival is tied to this trait: [Agricultural Expert](/RTR-Imperium
 | when offered for adoption as a man of the hour | +2 | 5% | hidden conditions only |
 | when offered for adoption as a man of the hour | +1 | 6% | hidden conditions only |
 | when offered for adoption as a man of the hour | +1 | 3% | hidden conditions only |
-| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Extensive Sulphur Mine (Industry) or better |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Extensive Sulphur Mine (Industry) or better |
 | on coming of age | +1 | 6% | always |
-| ending a turn in a settlement | +1 | 1% | in a region with Grain · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · in a region with Grain · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) (plus hidden conditions) |
 | when a building completes in the governed city | +1 | 100% | the building completed is Irrigation Ditches (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 | when a building completes in the governed city | +1 | 100% | the building completed is Assart Clearings (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 | when a building completes in the governed city | +1 | 100% | the building completed is Marsh Drainage Channels (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 | when a building completes in the governed city | +1 | 100% | the building completed is Land Clearance (Crops) or a higher level · has less than level 3 of [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 | when a building completes in the governed city | +1 | 50% | the building completed is Olive Grove (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 50% | the building completed is Date Palm Plantation (Rural) or a higher level |
-| ending a turn in a settlement | +1 | 1% | has [Phoenician Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phoenician-culture) · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) · has [Carthaginian Citizen](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-citizen) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 5% | belongs to Carthage · has [Investing in the Countryside](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#investing-in-the-countryside) · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has [Phoenician Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#phoenician-culture) · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) · has [Carthaginian Citizen](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carthaginian-citizen) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · belongs to Carthage · has [Investing in the Countryside](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#investing-in-the-countryside) · does not have [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) |
 
 </details>
 
@@ -1254,7 +1297,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 100% | belongs to Epirus · does not have [Guardian of Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#guardian-of-taras) · is the faction leader · Tarentum is held by Epirus |
+| at the start of the character's turn | +2 | 100% | does not belong to Free Peoples · belongs to Epirus · does not have [Guardian of Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#guardian-of-taras) · is the faction leader · Tarentum is held by Epirus |
 | on becoming faction leader | +1 | 100% | belongs to Epirus · does not have [Guardian of Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#guardian-of-taras) · Tarentum is held by Epirus |
 
 </details>
@@ -1318,7 +1361,7 @@ Appears on family members (generals, governors, leaders) · at most **40** chara
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | Management 3 or more · does not have [Gymnasiarches](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gymnasiarches) · the settlement has Small School (Civic) · the settlement has Arena (Leisure) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · Management 3 or more · does not have [Gymnasiarches](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gymnasiarches) · the settlement has Small School (Civic) · the settlement has Arena (Leisure) (plus hidden conditions) |
 
 </details>
 

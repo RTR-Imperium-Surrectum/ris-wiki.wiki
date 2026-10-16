@@ -37,12 +37,12 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 695 dn | `███████···` 65% |
+| Upkeep per turn | 696 dn | `███████···` 65% |
 
 </div>
 
@@ -56,7 +56,7 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

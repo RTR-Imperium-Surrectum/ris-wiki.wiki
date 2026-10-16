@@ -98,10 +98,10 @@ The advantages are the balance between low cost and income, and access to both s
 
 </details>
 
-**Recruitment:** unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 421 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 422 units</summary>
+<summary>Show the 421 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -141,7 +141,6 @@ The advantages are the balance between low cost and income, and access to both s
 - Asian Skirmishers
 - Asian Slingers
 - Aspidophoroi
-- Athamanian Peltasts
 - Athenian Epibatai
 - Athenian Hoplites
 - Athenian Peripoloi

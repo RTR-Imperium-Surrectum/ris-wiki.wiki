@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when at least 20 settlements are held by [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) and it is turn 50 (258 BC) or later.
+It fires when at least 20 settlements are held by [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) and it is turn 100 (246 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -22,13 +22,13 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Bactrian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bactrian_cataphracts) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian Epigonoi Hypaspists](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-epigonoi_hypaspists) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian Epigonoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-epigonoi_phalangites) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_late_general) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian Hetairoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_hetairoi) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_thorakitai) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_thureophoroi) | any faction in its recruitment area |
+| [Bactrian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bactrian_cataphracts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian Epigonoi Hypaspists](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-epigonoi_hypaspists) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian Epigonoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-epigonoi_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_late_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian Hetairoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_hetairoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -42,7 +42,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Bactrian Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_chalkaspides) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
-| [Bactrian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_general) | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_chalkaspides) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bactrian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-baktrian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

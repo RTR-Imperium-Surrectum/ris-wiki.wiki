@@ -27,8 +27,8 @@ Acquisition is tied to the trait: [Patrician](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
 
 </details>
 
@@ -57,7 +57,7 @@ Acquisition is tied to traits: [Eligible For Feasting](/RTR-Imperium-Surrectum/r
 | When | Chance | Conditions |
 |---|---:|---|
 | at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
-| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · has [Eligible For Feasting](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 2 or higher · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · has [Eligible For Feasting](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 2 or higher · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
 | at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Brewing Quarter (Urban) or better · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
 | at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
 | at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Feasting Hall (Leisure) or better · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) · does not belong to Getae · does not belong to Siraces · does not belong to Semnones · does not belong to Arevaci · is a general |
@@ -88,7 +88,7 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 3 or higher · over 90% of his movement left · of Roman culture · in Rome |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 3 or higher · over 90% of his movement left · of Roman culture · in Rome |
 
 </details>
 
@@ -304,7 +304,7 @@ Acquisition is tied to traits: [Measures by Merit](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 3% | has [No Enemies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-enemies) at level 2 or higher · has [Measures by Merit](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#measures-by-merit) |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · has [No Enemies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-enemies) at level 2 or higher · has [Measures by Merit](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#measures-by-merit) |
 
 </details>
 
@@ -360,7 +360,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/RTR-Imperium-Surr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · has [Skilled Cavalry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · belongs to Trinovantes |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · has [Skilled Cavalry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · belongs to Trinovantes |
 
 </details>
 
@@ -418,7 +418,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 882 on · before turn 1008 · belongs to Rome or Roman Rebels |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 922 on · before turn 1048 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 922 on · before turn 1048 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -446,10 +446,10 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 7% | of Gallic culture · over 90% of his movement left · the settlement has Awesome Temple or better · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) · does not belong to Getae · does not belong to Arevaci · does not belong to Semnones · does not belong to Siraces |
-| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Arevaci · is a general |
-| at the end of the character's turn | 7% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Trinovantes · is a general |
-| ending a turn in a settlement | 7% | of Gallic culture · over 90% of his movement left · the settlement has Awesome Temple or better · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) · does not belong to Getae · does not belong to Arevaci · does not belong to Semnones · does not belong to Siraces |
+| ending a turn in a settlement | 7% | does not belong to Free Peoples · of Gallic culture · over 90% of his movement left · the settlement has Awesome Temple or better · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) · does not belong to Getae · does not belong to Arevaci · does not belong to Semnones · does not belong to Siraces |
+| at the end of the character's turn | 7% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Arevaci · is a general |
+| at the end of the character's turn | 7% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Trinovantes · is a general |
+| ending a turn in a settlement | 7% | does not belong to Free Peoples · of Gallic culture · over 90% of his movement left · the settlement has Awesome Temple or better · has [Untouched By Fear](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#untouched-by-fear) · does not have [Faithless](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#irreverent) · does not belong to Getae · does not belong to Arevaci · does not belong to Semnones · does not belong to Siraces |
 
 </details>
 

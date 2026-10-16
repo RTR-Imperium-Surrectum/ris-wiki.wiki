@@ -23,7 +23,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 35 | `██████····` 57% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

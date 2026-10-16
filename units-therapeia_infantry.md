@@ -29,7 +29,7 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 12 | `███████···` 69% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

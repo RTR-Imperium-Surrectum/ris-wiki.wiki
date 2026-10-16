@@ -19,7 +19,7 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 20 | `██········` 19% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 0 | `█·········` 0% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
@@ -56,7 +56,7 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +2 · camel +2 |
+| Modifier against mounts | horse +3 · elephant +3 · camel +3 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

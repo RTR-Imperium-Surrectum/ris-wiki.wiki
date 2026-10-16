@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/early_praetorian_cohort_info.png" alt="Early Praetorian Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/early_praetorian_cohort.png" alt="Early Praetorian Cohort unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
@@ -15,7 +17,7 @@
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 44 | `█████████·` 85% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

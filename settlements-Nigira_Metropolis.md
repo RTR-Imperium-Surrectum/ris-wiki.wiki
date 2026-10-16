@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**, held at the campaign start by [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,300 · **Buildings:** 9
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,300 · **Buildings:** 8
 
 </div>
 
@@ -22,7 +22,6 @@ The settlement of the region of **[Nigiria Septentrionalis](/RTR-Imperium-Surrec
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/egyptian__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/egyptian__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__cisterns.png" alt="" width="64"> | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/ethiopian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) |
@@ -32,37 +31,22 @@ The settlement of the region of **[Nigiria Septentrionalis](/RTR-Imperium-Surrec
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,580 | 578 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_general.png" alt="" width="41" height="56"> | [**Kushite General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,216 | 64 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_guard_infantry.png" alt="" width="41" height="56"> | [**Kushite Guard Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_guard_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,128 | 779 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_heavy_cavalry.png" alt="" width="41" height="56"> | [**Kushite Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,210 | 890 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_infantry.png" alt="" width="41" height="56"> | [**Kushite Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,845 | 675 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 819 | 300 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,344 | 541 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
-
-</div>
-
-**3 more units once the building is up**, greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,580 | 578 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_general.png" alt="" width="41" height="56"> | [**Kushite General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,216 | 64 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_guard_infantry.png" alt="" width="41" height="56"> | [**Kushite Guard Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_guard_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,128 | 779 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_heavy_cavalry.png" alt="" width="41" height="56"> | [**Kushite Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,210 | 890 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_infantry.png" alt="" width="41" height="56"> | [**Kushite Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,845 | 675 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 819 | 300 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,344 | 541 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
 
 </div>
 

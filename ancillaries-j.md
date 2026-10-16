@@ -46,7 +46,7 @@ Acquisition is tied to the trait: [Careful With Money](/RTR-Imperium-Surrectum/r
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Careful With Money](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careful-with-money) · over 90% of his movement left · the settlement has Great Forum or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Careful With Money](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careful-with-money) · over 90% of his movement left · the settlement has Great Forum or better |
 
 </details>
 

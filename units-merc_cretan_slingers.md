@@ -40,7 +40,7 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 456 dn | `██········` 18% |
+| Upkeep per turn | 456 dn | `██········` 17% |
 
 </div>
 

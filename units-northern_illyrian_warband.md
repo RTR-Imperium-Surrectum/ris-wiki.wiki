@@ -25,7 +25,7 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 30 | `████······` 43% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 3 | `████······` 37% |
@@ -65,7 +65,7 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

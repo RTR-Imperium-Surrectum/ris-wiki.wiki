@@ -33,7 +33,7 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -73,7 +73,7 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

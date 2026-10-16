@@ -29,7 +29,7 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |

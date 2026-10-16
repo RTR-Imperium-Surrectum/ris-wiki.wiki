@@ -145,7 +145,7 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 - construction time bonus other +20
 - construction cost bonus other +15
 - -3 public order (happiness)
-- (Capital) Civic buildings constr. cost reduction: -10%
+- (Capital) Civilian buildings constr. cost reduction: -10%
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>

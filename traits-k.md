@@ -637,8 +637,8 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | has [Troubled Mind](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#troubled-mind) at level 2 or higher · does not have [Killed a Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
-| at the end of the character's turn | +1 | 1% | has [Unusual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unusual) at level 2 or higher · does not have [Killed a Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Troubled Mind](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#troubled-mind) at level 2 or higher · does not have [Killed a Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Unusual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unusual) at level 2 or higher · does not have [Killed a Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
 
 </details>
 
@@ -664,9 +664,9 @@ Appears on family members (generals, governors, leaders) · pulls against [King]
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses 1 | 100% | belongs to Sparta · has [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king) |
-| at the start of the character's turn | +1 | 100% | belongs to Sparta · is the faction leader · has [Agiad Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agiad-dynasty) |
-| at the start of the character's turn | +1 | 100% | belongs to Sparta · does not have [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king) · has [Agiad Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agiad-dynasty) |
+| at the start of the character's turn | loses 1 | 100% | does not belong to Free Peoples · belongs to Sparta · has [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Sparta · is the faction leader · has [Agiad Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agiad-dynasty) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Sparta · does not have [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king) · has [Agiad Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agiad-dynasty) |
 
 </details>
 
@@ -692,9 +692,9 @@ Appears on family members (generals, governors, leaders) · pulls against [King]
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses 1 | 100% | belongs to Sparta · has [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-greekleadersparta2) |
-| at the start of the character's turn | +1 | 100% | belongs to Sparta · is the faction leader · has [Eurypontid Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
-| at the start of the character's turn | +1 | 100% | belongs to Sparta · does not have [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-greekleadersparta2) · has [Eurypontid Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
+| at the start of the character's turn | loses 1 | 100% | does not belong to Free Peoples · belongs to Sparta · has [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-greekleadersparta2) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Sparta · is the faction leader · has [Eurypontid Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Sparta · does not have [King](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-greekleadersparta2) · has [Eurypontid Dynasty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
 
 </details>
 
@@ -713,7 +713,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 100% | belongs to Knossos · does not have [King of Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-crete) · is the faction leader · Knosos is held by Knossos · Gortyna is held by Knossos · Lyktos is held by Knossos · Itanos is held by Knossos · Polyrrhenia is held by Knossos · Lato is held by Knossos |
+| at the start of the character's turn | +2 | 100% | does not belong to Free Peoples · belongs to Knossos · does not have [King of Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-crete) · is the faction leader · Knosos is held by Knossos · Gortyna is held by Knossos · Lyktos is held by Knossos · Itanos is held by Knossos · Polyrrhenia is held by Knossos · Lato is held by Knossos |
 | on becoming faction leader | +1 | 100% | belongs to Knossos · does not have [King of Crete](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-crete) · Knosos is held by Knossos · Gortyna is held by Knossos · Lyktos is held by Knossos · Itanos is held by Knossos · Polyrrhenia is held by Knossos · Lato is held by Knossos |
 
 </details>
@@ -740,9 +740,9 @@ Appears on family members (generals, governors, leaders) · never on 15 of the c
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | belongs to Ardiaei · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Ardiaei · Rhizon is held by Ardiaei |
-| at the start of the character's turn | +1 | 100% | belongs to Labeatae · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Labeatae · Skodra is held by Labeatae |
-| at the start of the character's turn | +1 | 100% | belongs to Illyrian Kingdom · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Illyrian Kingdom · Epidamnos is held by Illyrian Kingdom |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Ardiaei · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Ardiaei · Rhizon is held by Ardiaei |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Labeatae · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Labeatae · Skodra is held by Labeatae |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Illyrian Kingdom · is the faction leader · does not have [King of Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Illyrian Kingdom · Epidamnos is held by Illyrian Kingdom |
 
 </details>
 
@@ -761,7 +761,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | belongs to Sardinians · is the faction leader · does not have [King of Sardinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-sardinia) · Caralis is held by Sardinians · Olbia-Sardinia is held by Sardinians · Cornus is held by Sardinians · Uselis is held by Sardinians · Sulci is held by Sardinians · Pluvium is held by Sardinians |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · belongs to Sardinians · is the faction leader · does not have [King of Sardinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-sardinia) · Caralis is held by Sardinians · Olbia-Sardinia is held by Sardinians · Cornus is held by Sardinians · Uselis is held by Sardinians · Sulci is held by Sardinians · Pluvium is held by Sardinians |
 
 </details>
 
@@ -806,7 +806,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Disin
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | is the faction heir · belongs to Seleucid Empire · does not have [King of the Upper Satrapies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-the-upper-satrapies) |
+| at the end of the character's turn | +1 | 100% | does not belong to Free Peoples · is the faction heir · belongs to Seleucid Empire · does not have [King of the Upper Satrapies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#king-of-the-upper-satrapies) |
 
 </details>
 
@@ -942,10 +942,10 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 45% | of Greek culture · does not belong to Greek City States · does not have [Ignorant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#ignorant) · does not have [Epistates Komes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#epistates-komes) · does not have [Ioeutes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#ioeutes) · does not have [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · does not have [Engineering Schools](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineering-schools) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 2% | has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Small School (Civic) · 45% chance |
-| ending a turn in a settlement | +1 | 5% | has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Academy (Civic) or better · 45% chance |
-| ending a turn in a settlement | +1 | 3% | has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · the settlement has Small School (Civic) · 45% chance |
+| ending a turn in a settlement | +1 | 45% | does not belong to Free Peoples · of Greek culture · does not belong to Greek City States · does not have [Ignorant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#ignorant) · does not have [Epistates Komes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#epistates-komes) · does not have [Ioeutes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#ioeutes) · does not have [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · does not have [Engineering Schools](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineering-schools) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Small School (Civic) · 45% chance |
+| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Academy (Civic) or better · 45% chance |
+| ending a turn in a settlement | +1 | 3% | does not belong to Free Peoples · has [Komogrammateus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#komogrammateus) · has [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · the settlement has Small School (Civic) · 45% chance |
 
 </details>
 
@@ -1145,7 +1145,7 @@ Appears on every character, agents included · never on 14 of the cultures.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | belongs to Sparta · is a family member · has [Spartiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartiates) · has [Spartan Agoge - Training](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartan-agoge-training) at level 2 · does not have [Krypteia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#krypteia) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · belongs to Sparta · is a family member · has [Spartiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartiates) · has [Spartan Agoge - Training](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#spartan-agoge-training) at level 2 · does not have [Krypteia](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k#krypteia) |
 
 </details>
 

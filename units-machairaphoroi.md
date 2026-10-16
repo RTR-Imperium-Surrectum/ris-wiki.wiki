@@ -31,7 +31,7 @@ The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. 
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |

@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Date Palm Plantation (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_1.png)
 
-_The game ships no picture of its own for this level and shows the Farms+1 picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **A simple yet essential operation, sweetening daily life one palm at a time, this modest date plantation provides a sweet addition to the region’s produce.**
 
@@ -55,7 +55,7 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 
 ![Palm Wine Maker (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_2.png)
 
-_The game ships no picture of its own for this level and shows the Farms+2 picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **A place where the nectar of the deserts is made.**
 
@@ -93,7 +93,7 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 
 ![Date & Palm Wine Market (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__farms_3.png)
 
-_The game ships no picture of its own for this level and shows the Farms+3 picture instead._
+_The game ships no picture of its own for this level and shows another building's picture instead._
 
 **A vast plantation where dates rain from the trees like blessings, producing enough fruit to sweeten the coffers of the whole region.**
 

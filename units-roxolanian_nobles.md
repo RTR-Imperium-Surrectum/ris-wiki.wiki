@@ -58,7 +58,7 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

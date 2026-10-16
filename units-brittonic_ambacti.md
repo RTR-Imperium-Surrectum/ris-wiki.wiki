@@ -21,7 +21,7 @@ This unit needs a description.
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

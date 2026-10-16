@@ -16,7 +16,7 @@
 
 
 - **Lets you build:** 2 building levels: [Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry), [Fruit Dryer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry)
-- **Bonuses where it is present:** trade income +1 (Farms OLD); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Slash and Burn (Crops)); trade income +1 (Assart Clearings (Crops)); trade income +1 (Rotational Grove Fields (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops)); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
+- **Bonuses where it is present:** trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Slash and Burn (Crops)); trade income +1 (Assart Clearings (Crops)); trade income +1 (Rotational Grove Fields (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops)); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
 - **Bonuses only where it is absent:** population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
 
 ## Where it is found
@@ -28,7 +28,7 @@
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 51 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 50 |
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 26 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 17 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6 |
@@ -37,6 +37,7 @@
 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 3 |
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 3 |
 | [Costoboci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-costoboci) | 2 |
+| [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | 2 |
 | [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) | 2 |
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | 1 |
 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | 1 |
@@ -56,7 +57,6 @@
 | [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | 1 |
 | [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) | 1 |
 | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 1 |
-| [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | 1 |
 | [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | 1 |
 | [Ilergetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilergetes) | 1 |
 | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | 1 |
@@ -193,6 +193,7 @@
 | [Edetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania_Meridionalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Elisaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elisaria) | 1 | [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) |
 | [Eraviscia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Occidentalis) | 1 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) |
+| [Eraviscia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Septentrionalis) | 1 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) |
 | [Faliscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Faliscia) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Gadaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadaris) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Gadilonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadilonitis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -209,7 +210,6 @@
 | [Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykaonia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Machlya](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Machlya) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Malis-Ainis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Malis-Ainis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsignia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Meldia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Meldia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Memphites-Letopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Mimas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mimas) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |

@@ -21,7 +21,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

@@ -35,7 +35,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 57% |
@@ -72,7 +72,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

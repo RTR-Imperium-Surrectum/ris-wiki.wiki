@@ -59,7 +59,7 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

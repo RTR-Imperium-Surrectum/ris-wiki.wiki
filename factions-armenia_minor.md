@@ -38,18 +38,18 @@ Armenia Minor begins with **3 settlements** and **6,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kamakh](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kamakh) **(capital)** | [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia) | large town | 2,600 | 9 buildings |
-| [Karana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Karana) | [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis) | town | 1,700 | 3 buildings |
-| [Erez](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Erez) | [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) | town | 2,000 | 3 buildings |
+| [Kamakh](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kamakh) **(capital)** | [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia) | large town | 2,600 | 8 buildings |
+| [Karana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Karana) | [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis) | town | 1,700 | 2 buildings |
+| [Erez](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Erez) | [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) | town | 2,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kamakh](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Kamakh](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mikra_Armenia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Karana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Karana), in [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Karana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Karana), in [Karanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karanitis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Erez](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Erez), in [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Erez](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Erez), in [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

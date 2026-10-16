@@ -51,13 +51,14 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **What it does**
 
-- construction cost bonus military +10
 - construction cost bonus other +10
 - +3 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +10, only when [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is built here
+- Military buildings const. cost reduction: -10%, only when [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is not built here
 - construction cost bonus religious +5, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
 - construction cost bonus defensive +10, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
@@ -95,14 +96,15 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **What it does**
 
-- construction cost bonus military +20
 - construction cost bonus other +15
 - +4 taxable income
 - +1 trade income
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +20, only when [Sawmill (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is built here
+- Military buildings const. cost reduction: -20%, only when [Sawmill (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is not built here
 - construction cost bonus religious +10, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
 - construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
@@ -140,15 +142,16 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **What it does**
 
-- construction cost bonus military +20
 - construction cost bonus other +20
 - +5 taxable income
 - +3 trade income
 - (Faction) Ports gain +1 special attack for ships (does not stack with local timber, but can stack with pitch and hemp on higher level ports)
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
+- construction cost bonus military +20, only when [Timber Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is built here
+- Military buildings const. cost reduction: -20%, only when [Timber Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) or a higher level is not built here
 - construction cost bonus religious +10, only when you play a [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic), [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian), [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian), [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) or [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) faction
 - construction cost bonus defensive +20, only when [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 

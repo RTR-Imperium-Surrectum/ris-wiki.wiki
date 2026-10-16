@@ -38,12 +38,12 @@ Mamertines begins with **1 settlement** and **3,100** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana) **(capital)** | [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina) | large town | 3,100 | 11 buildings |
+| [Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana) **(capital)** | [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina) | large town | 3,100 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana), in [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana), in [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

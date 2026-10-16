@@ -29,7 +29,7 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 26 | `████████··` 83% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 15 | `████████··` 82% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -66,7 +66,7 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 |---|---|
 | Hit points | 1 |
 | Mount | kasai cataphract horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

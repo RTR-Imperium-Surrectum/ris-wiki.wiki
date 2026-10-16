@@ -19,14 +19,14 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 41 | `██████████` 100% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 20 | `█████·····` 48% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,998 dn | `█████·····` 49% |
+| Recruitment cost | 1,998 dn | `█████·····` 50% |
 | Upkeep per turn | 695 dn | `███████···` 65% |
 | Turns to recruit | 3 |  |
 
@@ -56,7 +56,7 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +2 · camel +2 |
+| Modifier against mounts | horse +3 · elephant +3 · camel +3 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |

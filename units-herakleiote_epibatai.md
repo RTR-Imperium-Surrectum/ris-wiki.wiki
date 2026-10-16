@@ -43,7 +43,7 @@ The historical overview has illustrated how significant the epibatai were in saf
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -83,7 +83,7 @@ The historical overview has illustrated how significant the epibatai were in saf
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

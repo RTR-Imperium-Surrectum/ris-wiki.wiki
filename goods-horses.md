@@ -311,7 +311,7 @@
 | [Vettonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia) | 2 | [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones) |
 | [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana) | 2 | [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones) |
 | [Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akarnania) | 1 | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) |
-| [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
+| [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Apasiakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apasiakaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Autololia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autololia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Biturigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia) | 1 | [Bituriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bituriges) |

@@ -19,9 +19,9 @@ Recruited from among the poorest in Celtic society, archers were armed only with
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 0 | `█·········` 0% |
-| Defence | 14 | `█·········` 6% |
+| Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ Recruited from among the poorest in Celtic society, archers were armed only with
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 3 |
+| Attack | 7 | 2 |
 | Charge bonus | 0 | 0 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -48,9 +48,9 @@ Recruited from among the poorest in Celtic society, archers were armed only with
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 14 | — |
+| Total | 15 | — |
 | Armour | 1 | — |
-| Defence skill | 13 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,8 +58,8 @@ Recruited from among the poorest in Celtic society, archers were armed only with
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

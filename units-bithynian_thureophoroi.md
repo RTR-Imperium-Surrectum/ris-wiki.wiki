@@ -45,7 +45,7 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
@@ -85,7 +85,7 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

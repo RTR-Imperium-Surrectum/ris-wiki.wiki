@@ -29,9 +29,9 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 69% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |

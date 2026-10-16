@@ -19,7 +19,7 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 4 | `█████·····` 48% |

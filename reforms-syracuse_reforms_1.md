@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Syracusan Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) |
-| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) |
+| [Syracusan Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

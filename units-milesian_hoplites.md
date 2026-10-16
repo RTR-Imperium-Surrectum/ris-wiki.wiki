@@ -47,7 +47,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,896 dn | `████······` 44% |
-| Upkeep per turn | 694 dn | `███████···` 65% |
+| Upkeep per turn | 694 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 
 </div>

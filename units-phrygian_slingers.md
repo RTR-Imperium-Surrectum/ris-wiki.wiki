@@ -38,7 +38,7 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 939 dn | `█·········` 4% |
+| Recruitment cost | 940 dn | `█·········` 4% |
 | Upkeep per turn | 344 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
@@ -54,7 +54,7 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

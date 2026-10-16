@@ -92,8 +92,8 @@ The Market is also a place to hire those who specialise in the information busin
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
 - +3 trade income, only when the settlement is coastal
-- +9 trade income, only when the settlement is inland and the region is not an important inland trade centre
-- +12 trade income, only when the settlement is inland and the region is an important inland trade centre
+- +8 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +11 trade income, only when the settlement is inland and the region is an important inland trade centre
 - allows recruiting Spies, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - Additonal trade bonus due to this being an inland region, only when the settlement is inland
 - Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
@@ -133,8 +133,8 @@ Trade can, of course, be taxed. It can also be improved when this building is up
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
 - +4 trade income, only when the settlement is coastal
-- +12 trade income, only when the settlement is inland and the region is not an important inland trade centre
-- +16 trade income, only when the settlement is inland and the region is an important inland trade centre
+- +10 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +14 trade income, only when the settlement is inland and the region is an important inland trade centre
 - allows recruiting Spies, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - allows recruiting Assassins, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - Additonal trade bonus due to this being an inland region, only when the settlement is inland
@@ -174,8 +174,8 @@ Such extensive trading activity can, of course, be taxed. It can also be improve
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
 - +5 trade income, only when the settlement is coastal
-- +15 trade income, only when the settlement is inland and the region is not an important inland trade centre
-- +20 trade income, only when the settlement is inland and the region is an important inland trade centre
+- +12 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +17 trade income, only when the settlement is inland and the region is an important inland trade centre
 - allows recruiting Spies, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - allows recruiting Assassins, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - Additonal trade bonus due to this being an inland region, only when the settlement is inland
@@ -205,7 +205,7 @@ The merchants control all trade within a region, bringing in riches and exotic g
 **What it does**
 
 - +3 public order (happiness)
-- +5 taxable income
+- +6 taxable income
 - +1 population growth
 - up to 2 Spies can be recruited in this settlement
 - up to 1 Assassin can be recruited in this settlement
@@ -214,8 +214,8 @@ The merchants control all trade within a region, bringing in riches and exotic g
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
 - +6 trade income, only when the settlement is coastal
-- +18 trade income, only when the settlement is inland and the region is not an important inland trade centre
-- +24 trade income, only when the settlement is inland and the region is an important inland trade centre
+- +14 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +20 trade income, only when the settlement is inland and the region is an important inland trade centre
 - allows recruiting Spies, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - allows recruiting Assassins, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - Additonal trade bonus due to this being an inland region, only when the settlement is inland

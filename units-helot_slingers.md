@@ -26,7 +26,7 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

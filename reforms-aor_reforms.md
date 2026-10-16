@@ -14,7 +14,7 @@
 
 ## How to get it
 
-It fires when it is turn 50 (258 BC) or later.
+It fires when it is turn 100 (246 BC) or later.
 
 The game checks this at the end of every round.
 
@@ -24,22 +24,22 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thorakitai) | any faction in its recruitment area |
-| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | any faction in its recruitment area |
-| [Ambrakiote Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ambrakiote_phalangites) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) |
-| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | any faction in its recruitment area |
-| [Deuteroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-deuteroi) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) |
-| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | any faction in its recruitment area |
-| [Iapodian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iapodian_swordsmen) | any faction in its recruitment area |
-| [Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | any faction in its recruitment area |
-| [Labeataean Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-labeataean_thureophoroi) | any faction in its recruitment area |
-| [Libyan Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-libyan_phalangites) | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus), [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon), [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene), [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Massaliote Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-massaliote_thorakitai) | any faction in its recruitment area |
-| [Outsider Slinger Rabble](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-outsider_slinger_rabble) | any faction in its recruitment area |
-| [Pisidian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_thureophoroi) | any faction in its recruitment area |
-| [Syracusan Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | any faction in its recruitment area |
-| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | any faction in its recruitment area |
-| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | any faction in its recruitment area |
+| [Achaian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Aitolian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aitolian_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Ambrakiote Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ambrakiote_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Deuteroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-deuteroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Greek Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Iapodian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iapodian_swordsmen) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Labeataean Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-labeataean_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Libyan Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-libyan_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Massaliote Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-massaliote_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Outsider Slinger Rabble](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-outsider_slinger_rabble) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pisidian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pisidian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Syracusan Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 

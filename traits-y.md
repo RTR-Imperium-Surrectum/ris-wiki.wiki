@@ -65,11 +65,11 @@ Retinue whose arrival is tied to this trait: [Celtiberian Horse](/RTR-Imperium-S
 | at the start of the character's turn | +1 | 100% | is a family member · has less than level 2 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
 | at the start of the character's turn | +1 | 100% | is a family member · has less than level 3 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
 | at the start of the character's turn | +1 | 100% | is a family member · has less than level 4 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 50 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 6 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 60 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 7 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 70 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 8 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 80 |
-| at the start of the character's turn | +1 | 100% | is a family member · has less than level 9 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 90 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a family member · has less than level 5 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 50 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a family member · has less than level 6 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 60 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a family member · has less than level 7 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 70 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a family member · has less than level 8 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 80 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is a family member · has less than level 9 of [Youthful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y#youthful) · aged 90 |
 
 </details>
 

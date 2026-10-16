@@ -56,15 +56,15 @@ Odrysian Kingdom begins with **2 settlements** and **5,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Seuthopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seuthopolis) **(capital)** | [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia) | large town | 3,200 | 9 buildings |
-| [Beroia-Thraike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Beroia-Thraike) | [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria) | town | 2,000 | 3 buildings |
+| [Seuthopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seuthopolis) **(capital)** | [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia) | large town | 3,200 | 8 buildings |
+| [Beroia-Thraike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Beroia-Thraike) | [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria) | town | 2,000 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seuthopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Seuthopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Beroia-Thraike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Beroia-Thraike), in [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Beroia-Thraike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Beroia-Thraike), in [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

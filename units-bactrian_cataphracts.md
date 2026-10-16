@@ -31,7 +31,7 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | Charge bonus | 40 | `██████████` 99% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -66,7 +66,7 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

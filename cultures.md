@@ -4,7 +4,7 @@
 
 Every faction belongs to a culture. On top of a faction's own roster, its culture decides some
 of the buildings it can put up and the units it can raise, and what its agents and forts cost.
-There are **22** cultures.
+There are **23** cultures.
 
 | Culture | Factions | Settlements | Own buildings | Beliefs |
 |---|---:|---:|---:|---:|
@@ -21,7 +21,7 @@ There are **22** cultures.
 | [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | — | 5 |
 | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 9 | 13 | — | 4 |
 | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 8 | 222 | — | 3 |
-| [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 8 | 511 | — | 2 |
+| [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 8 | 513 | — | 2 |
 | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 7 | 21 | — | 3 |
 | [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | — | 5 |
 | [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 5 | 9 | — | 1 |
@@ -30,10 +30,11 @@ There are **22** cultures.
 | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 10 | — | 1 |
 | [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 2 | 21 | — | 1 |
 | [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | — | 1 |
+| [roman_portraits](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman_portraits) | 0 | 0 | — | — |
 
 **Settlements** is what the culture's factions hold at the start of the campaign. **Own buildings** counts what only that culture's factions can have. **Beliefs**
 is how many different religions its factions follow.
 
-The **Free Peoples** (land no faction holds at the start) count as **Libyan**, which is why that row has 499 settlements.
+The **Free Peoples** (land no faction holds at the start) count as **Libyan**, which is why that row has 501 settlements.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

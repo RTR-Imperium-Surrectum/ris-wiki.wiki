@@ -19,7 +19,7 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 16 | `███████···` 69% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 12 | `█·········` 9% |
 |   · shield | 4 | `█████·····` 48% |
@@ -60,7 +60,7 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

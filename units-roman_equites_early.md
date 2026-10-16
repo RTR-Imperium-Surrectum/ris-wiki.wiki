@@ -35,7 +35,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
@@ -74,7 +74,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -2,7 +2,7 @@
 
 [← all retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries) · [all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**35** retinue members whose name begins with **L**.
+**36** retinue members whose name begins with **L**.
 [A](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f) · [G](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g) · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-k) · **L** · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w) · [X](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z)
 
 ### Labrys Maker
@@ -20,8 +20,8 @@ Acquisition is tied to traits: [Carian Culture](/RTR-Imperium-Surrectum/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · over 90% of his movement left · belongs to Chrysaorian League · the settlement has Blacksmith (Industry) or better · 10% chance |
-| ending a turn in a settlement | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · over 90% of his movement left · belongs to Chrysaorian League · the settlement has Blacksmith (Industry) or better · 10% chance · has [Carian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carian-culture) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · over 90% of his movement left · belongs to Chrysaorian League · the settlement has Blacksmith (Industry) or better · 10% chance |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · over 90% of his movement left · belongs to Chrysaorian League · the settlement has Blacksmith (Industry) or better · 10% chance · has [Carian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#carian-culture) |
 
 </details>
 
@@ -82,9 +82,9 @@ Acquisition is tied to traits: [Mildly Extravagant](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Extroverted](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#extroverted) · over 90% of his movement left (plus hidden conditions) |
-| ending a turn in a settlement | 1% | over 90% of his movement left · has [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#watchful) (plus hidden conditions) |
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · has [Mildly Extravagant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mildly-extravagant) (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Extroverted](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#extroverted) · over 90% of his movement left (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · has [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#watchful) (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · has [Mildly Extravagant](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#mildly-extravagant) (plus hidden conditions) |
 
 </details>
 
@@ -112,7 +112,7 @@ Acquisition is tied to traits: [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | has [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) · over 90% of his movement left · the settlement has Colosseum (Leisure) · is a general |
+| ending a turn in a settlement | 4% | does not belong to Free Peoples · has [Gladiatorial Fan](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gladiatorial-fan) · over 90% of his movement left · the settlement has Colosseum (Leisure) · is a general |
 | ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · over 90% of his movement left · the settlement has Forum or better · the settlement has Arena (Leisure) or better · 10% chance · belongs to Rome or Roman Rebels |
 
 </details>
@@ -141,9 +141,9 @@ Acquisition is tied to traits: [Impartial Judge](/RTR-Imperium-Surrectum/ris-wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Lenient Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-judge) |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Impartial Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#impartial-judge) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Lenient Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-judge) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -171,7 +171,7 @@ Acquisition is tied to traits: [No Support in Carthage](/RTR-Imperium-Surrectum/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 5% | belongs to Carthage · is not the faction heir · is not the faction leader · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · has [The People's Assembly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#the-people-s-assembly) · Carthage holds above 20 settlements · Carthage is held by Carthage · no one in his faction has [Leader of the Popular Assembly](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#leader-of-the-popular-assembly) |
+| at the end of the character's turn | 5% | does not belong to Free Peoples · belongs to Carthage · is not the faction heir · is not the faction leader · has [No Support in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · has [The People's Assembly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#the-people-s-assembly) · Carthage holds above 20 settlements · Carthage is held by Carthage · no one in his faction has [Leader of the Popular Assembly](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#leader-of-the-popular-assembly) |
 
 </details>
 
@@ -192,7 +192,7 @@ Acquisition is tied to traits: [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/tr
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 20% | is a general · over 90% of his movement left · has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · belongs to Greek City States · the settlement has Small School (Civic) or better |
+| ending a turn in a settlement | 20% | does not belong to Free Peoples · is a general · over 90% of his movement left · has [Gloomy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gloomy) · has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · belongs to Greek City States · the settlement has Small School (Civic) or better |
 
 </details>
 
@@ -213,7 +213,44 @@ Acquisition is tied to traits: [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 20% | is a general · over 90% of his movement left · has [Testy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#testy) · has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · belongs to Greek City States · the settlement has Small School (Civic) or better |
+| ending a turn in a settlement | 20% | does not belong to Free Peoples · is a general · over 90% of his movement left · has [Testy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#testy) · has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · belongs to Greek City States · the settlement has Small School (Civic) or better |
+
+</details>
+
+---
+
+### Legion Instructor
+
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Drillmaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drillmaster), [Quartermaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quartermaster), [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · never for 18 of the cultures.
+
+**Effects:** +1 Local Popularity, +5 Movement Points, +2 Training Units, +2 Naval Command
+
+> This man can turn the clueless lowest of the low into a professional Roman military machine. At least his efforts make them much more worth their salary.
+
+<details>
+<summary>Cultures that never receive it (18)</summary>
+
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)
+
+</details>
+
+<details>
+<summary>How it is gained: at the end of the character's turn</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Capua · the settlement has Imperial Palace · Capua is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | does not belong to Free Peoples · ended the turn in a settlement · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · no one in his faction has [Gaius Marius](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gaius-marius) · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Capua · the settlement has Imperial Palace · Capua is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · belongs to Rome · is a general |
 
 </details>
 
@@ -241,11 +278,11 @@ Acquisition is tied to traits: [Fond of Linguistics](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Fond of Linguistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-linguistics) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better |
-| ending a turn in a settlement | 1% | has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Small School (Civic) or better (plus hidden conditions) |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Mouseion and the Great Library or better · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Fond of Linguistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-linguistics) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better (plus hidden conditions) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Mouseion and the Great Library or better · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · is a general |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
 
 </details>
 
@@ -314,7 +351,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Forum or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 482 on · before turn 684 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Forum or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 482 on · before turn 684 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
 
 </details>
 
@@ -333,8 +370,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | in barbarian lands · is a diplomat |
-| at the end of the character's turn | 2% | is a diplomat · in barbarian lands · not of Gallic culture |
+| at the end of the character's turn | 1% | does not belong to Free Peoples · in barbarian lands · is a diplomat |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · is a diplomat · in barbarian lands · not of Gallic culture |
 
 </details>
 
@@ -362,7 +399,7 @@ Acquisition is tied to the trait: [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) at level 3 or higher · the settlement has Tavern (Leisure) or better · Management 3 or more (plus hidden conditions) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) at level 3 or higher · the settlement has Tavern (Leisure) or better · Management 3 or more (plus hidden conditions) |
 
 </details>
 
@@ -390,10 +427,10 @@ Acquisition is tied to traits: [Eligible For Feasting](/RTR-Imperium-Surrectum/r
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · belongs to Parni |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Academy (Civic) or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · is a general |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · belongs to Parni |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Academy (Civic) or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · is a general |
 | ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Feasting Hall (Leisure) or better · has [Eligible For Feasting](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 2 or higher · of Gallic, Celtiberian, Brittonic, Germanic, Dacian or Thracian culture · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Large Temple or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · is a general |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Large Temple or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · is a general |
 
 </details>
 
@@ -449,8 +486,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · is a general · from turn 482 on · before turn 716 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · is a general · from turn 482 on · before turn 716 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · is a general · from turn 482 on · before turn 716 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · is a general · from turn 482 on · before turn 716 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -478,7 +515,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 802 on · before turn 964 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 802 on · before turn 964 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -588,7 +625,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · no one in his faction has [Lucius Livius Andronicus - Odussia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lucius-livius-andronicus-odussia) · from turn 162 on |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · no one in his faction has [Lucius Livius Andronicus - Odussia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lucius-livius-andronicus-odussia) · from turn 162 on |
 
 </details>
 
@@ -616,7 +653,7 @@ Acquisition is tied to the trait: [Understands Mathematics](/RTR-Imperium-Surrec
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 722 on · before turn 884 · has [Understands Mathematics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understands-mathematics) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 722 on · before turn 884 · has [Understands Mathematics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understands-mathematics) |
 
 </details>
 
@@ -644,9 +681,9 @@ Acquisition is tied to the trait: [Gourmet of Life](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 766 on · before turn 864 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 806 on · before turn 904 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 806 on · before turn 904 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher |
+| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 766 on · before turn 864 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 806 on · before turn 904 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 806 on · before turn 904 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) at level 2 or higher |
 
 </details>
 
@@ -701,8 +738,8 @@ Acquisition is tied to the trait: [War Chief](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · the settlement has Great Forum or better · of Roman culture · is a general · from turn 622 on · before turn 804 · Influence above 7 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · the settlement has Great Forum or better · of Roman culture · is a general · from turn 622 on · before turn 804 · Influence above 7 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · the settlement has Great Forum or better · of Roman culture · is a general · from turn 622 on · before turn 804 · Influence above 7 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · the settlement has Great Forum or better · of Roman culture · is a general · from turn 622 on · before turn 804 · Influence above 7 |
 
 </details>
 
@@ -749,7 +786,7 @@ Acquisition is tied to the trait: [Confident in Defence](/RTR-Imperium-Surrectum
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 10% | is a general · over 90% of his movement left · the settlement has Stone Wall or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 4 on · before turn 124 · has [Confident in Defence](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#confident-in-defence) at level 2 or higher |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Stone Wall or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 4 on · before turn 124 · has [Confident in Defence](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#confident-in-defence) at level 2 or higher |
 
 </details>
 
@@ -796,8 +833,8 @@ Acquisition is tied to the trait: [Fluent Speaker](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | is a family member · from turn 322 on · before turn 524 · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Greek City States · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
-| at the end of the character's turn | 40% | is a family member · from turn 322 on · before turn 524 · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Sparta · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · is a family member · from turn 322 on · before turn 524 · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Greek City States · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · is a family member · from turn 322 on · before turn 524 · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Sparta · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
 
 </details>
 
@@ -818,7 +855,7 @@ Acquisition is tied to the trait: [Considerate Governor](/RTR-Imperium-Surrectum
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 44 · has [Considerate Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#considerate-governor) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 44 · has [Considerate Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#considerate-governor) |
 
 </details>
 
@@ -839,7 +876,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 
@@ -860,7 +897,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 
@@ -881,7 +918,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · the settlement has Awesome Temple or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 

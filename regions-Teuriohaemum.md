@@ -10,7 +10,7 @@
 
 **Its settlement is [Budorgis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Budorgis)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 60%, [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 40% · **Trade goods:** Amber ×2, Coal, Hemp
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 60%, [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 40% · **Trade goods:** Amber ×2, Hemp
 
 </div>
 
@@ -21,7 +21,6 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/amber.png" alt="" width="48"> | [**Amber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/coal.png" alt="" width="48"> | [**Coal**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-coal) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/hemp.png" alt="" width="48"> | [**Hemp**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
@@ -36,7 +35,6 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 | Climate | [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental) |
 | Water source | [River](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-irrigation#river) |
 | River trade | [Navigable river](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
-| Mine deposits | Coal (quantity 1) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (1)</summary>

@@ -22,10 +22,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian General's Bodyguard (Reformed)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_achaian_general) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
-| [Achaian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thorakitai) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
-| [Argive Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-argive_epilektoi) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
-| [Megalopolitan Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian General's Bodyguard (Reformed)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-late_achaian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Achaian Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Argive Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-argive_epilektoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Megalopolitan Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -37,6 +37,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Achaian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_general) | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) |
+| [Achaian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-achaian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

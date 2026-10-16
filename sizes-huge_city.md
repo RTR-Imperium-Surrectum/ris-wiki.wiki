@@ -22,18 +22,17 @@ These numbers are the same for every culture.
 
 ## What it unlocks
 
-### Building levels first buildable here (23)
+### Building levels first buildable here (21)
 
-**23** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **273** building levels are available at this size.
+**21** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **264** building levels are available at this size.
 
 <details>
-<summary>The 23 levels</summary>
+<summary>The 21 levels</summary>
 
 | | Level | Chain |
 |:-:|---|---|
 |  | [**Colosseum (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amphitheatres) | [Arena's](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amphitheatres) |
 |  | [**Epic Stone Wall**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-|  | [**Farms+4**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) | [Farms](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-farms) |
 |  | [**Fine Glassware Artisans (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) | [Glass Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) |
 |  | [**Great Academy (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | [Academies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) |
 |  | [**Great Bathhouse (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
@@ -52,7 +51,6 @@ These numbers are the same for every culture.
 |  | [**Purple Dye Exports (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production) | [Purple Dye Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production) |
 |  | [**Reclaimed land Estates (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) | [Marshland Reclamation Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) |
 |  | [**Reclaimed Woodland Estates (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation) | [Forest Clearance Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation) |
-|  | [**Secret Police Network**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) | [Execution Square](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-despotic_law) |
 |  | [**Silk Trade Route (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-silk_trader) | [Silk Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-silk_trader) |
 
 </details>
@@ -63,7 +61,7 @@ _No unit first becomes raisable at this size. 749 units are raisable at this siz
 
 ## At the campaign start
 
-At the start of the campaign **4** of the 1,305 settlements are this size, 0.3% of them. 3 of those are a faction's capital.
+At the start of the campaign **4** of the 1,307 settlements are this size, 0.3% of them. 3 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (3 factions)</summary>
@@ -81,10 +79,10 @@ At the start of the campaign **4** of the 1,305 settlements are this size, 0.3% 
 
 | Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
-| [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 16 |
-| [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 15,000 | 13 |
-| [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 17,000 | 16 |
-| [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 16,000 | 16 |
+| [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 15 |
+| [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 15,000 | 12 |
+| [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Carthage) ★ | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 17,000 | 15 |
+| [Seleucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Seleucia) ★ | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 16,000 | 15 |
 
 </details>
 

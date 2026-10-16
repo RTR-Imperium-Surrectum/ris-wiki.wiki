@@ -19,7 +19,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 4 | `█████·····` 48% |
@@ -58,7 +58,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

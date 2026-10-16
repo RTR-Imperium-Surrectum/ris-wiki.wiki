@@ -61,7 +61,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -85,14 +85,14 @@ offered by **1 pool** covering **12 regions**, at **5,497 dn** to hire and **2 e
 
 **Mercenary pool:** [Hermiones](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-hermiones)
 
-![Where Mercenary Suebian Freemen Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8b01993b2c40.webp)
+![Where Mercenary Suebian Freemen Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-77f62d1d7a60.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
 
-[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Variscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Variscia) · [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia)
+[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Variscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Variscia) · [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia)
 
 </details>
 

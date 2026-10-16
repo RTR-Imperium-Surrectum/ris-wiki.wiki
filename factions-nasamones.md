@@ -38,15 +38,15 @@ Nasamones begins with **2 settlements** and **3,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Augila](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Augila) **(capital)** | [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia) | large town | 2,000 | 9 buildings |
-| [Castrum Psyllorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Psyllia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Psyllia) | town | 1,600 | 4 buildings |
+| [Augila](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Augila) **(capital)** | [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia) | large town | 2,000 | 8 buildings |
+| [Castrum Psyllorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Psyllia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Psyllia) | town | 1,600 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Augila](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation)
+**[Augila](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Castrum Psyllorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Psyllorum), in [Psyllia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Psyllia)**: [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Castrum Psyllorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Psyllorum), in [Psyllia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Psyllia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

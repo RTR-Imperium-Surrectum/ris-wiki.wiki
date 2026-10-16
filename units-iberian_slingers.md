@@ -26,8 +26,8 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,322 dn | `█·········` 11% |
-| Upkeep per turn | 484 dn | `██········` 19% |
+| Recruitment cost | 1,324 dn | `█·········` 11% |
+| Upkeep per turn | 485 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -42,7 +42,7 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | Damage | blunt | slashing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

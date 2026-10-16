@@ -27,9 +27,9 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -44,7 +44,7 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -57,9 +57,9 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 18 | — |
 | Armour | 2 | — |
-| Defence skill | 13 | — |
+| Defence skill | 14 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -67,8 +67,8 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

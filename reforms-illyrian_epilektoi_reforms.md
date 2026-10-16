@@ -25,6 +25,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Illyrian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_spearmen) | [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom), [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae), [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) |
+| [Illyrian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_spearmen) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -21,7 +21,7 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 14 | `████████··` 78% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

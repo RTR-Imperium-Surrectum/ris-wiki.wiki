@@ -27,14 +27,14 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 29 | `████······` 40% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 542 dn | `███·······` 26% |
+| Upkeep per turn | 545 dn | `███·······` 28% |
 
 </div>
 
@@ -42,7 +42,7 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 7 |
+| Attack | 10 | 6 |
 | Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -54,9 +54,9 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 31 | — |
 | Armour | 3 | — |
-| Defence skill | 26 | — |
+| Defence skill | 28 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -64,8 +64,8 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

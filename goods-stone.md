@@ -197,7 +197,7 @@
 | [Tyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyle) | 1 | [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis) |
 | [Vettonia Montana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Montana) | 1 | [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones) |
 | [Vettonia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vettonia_Septentrionalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 </details>
 

@@ -28,15 +28,15 @@
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 48 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 47 |
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 10 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 7 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 4 |
 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 3 |
 | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | 3 |
+| [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) | 2 |
 | [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | 2 |
 | [Vindelici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vindelici) | 2 |
-| [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) | 1 |
 | [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) | 1 |
 | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) | 1 |
 | [Aulerci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aulerci) | 1 |
@@ -139,6 +139,7 @@
 | [Varinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Varinia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Veltaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Veltaea) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Yathrib](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Yathrib) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Anatolike Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Baktriane) | 1 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
 | [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -160,7 +161,6 @@
 | [Chalonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalonitis) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Cimbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cimbria) | 1 | [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) |
 | [Contestania Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Contestania_Occidentalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dolopia-Oitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dolopia-Oitaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dorylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dorylaia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Eburonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eburonia) | 1 | [Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones) |

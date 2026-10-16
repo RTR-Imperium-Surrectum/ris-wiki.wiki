@@ -56,7 +56,7 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -5 / 0 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -7 / 0 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

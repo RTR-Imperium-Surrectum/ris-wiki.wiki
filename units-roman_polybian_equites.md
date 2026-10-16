@@ -23,7 +23,7 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 37 | `██████····` 64% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

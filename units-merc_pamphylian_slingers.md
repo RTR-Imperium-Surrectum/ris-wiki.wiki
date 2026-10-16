@@ -36,7 +36,7 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 509 dn | `██········` 21% |
+| Upkeep per turn | 510 dn | `██········` 21% |
 
 </div>
 
@@ -50,7 +50,7 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

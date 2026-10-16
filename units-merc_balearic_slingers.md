@@ -23,7 +23,7 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |

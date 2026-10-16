@@ -38,12 +38,12 @@ Arados begins with **1 settlement** and **3,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos) **(capital)** | [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat) | city | 3,600 | 12 buildings |
+| [Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos) **(capital)** | [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat) | city | 3,600 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
+**[Arados-Marathos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arwad-Marat)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

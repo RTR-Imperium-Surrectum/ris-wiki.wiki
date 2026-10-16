@@ -21,7 +21,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 36 | `██████····` 61% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

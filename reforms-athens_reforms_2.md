@@ -32,7 +32,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
-| [Tarantine Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Tarantine Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tarentine_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

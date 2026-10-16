@@ -204,6 +204,7 @@
 | [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 2 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
 | [Harudia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Harudia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Hellas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellas) | 2 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
+| [Hercuniatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hercuniatia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Hesperos Ariane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Ariane) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Hesperos Getaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Getaia) | 2 | [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae) |
 | [Histria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histria_Septentrionalis) | 2 | [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri) |
@@ -219,7 +220,6 @@
 | [Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Makronia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Manahiytim](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Manahiytim) | 2 | [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) |
 | [Maricia-Laevia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maricia-Laevia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsignia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Martenia-Orchenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Martenia-Orchenia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Massyas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massyas) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Megale Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Phrygia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |

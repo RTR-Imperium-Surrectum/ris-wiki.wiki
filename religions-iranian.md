@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Iranian group. Held in **71** of 1,305 regions · its people live in **77** · the state belief of **5** factions
+Part of the Iranian group. Held in **71** of 1,307 regions · its people live in **78** · the state belief of **5** factions
 
 
 ## Where it is on the map
 
-**71** of the 1,305 regions hold this belief, **5.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**71** of the 1,307 regions hold this belief, **5.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,10 +30,10 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 
 ## The people it belongs to
 
-**Iranian** people live in **77** regions, and are the majority in 57 of them. The share is of each region's population.
+**Iranian** people live in **78** regions, and are the majority in 58 of them. The share is of each region's population.
 
 <details>
-<summary>Where its people live (77)</summary>
+<summary>Where its people live (78)</summary>
 
 | Region | Share |
 |---|---:|
@@ -43,6 +43,7 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 | [Boreia Hyrkania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Hyrkania) | 100% |
 | [Derbikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Derbikia) | 100% |
 | [Eoritia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eoritia) | 100% |
+| [Han Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Han_Region) | 100% |
 | [Hesperos Ariane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Ariane) | 100% |
 | [Hyrkania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hyrkania) | 100% |
 | [Kadousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kadousia) | 100% |
@@ -117,7 +118,7 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 
 </details>
 
-In **6** regions its people live but do not hold the belief: [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia), [Ashqalon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ashqalon), [Khamat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khamat), [Arbelitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sousiane), [Xiongnu Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xiongnu_Region).
+In **7** regions its people live but do not hold the belief: [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia), [Ashqalon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ashqalon), [Khamat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khamat), [Arbelitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sousiane), [Xiongnu Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xiongnu_Region), [Han Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Han_Region).
 
 ## Who follows it
 

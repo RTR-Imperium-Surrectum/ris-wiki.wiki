@@ -62,7 +62,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 |---|---|
 | Hit points | 1 |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square · Schiltrom |
 

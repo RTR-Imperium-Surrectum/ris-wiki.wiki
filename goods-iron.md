@@ -162,7 +162,7 @@
 | [Vellavia-Eleutetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vellavia-Eleutetia) | 2 | [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) |
 | [Volcaea Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Septentrionalis) | 2 | [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae) |
 | [Yikha](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Yikha) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Achasa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achasa) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akte) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Amardokaia-Anariakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amardokaia-Anariakaia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |

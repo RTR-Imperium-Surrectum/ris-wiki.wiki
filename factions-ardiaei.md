@@ -52,15 +52,15 @@ Ardiaei begins with **2 settlements** and **5,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Rhizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhizon) **(capital)** | [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia) | large town | 3,300 | 12 buildings |
-| [Narenson Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Narenson_Teichos) | [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia) | town | 1,900 | 3 buildings |
+| [Rhizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhizon) **(capital)** | [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia) | large town | 3,300 | 11 buildings |
+| [Narenson Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Narenson_Teichos) | [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia) | town | 1,900 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rhizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Rhizon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
-**[Narenson Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Narenson_Teichos), in [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Narenson Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Narenson_Teichos), in [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

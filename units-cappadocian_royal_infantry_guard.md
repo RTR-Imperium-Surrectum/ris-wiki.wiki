@@ -73,7 +73,7 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

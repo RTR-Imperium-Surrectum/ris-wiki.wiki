@@ -4,13 +4,13 @@
 
 <div class="fhead">
 
-![Map of Osia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Osia.webp)
+![Map of Cotinia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Cotinia.webp)
 
 <div class="fmeta">
 
-The settlement of the region of **[Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
+The settlement of the region of **[Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 4
+**Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 2
 
 </div>
 
@@ -22,8 +22,6 @@ The settlement of the region of **[Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/r
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hunters.png" alt="" width="64"> | [Hunters](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters) | [**Hunting Grounds (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters) |
 
 ## What can be recruited here
 

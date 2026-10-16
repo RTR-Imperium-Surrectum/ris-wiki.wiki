@@ -21,7 +21,7 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -58,7 +58,7 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

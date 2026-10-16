@@ -26,7 +26,7 @@ The Getai slingers were in many ways similar to their counterparts in the Medite
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
@@ -42,7 +42,7 @@ The Getai slingers were in many ways similar to their counterparts in the Medite
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

@@ -23,7 +23,7 @@
 - capital **[Treverium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Treverium)**
 - **5,200** manpower
 - **[2 characters](#starting-characters)**
-- **[20 faction units](#faction-units)**
+- **[19 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
 
 </div>
@@ -38,15 +38,15 @@ Treveri begins with **2 settlements** and **5,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Treverium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Treverium) **(capital)** | [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) | large town | 2,000 | 11 buildings |
-| [Oppidum Treverorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) | large town | 3,200 | 10 buildings |
+| [Treverium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Treverium) **(capital)** | [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) | large town | 2,000 | 10 buildings |
+| [Oppidum Treverorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) | large town | 3,200 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Treverium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Treverium), in [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Treverium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Treverium), in [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Oppidum Treverorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Treverorum), in [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Oppidum Treverorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Treverorum), in [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -81,7 +81,7 @@ Open to every faction: [Military innovations have arrived!](/RTR-Imperium-Surrec
 
 ## Units you can recruit
 
-Treveri can recruit **450** unit types: 20 faction units and 430 regional.
+Treveri can recruit **449** unit types: 19 faction units and 430 regional.
 
 What you need to recruit each unit.
 
@@ -91,7 +91,6 @@ What you need to recruit each unit.
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_ambacti.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_ambacti) | [Ambacti](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_ambacti) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | [Celtic Dismounted General](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_noble_cavalry) | [Celtic Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_noble_cavalry) | **[Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)** · [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Ballistas](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | **[Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith)** · Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)) |

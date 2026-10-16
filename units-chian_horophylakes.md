@@ -35,15 +35,15 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 29 | `████······` 40% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,234 dn | `█·········` 8% |
-| Upkeep per turn | 452 dn | `██········` 17% |
+| Recruitment cost | 1,241 dn | `█·········` 8% |
+| Upkeep per turn | 454 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -52,7 +52,7 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 5 |
+| Attack | 13 | 4 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -65,9 +65,9 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 31 | — |
 | Armour | 5 | — |
-| Defence skill | 22 | — |
+| Defence skill | 24 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -75,8 +75,8 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

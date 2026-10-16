@@ -19,9 +19,9 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 17 | `█·········` 12% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |

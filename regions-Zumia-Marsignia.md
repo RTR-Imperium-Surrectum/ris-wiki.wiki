@@ -1,10 +1,10 @@
-# Zumia
+# Zumia-Marsignia
 
 [← regions and settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
 <div class="fhead">
 
-![Map of Zumia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Zumia.webp)
+![Map of Zumia-Marsignia and its neighbours](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/region-maps/Zumia-Marsignia.webp)
 
 <div class="fmeta">
 
@@ -51,7 +51,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Zumia can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Zumia-Marsignia can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Germanic area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic)** (4 units)
 

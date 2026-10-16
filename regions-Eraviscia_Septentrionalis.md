@@ -10,7 +10,7 @@
 
 **Its settlement is [Eraviscium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Eraviscium)**, held at the campaign start by [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) ([Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Iron, Perfumes & Medicinal Herbs
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Fruits, Iron, Perfumes & Medicinal Herbs
 
 </div>
 
@@ -21,6 +21,7 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/fruits.png" alt="" width="48"> | [**Fruits**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fruits) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/perfumes.png" alt="" width="48"> | [**Perfumes & Medicinal Herbs**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-perfumes) | 1 |
 

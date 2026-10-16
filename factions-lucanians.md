@@ -38,15 +38,15 @@ Lucanians begins with **2 settlements** and **4,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum) **(capital)** | [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) | large town | 2,500 | 10 buildings |
-| [Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia) | [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) | town | 1,800 | 5 buildings |
+| [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum) **(capital)** | [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) | large town | 2,500 | 9 buildings |
+| [Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia) | [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) | town | 1,800 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum), in [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum), in [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia), in [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market)
+**[Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia), in [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market)
 
 </details>
 

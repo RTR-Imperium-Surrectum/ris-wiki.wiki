@@ -19,15 +19,15 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 28 | `████······` 38% |
+| Defence | 29 | `████······` 39% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,837 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Recruitment cost | 1,840 dn | `████······` 41% |
+| Upkeep per turn | 673 dn | `██████····` 61% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,7 +36,7 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -48,9 +48,9 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
+| Total | 29 | — |
 | Armour | 11 | — |
-| Defence skill | 17 | — |
+| Defence skill | 18 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,8 +58,8 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -82,9 +82,9 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 
 ## Who can recruit it
 
-A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 6 factions, each able to raise it anywhere they hold the right building:
 
-[Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
+[Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

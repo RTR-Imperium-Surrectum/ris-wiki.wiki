@@ -37,7 +37,7 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

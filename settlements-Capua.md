@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania)**, held at the campaign start by [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) · **Manpower:** 9,000 · **Buildings:** 15
+**Size:** [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) · **Manpower:** 9,000 · **Buildings:** 14
 
 </div>
 
@@ -23,7 +23,6 @@ The settlement of the region of **[Campania](/RTR-Imperium-Surrectum/ris-wiki/wi
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Palace**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Small Stone Wall**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="64"> | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [**Grain Export Silos (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Paved Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="64"> | [Healing](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) | [**Physician's Clinics (Healing)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) |
@@ -38,37 +37,22 @@ The settlement of the region of **[Campania](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,084 | 839 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_general.png" alt="" width="41" height="56"> | [**Campanian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,818 | 73 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Campanian Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,559 | 1,030 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_hoplites.png" alt="" width="41" height="56"> | [**Campanian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_javelinmen.png" alt="" width="41" height="56"> | [**Campanian Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 945 | 346 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_thureophoroi.png" alt="" width="41" height="56"> | [**Campanian Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,447 | 583 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,396 | 511 |
-
-</div>
-
-**3 more units once the building is up**, greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,084 | 839 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_general.png" alt="" width="41" height="56"> | [**Campanian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,818 | 73 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Campanian Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,559 | 1,030 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_hoplites.png" alt="" width="41" height="56"> | [**Campanian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_javelinmen.png" alt="" width="41" height="56"> | [**Campanian Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 944 | 346 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_thureophoroi.png" alt="" width="41" height="56"> | [**Campanian Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,549 | 567 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,447 | 583 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,396 | 511 |
 
 </div>
 

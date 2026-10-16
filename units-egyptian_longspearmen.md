@@ -31,7 +31,7 @@ This style of fighting might have been used by Egyptian infantrymen during the s
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 37 | `██████····` 64% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |

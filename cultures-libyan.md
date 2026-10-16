@@ -2,15 +2,15 @@
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**8** factions · **511** settlements at the start
+**8** factions · **513** settlements at the start
 
 ## Factions
 
-**8** factions are Libyan, holding **511** settlements at the start of the campaign (39.2% of the map). One of them is not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
+**8** factions are Libyan, holding **513** settlements at the start of the campaign (39.3% of the map). One of them is not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 499 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 501 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/garamantes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 3 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | 2 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) | 2 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) |

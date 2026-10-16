@@ -35,14 +35,14 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 37 | `██████····` 64% |
+| Defence | 38 | `███████···` 68% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 748 dn | `███████···` 73% |
+| Upkeep per turn | 747 dn | `███████···` 73% |
 
 </div>
 
@@ -50,7 +50,7 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 10 |
+| Attack | 10 | 9 |
 | Charge bonus | 10 | 10 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -62,9 +62,9 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
+| Total | 38 | — |
 | Armour | 9 | — |
-| Defence skill | 26 | — |
+| Defence skill | 27 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -72,8 +72,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

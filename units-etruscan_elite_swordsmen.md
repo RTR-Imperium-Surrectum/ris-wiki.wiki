@@ -37,7 +37,7 @@ In this story, several moments of tension can be observed. First, some of the ma
 | Charge bonus | 13 | `█████·····` 52% |
 | Defence | 44 | `█████████·` 85% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

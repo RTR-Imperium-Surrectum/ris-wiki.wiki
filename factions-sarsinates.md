@@ -38,12 +38,12 @@ Sarsinates begins with **1 settlement** and **3,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina) **(capital)** | [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia) | large town | 3,200 | 12 buildings |
+| [Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina) **(capital)** | [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia) | large town | 3,200 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina), in [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina), in [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

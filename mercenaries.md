@@ -40,7 +40,7 @@
 | [Caria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-caria) | 9 | 5 |
 | [Caucasian Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-caucasian_iberia) | 4 | 1 |
 | [Caucasus](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-caucasus) | 47 | 2 |
-| [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-celtic) | 187 | 6 |
+| [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-celtic) | 186 | 6 |
 | [Central Greece](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_greece) | 5 | 4 |
 | [Central Italy](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-central_italy) | 9 | 4 |
 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-chatti) | 4 | 1 |

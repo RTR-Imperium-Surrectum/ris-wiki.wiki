@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati_info.png" alt="Iberian Tribesmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/caetrati.png" alt="Iberian Tribesmen unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -19,7 +19,7 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 24 | `███·······` 27% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 2 | `███·······` 25% |
@@ -59,7 +59,7 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

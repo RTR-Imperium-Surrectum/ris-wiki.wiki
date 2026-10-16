@@ -4,7 +4,7 @@
 
 Mercenary pool: **3 units** for hire in **12 regions**.
 
-![Regions of the Hermiones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-8b01993b2c40.webp)
+![Regions of the Hermiones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-77f62d1d7a60.webp)
 
 ## Mercenaries
 
@@ -16,6 +16,6 @@ Mercenary pool: **3 units** for hire in **12 regions**.
 
 ## Regions (12)
 
-[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Variscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Variscia) · [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia)
+[Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Variscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Variscia) · [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -31,15 +31,15 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 12 | `█████·····` 48% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 29 | `████······` 40% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 21 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,555 dn | `██········` 21% |
-| Upkeep per turn | 569 dn | `███·······` 34% |
+| Recruitment cost | 1,557 dn | `██········` 21% |
+| Upkeep per turn | 570 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -48,7 +48,7 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 4 |
+| Attack | 12 | 3 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -61,9 +61,9 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 30 | — |
 | Armour | 3 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -71,8 +71,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

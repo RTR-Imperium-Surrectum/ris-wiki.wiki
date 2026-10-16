@@ -57,7 +57,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -69,7 +69,7 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

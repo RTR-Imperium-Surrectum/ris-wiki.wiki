@@ -107,10 +107,10 @@ The advantages are the unlocking the full economic potential of the region and r
 
 </details>
 
-**Recruitment:** unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 688 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 689 units</summary>
+<summary>Show the 688 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -152,7 +152,6 @@ The advantages are the unlocking the full economic potential of the region and r
 - Arab Camel Archers
 - Arab Camel Warriors
 - Arab Elite Archers
-- Arab General's Bodyguard
 - Arab Infantry
 - Arab Levy Spearmen
 - Arab Skirmishers
@@ -179,7 +178,6 @@ The advantages are the unlocking the full economic potential of the region and r
 - Asian Skirmishers
 - Asian Slingers
 - Aspidophoroi
-- Athamanian Peltasts
 - Athenian Epibatai
 - Athenian Epilektoi
 - Athenian General
@@ -630,6 +628,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Picentine Light Spearmen
 - Picentine Skirmishers
 - Picentine Swordsmen
+- Pisidian General
 - Pisidian Javelinmen
 - Pisidian Thureophoroi
 - Pontic Aspidophoroi

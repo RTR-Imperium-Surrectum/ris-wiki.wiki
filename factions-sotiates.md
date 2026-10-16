@@ -38,12 +38,12 @@ Sotiates begins with **1 settlement** and **2,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Sotium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sotium) **(capital)** | [Sotiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sotiatia) | large town | 2,500 | 9 buildings |
+| [Sotium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sotium) **(capital)** | [Sotiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sotiatia) | large town | 2,500 | 8 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sotium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sotium), in [Sotiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sotiatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Sotium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sotium), in [Sotiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sotiatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

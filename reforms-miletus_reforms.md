@@ -16,7 +16,7 @@ It fires when at least 4 points have been scored by [Miletus](/RTR-Imperium-Surr
 
 The game checks this at the end of every round.
 
-Comes after: [The Revolt of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-miletus).
+Comes after: [The Hellenistic Rebellions](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-hellenistic_rebellions).
 
 ## What it unlocks
 
@@ -24,6 +24,6 @@ Comes after: [The Revolt of Miletos](/RTR-Imperium-Surrectum/ris-wiki/wiki/revol
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers (Miletos)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-milesian_neocretan_archers) | [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) |
+| [Neocretan Archers (Miletos)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-milesian_neocretan_archers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

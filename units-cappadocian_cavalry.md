@@ -31,9 +31,9 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 28 | `█████████·` 86% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -70,7 +70,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

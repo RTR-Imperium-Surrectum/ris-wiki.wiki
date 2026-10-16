@@ -22,9 +22,9 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_cataphracts) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
-| [Cappadocian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general_late) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
-| [Cappadocian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_cataphracts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Cappadocian General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general_late) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Cappadocian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -36,6 +36,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_general) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

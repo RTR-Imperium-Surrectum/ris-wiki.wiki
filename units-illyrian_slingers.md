@@ -34,7 +34,7 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 937 dn | `█·········` 3% |
+| Recruitment cost | 938 dn | `█·········` 3% |
 | Upkeep per turn | 343 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
@@ -50,7 +50,7 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

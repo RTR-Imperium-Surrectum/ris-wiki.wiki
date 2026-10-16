@@ -131,6 +131,7 @@ With the growing popularity of races, it has become necessary to build a permane
 **What it does**
 
 - +3 public order (happiness)
+- recruits gain 1 experience
 - taxable income -9 to -5, depending on how many settlements your empire holds
 
 <details>

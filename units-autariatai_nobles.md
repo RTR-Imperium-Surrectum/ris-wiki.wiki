@@ -73,7 +73,7 @@ Despite having already been subjugated for some time, there is further evidence 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

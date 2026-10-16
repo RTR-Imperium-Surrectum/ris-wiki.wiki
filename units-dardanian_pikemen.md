@@ -36,7 +36,7 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,815 dn | `████······` 39% |
+| Recruitment cost | 1,815 dn | `████······` 38% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
 
@@ -66,7 +66,7 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / 0 / -6 / 0 |
+| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

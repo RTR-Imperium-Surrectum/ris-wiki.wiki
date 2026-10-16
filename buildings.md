@@ -2,7 +2,7 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-82 building chains, 274 levels in all.
+80 building chains, 265 levels in all.
 
 **Some buildings rule others out:** once one is built, the other cannot be built in
 that settlement. The *Excl.* column counts the levels in a chain that do this, and each page
@@ -219,7 +219,7 @@ marks them.
 
 | | Chain | Levels | Excl. | What it is |
 |---|---|---:|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__academy.png" alt="" width="48"> | [Academies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | 6 |  | Staying in a settlement with an educational institution can have positive effects on the trait and ancillaries your characters receive. |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__academy.png" alt="" width="48"> | [Academies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | 5 |  | Staying in a settlement with an educational institution can have positive effects on the trait and ancillaries your characters receive. |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__academy.png" alt="" width="48"> | [Local Mint](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint) | 1 | 2 | An Autonomous Mint increases happiness but breeds local independence, and with it, a desire for more freedom, as they will mint coins representing the |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__centralized_mint.png" alt="" width="48"> | [Centralized Mint](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-centralized_mint) | 2 | 1 | A State Mint strengthens control and boosts the economy, but they remind the locals that independence is still a distant dream. |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="48"> | [Justice System](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) | 3 |  | A local magistrate deals with everyday infractions, crimes and matters of property |

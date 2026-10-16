@@ -19,7 +19,7 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 32% |
+| Defence | 26 | `███·······` 31% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 3 | `████······` 37% |
@@ -56,7 +56,7 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 0 |
 | Formations | Square · Phalanx |
 

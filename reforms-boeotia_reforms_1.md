@@ -36,8 +36,8 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Boiotian Agema of the Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
-| [Boiotian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_epilektoi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
-| [Boiotian Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_peltophoroi) | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Agema of the Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Boiotian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_epilektoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Boiotian Peltophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-boiotian_peltophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -38,12 +38,12 @@ Olbia begins with **1 settlement** and **4,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olbia) **(capital)** | [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana) | large town | 4,400 | 13 buildings |
+| [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olbia) **(capital)** | [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana) | large town | 4,400 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olbia), in [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Reclamation Embankments (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
+**[Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olbia), in [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Reclamation Embankments (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 

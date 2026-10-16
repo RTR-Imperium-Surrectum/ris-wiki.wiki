@@ -56,7 +56,7 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

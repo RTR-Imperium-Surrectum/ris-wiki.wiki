@@ -38,15 +38,15 @@ Chauci begins with **2 settlements** and **4,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Fabiranum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Fabiranum) **(capital)** | [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior) | large town | 2,900 | 10 buildings |
-| [Tecelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tecelia) | [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor) | town | 1,700 | 5 buildings |
+| [Fabiranum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Fabiranum) **(capital)** | [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior) | large town | 2,900 | 9 buildings |
+| [Tecelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tecelia) | [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor) | town | 1,700 | 4 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Fabiranum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Fabiranum), in [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Fabiranum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Fabiranum), in [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Tecelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tecelia), in [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
+**[Tecelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tecelia), in [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 

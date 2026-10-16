@@ -33,7 +33,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | Charge bonus | 11 | `████······` 38% |
 | Defence | 40 | `███████···` 74% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 27 | `█████████·` 85% |
+|   · defence skill | 27 | `████████··` 84% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -69,7 +69,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -4 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

@@ -38,12 +38,12 @@ Sugambri begins with **1 settlement** and **2,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Sugambrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sugambrium) **(capital)** | [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) | large town | 2,600 | 10 buildings |
+| [Sugambrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sugambrium) **(capital)** | [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) | large town | 2,600 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sugambrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sugambrium), in [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Sugambrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sugambrium), in [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

@@ -38,12 +38,12 @@ Sinope begins with **1 settlement** and **6,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope) **(capital)** | [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia) | city | 6,800 | 12 buildings |
+| [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope) **(capital)** | [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia) | city | 6,800 | 11 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
+**[Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 

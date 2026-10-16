@@ -21,10 +21,10 @@
 
 ## Where it is found
 
-**73** sites on the map, 125 in total quantity, across **73** regions.
+**75** sites on the map, 127 in total quantity, across **75** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (27 factions)</summary>
+<summary>Who holds those regions at the campaign start (29 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -43,11 +43,13 @@
 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | 1 |
 | [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) | 1 |
 | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) | 1 |
+| [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 1 |
 | [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | 1 |
 | [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) | 1 |
 | [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 1 |
+| [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) | 1 |
 | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 1 |
 | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) | 1 |
 | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | 1 |
@@ -59,7 +61,7 @@
 </details>
 
 <details>
-<summary>Every region that has it (73)</summary>
+<summary>Every region that has it (75)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -103,7 +105,7 @@
 | [Agathyrsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agathyrsia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akarnania) | 1 | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) |
 | [Akilisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akilisene) | 1 | [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) |
-| [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
+| [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) | 1 | [Anartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-anartes) |
 | [Anatolike Kyklades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Kyklades) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Anatolike Omanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Omanitis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Ano Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Euphrates) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -120,6 +122,7 @@
 | [Garsaouritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garsaouritis) | 1 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
 | [Giria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Giria) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Kassanitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kassanitis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) | 1 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
 | [Morimene-Chammanene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Morimene-Chammanene) | 1 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
 | [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -130,6 +133,7 @@
 | [Osismia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osismia) | 1 | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) |
 | [Skenitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skenitaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Sogdia-Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdia-Indos) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Syrtis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syrtis) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Tagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tagia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) | 1 | [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) |
 | [Turdetania Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdetania_Occidentalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

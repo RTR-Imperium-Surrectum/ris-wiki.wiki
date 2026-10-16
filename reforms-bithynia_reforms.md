@@ -22,9 +22,9 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Bithynian Epibatai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_epibatai) | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
-| [Bithynian Royal Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_royal_peltasts) | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
-| [Bithynian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_thureophoroi) | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
-| [Bithynian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
+| [Bithynian Epibatai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_epibatai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bithynian Royal Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_royal_peltasts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bithynian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bithynian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -18,7 +18,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance |
 
 </details>
 
@@ -39,8 +39,8 @@ Acquisition is tied to traits: [Attuned Governor](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · 5% chance (plus hidden conditions) |
-| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 5% chance (plus hidden conditions) |
 
 </details>
 
@@ -61,8 +61,8 @@ Acquisition is tied to traits: [Attuned Governor](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · Influence above 3 (plus hidden conditions) |
-| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#attuned-governor) · Influence above 3 (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · Influence above 4 · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) (plus hidden conditions) |
 
 </details>
 
@@ -81,7 +81,7 @@ Acquisition is tied to traits: [Attuned Governor](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
 
 </details>
 
@@ -109,10 +109,10 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/RTR-Imperium-Surrec
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · does not belong to Arverni · does not belong to Trinovantes |
-| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) · does not belong to Arverni · does not belong to Trinovantes |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · does not belong to Arverni · does not belong to Trinovantes |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) · does not belong to Arverni · does not belong to Trinovantes |
 | ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Awesome Temple or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · belongs to Arevaci |
-| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Awesome Temple or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · belongs to Arevaci |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Awesome Temple or better · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · belongs to Arevaci |
 
 </details>
 
@@ -131,7 +131,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/RTR-Imperium-Surrec
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · is a general · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
 
 </details>
 
@@ -171,7 +171,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/RTR-Imperium-Surrec
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · in the [Iberian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance (plus hidden conditions) |
 
 </details>
 
@@ -289,7 +289,7 @@ _Granted by events._
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Governor's Palace or better · the settlement has Brewing Quarter (Urban) or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Governor's Palace or better · the settlement has Brewing Quarter (Urban) or better |
 
 </details>
 
@@ -348,7 +348,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · over 90% of his movement left · is a general · in the [Southern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Feeling Poorly](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#feeling-poorly) · over 90% of his movement left · is a general · in the [Southern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 
 </details>
 
@@ -386,7 +386,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | Influence above 2 · in the [Southern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · 5% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · Influence above 2 · in the [Southern Illyrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · 5% chance |
 
 </details>
 
@@ -433,7 +433,7 @@ Acquisition is tied to the trait: [Troubled Mind](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | has [Troubled Mind](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#troubled-mind) |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · has [Troubled Mind](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#troubled-mind) |
 
 </details>
 
@@ -461,8 +461,8 @@ Acquisition is tied to the trait: [Apprentice Trader](/RTR-Imperium-Surrectum/ri
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher · in a region with Incense |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Incense Resin Collectors (Urban) or better |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher · in a region with Incense |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Incense Resin Collectors (Urban) or better |
 
 </details>
 
@@ -502,7 +502,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · the settlement has Forum or better · Influence above 2 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 
@@ -528,8 +528,8 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | ended the turn outside a settlement · at most 15% of his movement left · in barbarian lands · is a general |
-| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Forum or better · 10% chance |
+| at the end of the character's turn | 2% | does not belong to Free Peoples · ended the turn outside a settlement · at most 15% of his movement left · in barbarian lands · is a general |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Forum or better · 10% chance |
 
 </details>
 
@@ -557,10 +557,10 @@ Acquisition is tied to traits: [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | has [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineer) · over 90% of his movement left · the settlement has Academy (Civic) or better |
-| ending a turn in a settlement | 2% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
-| ending a turn in a settlement | 2% | has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Academy (Civic) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineer) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineer) · over 90% of his movement left · the settlement has Academy (Civic) or better |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Academy (Civic) · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#engineer) |
 
 </details>
 
@@ -588,7 +588,7 @@ Acquisition is tied to the trait: [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 962 on · before turn 1084 · has [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 962 on · before turn 1084 · has [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) |
 
 </details>
 
@@ -609,7 +609,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · Influence above 4 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · the settlement has Forum or better · Influence above 4 · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · 10% chance |
 
 </details>
 
@@ -630,7 +630,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 3 · in Tarentum · Influence above 4 · the settlement has Forum or better · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#wealthy) at level 3 · in Tarentum · Influence above 4 · the settlement has Forum or better · 10% chance |
 
 </details>
 

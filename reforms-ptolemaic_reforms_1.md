@@ -15,7 +15,7 @@
 It fires when **any one** of these holds:
 
 - a settlement held by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) is [Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis) and it is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger
-- it is turn 202 (220 BC) or later
+- it is turn 402 (170 BC) or later
 
 The game checks this at the end of every round.
 
@@ -27,7 +27,7 @@ Opens the way to: [Amnesty & Restructuring of the Machimoi](/RTR-Imperium-Surrec
 
 | Unit | Who can raise it |
 |---|---|
-| [Machimoi Epilektoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Machimoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen) | [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Machimoi Epilektoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ptolemaic_epilektoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Machimoi Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-machimoi_pikemen) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

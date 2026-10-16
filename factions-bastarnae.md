@@ -38,12 +38,12 @@ Bastarnae begins with **1 settlement** and **2,600** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Scurgum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Scurgum) **(capital)** | [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus) | large town | 2,600 | 11 buildings |
+| [Scurgum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Scurgum) **(capital)** | [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus) | large town | 2,600 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Scurgum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Scurgum), in [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Scurgum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Scurgum), in [Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

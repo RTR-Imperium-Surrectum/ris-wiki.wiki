@@ -22,7 +22,7 @@
 
 ## Where it is found
 
-**151** sites on the map, 270 in total quantity, across **151** regions.
+**151** sites on the map, 271 in total quantity, across **151** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (61 factions)</summary>
@@ -140,6 +140,7 @@
 | [Catuvellaunia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) | 2 | [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) |
 | [Ceutronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ceutronia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Chalkedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkedonia) | 2 | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) |
+| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dioskoridou Nesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dioskoridou_Nesos) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dumnonia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dumnonia_Meridionalis) | 2 | [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) |
 | [Elymais](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymais) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -159,6 +160,7 @@
 | [Khamat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khamat) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Kianos Kolpos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kianos_Kolpos) | 2 | [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) |
 | [Kossaia-Mardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kossaia-Mardia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
+| [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) | 2 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
 | [Lusitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania) | 2 | [Lusitanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lusitani) |
 | [Lusonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusonia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Lykaonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lykaonia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -170,7 +172,6 @@
 | [Melanchlainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanchlainia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Nikephoreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nikephoreia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Ombites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ombites_Nomos) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
-| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Oxeiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxeiane) | 2 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
 | [Pandoouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandoouia) | 2 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
 | [Paroreia Phrygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paroreia_Phrygia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -227,7 +228,6 @@
 | [Liburnia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Septentrionalis) | 1 | [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni) |
 | [Licatia-Focunatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Licatia-Focunatia) | 1 | [Vindelici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vindelici) |
 | [Lokroi Epizephyrioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
-| [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) | 1 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
 | [Maleth](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maleth) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Marmarike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marmarike) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Meldia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Meldia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

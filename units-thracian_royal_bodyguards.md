@@ -82,9 +82,9 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 
 ## Who can recruit it
 
-A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) · [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle) · [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) · [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi) · [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) · [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia) · [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi)
+[Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) · [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle) · [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) · [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi) · [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) · [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

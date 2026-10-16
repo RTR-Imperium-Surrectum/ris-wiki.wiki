@@ -38,12 +38,12 @@ Tyragetae begins with **1 settlement** and **2,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Tyragetaike Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyragetaike_Kome) **(capital)** | [Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyragetia) | large town | 2,300 | 11 buildings |
+| [Tyragetaike Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyragetaike_Kome) **(capital)** | [Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyragetia) | large town | 2,300 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tyragetaike Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyragetaike_Kome), in [Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyragetia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Tyragetaike Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tyragetaike_Kome), in [Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyragetia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

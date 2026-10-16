@@ -54,7 +54,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -6 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

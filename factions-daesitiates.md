@@ -38,12 +38,12 @@ Daesitiates begins with **1 settlement** and **2,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Arduba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arduba) **(capital)** | [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia) | large town | 2,900 | 11 buildings |
+| [Arduba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arduba) **(capital)** | [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia) | large town | 2,900 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arduba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arduba), in [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Arduba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arduba), in [Daesitiatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daesitiatia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-mines), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

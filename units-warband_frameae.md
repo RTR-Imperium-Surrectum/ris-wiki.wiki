@@ -23,7 +23,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Charge bonus | 13 | `█████·····` 52% |
 | Defence | 41 | `████████··` 76% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -61,7 +61,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
 | Charge distance | 30 |
 | Formations | Square |
 

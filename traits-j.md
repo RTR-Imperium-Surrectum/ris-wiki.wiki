@@ -29,10 +29,10 @@ Appears on family members (generals, governors, leaders) · pulls against [Trust
 | when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
-| at the start of the character's turn | +1 | 10% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
-| at the start of the character's turn | +1 | 10% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| at the start of the character's turn | +1 | 10% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| at the start of the character's turn | +1 | 10% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
 | on coming of age | +1 | 10% | hidden conditions only |
-| ending a turn in a settlement | +1 | 1% | has less than level 3 of [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · has less than level 3 of [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 10% chance (plus hidden conditions) |
 | on coming of age | +1 | 25% | his father has [Jealous](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#jealous) |
 
 </details>
@@ -93,23 +93,23 @@ Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/RTR-Imperium-
 | after a battle | +1 | 20% | is a general · won the battle · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) |
 | on capturing a settlement | +1 | 30% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) |
 | when his faction destroys another | +2 | 100% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Promising Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#promising-commander) at level 3 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Clean Hands](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#clean-hands) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Counter-Spy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#counter-spy) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Skilled Infantry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-infantry-commander) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Fruitful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fruitful) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Frugal](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#frugal) at level 2 or higher |
-| at the end of the character's turn | +1 | 1% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) · has less than level 3 of [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher |
-| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Eagle Taker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Promising Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#promising-commander) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Ambusher](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Distrusts Outsiders](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#devout) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Clean Hands](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#clean-hands) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Counter-Spy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#counter-spy) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Scout](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-scout) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Skilled Infantry Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#skilled-infantry-commander) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Fruitful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fruitful) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Frugal](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#frugal) at level 2 or higher |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) · has less than level 3 of [Favour of the Gods](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favour-of-the-gods) |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reverent) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | does not belong to Free Peoples · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · has [Eagle Taker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
 
 </details>
 
@@ -144,17 +144,17 @@ Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/RTR-Impe
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 10% | always |
 | when a brother is adopted | +1 | 2% | always |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |
 | on enslaving a captured city | +1 | 5% | always |
 | on exterminating a captured city | +1 | 5% | always |
-| at the end of the character's turn | +1 | 1% | has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) |
-| at the end of the character's turn | +1 | 1% | has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) · has less than level 3 of [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) · 10% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 2% | 10% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | has [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) |
-| at the end of the character's turn | +1 | 5% | has [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) |
+| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) · has less than level 3 of [Judgemental](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judgemental) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | does not belong to Free Peoples · has [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) |
+| at the end of the character's turn | +1 | 5% | does not belong to Free Peoples · has [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) |
 
 </details>
 
@@ -180,7 +180,7 @@ Appears on family members (generals, governors, leaders) · at most **10** chara
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | belongs to Athens · is not the faction leader · is not the faction heir · has [City Officials](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#city-officials) · has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · does not have [Jurist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#jurist) · the settlement has Imperial Palace (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · belongs to Athens · is not the faction leader · is not the faction heir · has [City Officials](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#city-officials) · has [Curious about Humanities](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · does not have [Jurist](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#jurist) · the settlement has Imperial Palace (plus hidden conditions) |
 
 </details>
 
@@ -199,7 +199,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses 1 | 100% | has [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) |
+| at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · has [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) |
 | after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 6% chance (plus hidden conditions) |
 | after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 8% chance (plus hidden conditions) |
 

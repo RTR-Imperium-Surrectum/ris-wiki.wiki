@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Seleucid Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_cataphracts) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Seleucid General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-generals_bodyguard) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_cataphracts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-generals_bodyguard) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

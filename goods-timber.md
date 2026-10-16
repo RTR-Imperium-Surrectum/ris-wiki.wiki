@@ -227,7 +227,6 @@
 | [Cenomania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cenomania) | 1 | [Cenomani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cenomani) |
 | [Chamavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chamavia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Cornovia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cornovia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dacia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Damnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damnonia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Dorylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dorylaia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -259,6 +258,7 @@
 | [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale) | 1 | [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) |
 | [Opountia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Opountia_Lokris) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Orestis-Elimeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestis-Elimeia) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
+| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Ouxia-Paraitakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ouxia-Paraitakene) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Ozolia Lokris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ozolia_Lokris) | 1 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) |
 | [Paelignia-Marsica](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paelignia-Marsica) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |

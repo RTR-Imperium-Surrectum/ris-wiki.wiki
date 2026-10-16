@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Anatolian group. Held in **2** of 1,305 regions · its people live in **3** · the state belief of **0** factions
+Part of the Anatolian group. Held in **2** of 1,307 regions · its people live in **3** · the state belief of **0** factions
 
 
 ## Where it is on the map
 
-**2** of the 1,305 regions hold this belief, **0.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**2** of the 1,307 regions hold this belief, **0.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|

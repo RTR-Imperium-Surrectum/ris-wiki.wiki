@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lechienia)**, held at the campaign start by [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) ([Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,200 · **Buildings:** 9
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,200 · **Buildings:** 8
 
 </div>
 
@@ -22,7 +22,6 @@ The settlement of the region of **[Lechienia](/RTR-Imperium-Surrectum/ris-wiki/w
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__mic_2.png" alt="" width="64"> | [Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) | [**Basic Armoury**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
@@ -32,53 +31,38 @@ The settlement of the region of **[Lechienia](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ## What can be recruited here
 
+_Nothing can be raised here at the campaign start._
+
+**18 more units once the building is up**, greyed out, with what each needs.
+
 <details>
-<summary>18 units, as its owner, at the campaign start</summary>
+<summary>18 units this settlement raises once you build for them</summary>
 
 <div class="nodeal wide">
 
-| | Unit | Raised at | Cost | Upkeep |
+| | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,150 | 421 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,552 | 625 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,615 | 650 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,767 | 647 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_general.png" alt="" width="41" height="56"> | [**Arab General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 3,943 | 60 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,602 | 586 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,499 | 549 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 812 | 297 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 942 | 345 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,648 | 603 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_warriors) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,516 | 555 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,857 | 748 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabatean_horse_archers.png" alt="" width="41" height="56"> | [**Nabataean Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabatean_horse_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,661 | 669 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_infantry.png" alt="" width="41" height="56"> | [**Nabataean Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,811 | 663 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_lancers.png" alt="" width="41" height="56"> | [**Nabataean Lancers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_lancers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,204 | 887 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_light_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,374 | 553 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_spearmen.png" alt="" width="41" height="56"> | [**Nabataean Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,805 | 661 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arabian_swordsmen.png" alt="" width="41" height="56"> | [**Nabataean Thorakitai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arabian_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,165 | 792 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_archers.png" alt="" width="41" height="56"> | [**Arab Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,150 | 421 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_archers.png" alt="" width="41" height="56"> | [**Arab Camel Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_camel_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,552 | 625 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_camel_warriors.png" alt="" width="41" height="56"> | [**Arab Camel Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_camel_warriors) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,615 | 650 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_elite_archers.png" alt="" width="41" height="56"> | [**Arab Elite Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_elite_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,767 | 647 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_infantry.png" alt="" width="41" height="56"> | [**Arab Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,602 | 586 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_levy_spearmen.png" alt="" width="41" height="56"> | [**Arab Levy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_levy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,499 | 549 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_skirmishers.png" alt="" width="41" height="56"> | [**Arab Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 812 | 297 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_slingers.png" alt="" width="41" height="56"> | [**Arab Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 943 | 345 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,648 | 603 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arab_warriors) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,516 | 555 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,857 | 748 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_general.png" alt="" width="41" height="56"> | [**Nabataean General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 3,971 | 60 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabatean_horse_archers.png" alt="" width="41" height="56"> | [**Nabataean Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabatean_horse_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,661 | 669 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_infantry.png" alt="" width="41" height="56"> | [**Nabataean Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,811 | 663 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_lancers.png" alt="" width="41" height="56"> | [**Nabataean Lancers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_lancers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,204 | 887 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_light_cavalry.png" alt="" width="41" height="56"> | [**Nabataean Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,374 | 553 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/nabataean_spearmen.png" alt="" width="41" height="56"> | [**Nabataean Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-nabataean_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,805 | 661 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arabian_swordsmen.png" alt="" width="41" height="56"> | [**Nabataean Thorakitai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arabian_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,165 | 792 |
 
 </div>
 
 </details>
-
-**3 more units once the building is up**, greyed out, with what each needs.
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
-
-</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

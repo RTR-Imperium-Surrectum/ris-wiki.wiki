@@ -38,12 +38,12 @@ Cabyle begins with **1 settlement** and **3,300** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kabyle) **(capital)** | [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia) | large town | 3,300 | 10 buildings |
+| [Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kabyle) **(capital)** | [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia) | large town | 3,300 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kabyle), in [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Kabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kabyle), in [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 

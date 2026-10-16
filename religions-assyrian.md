@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Assyrian group. Held in **43** of 1,305 regions · its people live in **46** · the state belief of **1** faction
+Part of the Assyrian group. Held in **43** of 1,307 regions · its people live in **46** · the state belief of **1** faction
 
 
 ## Where it is on the map
 
-**43** of the 1,305 regions hold this belief, **3.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**43** of the 1,307 regions hold this belief, **3.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|

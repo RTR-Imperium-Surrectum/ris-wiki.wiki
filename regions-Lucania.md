@@ -10,7 +10,7 @@
 
 **Its settlement is [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars, Pottery, Grapes
+**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Grapes ×2, Gemstones, Pitch, Bitumen & Tars, Pottery
 
 </div>
 
@@ -20,9 +20,10 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/gemstones.png" alt="" width="48"> | [**Gemstones**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pottery.png" alt="" width="48"> | [**Pottery**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 

@@ -11,21 +11,21 @@ overcrowding starts.
 ## The ladder
 
 **Manpower** is what it takes to reach the size; **ceiling** is the manpower above which
-overcrowding starts. Both are the same for all 22 cultures.
+overcrowding starts. Both are the same for all 23 cultures.
 
 | | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 716 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 89 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 47 | 1 | 15 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="" width="78"> | [Huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) | 27,000 | 60,000 | 23 | — | 4 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 46 | 745 | 719 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 79 | — | 480 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 73 | 3 | 89 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 45 | 1 | 15 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="" width="78"> | [Huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) | 27,000 | 60,000 | 21 | — | 4 |
 
 
 
 ## How the map is distributed
 
-At the start of the campaign there are **1,305** settlements.
+At the start of the campaign there are **1,307** settlements.
 
 
 Culture is the owning faction's.
@@ -34,7 +34,7 @@ Culture is the owning faction's.
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 396 | 93 | 9 | 1 | — | 499 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 399 | 92 | 9 | 1 | — | 501 |
 | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
 | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
@@ -56,7 +56,7 @@ Culture is the owning faction's.
 | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
 | [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
 | [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
-| **All** | 716 | 481 | 89 | 15 | 4 | **1,305** |
+| **All** | 719 | 480 | 89 | 15 | 4 | **1,307** |
 
 </div>
 

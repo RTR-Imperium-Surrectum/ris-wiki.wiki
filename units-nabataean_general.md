@@ -80,9 +80,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 ## Who can recruit it
 
-A core roster unit for one faction, which can raise it anywhere it holds the right building:
+A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea)
+[Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) · [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) · [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) · [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

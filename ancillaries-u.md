@@ -9,7 +9,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Strategist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#strategist), [Tactician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tactician), [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) · never for 6 of the cultures.
 
-**Effects:** -1 Squalor, +1 Health, +1 Unrest
+**Effects:** +1 Health, +1 Unrest
 
 > Every good governor needs an administrator capable of reorganizing entire urban districts according to rational principles and population needs. Sure, some may have to leave their homes, but it’s all for the greater good, our vision of the greater good, at least.
 
@@ -27,9 +27,9 @@ Acquisition is tied to traits: [Administrator](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Great Forum or better · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) |
-| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) at level 2 or higher |
-| ending a turn in a settlement | 1% | over 90% of his movement left · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · Management above 5 (plus hidden conditions) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Great Forum or better · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) at level 2 or higher |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · has [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) · Management above 5 (plus hidden conditions) |
 
 </details>
 

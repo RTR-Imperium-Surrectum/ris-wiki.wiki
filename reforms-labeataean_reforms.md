@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Labeataean Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-labeataean_thureophoroi) | [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) |
+| [Labeataean Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-labeataean_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

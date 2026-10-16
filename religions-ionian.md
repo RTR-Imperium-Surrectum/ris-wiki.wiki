@@ -2,12 +2,12 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Hellenic group. Held in **84** of 1,305 regions · its people live in **91** · the state belief of **16** factions
+Part of the Hellenic group. Held in **84** of 1,307 regions · its people live in **91** · the state belief of **16** factions
 
 
 ## Where it is on the map
 
-**84** of the 1,305 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**84** of the 1,307 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -135,14 +135,14 @@ In **7** regions its people live but do not hold the belief: [Kyrnos](/RTR-Imper
 
 ## Who follows it
 
-**16** of the 239 factions hold this as their state belief. Between them they hold **522** settlements at the campaign start.
+**16** of the 239 factions hold this as their state belief. Between them they hold **524** settlements at the campaign start.
 
 <details>
 <summary>The 16 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 499 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 501 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 5 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 3 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 3 |

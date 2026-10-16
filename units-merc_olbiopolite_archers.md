@@ -33,7 +33,7 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

@@ -18,16 +18,6 @@ The game checks this at the end of every round.
 
 ## What it unlocks
 
-**1 unit can be recruited once it fires:**
-
-| Unit | Who can raise it |
-|---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) |
-
-**1 unit can no longer be recruited:**
-
-| Unit | Who can raise it |
-|---|---|
-| [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi) | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) |
+**Message only.** It unlocks, retires and converts no units.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -35,12 +35,12 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,815 dn | `████······` 39% |
+| Recruitment cost | 1,815 dn | `████······` 38% |
 | Upkeep per turn | 731 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
@@ -74,7 +74,7 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

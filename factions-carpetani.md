@@ -38,15 +38,15 @@ Carpetani begins with **2 settlements** and **5,900** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Toletum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Toletum) **(capital)** | [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania) | large town | 4,000 | 12 buildings |
-| [Consabura](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consabura) | [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis) | town | 1,900 | 3 buildings |
+| [Toletum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Toletum) **(capital)** | [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania) | large town | 4,000 | 11 buildings |
+| [Consabura](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consabura) | [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis) | town | 1,900 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Toletum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Toletum), in [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
+**[Toletum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Toletum), in [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
 
-**[Consabura](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consabura), in [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Consabura](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consabura), in [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

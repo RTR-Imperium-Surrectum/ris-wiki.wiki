@@ -28,8 +28,8 @@ Slingers joined the Batavian revolt, they appear to have been among the reinforc
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 936 dn | `█·········` 3% |
-| Upkeep per turn | 325 dn | `█·········` 10% |
+| Recruitment cost | 937 dn | `█·········` 3% |
+| Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Slingers joined the Batavian revolt, they appear to have been among the reinforc
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 
@@ -103,7 +103,7 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3bdcf80e3fb5.webp)
+![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
 
 | Zone | Provinces |
 |---|---:|

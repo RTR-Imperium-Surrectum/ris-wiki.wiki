@@ -21,7 +21,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | Charge bonus | 41 | `██████████` 100% |
 | Defence | 37 | `██████····` 64% |
 |   · armour | 19 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -58,7 +58,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -8 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -19,15 +19,15 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 23 | `███·······` 25% |
+| Defence | 25 | `███·······` 28% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,366 dn | `█·········` 12% |
-| Upkeep per turn | 550 dn | `███·······` 29% |
+| Recruitment cost | 1,372 dn | `█·········` 12% |
+| Upkeep per turn | 552 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 4 |
+| Attack | 8 | 3 |
 | Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -48,9 +48,9 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
+| Total | 25 | — |
 | Armour | 8 | — |
-| Defence skill | 15 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,8 +58,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

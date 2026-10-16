@@ -17,7 +17,7 @@
 
 
 - **Lets you build:** 4 building levels: [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry), [Vineyard (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry), [Winery (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry), [Wine Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
-- **Bonuses where it is present:** trade income +1 (Farms OLD); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops))
+- **Bonuses where it is present:** trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops))
 
 ## Where it is found
 
@@ -182,6 +182,7 @@
 | [Lemnos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lemnos) | 2 | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) |
 | [Leukas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leukas) | 2 | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) |
 | [Liburnonesoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnonesoi) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) | 2 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
 | [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) | 2 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Maiandros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maiandros) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Massyas Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massyas_Pedion) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -207,7 +208,6 @@
 | [Taucheira](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taucheira) | 2 | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) |
 | [Tectosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tectosagia) | 2 | [Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia) |
 | [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) | 2 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
-| [Thourioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thourioi) | 2 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna) | 2 | [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) |
 | [Xouthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xouthia) | 2 | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) |
 | [Aestuarium Baeticum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aestuarium_Baeticum) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -241,7 +241,6 @@
 | [Kroton](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kroton) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Laietania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Laietania) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Lelegia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lelegia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
-| [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) | 1 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
 | [Lusitania Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lusitania_Occidentalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Malaka](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Malaka) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Marrucinia-Vestinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marrucinia-Vestinia) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
@@ -268,6 +267,7 @@
 | [Taurinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taurinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Tauriscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tauriscia) | 1 | [Taurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taurisci) |
 | [Thinites-Diospolites Mikros Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
+| [Thourioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thourioi) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Tlawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tlawa) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) | 1 | [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri) |
 | [Trogodytaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trogodytaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

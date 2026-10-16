@@ -19,9 +19,9 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 19% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 18 | — |
 | Armour | 1 | — |
-| Defence skill | 12 | — |
+| Defence skill | 13 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -103,10 +103,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Galatian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23f9e5c3fc5c.webp)
+![Where Galatian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 27 |
+| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

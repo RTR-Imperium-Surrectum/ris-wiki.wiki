@@ -38,12 +38,12 @@ Marcomanni begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Galaegia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galaegia) **(capital)** | [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) | large town | 2,400 | 11 buildings |
+| [Galaegia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galaegia) **(capital)** | [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus) | large town | 2,400 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Galaegia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galaegia), in [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
+**[Galaegia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Galaegia), in [Marcomannia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marcomannia_Vetus)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 

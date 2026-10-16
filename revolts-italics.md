@@ -1,22 +1,23 @@
 # The Italic Revolt
 
-**Breaks away:** [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) from [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), or whoever holds the eight towns at the time
+**Breaks away:** [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) from Whoever holds the eight towns at the time; at the campaign start these are [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), the [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes), the [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) and the [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians)
 
-Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics). It can only happen from turn 120 (241 BC), after the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform), once the Roman factions have built enough [colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) from the moment they appear.
+Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics). It can only happen from turn 240 (211 BC), once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place and the Roman factions have built enough [colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) and the other Roman factions from the moment they appear.
 
-_It can happen in any campaign, whoever the player is._
+_It can happen in any campaign, whoever the player is, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place for [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) or one of the Roman factions that split from it._
 
 ## What sets it off
 
-- From turn 120 (241 BC) onwards, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place, the game counts the [colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) buildings (of either level) in every settlement held by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), the two Roman rebel factions and the Roman Senate, anywhere on the map; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
+- From turn 240 (211 BC) onwards, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place for [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), either of the two Roman rebel factions or the Roman Senate, the game counts the [colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) buildings (of either level) in every settlement held by these four factions anywhere on the map; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
 
 ## What happens
 
-- [Corfinium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Corfinium), [Teate](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Teate), [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum), [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum), [Venusia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venusia), [Canusium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Canusium), [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum) and [Larinum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Larinum) rebel at the start of the next turn, whoever owns them.
-- All eight pass to the new [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) faction, each with a strong garrison of [Italic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_skirmishers), [Italic Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_cohort) and [Italic Equites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_equites).
+- [Corfinium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Corfinium), [Teate](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Teate), [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum), [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum), [Venusia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Venusia), [Canusium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Canusium), [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum) and [Larinum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Larinum) all rebel, whoever owns them.
+- All eight pass to the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics), a faction that did not exist until now.
+- Each town gets a garrison of [Italic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_skirmishers), [Italic Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_cohort) and [Italic Equites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-italic_equites) at 0.01 times normal strength.
 - When Corfinium goes over, the Italics receive 10,000 denarii.
-- At the start of the next round the Italics declare war on [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) and on the Roman factions that can break away from it in its civil wars.
-- The Italics stay at war with all of these: if they are ever at peace with one of them, they declare war again at the start of their turn.
+- At the start of the first turn on which the Italics exist, they declare war on [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), the two Roman rebel factions and the Roman Senate.
+- The Italics stay at war with all four: if they are not at war with one of them at the start of their turn, they declare war on it again.
 - The revolt happens only once per campaign.
 
 **The settlements that revolt** (8):
@@ -34,7 +35,7 @@ _It can happen in any campaign, whoever the player is._
 
 ## Playing as the rebels
 
-No offer is made. The [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) cannot be played; they are always run by the AI.
+No offer is made to switch to the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) when they appear.
 
 **Comes after:** [The Gracchan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform).
 

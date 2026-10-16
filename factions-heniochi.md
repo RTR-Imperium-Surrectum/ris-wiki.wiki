@@ -38,12 +38,12 @@ Heniochi begins with **1 settlement** and **2,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Heniochon Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Heniochon_Kome) **(capital)** | [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia) | large town | 2,500 | 10 buildings |
+| [Heniochon Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Heniochon_Kome) **(capital)** | [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia) | large town | 2,500 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Heniochon Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
+**[Heniochon Kome](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 

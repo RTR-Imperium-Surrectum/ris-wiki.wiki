@@ -33,7 +33,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

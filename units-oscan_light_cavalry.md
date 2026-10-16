@@ -56,7 +56,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

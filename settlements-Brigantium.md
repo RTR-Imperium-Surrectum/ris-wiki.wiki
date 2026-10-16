@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Brigantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia)**, held at the campaign start by [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) ([Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 12
+**Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 11
 
 </div>
 
@@ -23,7 +23,6 @@ The settlement of the region of **[Brigantia](/RTR-Imperium-Surrectum/ris-wiki/w
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.png" alt="" width="64"> | [Capital Treasury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) | [**Small Treasury**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_villa.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's Villa**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__wooden_pallisade.png" alt="" width="64"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [**Wooden Palisade**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__gov4.png" alt="" width="64"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__cisterns.png" alt="" width="64"> | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="64"> | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [**Highland Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/brittonic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
@@ -35,39 +34,24 @@ The settlement of the region of **[Brigantia](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ## What can be recruited here
 
-<div class="nodeal wide">
+_Nothing can be raised here at the campaign start._
 
-| | Unit | Raised at | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_ambacti.png" alt="" width="41" height="56"> | [**Brittonic Ambacti**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,219 | 772 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_chariots.png" alt="" width="41" height="56"> | [**Brittonic Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_chariots) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,406 | 881 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_bodyguards.png" alt="" width="41" height="56"> | [**Brittonic General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_bodyguards) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 11,928 | 156 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="" width="41" height="56"> | [**Brittonic Heavy Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_chariots) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 7,226 | 793 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="" width="41" height="56"> | [**Brittonic Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Naked Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,905 | 662 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56"> | [**Brittonic Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,036 | 360 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56"> | [**Brittonic Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,304 | 453 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56"> | [**Brittonic Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,537 | 534 |
-
-</div>
-
-**3 more units once the building is up**, greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
-
-</div>
-
-<div class="nodeal wide">
-
-| | Unit | Once you have | Cost | Upkeep |
-|:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_ambacti.png" alt="" width="41" height="56"> | [**Brittonic Ambacti**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,219 | 772 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_chariots.png" alt="" width="41" height="56"> | [**Brittonic Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_chariots) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,406 | 881 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_bodyguards.png" alt="" width="41" height="56"> | [**Brittonic General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_bodyguards) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 11,928 | 156 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="" width="41" height="56"> | [**Brittonic Heavy Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_chariots) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 7,226 | 793 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_light_cavalry.png" alt="" width="41" height="56"> | [**Brittonic Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,574 | 602 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_heavy_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Naked Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_heavy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,905 | 662 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_skirmishers.png" alt="" width="41" height="56"> | [**Brittonic Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,035 | 360 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_slingers.png" alt="" width="41" height="56"> | [**Brittonic Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,305 | 454 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,493 | 519 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56"> | [**Brittonic Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-brittonic_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,537 | 534 |
 
 </div>
 

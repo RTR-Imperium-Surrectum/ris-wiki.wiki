@@ -22,7 +22,7 @@
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 942 dn | `█·········` 4% |
+| Recruitment cost | 943 dn | `█·········` 4% |
 | Upkeep per turn | 345 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
@@ -38,7 +38,7 @@
 | Damage | blunt | piercing |
 | Projectile | stone | — |
 | Range | 150 | — |
-| Ammunition | 35 | — |
+| Ammunition | 40 | — |
 
 ### Defence
 

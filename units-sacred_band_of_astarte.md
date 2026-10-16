@@ -21,7 +21,7 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 41 | `████████··` 76% |
 |   · armour | 15 | `████████··` 82% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

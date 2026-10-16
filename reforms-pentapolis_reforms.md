@@ -22,7 +22,7 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Thracian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_noble_cavalry) | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) |
-| [Tomian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tomian_epilektoi) | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) |
+| [Thracian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_noble_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Tomian Epilektoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tomian_epilektoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

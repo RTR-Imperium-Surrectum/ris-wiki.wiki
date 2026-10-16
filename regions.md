@@ -4,7 +4,7 @@
 
 RIS's map has been heavily researched and reworked to give historically accurate regions with distinct flavour and more campaign depth.
 
-The growth and development of all 1,305 settlements is determined by their terrain, climate, natural harbour, and water source. These features impact available options for various building chains including farms, ports, and health/ sanitation buildings.
+The growth and development of all 1,307 settlements is determined by their terrain, climate, natural harbour, and water source. These features impact available options for various building chains including farms, ports, and health/ sanitation buildings.
 
 Regions also feature extensively re-worked trade goods, which influence trade and new building chains for industrial buildings within settlements.
 
@@ -18,8 +18,8 @@ Size is one of 5 [levels](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes), and it d
 
 | Size | Settlements at start |
 |---|---:|
-| [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 716 |
-| [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 481 |
+| [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 719 |
+| [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 480 |
 | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 89 |
 | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 15 |
 | [Huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) | 4 |
@@ -44,7 +44,7 @@ Size is one of 5 [levels](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes), and it d
 
 ## All regions
 
-- [**Sortable list**](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,305 regions and settlements, by holder, size, manpower, goods and buildings
+- [**Sortable list**](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,307 regions and settlements, by holder, size, manpower, goods and buildings
 - [**World map**](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

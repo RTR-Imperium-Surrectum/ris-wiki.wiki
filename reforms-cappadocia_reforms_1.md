@@ -22,6 +22,6 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

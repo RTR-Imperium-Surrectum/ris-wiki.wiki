@@ -168,7 +168,6 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Grain Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grain-patron) | Grain Export Port (Food trade) | +1 | 50% |
 | [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Food trade) or above | +1 | 60% |
 | [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Food trade) | +1 | 50% |
 

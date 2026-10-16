@@ -38,15 +38,15 @@ Buri begins with **2 settlements** and **7,500** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava) **(capital)** | [Buridavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia) | city | 5,600 | 12 buildings |
-| [Arcinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arcinna) | [Buridavensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | town | 1,900 | 3 buildings |
+| [Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava) **(capital)** | [Buridavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia) | city | 5,600 | 11 buildings |
+| [Arcinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arcinna) | [Buridavensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | town | 1,900 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Fruit Dryer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry)
+**[Buridava](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia)**: [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Fruit Dryer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry)
 
-**[Arcinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arcinna), in [Buridavensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Arcinna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Arcinna), in [Buridavensia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Buridavensia_Meridionalis)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

@@ -38,12 +38,12 @@ Hermunduri begins with **1 settlement** and **2,400** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Mersovium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mersovium) **(capital)** | [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) | large town | 2,400 | 8 buildings |
+| [Mersovium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mersovium) **(capital)** | [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) | large town | 2,400 | 7 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mersovium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Mersovium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 

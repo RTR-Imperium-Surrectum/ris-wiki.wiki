@@ -22,10 +22,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Seleucid Chrysaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-chryaspides) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) |
-| [Seleucid General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-generals_bodyguard) | [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) |
-| [Seleucid Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_thorakitai) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) |
-| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
+| [Neocretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-neo_cretan_archers) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Chrysaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-chryaspides) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid General's Bodyguard (Late)](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-generals_bodyguard) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Seleucid Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_thorakitai) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thureophoroi_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

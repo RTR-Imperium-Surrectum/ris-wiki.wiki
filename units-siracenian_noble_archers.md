@@ -19,7 +19,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | Men per unit | 32 | `██········` 23% |
 | Attack | 13 | `██████····` 57% |
 | Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 15 | `████████··` 82% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -59,7 +59,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

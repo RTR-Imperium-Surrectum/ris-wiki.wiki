@@ -54,12 +54,12 @@ Edeta begins with **1 settlement** and **3,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Edeta) **(capital)** | [Edetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania) | large town | 3,700 | 11 buildings |
+| [Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Edeta) **(capital)** | [Edetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania) | large town | 3,700 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Edeta), in [Edetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry)
+**[Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Edeta), in [Edetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Edetania)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 

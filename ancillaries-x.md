@@ -46,8 +46,8 @@ Acquisition is tied to traits: [Interested in Military Arts](/RTR-Imperium-Surre
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · no one in his faction has [Xenophon - Anabasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
-| ending a turn in a settlement | 1% | has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · no one in his faction has [Xenophon - Anabasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · no one in his faction has [Xenophon - Anabasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · no one in his faction has [Xenophon - Anabasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
 
 </details>
 
@@ -68,7 +68,7 @@ Acquisition is tied to the trait: [Likes Sciences](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · no one in his faction has [Xenophon - Oikonomikos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-oikonomikos) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · no one in his faction has [Xenophon - Oikonomikos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-oikonomikos) |
 
 </details>
 
@@ -89,7 +89,7 @@ Acquisition is tied to the trait: [Interested in Military Arts](/RTR-Imperium-Su
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Xenophon - Peri Hippikes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-peri-hippikes) |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Xenophon - Peri Hippikes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-x#xenophon-peri-hippikes) |
 
 </details>
 

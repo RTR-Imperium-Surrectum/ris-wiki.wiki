@@ -31,7 +31,7 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 31 | `█████·····` 46% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 3 | `████······` 37% |
@@ -71,7 +71,7 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

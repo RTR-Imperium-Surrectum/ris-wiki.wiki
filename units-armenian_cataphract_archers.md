@@ -21,7 +21,7 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 14 | `██········` 18% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -59,7 +59,7 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -50,12 +50,12 @@ Volsinii begins with **1 settlement** and **5,200** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii) **(capital)** | [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna) | large town | 5,200 | 10 buildings |
+| [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii) **(capital)** | [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna) | large town | 5,200 | 9 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii), in [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
+**[Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii), in [Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 

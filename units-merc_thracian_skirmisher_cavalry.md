@@ -40,7 +40,7 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 544 dn | `███·······` 27% |
+| Upkeep per turn | 544 dn | `███·······` 26% |
 
 </div>
 

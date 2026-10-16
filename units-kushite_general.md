@@ -23,7 +23,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 34 | `██████····` 55% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 61% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |

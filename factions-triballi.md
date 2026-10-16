@@ -38,15 +38,15 @@ Triballi begins with **2 settlements** and **5,100** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Oiskos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oiskos) **(capital)** | [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia) | large town | 3,000 | 11 buildings |
-| [Triballon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Triballon_Teichos) | [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia) | town | 2,100 | 3 buildings |
+| [Oiskos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oiskos) **(capital)** | [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia) | large town | 3,000 | 10 buildings |
+| [Triballon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Triballon_Teichos) | [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia) | town | 2,100 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Oiskos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oiskos), in [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
+**[Oiskos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oiskos), in [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Open Field Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production)
 
-**[Triballon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Triballon_Teichos), in [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Triballon Teichos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Triballon_Teichos), in [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

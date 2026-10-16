@@ -29,7 +29,7 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |

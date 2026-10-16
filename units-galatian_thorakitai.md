@@ -21,7 +21,7 @@ The Galatian Thorakitai are heavily armoured infantry, recruited from the Galati
 | Charge bonus | 25 | `████████··` 82% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 13 | `████████··` 75% |
-|   · defence skill | 28 | `█████████·` 87% |
+|   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

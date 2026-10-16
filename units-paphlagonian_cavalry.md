@@ -35,7 +35,7 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 2 | `███·······` 25% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
@@ -74,7 +74,7 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

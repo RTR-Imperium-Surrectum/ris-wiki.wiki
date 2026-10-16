@@ -58,7 +58,7 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -7 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

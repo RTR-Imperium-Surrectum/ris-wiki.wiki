@@ -41,7 +41,7 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 25 | `████████··` 82% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -76,7 +76,7 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -6 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

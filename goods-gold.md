@@ -136,6 +136,7 @@
 | [Carpetania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania_Meridionalis) | 1 | [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani) |
 | [Chaldaia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia-Pontos) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Condrusia-Segnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Condrusia-Segnia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Cotinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cotinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Darapsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Darapsia) | 1 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
 | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) | 1 | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania) |
 | [Datos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Datos) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
@@ -166,7 +167,6 @@
 | [Notia Lechienia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Lechienia) | 1 | [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) |
 | [Novantaea-Selgovaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Novantaea-Selgovaea) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia) | 1 | [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) |
-| [Osia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Ottorochora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ottorochora) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) | 1 | [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia) |
 | [Pandoouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandoouia) | 1 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
@@ -188,7 +188,7 @@
 | [Tigurinia-Tougenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tigurinia-Tougenia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Toornaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Toornaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Turdulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdulia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Zumia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Zumia-Marsignia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zumia-Marsignia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 </details>
 

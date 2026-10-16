@@ -38,12 +38,12 @@ Kucha begins with **1 settlement** and **3,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Kushi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kushi) **(capital)** | [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) | large town | 3,800 | 11 buildings |
+| [Kushi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kushi) **(capital)** | [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) | large town | 3,800 | 10 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kushi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kushi), in [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
+**[Kushi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kushi), in [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Saltworks (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salt_production), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters)
 
 </details>
 

@@ -23,7 +23,7 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 24% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
@@ -85,20 +85,20 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 ## Where to hire it
 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
-offered by **1 pool** covering **187 regions**, at **2,588 dn** to hire and **0 experience**.
+offered by **1 pool** covering **186 regions**, at **2,588 dn** to hire and **0 experience**.
 
 **Mercenary pool:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-celtic)
 
-![Where Mercenary Sword Warband can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1afeb1786647.webp)
+![Where Mercenary Sword Warband can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1fc25d8eebff.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
-<summary>The 187 regions where this unit appears in a mercenary pool</summary>
+<summary>The 186 regions where this unit appears in a mercenary pool</summary>
 
 [Aeduia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia_Occidentalis) · [Alaunia-Genaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Alaunia-Genaunia) · [Allobrogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Allobrogia) · [Ambarria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambarria) · [Ambiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambiana) · [Ambidravia-Ambilicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambidravia-Ambilicia) · [Ambilatria-Andecavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambilatria-Andecavia) · [Ambisontia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambisontia) · [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia) · [Anagnutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anagnutia) · [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis) · [Anartophractia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartophractia) · [Andosinia-Aerenosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andosinia-Aerenosia) · [Apuania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apuania) · [Arecomicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arecomicia) · [Arvernia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arvernia_Septentrionalis) · [Athesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Athesia) · [Atrebatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atrebatia) · [Auscia-Gatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auscia-Gatia) · [Avaticia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Avaticia) · [Bellovacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellovacia) · [Betasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Betasia) · [Bigerrionia-Bargusia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bigerrionia-Bargusia) · [Biturigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia) · [Biturigia Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia_Meridionalis) · [Biturigia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biturigia_Occidentalis) · [Boia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Orientale) · [Boreia Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Brannovicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brannovicia) · [Breunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breunia) · [Brigantia-Alpes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia-Alpes)
 
-_…and 147 more._
+_…and 146 more._
 
 </details>
 

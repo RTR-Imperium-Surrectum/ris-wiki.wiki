@@ -17,7 +17,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Albanian](#albanian) | Albanians | 2 |
 | [Allobrogian](#allobrogian) | Allobroges | 2 |
 | [Ambronian](#ambronian) | Ambrones | 1 |
-| [Anartian](#anartian) | Anartes | 3 |
+| [Anartian](#anartian) | Anartes | 2 |
 | [Aorsian](#aorsian) | Aorsi | 2 |
 | [Apuanian](#apuanian) | Apuani | 1 |
 | [Aradian](#aradian) | Arados | 1 |
@@ -92,7 +92,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Epirote](#epirote) | Epirus | 7 |
 | [Eraviscian](#eraviscian) | Eravisci | 4 |
 | [Frisian](#frisian) | Frisii | 1 |
-| [Gaditanian](#gaditanian) | Gades | 1 |
+| [Gaditanian](#gaditanian) | — | 1 |
 | [Galatian](#galatian) | Galatians | 4 |
 | [Gallaecian](#gallaecian) | Gallaeci | 3 |
 | [Gallic venetic](#gallic-venetic) | Veneti (Gauls) | 1 |
@@ -143,7 +143,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Lycian](#lycian) | Lycian League | 6 |
 | [Lysiad](#lysiad) | Lysiad Kingdom | 1 |
 | [Lyttian](#lyttian) | Lyttos | 1 |
-| [Macedonian](#macedonian) | Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels | 17 |
+| [Macedonian](#macedonian) | Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels | 14 |
 | [Maedian](#maedian) | Maedi | 1 |
 | [Mamertine](#mamertine) | Mamertines | 1 |
 | [Marcomannian](#marcomannian) | Marcomanni | 1 |
@@ -183,7 +183,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Quadian](#quadian) | Quadi | 1 |
 | [Rhodian](#rhodian) | Rhodes | 2 |
 | [Rhoxolanian](#rhoxolanian) | Rhoxolani | 1 |
-| [Roman](#roman) | Rome, Roman Rebels, Roman Rebels, The Roman Senate | 1 |
+| [Roman](#roman) | — | 1 |
 | [Royal sarmatian](#royal-sarmatian) | Royal Sarmatians | 2 |
 | [Royal scythian](#royal-scythian) | Royal Scythians | 4 |
 | [Sabaean](#sabaean) | Saba | 3 |
@@ -275,7 +275,7 @@ Region: [Ambronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambronia)
 ## Anartian
 
 The homeland of **Anartes**.
-Regions: [Anartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia) · [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)
+Regions: [Anartia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Orientalis) · [Anartia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anartia_Septentrionalis)
 
 ## Aorsian
 
@@ -649,7 +649,6 @@ Region: [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia)
 
 ## Gaditanian
 
-The homeland of **Gades**.
 Region: [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)
 
 ## Galatian
@@ -905,7 +904,7 @@ Region: [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos)
 ## Macedonian
 
 The homeland of **Antigonid Kingdom, Seleucid Empire, Seleucid Rebels, Seleucid Rebels, Ptolemaic Empire, Ptolemaic Rebels**.
-Regions: [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalkidike) · [Datos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Datos) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Magnesia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Magnesia) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
+Regions: [Amphaxitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amphaxitis) · [Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Arsinoites-Aphroditopolites Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bottiaia) · [Emathia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emathia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Mesopotamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mesopotamia) · [Mygdonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bottiaia) · [Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Thinites-Diospolites Mikros Nomoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
 
 ## Maedian
 
@@ -1104,7 +1103,6 @@ Region: [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania)
 
 ## Roman
 
-The homeland of **Rome, Roman Rebels, Roman Rebels, The Roman Senate**.
 Region: [Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma)
 
 ## Royal sarmatian

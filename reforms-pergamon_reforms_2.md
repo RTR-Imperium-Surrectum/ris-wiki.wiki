@@ -22,10 +22,10 @@ The game checks this at the end of every round.
 
 | Unit | Who can raise it |
 |---|---|
-| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Mysian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Pergamene Agema Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
-| [Pergamene Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) |
+| [Aspidophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspidophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Mysian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_cavalry) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Mysian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mysian_thureophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pergamene Agema Phalangites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Pergamene Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

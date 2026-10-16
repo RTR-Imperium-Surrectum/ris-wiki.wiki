@@ -38,22 +38,14 @@ Gades begins with **1 settlement** and **7,800** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades) **(capital)** | [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir) | city | 7,800 | 13 buildings |
+| [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades) **(capital)** | [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir) | city | 7,800 | 12 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades), in [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)**: [State Mint (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-centralized_mint), [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production), [Temple of Herakles-Melqart at Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique), [Seasonal Pasture Rotation (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Salted Fish Market (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
+**[Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gades), in [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)**: [State Mint (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-centralized_mint), [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Sewers (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-purple_dye_production), [Temple of Herakles-Melqart at Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique), [Seasonal Pasture Rotation (Adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-wetland_pastoralism), [Salted Fish Market (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
-
-## Homeland
-
-Gades's homeland is **1** region. Only there can it install the [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) government ([more on homelands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#gaditanian)).
-
-![Homeland of Gades](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/homeland-maps/area-ee66bfc88c42.webp)
-
-[Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)
 
 ## Starting diplomacy
 

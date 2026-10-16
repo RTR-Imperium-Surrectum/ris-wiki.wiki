@@ -21,9 +21,9 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 23 | `███·······` 25% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `████······` 35% |
+|   · defence skill | 18 | `████······` 37% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
@@ -36,7 +36,7 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 2 | 2 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
@@ -49,9 +49,9 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
+| Total | 24 | — |
 | Armour | 3 | — |
-| Defence skill | 17 | — |
+| Defence skill | 18 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain
@@ -59,8 +59,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | | |
 |---|---|
 | Hit points | 1 |
-| Modifier against mounts | horse +1 · chariot +1 · camel +1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Modifier against mounts | horse +3 · chariot +3 · camel +3 |
+| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

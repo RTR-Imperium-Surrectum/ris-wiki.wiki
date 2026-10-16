@@ -38,15 +38,15 @@ Labeatae begins with **2 settlements** and **5,700** manpower.
 
 | Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
-| [Skodra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Skodra) **(capital)** | [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia) | large town | 3,800 | 11 buildings |
-| [Meteon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meteon) | [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia) | town | 1,900 | 3 buildings |
+| [Skodra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Skodra) **(capital)** | [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia) | large town | 3,800 | 10 buildings |
+| [Meteon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meteon) | [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia) | town | 1,900 | 2 buildings |
 
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Skodra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+**[Skodra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia)**: [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses), [Cisterns (Sanitation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings), [Shrine](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
-**[Meteon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meteon), in [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
+**[Meteon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meteon), in [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia)**: [Governor's House](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 

@@ -35,7 +35,7 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 | Charge bonus | 14 | `██████····` 60% |
 | Defence | 36 | `██████····` 61% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
