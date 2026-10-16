@@ -20,7 +20,7 @@
 
 ## How to get it
 
-It fires when it is turn 144 (235 BC) or later.
+It fires when it is turn 72 (253 BC) or later.
 
 The game checks this at the end of every round.
 

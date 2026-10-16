@@ -23,7 +23,7 @@ It fires when the conditions below are met.
 For 2 turns, counted at the start of each turn, all of these hold:
 
 - at some point, checked at the end of a faction's turn, all of these hold:
-  - it is turn 240 (211 BC) or later
+  - it is turn 120 (241 BC) or later
   - `italic_gracchi` = 1
   - at least 20 of these buildings stand in settlements held by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii): **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony** or **Large Colony**
   - a 35% chance each time it is checked

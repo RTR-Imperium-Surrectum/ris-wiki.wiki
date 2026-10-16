@@ -15,7 +15,7 @@
 It fires when **any one** of these holds:
 
 - a settlement held by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) is [Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis) and it is a [huge city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-huge_city) or larger
-- it is turn 402 (170 BC) or later
+- it is turn 202 (220 BC) or later
 
 The game checks this at the end of every round.
 

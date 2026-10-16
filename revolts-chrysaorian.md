@@ -8,13 +8,14 @@
 
 **Breaks away:** [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) from whoever holds [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia) (at the start, the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) and the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid))
 
-The Karian cities of [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia) break away and form the [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria). At the start of the campaign Kaunos belongs to the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) and the other two to the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid). The revolt can break out early under Rhodian rule, and it happens by itself at turn 102 (245 BC) at the latest.
+The Karian cities of [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia) break away and form the [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria). At the start of the campaign Kaunos belongs to the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) and the other two to the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid). The revolt can break out early under Rhodian or foreign rule, and it happens by itself at turn 102 (245 BC) at the latest.
 
 _It can happen in any campaign, whether the three cities are held by a human or by the AI._
 
 ## What sets it off
 
 - One of the three cities rebels on its own after [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) has held at least two of the three at the start of more than 10 turns in total (they need not be in a row).
+- From turn 72 (253 BC), one of the three cities rebels on its own while at least two of the three were held, at the start of that turn, by factions other than the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) and Rhodes (rebels included).
 - If it has not happened before, the revolt breaks out automatically at the start of turn 102 (245 BC).
 
 ## What happens

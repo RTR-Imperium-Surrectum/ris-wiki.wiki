@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 200 (221 BC) or later and at least 50 battles have been fought by [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
+It fires when it is turn 100 (246 BC) or later and at least 50 battles have been fought by [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 The game checks this at the end of every round.
 
