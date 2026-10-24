@@ -2,8 +2,6 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions)
 
-<div class="ptabs"><span>All factions</span><a href="/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered">Remastered</a></div>
-
 230 playable factions in 22 cultures. **81** of them have been [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) by the mod team and carry a red **(R)** after their name.
 
 No faction page lists victory conditions: RIS sets them only to steer the computer-run factions, so they are not goals for the player.
@@ -11,15 +9,13 @@ No faction page lists victory conditions: RIS sets them only to steer the comput
 Eight more factions appear in a campaign but are not playable. They are listed on
 [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
-Culture is the game's own grouping, and it is not cosmetic: it settles which architecture a
-settlement is drawn with, which government levels the faction can install, and much of what
-the roster looks like. Factions in the same culture play more like each other than two
-neighbours in different ones do. Largest first within each.
+A faction's culture guides which architecture a settlement is drawn with, which government levels the faction can install, and much of what the roster looks like. Factions in the same culture play more like each other than two neighbours in different ones do. 
 
-**Units** is the faction's own roster: what it can raise from its own buildings anywhere it
-holds a settlement. It does not count regional units, which are gated on holding the right
-province rather than on being anyone in particular: every faction has between 424 and 443 of
-those, so the number tells you nothing about the faction. Each faction's page lists its own.
+In the below lists, largest factions appear first within each culture.
+
+Factional **Units** are also listed below, which can be recruited alongside AOR units. 
+
+<div class="ptabs"><span>All factions</span><a href="/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered">Remastered</a></div>
 
 **Jump to:** [Gallic](#gallic-43-factions-42-hold-territory-at-the-start) 43 · [Greek](#greek-37-factions-34-hold-territory-at-the-start) 37 · [Germanic](#germanic-16-factions-15-hold-territory-at-the-start) 16 · [Celtiberian](#celtiberian-11-factions-11-hold-territory-at-the-start) 11 · [Roman](#roman-11-factions-10-hold-territory-at-the-start) 11 · [Scythian](#scythian-11-factions-10-hold-territory-at-the-start) 11 · [Arab](#arab-10-factions-10-hold-territory-at-the-start) 10 · [Brittonic](#brittonic-10-factions-10-hold-territory-at-the-start) 10 · [Iberian](#iberian-10-factions-10-hold-territory-at-the-start) 10 · [Caucasian](#caucasian-9-factions-8-hold-territory-at-the-start) 9 · [Illyrian](#illyrian-9-factions-9-hold-territory-at-the-start) 9 · [Thracian](#thracian-9-factions-9-hold-territory-at-the-start) 9 · [Iranian](#iranian-7-factions-6-hold-territory-at-the-start) 7 · [Libyan](#libyan-7-factions-6-hold-territory-at-the-start) 7 · [Anatolian](#anatolian-5-factions-2-hold-territory-at-the-start) 5 · [Dacian](#dacian-5-factions-5-hold-territory-at-the-start) 5 · [Eastern Hellenistic](#eastern-hellenistic-5-factions-4-hold-territory-at-the-start) 5 · [Phoenician](#phoenician-5-factions-5-hold-territory-at-the-start) 5 · [Western Hellenistic](#western-hellenistic-4-factions-4-hold-territory-at-the-start) 4 · [Ethiopian](#ethiopian-3-factions-3-hold-territory-at-the-start) 3 · [Indian](#indian-2-factions-2-hold-territory-at-the-start) 2 · [Egyptian](#egyptian-1-faction-0-hold-territory-at-the-start) 1
 
