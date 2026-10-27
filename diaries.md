@@ -5,6 +5,10 @@ For videos about the mod made by players and YouTubers, see [community videos](/
 
 | Diary | Date | By |
 |---|---|---|
+| [The Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-10-23-the-sarsinates) | 2026-10-23 | jottel |
+| [The Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-10-13-the-mamertines) | 2026-10-13 | jottel |
+| [The Lucanians and Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-10-10-the-lucanians-and-bruttians) | 2026-10-10 | jottel |
+| [The Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-10-02-the-samnites) | 2026-10-02 | jottel |
 | [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-09-25-capua) | 2026-09-25 | jottel |
 | [The Polybian reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-07-01-the-polybian-reforms) | 2026-07-01 | jottel |
 | [The early Roman Republic army](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries-2026-05-23-the-early-roman-republic-army) | 2026-05-23 | jottel |
