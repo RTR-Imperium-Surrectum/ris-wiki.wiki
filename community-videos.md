@@ -1,9 +1,5 @@
 # Community videos
 
-[← developer diaries](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
-
-140 videos about RIS by 9 channels, as shared on the RIS Discord, newest first: roster previews, faction guides, deep dives, rankings and campaigns. The videos are their makers' own work; each one opens on YouTube.
-
 ## 2026
 
 <div class="vids">
