@@ -14,8 +14,8 @@ With 0.7, RIS greatly expands and revamps the whole base game:
 
 On top of this, RIS 0.7 adds major new systems for:
 
-- [Recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides#recruitment-system)
-- [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides#buildings)
+- [Recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/recruitment)
+- [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/economy)
 - [Traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) and [retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries)
 - [Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms) and [revolts](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts)
 

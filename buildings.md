@@ -2,6 +2,12 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+The economic and growth systems of RIS are more in-depth than in the base game.
+
+Growing your settlements is now more challenging, making it take longer to upgrade them and creating a greater distinction between large cities and small towns. Many buildings are mutually exclusive: only one from each category can be built per settlement, so you will need to choose what's best for every region. Many buildings are already present at game start, but some of those might not be what you want or what is most efficient, so you may want to replace them. Every region has a building called '[Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region#region-information-scroll)'. This building shows useful information about the region, but it also houses many modifiers of mod mechanics that you should ignore.
+
+**Important Tip:** put a building in the building queue (only one, to avoid confusion) and the real economic, growth and public order effects appear in the 'Settlement income' and 'Settlement details' tabs, highlighted in green and red.
+
 80 building chains, 265 levels in all.
 
 **Some buildings rule others out:** once one is built, the other cannot be built in
@@ -9,6 +15,7 @@ that settlement. The *Excl.* column counts the levels in a chain that do this, a
 marks them.
 
 ## Core
+
 
 <div class="btab nodeal">
 
@@ -20,6 +27,8 @@ marks them.
 </div>
 
 ## Government
+
+What each government allows and costs: [Government](/RTR-Imperium-Surrectum/ris-wiki/wiki/government).
 
 <div class="btab nodeal">
 
@@ -36,6 +45,8 @@ marks them.
 
 ## Defences
 
+Besides increased defences in sieges, walls provide a bit of law and are required for higher-tier garrison buildings.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -45,6 +56,8 @@ marks them.
 </div>
 
 ## Military
+
+See 'Recruitment System' for an in-depth explanation of unit recruitment. Apart from recruitment, garrisons are a major, though expensive, source of law, a stat that combats corruption. As garrisons represent the presence of your military more than a building, other factions' garrisons are destroyed when you capture a region.
 
 <div class="btab nodeal">
 
@@ -56,6 +69,8 @@ marks them.
 </div>
 
 ## Farming
+
+There are 10 different farming building chains, 5 crop options and 5 animal husbandry options, but regions will only ever have 2 of them available to choose from, 1 crop and 1 husbandry farm (though some regions with a climate hostile to crops will only have the husbandry option). Which ones are available out of the 10 variants is determined by the local terrain, climate, water availability and your faction's agricultural knowledge. You can check the terrain, climate and water availability in the '[Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region#region-information-scroll)' building. Note that fertility does not give any growth in RIS; a region's natural suitability for growth is modelled through the farming and sanitation buildings. Generally, the crop variants offer better growth and the animal husbandry variants offer better income. The terrain not only determines what options you have available in a region but also how far it can be upgraded, so it is worth looking at the building browser before choosing. All farms can also be further boosted by the resources present, which is shown in text under the building effects, meaning what is best in one region may not necessarily be best everywhere. All additional bonuses from resources and such are already included in the effects listed, so a +5 farming figure can be made up of +4 base and +1 from a resource.
 
 <div class="btab nodeal">
 
@@ -76,6 +91,8 @@ marks them.
 
 ## Food trade
 
+You can force-boost growth in your settlements by importing grain, which is done by producing and consuming grain surplus points. All factions start with 1 point for free, and granaries (grain export buildings) produce additional points; these buildings are available in regions with the grain resource and with crop farms built. The maximum number of points you can reach is 16. You can check your current number of grain points in the [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region#region-information-scroll) of your capital. [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) imports consume these factionwide points to provide growth and happiness where they are built. Higher levels of both the grain import and grain export chains also require sea or river ports to move all that bulky grain.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -87,6 +104,8 @@ marks them.
 
 ## Traders
 
+These offer significant trade bonuses, especially in inland regions, as sea trade is very profitable in the base game while inland trade was underrepresented.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -96,6 +115,12 @@ marks them.
 </div>
 
 ## Ports
+
+How far ports can be upgraded is limited by region, based on natural harbour availability. You can see what the limit is for a coastal region in the [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region#region-information-scroll). However, by building the 'Harbour Improvement' you can exceed that natural limit by 1 level. This building self-destructs once completed, and your limit is raised from that point on. Note that ships also require either [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex#training-grounds) or [Garrison](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) 1. Ships can be upgraded by ports that have access to hemp, timber or pitch (all of these can be supplied factionwide to all your ports).
+
+### River Ports
+
+Only available where there is a navigable river, and mutually exclusive with regular ports; this is shown in the [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region#region-information-scroll) building. Note that this river resource is not the same as the one used for farms and sanitation, as not every river that could be used for irrigation and sanitation was navigable.
 
 <div class="btab nodeal">
 
@@ -108,6 +133,8 @@ marks them.
 </div>
 
 ## Rural Industries
+
+These are building chains enabled by having any of these resources available: [Wine](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine), [Olives](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil), [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp), [Dates](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dates), Fruit, [Papyrus](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-papyrus), [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey), [Wild Animals](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wild_animals), [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses), [Camels](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-camels), [Timber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber), [Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-elephants). You can only have 1 building of this category in any settlement. For the global effects some of these provide, see 'Resource Export/Supply'.
 
 <div class="btab nodeal">
 
@@ -129,6 +156,8 @@ marks them.
 </div>
 
 ## Urban Industries
+
+These are building chains that, unlike rural industries, require [large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) level, and are enabled by having any of these resources available: [Silk](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silk), [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense), [Amber](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-amber), [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade), [Spices](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-spices), [Medicinal Herbs & Perfumes](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry), [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish), [Glass](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-glass), [Dyes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes), [Sheep](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep), [Flax](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-flax), [Cotton](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-cotton), [Pottery](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery), Hides, [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain). You can only have 1 building of this category in any settlement. For the global effects some of these provide, see 'Resource Export/Supply'.
 
 <div class="btab nodeal">
 
@@ -152,6 +181,8 @@ marks them.
 
 ## Heavy Industries
 
+These are building chains that tend to also have some negative effects, and are enabled by having any of these resources available: [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt), [Pitch](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch), [Purple Dye](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-purple_dye), [Sulphur](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur), [Iron](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron), [Copper](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper), [Livestock](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock), [Tin](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-tin), [Lead](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead), [Gemstones](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gemstones), [Gold](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-gold), [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver), [Marble](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-marble), [Stone](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone), [Coal](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-coal). You can only have 1 building of this category in any settlement. Though the export buildings for tin, iron, copper and lead do not count as a heavy industry but fall in their own 'special exports' category, enabling you to have both mines and 1 of these exports. For the global effects some of these provide, see 'Resource Export/Supply'.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -171,6 +202,8 @@ marks them.
 
 ## Special Exports
 
+What each export gives: [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/economy).
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -184,6 +217,8 @@ marks them.
 
 ## Roads
 
+Roads only start affecting trade from paved roads onwards, while highways only offer a trade bonus if connecting regions have roads at paved road level or above.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -193,6 +228,8 @@ marks them.
 </div>
 
 ## Health
+
+[Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) has been split into a water & sanitation chain and a [healing chain](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals). Many factions do not get access to the final upgrades. For 'civilized' factions the water & sanitation line has greater growth potential, but it is more expensive, and regions without a source of fresh water will not be able to fully upgrade it. The healing chain can be buffed by more resources, though, and can be a more cost-effective option when those resources are present. It also offers valuable healing ancillaries.
 
 <div class="btab nodeal">
 
@@ -205,6 +242,8 @@ marks them.
 
 ## Colonies
 
+These are required for recruiting your own troops in foreign lands. Besides this, they are one of the best ways of converting a region to your culture, and they provide decent economic bonuses.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -214,6 +253,8 @@ marks them.
 </div>
 
 ## Civics
+
+Civic buildings are powerful buildings that only unlock at city level. Many provide law, a powerful stat as it combats corruption, and academies greatly improve your characters. Note that 'civilian buildings' construction bonuses are not limited to these civic buildings: they affect all buildings that are not walls, military (mic/garrison) or temples.
 
 <div class="btab nodeal">
 
@@ -228,6 +269,8 @@ marks them.
 
 ## Leisure
 
+These are entertainment buildings that mainly provide happiness and culture conversion, but most also have additional effects.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -241,6 +284,8 @@ marks them.
 
 ## Temples
 
+The current temple system is a placeholder. As it stands, temples spread your own culture when the [government](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) is either direct rule or homeland, and on the highest tier they even spread your culture factionwide. A temple instead spreads the region's local culture when the 'builder' faction is not your own, in other words if it was pre-existing and its building culture does not match yours. Tip: hover over the building to see the building culture. Lastly, temples give additional happiness if your culture is the dominant culture in the region.
+
 <div class="btab nodeal">
 
 | | Chain | Levels | Excl. | What it is |
@@ -250,6 +295,8 @@ marks them.
 </div>
 
 ## Unique Buildings
+
+Some regions have a unique building with powerful bonuses, such as the [Acropolis of Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique#acropolis-of-athens). These cannot be built or rebuilt, and they may have varying effects based on which faction holds them. Expect more of these in the future!
 
 <div class="btab nodeal">
 

@@ -1,6 +1,6 @@
 # Areas of recruitment (AOR)
 
-[← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [game guides](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides) · [recruitment zones](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones)
+[← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/recruitment) · [recruitment zones](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones)
 
 An area of recruitment is a group of regions with troops of their own. Any faction that holds a
 region in the area can raise them there, alongside its own faction units. RIS has

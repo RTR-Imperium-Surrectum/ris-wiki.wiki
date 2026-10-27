@@ -14,8 +14,8 @@ With 0.7, RIS greatly expands and revamps the whole base game:
 
 On top of this, RIS 0.7 adds major new systems for:
 
-- [Recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides#recruitment-system)
-- [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides#buildings)
+- [Recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/recruitment)
+- [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/economy)
 - [Traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) and [retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries)
 - [Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms) and [revolts](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts)
 
@@ -35,8 +35,8 @@ The [game guides](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides) document the new
 
 Pointers for first time players:
 
-- Optimised for Hard/Hard difficulty
-- [Re-load every 8 turns](/RTR-Imperium-Surrectum/ris-wiki/wiki/guides#optimizing-campaign-ai-performance)
+- RIS gameplay is optimised for Hard/Hard difficulty
+- To ensure optimal AI behavior and maintain a dynamic campaign experience, it is advisable to save and reload your game frequently. This action addresses a known issue where the AI may become passive. For best results, reload your saved game every 8 turns.
 - Settings changed to remastered
 
 ## Sortable tables
