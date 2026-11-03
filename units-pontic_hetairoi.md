@@ -29,27 +29,29 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,691 dn | `████████··` 75% |
-| Upkeep per turn | 1,083 dn | `█████████·` 93% |
+| Recruitment cost | 2,570 dn | `███████···` 73% |
+| Upkeep per turn | 1,040 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 13 against 12.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 13 |
-| Charge bonus | 35 | 27 |
+| Attack | 12 | 13 |
+| Charge bonus | 32 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +59,8 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 15 | — |
+| Total | 34 | — |
+| Armour | 14 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
 
@@ -68,7 +70,8 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

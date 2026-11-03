@@ -17,17 +17,17 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 16 | `█████████·` 90% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,604 dn | `███████···` 73% |
-| Upkeep per turn | 1,048 dn | `█████████·` 91% |
+| Recruitment cost | 2,510 dn | `███████···` 71% |
+| Upkeep per turn | 1,010 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -39,7 +39,7 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 13 |
-| Charge bonus | 30 | 23 |
+| Charge bonus | 27 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 16 | — |
+| Total | 36 | — |
+| Armour | 15 | — |
 | Defence skill | 16 | — |
 | Shield | 5 | — |
 
@@ -58,7 +58,7 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -1 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

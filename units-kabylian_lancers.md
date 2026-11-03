@@ -30,16 +30,16 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 29 | `████······` 39% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 30 | `████······` 42% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,945 dn | `█████·····` 47% |
-| Upkeep per turn | 783 dn | `████████··` 76% |
+| Recruitment cost | 1,890 dn | `█████·····` 45% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 27 | 25 |
+| Charge bonus | 24 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,9 +57,9 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 30 | — |
 | Armour | 11 | — |
-| Defence skill | 18 | — |
+| Defence skill | 19 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -67,8 +67,8 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Mount | lancer horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

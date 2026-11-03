@@ -17,17 +17,17 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 32 | `█████████·` 94% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 15 | `██········` 23% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,073 dn | `█████████·` 86% |
-| Upkeep per turn | 1,175 dn | `██████████` 95% |
+| Recruitment cost | 2,880 dn | `████████··` 82% |
+| Upkeep per turn | 1,100 dn | `█████████·` 93% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,8 +36,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 32 | 31 |
+| Attack | 13 | 13 |
+| Charge bonus | 24 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,9 +45,9 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
+| Total | 34 | — |
 | Armour | 16 | — |
-| Defence skill | 15 | — |
+| Defence skill | 14 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -56,7 +56,7 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -78,17 +78,20 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) · not [Dahae area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dahae) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) · not [Dahae area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dahae) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

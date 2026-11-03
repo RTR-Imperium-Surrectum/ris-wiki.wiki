@@ -31,16 +31,16 @@ Thureophoroi were widely available as mercenaries throughout the Hellenic world,
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 41 | `████████··` 76% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 10 | `███·······` 31% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 678 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 
 </div>
 

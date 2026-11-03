@@ -16,7 +16,7 @@
 <details>
 <summary>Cultures that never receive it (9)</summary>
 
-[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -65,7 +65,7 @@ Acquisition is tied to the trait: [Impartial Judge](/RTR-Imperium-Surrectum/ris-
 <details>
 <summary>Cultures that never receive it (8)</summary>
 
-[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 

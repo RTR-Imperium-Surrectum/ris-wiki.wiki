@@ -46,7 +46,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Alaudae early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alaudae-early) |
+| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) |
 
 </details>
 

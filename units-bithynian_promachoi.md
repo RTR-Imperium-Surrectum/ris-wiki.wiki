@@ -31,17 +31,17 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 8 | `███·······` 31% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 37% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,497 dn | `██········` 17% |
-| Upkeep per turn | 548 dn | `███·······` 28% |
+| Recruitment cost | 1,500 dn | `██········` 17% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 11 |
-| Charge bonus | 8 | 10 |
+| Charge bonus | 10 | 10 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

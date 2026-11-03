@@ -17,17 +17,17 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 36 | `██████████` 97% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 19 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 19 | `██████████` 98% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 5,159 dn | `██████████` 97% |
-| Upkeep per turn | 74 dn | `█·········` 4% |
+| Recruitment cost | 5,040 dn | `██████████` 97% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 10 |
-| Charge bonus | 36 | 32 |
+| Charge bonus | 34 | 29 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Properties | — | Armour-piercing (counts only half the target's armour) |
@@ -46,9 +46,9 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
+| Total | 44 | — |
 | Armour | 19 | — |
-| Defence skill | 18 | — |
+| Defence skill | 20 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -57,9 +57,9 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |---|---|
 | Hit points | 1 |
 | Mount | generals armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

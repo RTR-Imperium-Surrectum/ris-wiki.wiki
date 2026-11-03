@@ -28,7 +28,7 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 422 dn | `██········` 15% |
+| Upkeep per turn | 420 dn | `██········` 15% |
 
 </div>
 

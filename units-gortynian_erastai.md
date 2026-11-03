@@ -33,13 +33,13 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 17 | `███·······` 34% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 17 | `███·······` 33% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,390 dn | `█·········` 12% |
-| Upkeep per turn | 509 dn | `██········` 21% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>

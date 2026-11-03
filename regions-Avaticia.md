@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Salluvian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#salluvian), [Alaudae early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alaudae-early) |
+| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Salluvian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#salluvian) |
 | Cultural homeland | [Salluvian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#salluvian) |
 
 </details>

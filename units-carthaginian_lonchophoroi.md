@@ -19,17 +19,17 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 40 | `███████···` 74% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,211 dn | `██████····` 57% |
-| Upkeep per turn | 809 dn | `████████··` 79% |
+| Recruitment cost | 2,210 dn | `██████····` 57% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 12 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

@@ -17,17 +17,17 @@ This military unit had an important role in the province of Dacia. The ala II Pa
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 23 | `████████··` 80% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 16 | `█████████·` 90% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,430 dn | `█████████·` 89% |
-| Upkeep per turn | 1,381 dn | `██████████` 98% |
+| Recruitment cost | 3,210 dn | `█████████·` 88% |
+| Upkeep per turn | 1,290 dn | `██████████` 97% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ This military unit had an important role in the province of Dacia. The ala II Pa
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 23 | 30 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -49,8 +49,8 @@ This military unit had an important role in the province of Dacia. The ala II Pa
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 16 | — |
+| Total | 33 | — |
+| Armour | 15 | — |
 | Defence skill | 13 | — |
 | Shield | 5 | — |
 
@@ -60,7 +60,7 @@ This military unit had an important role in the province of Dacia. The ala II Pa
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -1 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

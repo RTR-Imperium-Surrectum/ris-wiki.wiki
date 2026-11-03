@@ -18,7 +18,7 @@ These spearmen are very Pisidian.
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 1 | `█·········` 4% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
@@ -26,8 +26,8 @@ These spearmen are very Pisidian.
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 2,313 dn | `██████····` 61% |
-| Upkeep per turn | 564 dn | `███·······` 32% |
+| Recruitment cost | 2,310 dn | `██████····` 61% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ These spearmen are very Pisidian.
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 5 |
-| Charge bonus | 1 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

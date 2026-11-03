@@ -25,16 +25,16 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 41 | `████████··` 76% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Upkeep per turn | 615 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 46% |
 
 </div>
 
@@ -43,7 +43,7 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 9 |
-| Charge bonus | 11 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

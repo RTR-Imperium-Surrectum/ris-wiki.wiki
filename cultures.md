@@ -8,15 +8,15 @@ There are **23** cultures.
 
 | Culture | Factions | Settlements | Own buildings | Beliefs |
 |---|---:|---:|---:|---:|
-| [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 43 | 103 | — | 2 |
-| [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 38 | 76 | — | 6 |
-| [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 16 | 24 | — | 1 |
-| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 41 | 1 | 1 |
+| [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 42 | 103 | — | 2 |
+| [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 37 | 76 | — | 6 |
+| [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 15 | 24 | — | 1 |
+| [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 41 | 1 | 1 |
 | [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 11 | 23 | — | 1 |
-| [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 11 | 20 | — | 1 |
 | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 10 | 31 | — | 1 |
 | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 10 | 24 | — | 1 |
 | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 10 | 13 | — | 1 |
+| [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 10 | 20 | — | 1 |
 | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 9 | 20 | — | 2 |
 | [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | — | 5 |
 | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 9 | 13 | — | 4 |
@@ -26,8 +26,8 @@ There are **23** cultures.
 | [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | — | 5 |
 | [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 5 | 9 | — | 1 |
 | [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 5 | 45 | — | 1 |
-| [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 5 | 53 | — | 3 |
-| [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 10 | — | 1 |
+| [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 4 | 53 | — | 3 |
+| [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 10 | — | 1 |
 | [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) | 2 | 21 | — | 1 |
 | [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | — | 1 |
 | [roman_portraits](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman_portraits) | 0 | 0 | — | — |

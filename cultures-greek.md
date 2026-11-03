@@ -2,14 +2,14 @@
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**38** factions · **76** settlements at the start
+**37** factions · **76** settlements at the start
 
 ## Factions
 
-**38** factions are Greek, holding **76** settlements at the start of the campaign (5.8% of the map). One of them is not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
+**37** factions are Greek, holding **76** settlements at the start of the campaign (5.8% of the map). One of them is not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
-<summary>The 38 factions</summary>
+<summary>The 37 factions</summary>
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -48,7 +48,6 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/taras.png" alt="" width="24" height="24" style="vertical-align:middle"> [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Dorian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/trapezus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/greeks.png" alt="" width="24" height="24" style="vertical-align:middle"> [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/thessaly.png" alt="" width="24" height="24" style="vertical-align:middle"> [Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aeolian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) |
 
@@ -61,7 +60,7 @@ Its factions follow **6** different beliefs: a culture does not decide a faction
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Dorian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) | 17 | Syracuse, Issa, Acarnanian League, Achaean League, Byzantium, Heraclea Pontica, Sparta, Argos, Chersonesus, Gortyn, Knossos, Kydonia, Lyttos, Rhodes, Acragas, Messene, Taras |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) | 15 | Pontic Pentapolis, Athens, Emporion, Massalia, Chios, Cius, Cyzicus, Dummies, Histria, Olbia, Priene, Sinope, Trapezus, Greek City States, Miletus |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) | 14 | Pontic Pentapolis, Athens, Emporion, Massalia, Chios, Cius, Cyzicus, Dummies, Histria, Olbia, Priene, Sinope, Trapezus, Miletus |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aeolian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) | 2 | Boeotians, Thessalian League |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Northwest Greek**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-northwest_greek) | 2 | Aetolian League, Elis |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Arcadian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) | 1 | Megalopolis |

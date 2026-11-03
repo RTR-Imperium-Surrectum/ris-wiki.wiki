@@ -18,7 +18,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 4 | `█·········` 0% |
-| Charge bonus | 11 | `████······` 38% |
+| Charge bonus | 11 | `███·······` 34% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 23% |
@@ -26,8 +26,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,485 dn | `██········` 16% |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Recruitment cost | 1,490 dn | `██········` 16% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>

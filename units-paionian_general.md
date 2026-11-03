@@ -25,17 +25,17 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 30 | `████······` 42% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 21 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,193 dn | `█████████·` 93% |
-| Upkeep per turn | 63 dn | `█·········` 1% |
+| Recruitment cost | 4,130 dn | `█████████·` 93% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -45,7 +45,7 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 10 |
-| Charge bonus | 27 | 24 |
+| Charge bonus | 26 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Properties | — | Armour-piercing (counts only half the target's armour) |
@@ -54,9 +54,9 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 31 | — |
 | Armour | 9 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -65,9 +65,9 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

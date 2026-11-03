@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cilician), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cilician) |
 | Cultural homeland | [Cilician](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#cilician) |
 
 </details>

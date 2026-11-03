@@ -28,7 +28,7 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 14 | `██████····` 60% |
+| Charge bonus | 16 | `██████····` 63% |
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 37 | `██████████` 99% |
@@ -36,8 +36,8 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,306 dn | `██████····` 61% |
-| Upkeep per turn | 844 dn | `████████··` 81% |
+| Recruitment cost | 2,310 dn | `██████····` 61% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -47,7 +47,7 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 14 | 16 |
+| Charge bonus | 16 | 16 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

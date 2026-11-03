@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_heavy_cavalry_info.png" alt="Kushite Heavy Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_heavy_cavalry.png" alt="Kushite Heavy Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
@@ -13,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 32 | `█████·····` 49% |
-|   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 20 | `█████·····` 48% |
-|   · shield | 2 | `███·······` 25% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 30 | `████······` 42% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,210 dn | `██████····` 57% |
-| Upkeep per turn | 890 dn | `████████··` 84% |
+| Recruitment cost | 2,090 dn | `█████·····` 53% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | — |
-| Charge bonus | 28 | — |
+| Charge bonus | 24 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 
@@ -41,9 +41,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 32 | — |
-| Armour | 10 | — |
-| Defence skill | 20 | — |
+| Total | 30 | — |
+| Armour | 7 | — |
+| Defence skill | 21 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -52,7 +52,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -62,7 +62,7 @@
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
-| Extra fatigue in hot climates | 0 |
+| Extra fatigue in hot climates | -1 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
@@ -76,7 +76,7 @@
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu)
+[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>

@@ -32,15 +32,15 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 36 | `██████····` 61% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 729 dn | `███████···` 70% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 
 </div>
 
@@ -51,7 +51,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 10 |
-| Charge bonus | 10 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |

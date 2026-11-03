@@ -18,7 +18,7 @@ These feared assault infantry were notorious for their wild ferocity and stubbor
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 31 | `█████████·` 93% |
+| Charge bonus | 31 | `█████████·` 92% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -26,8 +26,8 @@ These feared assault infantry were notorious for their wild ferocity and stubbor
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,891 dn | `████······` 43% |
-| Upkeep per turn | 658 dn | `██████····` 56% |
+| Recruitment cost | 1,890 dn | `█████·····` 45% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>

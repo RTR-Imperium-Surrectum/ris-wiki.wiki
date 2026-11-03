@@ -28,8 +28,8 @@
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,843 dn | `████······` 41% |
-| Upkeep per turn | 675 dn | `██████····` 61% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 2 |  |
 
 </div>

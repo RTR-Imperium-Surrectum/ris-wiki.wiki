@@ -16,15 +16,15 @@
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,002 dn | `█████████·` 88% |
+| Upkeep per turn | 980 dn | `█████████·` 88% |
 
 </div>
 
@@ -35,7 +35,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 13 |
-| Charge bonus | 29 | 23 |
+| Charge bonus | 26 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -54,7 +54,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

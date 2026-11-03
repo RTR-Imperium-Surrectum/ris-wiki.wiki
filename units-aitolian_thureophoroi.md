@@ -25,17 +25,17 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 5 | `███·······` 26% |
-| Defence | 35 | `██████····` 57% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 8 | `███·······` 27% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,574 dn | `██········` 22% |
-| Upkeep per turn | 576 dn | `████······` 35% |
+| Recruitment cost | 1,570 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -45,7 +45,7 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 10 |
-| Charge bonus | 5 | 8 |
+| Charge bonus | 8 | 8 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

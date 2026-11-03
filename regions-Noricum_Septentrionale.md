@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) |
 | Cultural homeland | [Norician](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#norician) |
 
 </details>

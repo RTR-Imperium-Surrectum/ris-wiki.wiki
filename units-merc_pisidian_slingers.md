@@ -10,7 +10,7 @@
 
 ## Description
 
-The Pisidian Slingers are slingers.
+The Pisidian slingers are slingers.
 
 ## Stats
 
@@ -28,8 +28,8 @@ The Pisidian Slingers are slingers.
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,952 dn | `█████·····` 47% |
-| Upkeep per turn | 476 dn | `██········` 18% |
+| Recruitment cost | 1,950 dn | `█████·····` 48% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
 </div>

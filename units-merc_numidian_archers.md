@@ -28,7 +28,7 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 485 dn | `██········` 19% |
+| Upkeep per turn | 490 dn | `██········` 19% |
 
 </div>
 

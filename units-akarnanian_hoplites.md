@@ -32,7 +32,7 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 37% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -40,8 +40,8 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,619 dn | `███·······` 25% |
-| Upkeep per turn | 593 dn | `████······` 39% |
+| Recruitment cost | 1,620 dn | `███·······` 25% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -17,17 +17,17 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 26 | `████████··` 83% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `████······` 44% |
-|   · shield | 4 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,529 dn | `█████████·` 94% |
-| Upkeep per turn | 68 dn | `█·········` 1% |
+| Recruitment cost | 4,420 dn | `█████████·` 94% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,22 +37,22 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 26 | 27 |
+| Charge bonus | 26 | 26 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Used just before charging into combat · thrown | Armour-piercing (counts only half the target's armour) |
+| Properties | Thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 16 | — |
-| Defence skill | 19 | — |
-| Shield | 4 | — |
+| Total | 38 | — |
+| Armour | 15 | — |
+| Defence skill | 18 | — |
+| Shield | 5 | — |
 
 ### Condition and terrain
 
@@ -60,9 +60,9 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / -5 / -2 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -77,7 +77,7 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 </details>
 
 
-**In battle:** A unit suitable for a general · Good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

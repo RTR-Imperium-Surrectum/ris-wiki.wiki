@@ -18,7 +18,7 @@ The game checks this at the end of every round.
 
 ## What it unlocks
 
-**2 units can be recruited once it fires:**
+**3 units can be recruited once it fires:**
 
 | Unit | Who can raise it |
 |---|---|

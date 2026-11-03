@@ -19,17 +19,17 @@ Archaeological finds show that the Bosporan kingdom, like many other Hellenic st
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 25 | `███████···` 74% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 42 | `████████··` 83% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,982 dn | `████████··` 83% |
-| Upkeep per turn | 728 dn | `███████···` 70% |
+| Recruitment cost | 2,980 dn | `████████··` 84% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>

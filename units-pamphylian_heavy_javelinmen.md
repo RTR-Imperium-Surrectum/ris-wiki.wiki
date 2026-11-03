@@ -28,16 +28,16 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,101 dn | `█·········` 6% |
-| Upkeep per turn | 403 dn | `██········` 15% |
+| Recruitment cost | 1,100 dn | `█·········` 6% |
+| Upkeep per turn | 400 dn | `█·········` 14% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -100,15 +100,13 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (5)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pamphylian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pamphylian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pamphylian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

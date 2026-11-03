@@ -22,12 +22,12 @@ The sling was a common missile weapon used throughout the Celtic world. While Ga
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 8 | `█·········` 2% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 938 dn | `█·········` 3% |
-| Upkeep per turn | 326 dn | `█·········` 10% |
+| Recruitment cost | 940 dn | `█·········` 3% |
+| Upkeep per turn | 330 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
 
 </div>

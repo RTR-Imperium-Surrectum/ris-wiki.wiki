@@ -5,21 +5,21 @@
 A single-level building: there is nothing to upgrade it into.
 
 
-## Abandon Settlement
+## Liberate Settlement
 
-![Abandon Settlement](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__liberation.png)
+![Liberate Settlement](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__liberation.png)
 
-**A choice has been made to grant the citizens of this settlement full autonomy!**
+**This town has been handed back to its own people, as friends of ours.**
 
-By choosing this policy, you will abandon this settlement, withdrawing your garrison from it at the end of this turn!
+"To rule everything is exhausting; sometimes, it is easier to let others do it for you, under close supervision, of course"
 
-Sometimes, withdrawal is the best option for a general. Our Republic reach is never without limit, and holding every conquered town comes at a cost, in grain, in coin, in soldiers who might be better used elsewhere. Rather than lose men and treasure defending a place of little worth, commanders often have to pull back, leaving the population to fend for itself.
-
-Such decisions are rarely made lightly. A garrison withdrawn is a city lost, and a city lost may not remain empty for long. If old loyalties still burn beneath the surface, the departure of one master often means the return of another.
+Rome’s power is not always wielded through the sword. There are times when wisdom dictates that granting a province a semblance of autonomy is far more beneficial than governing it directly. By allowing local elites to remain in control, the Republic avoids unnecessary uprisings, maintains stability, and, most importantly, ensures that taxes and tribute continue to flow, voluntarily, of course. But make no mistake: Rome does not simply let go. Even when a province is granted self-rule, the shadow of the Republic looms over it. Freed cities quickly find that their armies still march with Roman steel, their trade routes still follow Roman roads, and their leaders remain ever conscious of Rome’s favour, or Rome’s displeasure. True autonomy? Perhaps. True independence? Never.
 
 Strategy
 
-By constructing this building, your garrison will withdraw from this settlement at the end of the turn. The population will rise against what remains of your authority, and any troops left behind will be expelled. Should this settlement lie within the historical heartland of another faction that still survives, it has a strong chance of falling back under that faction's rule.
+By choosing this policy, you will hand this settlement back to its own people at the end of this turn, withdrawing your garrison from it.
+
+If the people who held this town when the campaign began have since been destroyed, they rise again here under a new leader and become your protectorate, bound to you by gratitude and tribute. If they are not, the town simply goes its own way.
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ No direct effects.
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Liberator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liberator) | Abandon Settlement | +1 | 100% |
-| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Abandon Settlement | +2 | 80% |
+| [Liberator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#liberator) | Liberate Settlement | +1 | 100% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Liberate Settlement | +2 | 80% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

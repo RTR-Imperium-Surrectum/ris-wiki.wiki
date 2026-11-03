@@ -17,27 +17,29 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `███████···` 72% |
+| Attack | 14 | `███████···` 67% |
 | Charge bonus | 37 | `██████████` 98% |
-| Defence | 41 | `████████··` 76% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 18 | `██████████` 97% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,112 dn | `██████████` 97% |
-| Upkeep per turn | 77 dn | `█·········` 4% |
+| Recruitment cost | 4,990 dn | `██████████` 97% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 15 against 14.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 15 |
-| Charge bonus | 37 | 35 |
+| Attack | 14 | 15 |
+| Charge bonus | 37 | 33 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -56,9 +58,10 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

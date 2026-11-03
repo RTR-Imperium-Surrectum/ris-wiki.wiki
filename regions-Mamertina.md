@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan), [Campanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#campanian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan), [Campanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#campanian) |
 | Cultural homeland | [Mamertine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#mamertine) |
 
 </details>

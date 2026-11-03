@@ -21,13 +21,13 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,372 dn | `█·········` 12% |
-| Upkeep per turn | 552 dn | `███·······` 29% |
+| Recruitment cost | 1,370 dn | `█·········` 12% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#armenian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#armenian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) |
 | Cultural homeland | [Sophenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#sophenian) |
 
 </details>

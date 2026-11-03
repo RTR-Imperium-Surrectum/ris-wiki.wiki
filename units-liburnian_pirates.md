@@ -30,16 +30,16 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 34 | `██████····` 55% |
+| Charge bonus | 16 | `██████····` 63% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,681 dn | `███·······` 31% |
-| Upkeep per turn | 615 dn | `█████·····` 46% |
+| Recruitment cost | 1,680 dn | `███·······` 30% |
+| Upkeep per turn | 620 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 12 | 16 |
+| Charge bonus | 16 | 16 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | blunt |
 | Projectile | javelin | — |

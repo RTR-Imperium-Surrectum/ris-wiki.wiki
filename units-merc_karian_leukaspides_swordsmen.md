@@ -37,17 +37,17 @@ Our Leukaspides are conceptualised as the elite troops of the cities of (Chrysao
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 17 | `███████···` 71% |
-| Defence | 45 | `█████████·` 87% |
-|   · armour | 13 | `████████··` 75% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,684 dn | `█████████·` 90% |
-| Upkeep per turn | 899 dn | `████████··` 84% |
+| Recruitment cost | 3,610 dn | `█████████·` 91% |
+| Upkeep per turn | 880 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -65,8 +65,8 @@ Our Leukaspides are conceptualised as the elite troops of the cities of (Chrysao
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
-| Armour | 13 | — |
+| Total | 44 | — |
+| Armour | 12 | — |
 | Defence skill | 27 | — |
 | Shield | 5 | — |
 

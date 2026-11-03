@@ -25,17 +25,17 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 18 | `███████···` 72% |
-| Defence | 17 | `█·········` 12% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 23 | `████████··` 76% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,503 dn | `██········` 17% |
-| Upkeep per turn | 605 dn | `████······` 43% |
+| Recruitment cost | 1,480 dn | `██········` 16% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -45,7 +45,7 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 6 |
-| Charge bonus | 18 | 25 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

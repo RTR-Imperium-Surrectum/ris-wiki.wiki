@@ -33,16 +33,16 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 15 | `██········` 23% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 566 dn | `███·······` 32% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 
 </div>
 

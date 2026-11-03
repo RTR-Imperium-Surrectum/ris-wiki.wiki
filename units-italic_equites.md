@@ -20,16 +20,16 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,602 dn | `███████···` 73% |
-| Upkeep per turn | 1,048 dn | `█████████·` 91% |
+| Recruitment cost | 2,490 dn | `███████···` 70% |
+| Upkeep per turn | 1,000 dn | `█████████·` 89% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -41,7 +41,7 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 13 |
-| Charge bonus | 31 | 24 |
+| Charge bonus | 27 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -49,8 +49,8 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 15 | — |
+| Total | 36 | — |
+| Armour | 14 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
 
@@ -60,7 +60,7 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

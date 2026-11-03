@@ -69,7 +69,7 @@ In **4** regions its people live but do not hold the belief: [Attike](/RTR-Imper
 
 ## Who follows it
 
-**2** of the 239 factions hold this as their state belief. Between them they hold **3** settlements at the campaign start.
+**2** of the 234 factions hold this as their state belief. Between them they hold **3** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|

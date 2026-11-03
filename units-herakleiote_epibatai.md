@@ -40,7 +40,7 @@ The historical overview has illustrated how significant the epibatai were in saf
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 8 | `███·······` 31% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 27 | `████████··` 84% |
@@ -48,8 +48,8 @@ The historical overview has illustrated how significant the epibatai were in saf
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,127 dn | `██████····` 55% |
-| Upkeep per turn | 778 dn | `████████··` 75% |
+| Recruitment cost | 2,130 dn | `██████····` 55% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -61,13 +61,13 @@ The historical overview has illustrated how significant the epibatai were in saf
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 9 | 12 |
-| Charge bonus | 8 | 10 |
+| Charge bonus | 10 | 10 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
+| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 

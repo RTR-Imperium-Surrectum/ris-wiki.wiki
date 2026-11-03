@@ -20,16 +20,16 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 44 | `█████████·` 85% |
+| Charge bonus | 20 | `███████···` 69% |
+| Defence | 44 | `█████████·` 86% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,239 dn | `██████····` 58% |
-| Upkeep per turn | 779 dn | `████████··` 75% |
+| Recruitment cost | 2,270 dn | `██████····` 60% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 14 |
-| Charge bonus | 14 | 20 |
+| Charge bonus | 20 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |
@@ -87,7 +87,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 
 A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

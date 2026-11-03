@@ -18,16 +18,16 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 23 | `████████··` 80% |
-| Defence | 27 | `███·······` 34% |
-|   · armour | 8 | `█████·····` 47% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 25 | `███·······` 28% |
+|   · armour | 6 | `████······` 38% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,108 dn | `█████·····` 54% |
-| Upkeep per turn | 806 dn | `████████··` 78% |
+| Recruitment cost | 2,010 dn | `█████·····` 50% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 23 | 30 |
+| Charge bonus | 26 | 26 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -49,8 +49,8 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
-| Armour | 8 | — |
+| Total | 25 | — |
+| Armour | 6 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
 
@@ -60,7 +60,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -77,7 +77,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

@@ -17,7 +17,7 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
+| Attack | 13 | `██████····` 59% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 18 | `██████████` 97% |
@@ -26,18 +26,20 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,637 dn | `██████████` 99% |
-| Upkeep per turn | 94 dn | `█·········` 5% |
+| Recruitment cost | 5,520 dn | `██████████` 98% |
+| Upkeep per turn | 90 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 38 | 29 |
+| Attack | 13 | 14 |
+| Charge bonus | 38 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -56,9 +58,10 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

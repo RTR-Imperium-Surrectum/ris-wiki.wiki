@@ -18,16 +18,16 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 26 | `████████··` 83% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,914 dn | `██████████` 96% |
-| Upkeep per turn | 74 dn | `█·········` 4% |
+| Recruitment cost | 4,810 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 26 | 31 |
+| Charge bonus | 29 | 29 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -49,9 +49,9 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 15 | — |
-| Defence skill | 18 | — |
+| Total | 39 | — |
+| Armour | 14 | — |
+| Defence skill | 20 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -60,9 +60,9 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -4 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

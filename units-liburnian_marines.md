@@ -35,17 +35,17 @@ The more unique features for this unit are their shield and the sword, as they b
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 14 | `██████····` 60% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,789 dn | `████······` 35% |
-| Upkeep per turn | 655 dn | `█████·····` 53% |
+| Recruitment cost | 1,790 dn | `████······` 37% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -55,7 +55,7 @@ The more unique features for this unit are their shield and the sword, as they b
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 14 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

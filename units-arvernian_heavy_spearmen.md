@@ -19,17 +19,17 @@ Having a regiment of these spearmen with the Arverni forces is a must. For a cav
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 20 | `███████···` 74% |
-| Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 78% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 20 | `███████···` 69% |
+| Defence | 49 | `█████████·` 94% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,333 dn | `██████····` 62% |
-| Upkeep per turn | 811 dn | `████████··` 79% |
+| Recruitment cost | 2,280 dn | `██████····` 60% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -48,8 +48,8 @@ Having a regiment of these spearmen with the Arverni forces is a must. For a cav
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 50 | — |
-| Armour | 14 | — |
+| Total | 49 | — |
+| Armour | 13 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
 

@@ -18,16 +18,16 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 52 | `██████████` 98% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 51 | `██████████` 97% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,912 dn | `█████·····` 46% |
-| Upkeep per turn | 700 dn | `███████···` 67% |
+| Recruitment cost | 1,860 dn | `████······` 42% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 13 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | auxilia_javelin | — |
@@ -49,8 +49,8 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 52 | — |
-| Armour | 16 | — |
+| Total | 51 | — |
+| Armour | 15 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
 

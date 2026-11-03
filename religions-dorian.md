@@ -156,7 +156,7 @@ In **7** regions its people live but do not hold the belief: [Maleth](/RTR-Imper
 
 ## Who follows it
 
-**17** of the 239 factions hold this as their state belief. Between them they hold **42** settlements at the campaign start.
+**17** of the 234 factions hold this as their state belief. Between them they hold **42** settlements at the campaign start.
 
 <details>
 <summary>The 17 factions</summary>

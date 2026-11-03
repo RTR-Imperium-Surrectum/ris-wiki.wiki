@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Umbrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#umbrian), [Gallica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
+| Recruitment zones | [Umbrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#umbrian) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
 
 </details>

@@ -31,8 +31,8 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -40,7 +40,7 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 375 dn | `█·········` 12% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 
 </div>
 
@@ -49,7 +49,7 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 4 |
-| Charge bonus | 3 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

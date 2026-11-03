@@ -10,7 +10,7 @@
 
 **Its settlement is [Sabai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sabai)**, held at the campaign start by [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) ([Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab)).
 
-**People:** [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 80%, [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Fish ×2, Dates
+**People:** [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 80%, [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Fish ×2, Dates
 
 </div>
 
@@ -30,7 +30,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 80%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 20% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 80%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 20% |
 | Fertility | [**4** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Hot semi arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#hot-semi-arid) |

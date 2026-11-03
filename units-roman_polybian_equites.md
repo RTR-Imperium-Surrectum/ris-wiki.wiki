@@ -20,16 +20,16 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,951 dn | `████████··` 82% |
-| Upkeep per turn | 1,188 dn | `██████████` 96% |
+| Recruitment cost | 2,830 dn | `████████··` 81% |
+| Upkeep per turn | 1,140 dn | `██████████` 95% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 29 | 25 |
+| Charge bonus | 25 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -47,8 +47,8 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 15 | — |
+| Total | 36 | — |
+| Armour | 14 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
 
@@ -58,7 +58,7 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

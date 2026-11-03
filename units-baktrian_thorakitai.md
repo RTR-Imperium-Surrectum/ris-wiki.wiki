@@ -30,15 +30,15 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 40 | `███████···` 74% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,967 dn | `█████·····` 48% |
+| Recruitment cost | 1,970 dn | `█████·····` 49% |
 | Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
@@ -49,7 +49,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

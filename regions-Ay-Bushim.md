@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Balearic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#balearic), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Balearic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#balearic), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) |
 
 </details>
 

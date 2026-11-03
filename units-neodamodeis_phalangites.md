@@ -28,8 +28,8 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,955 dn | `█████·····` 48% |
-| Upkeep per turn | 716 dn | `███████···` 68% |
+| Recruitment cost | 1,960 dn | `█████·····` 48% |
+| Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 </div>

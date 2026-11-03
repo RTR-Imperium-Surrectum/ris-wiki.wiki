@@ -33,8 +33,8 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 17 | `███████···` 71% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 17 | `███████···` 65% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 38 | `██████████` 99% |
@@ -42,8 +42,8 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,292 dn | `██████····` 60% |
-| Upkeep per turn | 839 dn | `████████··` 80% |
+| Recruitment cost | 2,290 dn | `██████····` 60% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -99,14 +99,25 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis)
 
+Any faction holding one of the provinces below can field it.
+
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
 | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mesembrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#mesembrian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
+
+### Areas of recruitment
+
+![Where Mesembrian Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7068925129fa.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Mesembrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#mesembrian) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

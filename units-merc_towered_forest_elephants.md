@@ -20,7 +20,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |---|---:|---|
 | Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 3% |
-| Charge bonus | 0 | `█·········` 0% |
+| Charge bonus | 1 | `█·········` 4% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 1 | `█·········` 0% |
@@ -28,8 +28,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 6,984 dn | `██████████` 99% |
-| Upkeep per turn | 1,704 dn | `██████████` 99% |
+| Recruitment cost | 6,980 dn | `██████████` 99% |
+| Upkeep per turn | 1,700 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -41,7 +41,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 6 | 15 |
-| Charge bonus | 0 | 1 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |
@@ -55,7 +55,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |---|---|---|
 | Total | 11 | — |
 | Armour | 10 | 13 |
-| Defence skill | 1 | 38 |
+| Defence skill | 1 | 37 |
 | Shield | 0 | — |
 
 ### Condition and terrain

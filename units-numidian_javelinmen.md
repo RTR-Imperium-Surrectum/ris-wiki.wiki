@@ -17,17 +17,17 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,175 dn | `█·········` 7% |
-| Upkeep per turn | 430 dn | `██········` 16% |
+| Recruitment cost | 1,180 dn | `█·········` 7% |
+| Upkeep per turn | 430 dn | `██········` 15% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -84,7 +84,7 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

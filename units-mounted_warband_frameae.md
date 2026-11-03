@@ -20,16 +20,16 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 37 | `██████····` 64% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,429 dn | `███████···` 66% |
-| Upkeep per turn | 929 dn | `█████████·` 85% |
+| Recruitment cost | 2,280 dn | `██████····` 60% |
+| Upkeep per turn | 870 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -38,8 +38,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 12 |
-| Charge bonus | 27 | 33 |
+| Attack | 16 | 13 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -63,9 +63,9 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -80,11 +80,14 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 </details>
 
 
+**In battle:** Can form Cantabrian circle
+
+
 ## Who can recruit it
 
 A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

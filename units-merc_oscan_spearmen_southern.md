@@ -8,6 +8,18 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
+## Description
+
+Southern Oscan Spearmen are the lightest infantry unit available to the South Oscans. They are armed with thureos shields (or scutum in Latin), spears, and javelins, with only Greek-inspired pilos or Samnite-Attic helmets for protection, as they wear no body armour. That having been said, these men can be reasonably capable fighters, as it is likely they had some training at their local ‘vereia’.
+
+### Historical background
+
+The Southern Oscans represent Oscan-language speakers in Lucania, Bruttium, and Messana, all of whom were known to have been in close contact, culturally and socially, with both Greeks and Latins. This meeting of minds over time influenced South Oscan writing heavily as they had no alphabet of their own, but instead chose to use Greek letters to form their own words, before later adopting Latin as their more commonly used alphabet. It is important to note that only the letters were adopted, not the language itself; the South Oscans were just using other alphabets as a convenient vehicle to write their own language. The texts from Bruttium, Lucania, and Messana are conventionally referred to in academia as ‘South Oscan’, and are dated from the fourth century BC until the Social War (91–88 BC) or shortly thereafter (McDonald, Oscan in Southern Italy and Sicily (2015), p. 32).
+
+Southern Oscan history was one of gradual expansion into the south of Italy from as early as the 5th century BC. Oscan speakers, or Sabellians (derived from Sabellus – the Roman term for Oscans), were known to have occupied the lower western flank of Italy by around 471 BC, although what actually happened around that time depends on which ancient writer you listen to. The date is under dispute, but what is known is that one of the South Oscan groups, the Campanians, were recognised as a people at that time. Further southwest, across the ‘toe’ of Italy, the Oscans who became known as the Lucanians were in control of that region by 435 BC. Then, according to Greek tradition, the Bruttians, formed out of a slave revolt and turned into their own tribe of the Bruttian. Their name apparently originated in a play on words from the local term meaning ‘rebellious slaves’ – “brettii” (Strab. VI.1.4; Salmon, Samnium and the Samnites (1967), p. 38).
+
+The Southern Oscans imposed their own social, governmental, tribal, and military institutions wherever they conquered. One of the more relevant examples for this unit is the implementation of vereia at Capua, Cumae, and Pompeii. This originally seems to have referred to a private warband (possibly tribal in origin), but by the third and second centuries BC it had evolved into a civic institution for state military training (Farkas, Leadership among the Samnites and related Oscan-speaking Peoples (2006), p. 258). These Southern Oscan Spearmen could have been a product of this institution, as it fits the timeframe of RIS. Their arms and armour are mostly similar to other Oscan units, although they wear the pilos helmet to represent the deeper level of Greek influence compared to their compatriots who lived further north in Italy. The pilos helmet was a conical, bronze Greek design adopted by the Lucanians, Bruttians, and Campanians. Evidence ranges from a Lucanian krater in Vienna, dated 380-370 BC, which depicts a warrior with a pilos helmet (Burns, The Cultural and Military Significance of the South Italic warrior's Panoply (2005), p. 59), to a helmet attributed to Campanian mercenaries in Messana (Tagliamonte, I Figli di Marte (1994), pp. 255-258, fig. XVHI, XXII). Their spears and javelins are the standard fare found for most Oscan-speakers (for more details, see the ‘Oscan Spearmen’ unit description).
+
 ## Stats
 
 <div class="nodeal">
@@ -15,16 +27,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 511 dn | `██········` 22% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 
 </div>
 
@@ -33,7 +45,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 7 |
-| Charge bonus | 2 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

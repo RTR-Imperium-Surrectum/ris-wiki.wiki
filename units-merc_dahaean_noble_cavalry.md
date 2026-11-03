@@ -19,25 +19,27 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 36 | `██████████` 97% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 33 | `██████████` 95% |
 | Defence | 38 | `███████···` 68% |
-|   · armour | 15 | `████████··` 82% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,268 dn | `██████████` 96% |
+| Upkeep per turn | 1,210 dn | `██████████` 96% |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 15 against 14.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 15 |
-| Charge bonus | 36 | 34 |
+| Attack | 14 | 15 |
+| Charge bonus | 33 | 29 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -56,7 +58,8 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

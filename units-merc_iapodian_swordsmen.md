@@ -34,7 +34,7 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 16 | `██████····` 63% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 27 | `████████··` 84% |
@@ -42,7 +42,7 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 687 dn | `██████····` 63% |
+| Upkeep per turn | 690 dn | `██████····` 64% |
 
 </div>
 
@@ -51,7 +51,7 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 9 |
-| Charge bonus | 15 | 16 |
+| Charge bonus | 16 | 16 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

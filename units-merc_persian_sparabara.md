@@ -20,15 +20,15 @@ These mercenaries are spearmen, though their lack of armour and training means t
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 36 | `██████····` 61% |
+| Charge bonus | 4 | `██········` 17% |
+| Defence | 36 | `██████····` 62% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 598 dn | `████······` 40% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 
 </div>
 

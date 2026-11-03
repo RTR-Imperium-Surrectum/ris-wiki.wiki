@@ -42,8 +42,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 936 dn | `█·········` 3% |
-| Upkeep per turn | 343 dn | `█·········` 11% |
+| Recruitment cost | 940 dn | `█·········` 3% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>

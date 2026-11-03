@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lycian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lycian) |
 | Cultural homeland | [Lycian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#lycian) |
 
 </details>

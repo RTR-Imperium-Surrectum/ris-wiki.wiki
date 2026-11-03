@@ -34,7 +34,7 @@ Despite having already been subjugated for some time, there is further evidence 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 20 | `███████···` 69% |
 | Defence | 48 | `█████████·` 93% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 38 | `██████████` 99% |
@@ -42,7 +42,7 @@ Despite having already been subjugated for some time, there is further evidence 
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 839 dn | `████████··` 80% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 
 </div>
 
@@ -51,7 +51,7 @@ Despite having already been subjugated for some time, there is further evidence 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 18 | 20 |
+| Charge bonus | 20 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

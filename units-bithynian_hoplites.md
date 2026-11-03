@@ -17,8 +17,8 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 14 | `██████····` 60% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 14 | `█████·····` 51% |
 | Defence | 43 | `████████··` 84% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 29 | `█████████·` 91% |
@@ -26,8 +26,8 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,791 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 1,790 dn | `████······` 37% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>

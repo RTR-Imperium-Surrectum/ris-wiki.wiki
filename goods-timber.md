@@ -88,9 +88,9 @@
 | [Salassi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salassi) | 1 |
 | [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) | 1 |
 | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) | 1 |
+| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | 1 |
 | [Sequani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sequani) | 1 |
 | [Silures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-silures) | 1 |
-| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | 1 |
 | [Taurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taurisci) | 1 |
 | [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | 1 |
 | [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis) | 1 |
@@ -271,7 +271,7 @@
 | [Sabinia-Aequia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sabinia-Aequia) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Salassia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salassia) | 1 | [Salassi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salassi) |
 | [Samothrake](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samothrake) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
-| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) |
 | [Sequania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sequania) | 1 | [Sequani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sequani) |
 | [Sudenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sudenia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Suessionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Suessionia) | 1 | [Belgae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belgae) |

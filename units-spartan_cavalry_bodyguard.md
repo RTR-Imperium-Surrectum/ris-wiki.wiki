@@ -19,17 +19,17 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 34 | `██████████` 96% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 32 | `█████████·` 93% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,410 dn | `█████████·` 93% |
-| Upkeep per turn | 67 dn | `█·········` 1% |
+| Recruitment cost | 4,300 dn | `█████████·` 93% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -41,7 +41,7 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 12 |
-| Charge bonus | 34 | 26 |
+| Charge bonus | 32 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -60,9 +60,9 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

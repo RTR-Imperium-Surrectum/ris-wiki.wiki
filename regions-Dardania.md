@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dardanian), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dardanian) |
 | Cultural homeland | [Dardanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#dardanian) |
 
 </details>

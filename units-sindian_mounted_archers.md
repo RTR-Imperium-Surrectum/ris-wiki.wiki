@@ -28,7 +28,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -36,8 +36,8 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,951 dn | `█████·····` 47% |
-| Upkeep per turn | 746 dn | `███████···` 73% |
+| Recruitment cost | 1,950 dn | `█████·····` 48% |
+| Upkeep per turn | 750 dn | `███████···` 72% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 6 |
-| Charge bonus | 15 | 22 |
+| Charge bonus | 22 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -70,7 +70,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

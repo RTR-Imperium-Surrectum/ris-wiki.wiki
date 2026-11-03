@@ -40,16 +40,16 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 32 | `█████·····` 49% |
-|   · armour | 11 | `██████····` 64% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 57% |
-| Morale | 13 | `███████···` 70% |
+| Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,361 dn | `██████····` 63% |
-| Upkeep per turn | 951 dn | `█████████·` 86% |
+| Recruitment cost | 2,200 dn | `██████····` 57% |
+| Upkeep per turn | 890 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -59,7 +59,7 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | — |
-| Charge bonus | 29 | — |
+| Charge bonus | 26 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 
@@ -67,8 +67,8 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 32 | — |
-| Armour | 11 | — |
+| Total | 33 | — |
+| Armour | 12 | — |
 | Defence skill | 16 | — |
 | Shield | 5 | — |
 
@@ -77,8 +77,8 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

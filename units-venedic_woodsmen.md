@@ -18,16 +18,16 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 31 | `█████·····` 45% |
+| Charge bonus | 4 | `██········` 17% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,528 dn | `██········` 18% |
-| Upkeep per turn | 531 dn | `██········` 24% |
+| Recruitment cost | 1,530 dn | `██········` 18% |
+| Upkeep per turn | 530 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
 
 </div>

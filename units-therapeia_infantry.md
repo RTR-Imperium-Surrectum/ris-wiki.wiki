@@ -26,16 +26,16 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 45 | `█████████·` 87% |
-|   · armour | 12 | `███████···` 69% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,344 dn | `██████····` 63% |
-| Upkeep per turn | 858 dn | `████████··` 82% |
+| Recruitment cost | 2,340 dn | `██████····` 63% |
+| Upkeep per turn | 860 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -45,7 +45,7 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 12 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

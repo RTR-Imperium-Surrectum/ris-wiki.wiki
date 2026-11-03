@@ -18,7 +18,7 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 10 | `█·········` 5% |
@@ -26,8 +26,8 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 833 dn | `█·········` 2% |
-| Upkeep per turn | 290 dn | `█·········` 8% |
+| Recruitment cost | 830 dn | `█·········` 2% |
+| Upkeep per turn | 290 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -84,7 +84,7 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 
 A core roster unit for 14 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 

@@ -18,10 +18,11 @@ The game checks this at the end of every round.
 
 ## What it unlocks
 
-**1 unit can be recruited once it fires:**
+**2 units can be recruited once it fires:**
 
 | Unit | Who can raise it |
 |---|---|
 | [Bosporan Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bosporan_cataphracts) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bosporan Machairophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bosporan_machairophoroi) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

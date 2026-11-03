@@ -10,7 +10,7 @@
 
 **Its settlement is [Tude](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tude)**, held at the campaign start by [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) ([Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Tin ×2, Livestock, Stone
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Salt ×2, Tin ×2, Livestock, Stone
 
 </div>
 
@@ -20,6 +20,7 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/tin.png" alt="" width="48"> | [**Tin**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-tin) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/livestock.png" alt="" width="48"> | [**Livestock**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-livestock) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/stone.png" alt="" width="48"> | [**Stone**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-stone) | 1 |
@@ -46,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) |
 | Cultural homeland | [Gallaecian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#gallaecian) |
 
 </details>

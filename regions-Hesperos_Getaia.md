@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Galato-thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galato-thracian), [Getic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#getic), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Galato-thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galato-thracian), [Getic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#getic) |
 | Cultural homeland | [Getic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#getic) |
 
 </details>

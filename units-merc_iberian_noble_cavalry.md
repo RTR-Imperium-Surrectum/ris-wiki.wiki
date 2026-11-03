@@ -19,16 +19,16 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 31 | `█████·····` 45% |
-|   · armour | 16 | `█████████·` 90% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 35 | `██████████` 97% |
+| Defence | 31 | `████······` 44% |
+|   · armour | 16 | `██████████` 95% |
 |   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,312 dn | `██████████` 97% |
+| Upkeep per turn | 1,320 dn | `██████████` 98% |
 
 </div>
 
@@ -36,8 +36,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
-| Charge bonus | 27 | 35 |
+| Attack | 12 | 10 |
+| Charge bonus | 35 | 35 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -59,7 +59,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

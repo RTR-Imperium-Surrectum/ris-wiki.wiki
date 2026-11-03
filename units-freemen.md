@@ -17,17 +17,17 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,678 dn | `███·······` 30% |
-| Upkeep per turn | 583 dn | `████······` 36% |
+| Recruitment cost | 1,680 dn | `███·······` 30% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -85,7 +85,7 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 
 A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
 
-[Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 

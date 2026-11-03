@@ -19,16 +19,16 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 977 dn | `█████████·` 87% |
+| Upkeep per turn | 930 dn | `█████████·` 85% |
 
 </div>
 
@@ -39,7 +39,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 31 | 27 |
+| Charge bonus | 27 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -48,8 +48,8 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | | Primary | Secondary |
 |---|---|---|
 | Total | 35 | — |
-| Armour | 14 | — |
-| Defence skill | 16 | — |
+| Armour | 13 | — |
+| Defence skill | 17 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -58,7 +58,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -23,17 +23,17 @@ Many (often votive) decorated round bronze shields of Urartian monarchs have bee
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 14 | `██████····` 60% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 14 | `█████·····` 51% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,720 dn | `███·······` 32% |
-| Upkeep per turn | 630 dn | `█████·····` 49% |
+| Recruitment cost | 1,720 dn | `███·······` 33% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 </div>

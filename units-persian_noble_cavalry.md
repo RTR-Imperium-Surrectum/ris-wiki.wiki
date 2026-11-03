@@ -17,17 +17,17 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 26 | `████████··` 83% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 29 | `█████████·` 89% |
 | Defence | 32 | `█████·····` 49% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,235 dn | `█████████·` 88% |
-| Upkeep per turn | 1,302 dn | `██████████` 97% |
+| Recruitment cost | 3,090 dn | `█████████·` 87% |
+| Upkeep per turn | 1,250 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 26 | 32 |
+| Charge bonus | 29 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -49,8 +49,8 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | | Primary | Secondary |
 |---|---|---|
 | Total | 32 | — |
-| Armour | 16 | — |
-| Defence skill | 16 | — |
+| Armour | 15 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -59,7 +59,7 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

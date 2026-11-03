@@ -17,17 +17,17 @@ Pisidian Cavalry.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 28 | `█████████·` 88% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,966 dn | `████████··` 83% |
-| Upkeep per turn | 796 dn | `████████··` 77% |
+| Recruitment cost | 2,920 dn | `████████··` 83% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Pisidian Cavalry.
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 12 |
-| Charge bonus | 27 | 23 |
+| Charge bonus | 28 | 19 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ Pisidian Cavalry.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 15 | — |
+| Total | 32 | — |
+| Armour | 14 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
 
@@ -57,8 +57,9 @@ Pisidian Cavalry.
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

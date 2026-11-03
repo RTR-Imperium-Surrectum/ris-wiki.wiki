@@ -41,7 +41,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 | Cultural homeland | [Illyrian kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#illyrian-kingdom) |
 
 </details>

@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic), [Chattian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chattian), [Germanica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
+| Recruitment zones | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic), [Chattian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chattian) |
 | Cultural homeland | [Chattian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#chattian) |
 
 </details>

@@ -10,7 +10,7 @@
 
 **Its settlement is [Pachora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pachora)**, held at the campaign start by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 95%, [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Dates, Livestock
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 95%, [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Dates, Livestock
 
 </div>
 
@@ -29,7 +29,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 95%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 5% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 95%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 5% |
 | Fertility | [**4** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) |

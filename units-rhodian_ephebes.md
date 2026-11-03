@@ -24,7 +24,7 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 27 | `████████··` 84% |
@@ -32,8 +32,8 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,505 dn | `██········` 17% |
-| Upkeep per turn | 551 dn | `███·······` 29% |
+| Recruitment cost | 1,510 dn | `██········` 17% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

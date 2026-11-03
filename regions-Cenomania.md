@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) |
 | Cultural homeland | [Cenomanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#cenomanian) |
 
 </details>

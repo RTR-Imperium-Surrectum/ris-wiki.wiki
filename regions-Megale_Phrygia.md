@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Phrygian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Phrygian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian) |
 
 </details>
 

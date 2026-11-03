@@ -29,17 +29,17 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 29 | `█████████·` 88% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,117 dn | `█████·····` 54% |
-| Upkeep per turn | 852 dn | `████████··` 82% |
+| Recruitment cost | 2,060 dn | `█████·····` 52% |
+| Upkeep per turn | 830 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -48,8 +48,8 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 10 |
-| Charge bonus | 29 | 22 |
+| Attack | 11 | 10 |
+| Charge bonus | 27 | 19 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -67,8 +67,9 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

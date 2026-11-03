@@ -26,8 +26,8 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,326 dn | `█·········` 11% |
-| Upkeep per turn | 485 dn | `██········` 19% |
+| Recruitment cost | 1,330 dn | `█·········` 11% |
+| Upkeep per turn | 490 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -83,7 +83,7 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 
 A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
 
-[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

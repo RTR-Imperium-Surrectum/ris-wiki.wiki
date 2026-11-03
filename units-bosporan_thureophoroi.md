@@ -6,6 +6,8 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1)
+
 ## Description
 
 These foot soldiers are thureophoroi, flexible fighters protected by large, oval shields. While some only wear long Phrygian caps, most have helmets of the Pilos or the specific North Pontic Pseudo-Attic type, made either of bronze or iron. The thureophoroi wear Irano-Greek tunics, allowing them to be fast and agile. They can fight both in close ranks with the spear, or in a more loose formation when peppering their enemies with javelins from afar. The long sleeves of the tunics are needed in the cold winters of the north, where warm summers are followed by unrelenting periods of darkness, ice, and snow.
@@ -27,17 +29,17 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `██████····` 64% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,670 dn | `███·······` 30% |
-| Upkeep per turn | 611 dn | `█████·····` 45% |
+| Recruitment cost | 1,670 dn | `███·······` 29% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +49,7 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 10 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -103,10 +105,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
 
 </details>
 

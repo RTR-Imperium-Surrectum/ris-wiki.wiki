@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Messapian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#messapian), [Germanica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
+| Recruitment zones | [Messapian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#messapian) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
 
 </details>

@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) |
 | Cultural homeland | [Silurian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#silurian) |
 
 </details>

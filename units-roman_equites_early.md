@@ -31,17 +31,17 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 18 | `███████···` 72% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 34% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 17 | `███·······` 33% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,032 dn | `█████·····` 51% |
-| Upkeep per turn | 818 dn | `████████··` 80% |
+| Recruitment cost | 2,000 dn | `█████·····` 50% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 9 |
-| Charge bonus | 18 | 24 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -74,7 +74,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

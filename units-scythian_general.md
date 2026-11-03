@@ -17,17 +17,17 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 34 | `██████████` 96% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `████······` 44% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,997 dn | `██████████` 97% |
-| Upkeep per turn | 72 dn | `█·········` 3% |
+| Recruitment cost | 4,870 dn | `██████████` 97% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 14 |
-| Charge bonus | 34 | 33 |
+| Charge bonus | 32 | 31 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,9 +45,9 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
+| Total | 40 | — |
 | Armour | 16 | — |
-| Defence skill | 19 | — |
+| Defence skill | 20 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -56,9 +56,9 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

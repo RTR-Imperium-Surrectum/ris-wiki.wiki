@@ -18,16 +18,16 @@ One of the original 28 Augustan Legions
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,793 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 1,780 dn | `████······` 35% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ One of the original 28 Augustan Legions
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 12 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |
@@ -49,8 +49,8 @@ One of the original 28 Augustan Legions
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 46 | — |
-| Armour | 15 | — |
+| Total | 45 | — |
+| Armour | 14 | — |
 | Defence skill | 24 | — |
 | Shield | 7 | — |
 

@@ -20,7 +20,7 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 17% |
@@ -28,7 +28,7 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 670 dn | `██████····` 59% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 
 </div>
 

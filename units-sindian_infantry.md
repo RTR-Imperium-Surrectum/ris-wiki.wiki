@@ -33,8 +33,8 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 14 | `██········` 17% |
@@ -42,8 +42,8 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,564 dn | `██········` 21% |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Recruitment cost | 1,560 dn | `██········` 21% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -53,7 +53,7 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 6 |
-| Charge bonus | 2 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

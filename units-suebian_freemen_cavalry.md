@@ -18,16 +18,16 @@ Even if the sources do not quite specify from which social group these cavalryme
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 35 | `██████····` 57% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 2,179 dn | `██████····` 56% |
-| Upkeep per turn | 833 dn | `████████··` 80% |
+| Recruitment cost | 2,030 dn | `█████·····` 51% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,8 +36,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 11 |
-| Charge bonus | 24 | 31 |
+| Attack | 16 | 12 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -61,7 +61,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -82,7 +82,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi)
+[Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones)
 
 Any faction holding one of the provinces below can field it.
 

@@ -31,17 +31,17 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 29 | `█████████·` 88% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 25 | `████████··` 80% |
 | Defence | 33 | `█████·····` 52% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 19 | `████······` 44% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,491 dn | `███████···` 70% |
-| Upkeep per turn | 1,003 dn | `█████████·` 88% |
+| Recruitment cost | 2,400 dn | `███████···` 66% |
+| Upkeep per turn | 960 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 12 |
-| Charge bonus | 29 | 26 |
+| Charge bonus | 25 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -60,8 +60,8 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 | | Primary | Secondary |
 |---|---|---|
 | Total | 33 | — |
-| Armour | 14 | — |
-| Defence skill | 19 | — |
+| Armour | 13 | — |
+| Defence skill | 20 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,7 +70,7 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

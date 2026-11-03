@@ -13,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 17 | `███████···` 71% |
-| Defence | 45 | `█████████·` 87% |
-|   · armour | 13 | `████████··` 75% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,027 dn | `█████·····` 51% |
-| Upkeep per turn | 742 dn | `███████···` 72% |
+| Recruitment cost | 1,990 dn | `█████·····` 49% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -42,8 +42,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
-| Armour | 13 | — |
+| Total | 44 | — |
+| Armour | 12 | — |
 | Defence skill | 27 | — |
 | Shield | 5 | — |
 
@@ -63,7 +63,7 @@
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | 2 |
-| Collision mass per man (1.0 is normal) | 1.33 |
+| Collision mass per man (1.0 is normal) | 1.31 |
 | Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

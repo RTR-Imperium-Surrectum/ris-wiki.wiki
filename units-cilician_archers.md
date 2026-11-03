@@ -27,17 +27,17 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 22 | `██········` 23% |
-|   · armour | 8 | `█████·····` 47% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 6 | `███·······` 25% |
+| Defence | 21 | `██········` 21% |
+|   · armour | 7 | `████······` 42% |
 |   · defence skill | 12 | `█·········` 9% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,582 dn | `██········` 22% |
-| Upkeep per turn | 579 dn | `████······` 36% |
+| Recruitment cost | 1,570 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 6 |
-| Charge bonus | 4 | 6 |
+| Charge bonus | 6 | 6 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -58,8 +58,8 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 22 | — |
-| Armour | 8 | — |
+| Total | 21 | — |
+| Armour | 7 | — |
 | Defence skill | 12 | — |
 | Shield | 2 | — |
 
@@ -79,7 +79,7 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.95 |
+| Collision mass per man (1.0 is normal) | 0.94 |
 | Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
 | Default ranks | 5 |
 

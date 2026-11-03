@@ -28,7 +28,7 @@ Even though the Pontic kingdom reached its greatest extent and military capacity
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
@@ -36,8 +36,8 @@ Even though the Pontic kingdom reached its greatest extent and military capacity
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,019 dn | `█████·····` 51% |
-| Upkeep per turn | 739 dn | `███████···` 71% |
+| Recruitment cost | 2,020 dn | `█████·····` 51% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
 
 </div>

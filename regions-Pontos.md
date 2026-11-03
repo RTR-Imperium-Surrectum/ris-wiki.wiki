@@ -48,7 +48,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cappadocian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Cappadocian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cappadocian) |
 | Cultural homeland | [Pontic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#pontic) |
 
 </details>

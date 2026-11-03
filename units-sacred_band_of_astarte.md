@@ -17,17 +17,17 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 36 | `██████████` 97% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 15 | `████████··` 82% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,997 dn | `████████··` 83% |
-| Upkeep per turn | 1,207 dn | `██████████` 96% |
+| Recruitment cost | 2,820 dn | `████████··` 80% |
+| Upkeep per turn | 1,140 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 36 | 31 |
+| Charge bonus | 31 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 15 | — |
+| Total | 40 | — |
+| Armour | 14 | — |
 | Defence skill | 22 | — |
 | Shield | 4 | — |
 
@@ -58,7 +58,7 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

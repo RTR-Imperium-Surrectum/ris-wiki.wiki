@@ -32,7 +32,7 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 23% |
@@ -40,8 +40,8 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,901 dn | `████······` 44% |
-| Upkeep per turn | 696 dn | `███████···` 65% |
+| Recruitment cost | 1,900 dn | `█████·····` 45% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 2 |  |
 
 </div>

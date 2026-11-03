@@ -23,14 +23,14 @@
 
 ## Where it is found
 
-**157** sites on the map, 289 in total quantity, across **157** regions.
+**159** sites on the map, 292 in total quantity, across **159** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (60 factions)</summary>
+<summary>Who holds those regions at the campaign start (61 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 62 |
+| [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 63 |
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 11 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 10 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 6 |
@@ -63,6 +63,7 @@
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 1 |
 | [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | 1 |
 | [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | 1 |
+| [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) | 1 |
 | [Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges) | 1 |
@@ -94,7 +95,7 @@
 </details>
 
 <details>
-<summary>Every region that has it (157)</summary>
+<summary>Every region that has it (159)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -132,7 +133,9 @@
 | [Basoropeda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basoropeda) | 2 | [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) |
 | [Bastetania Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastetania_Occidentalis) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bosporos) | 2 | [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) |
+| [Bracarensia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) | 2 | [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) |
 | [Calpe](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Calpe) | 2 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
+| [Caristia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caristia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Carpetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carpetania) | 2 | [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani) |
 | [Catuvellaunia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catuvellaunia_Orientalis) | 2 | [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) |
 | [Chatriaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chatriaia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -180,7 +183,6 @@
 | [Notia Karmania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Karmania) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Notia Trogodytike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Trogodytike) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Olbiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olbiana) | 2 | [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) |
-| [Onuba](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Onuba) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osrhoene) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Oudia-Orgasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oudia-Orgasia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Pelousiake](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelousiake) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
@@ -244,6 +246,7 @@
 | [Notia Sarakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Sarakenia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Notia Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Sikania) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Nuithonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nuithonia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Onuba](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Onuba) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Oxos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxos) | 1 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) |
 | [Pieria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) | 1 | [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) |

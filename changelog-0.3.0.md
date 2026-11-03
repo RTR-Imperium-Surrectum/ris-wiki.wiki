@@ -12,7 +12,7 @@
   - [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni) instead of Parthia
   - [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) instead of Sarmatians
   - [Arevaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arevaci) instead of Celtiberians
-  - [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) instead of [Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls)
+  - [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni) instead of Gauls
   - [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) instead of Numidia
 - Arverni are now a one settlement faction, centred on Gergovia.
 - Parni start as a horde, Siraces can horde.

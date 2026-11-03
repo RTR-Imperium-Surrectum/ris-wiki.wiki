@@ -19,8 +19,8 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -28,7 +28,7 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 285 dn | `█·········` 7% |
+| Upkeep per turn | 290 dn | `█·········` 7% |
 
 </div>
 

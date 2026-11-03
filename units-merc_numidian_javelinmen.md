@@ -19,16 +19,16 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 430 dn | `██········` 16% |
+| Upkeep per turn | 430 dn | `██········` 15% |
 
 </div>
 

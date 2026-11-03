@@ -18,16 +18,16 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 23 | `████████··` 80% |
-| Defence | 40 | `███████···` 74% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,143 dn | `██████····` 55% |
-| Upkeep per turn | 784 dn | `████████··` 76% |
+| Recruitment cost | 2,180 dn | `██████····` 56% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 20 | 15 |
-| Charge bonus | 23 | 25 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | soliferum | — |

@@ -20,7 +20,7 @@ Even though the training to fight in a Macedonian phalanx took a long time, we o
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
@@ -28,7 +28,7 @@ Even though the training to fight in a Macedonian phalanx took a long time, we o
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 737 dn | `███████···` 71% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 
 </div>
 
@@ -88,7 +88,7 @@ offered by **12 pools** covering **66 regions**, at **5,046–5,627 dn** to hire
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-Some pools additionally restrict it to [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) · [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) · [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) · [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) · [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks) · [Hellenistic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) · [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) · [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) · [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras).
+Some pools additionally restrict it to [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) · [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) · [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) · [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) · [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) · [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) · [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) · [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) · [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras).
 
 <details>
 <summary>The 66 regions where this unit appears in a mercenary pool</summary>

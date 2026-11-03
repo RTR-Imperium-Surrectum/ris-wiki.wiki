@@ -20,10 +20,11 @@ _It can happen in any campaign, whether the three cities are held by a human or 
 
 ## What happens
 
-- [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia) all rebel, whoever owns them.
+- [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos), [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda) and [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia) are all made to rebel, whoever owns them.
 - All three cities pass to the [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria), a faction that does not exist at the start of the campaign.
 - Each city gets a normal-strength garrison drawn from [Akontistai](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi), [Greek Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers), [Greek Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers), [Greek Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts), [Karian Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_hoplites), [Karian Thureophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_thureophoroi), [Karian Leukaspides Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_leukaspides_swordsmen), [Karian Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_light_infantry), [Karian Heavy Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-karian_heavy_infantry), [Prodromoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-prodromoi) and [Xystophoroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-xystophoroi).
 - The Chrysaorian League receives 10,000 denarii when Kaunos joins it.
+- No army is spawned for the League.
 - The revolt happens only once per campaign.
 
 **The settlements that revolt** (3):
@@ -36,7 +37,7 @@ _It can happen in any campaign, whether the three cities are held by a human or 
 
 ## Playing as the rebels
 
-If the human player held at least one of the three cities at the start of the turn in which the revolt broke out, the message 'The [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) declares independence!' appears at the start of the next turn and offers the chance to take over the Chrysaorian League. Accepting switches the player to the League and adds a government building in [Stratonikeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratonikeia), [Kaunos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kaunos) and [Antiocheia-Alabanda](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Antiocheia-Alabanda); declining changes nothing. A player who held none of the three cities gets no offer. The Chrysaorian League is a playable faction.
+If the human player held at least one of the three cities at the start of the turn in which the revolt broke out, the message 'The [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) declares independence!' appears at the start of the next turn and offers the chance to take over the Chrysaorian League. Accepting switches the player to the League and adds a government building in every settlement the League holds. If the League does not yet hold any settlement when you accept, the switch and the government buildings happen at the start of the next turn instead. Declining changes nothing. A player who held none of the three cities gets no offer.
 
 <details>
 <summary>The in-game message: The Chrysaorian League declares independence!</summary>

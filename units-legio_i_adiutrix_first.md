@@ -18,16 +18,16 @@ Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Gal
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 52 | `██████████` 98% |
-|   · armour | 17 | `██████████` 96% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 51 | `██████████` 97% |
+|   · armour | 16 | `██████████` 95% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,109 dn | `█████████·` 86% |
-| Upkeep per turn | 1,138 dn | `█████████·` 94% |
+| Recruitment cost | 3,070 dn | `█████████·` 86% |
+| Upkeep per turn | 1,120 dn | `█████████·` 94% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Gal
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 10 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |
@@ -49,8 +49,8 @@ Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Gal
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 52 | — |
-| Armour | 17 | — |
+| Total | 51 | — |
+| Armour | 16 | — |
 | Defence skill | 28 | — |
 | Shield | 7 | — |
 

@@ -30,7 +30,7 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
@@ -38,8 +38,8 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,487 dn | `███████···` 69% |
-| Upkeep per turn | 607 dn | `████······` 43% |
+| Recruitment cost | 2,490 dn | `███████···` 70% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 6 |
-| Charge bonus | 3 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |

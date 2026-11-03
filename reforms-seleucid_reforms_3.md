@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when a settlement anywhere on the map is [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) (once a campaign event has marked it) and at least 5 settlements that lie in Greece (24 regions) and whose owner is of [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman#roman) culture are on the map.
+It fires when a settlement anywhere on the map is [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) (once a campaign event has marked it) and at least 5 settlements that lie in Greece (24 regions) and whose owner is of [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman#italic) culture are on the map.
 
 The game checks this at the end of every round.
 

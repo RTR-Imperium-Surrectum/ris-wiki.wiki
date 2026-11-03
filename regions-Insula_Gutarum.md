@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Gutarum)**, held at the campaign start by [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)).
+**Its settlement is [Oppidum Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Oppidum_Gutarum)**, held at the campaign start by [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)).
 
 **People:** [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Sheep ×2, Stone
 

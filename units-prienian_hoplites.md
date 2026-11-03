@@ -34,16 +34,16 @@ The hoplites of Priene were recruited from all of these citizens and would have 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 41 | `████████··` 76% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,647 dn | `███·······` 27% |
-| Upkeep per turn | 603 dn | `████······` 42% |
+| Recruitment cost | 1,650 dn | `███·······` 27% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>

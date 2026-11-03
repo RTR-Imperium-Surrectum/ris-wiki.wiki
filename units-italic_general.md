@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_general_info.png" alt="Italic General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_general.png" alt="Italic General's Bodyguard unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
@@ -17,17 +19,17 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,225 dn | `█·········` 8% |
-| Upkeep per turn | 148 dn | `█·········` 6% |
+| Recruitment cost | 1,190 dn | `█·········` 7% |
+| Upkeep per turn | 140 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +41,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 14 |
-| Charge bonus | 31 | 24 |
+| Charge bonus | 29 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +49,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 15 | — |
+| Total | 38 | — |
+| Armour | 14 | — |
 | Defence skill | 20 | — |
 | Shield | 4 | — |
 
@@ -58,9 +60,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

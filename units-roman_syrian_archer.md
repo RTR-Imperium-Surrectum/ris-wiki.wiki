@@ -17,8 +17,8 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 5 | `███·······` 26% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 14 | `██········` 17% |
@@ -26,8 +26,8 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,256 dn | `█·········` 9% |
-| Upkeep per turn | 460 dn | `██········` 18% |
+| Recruitment cost | 1,260 dn | `█·········` 9% |
+| Upkeep per turn | 460 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
 </div>

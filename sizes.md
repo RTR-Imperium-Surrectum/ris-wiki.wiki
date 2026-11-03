@@ -15,7 +15,7 @@ overcrowding starts. Both are the same for all 23 cultures.
 
 | | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 46 | 745 | 719 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 793 | 719 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 79 | — | 480 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 73 | 3 | 89 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 45 | 1 | 15 |
@@ -40,7 +40,7 @@ Culture is the owning faction's.
 | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
 | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 21 | 24 | 8 | — | — | 53 |
 | [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 22 | 14 | 8 | — | 1 | 45 |
-| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 25 | 1 | 1 | — | 41 |
+| [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 14 | 25 | 1 | 1 | — | 41 |
 | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 19 | 11 | 1 | — | — | 31 |
 | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 13 | 11 | — | — | — | 24 |
 | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 9 | 15 | — | — | — | 24 |
@@ -53,7 +53,7 @@ Culture is the owning faction's.
 | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
 | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
 | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 6 | 6 | — | — | — | 12 |
-| [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
+| [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
 | [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
 | [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
 | **All** | 719 | 480 | 89 | 15 | 4 | **1,307** |

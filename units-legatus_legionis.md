@@ -19,17 +19,17 @@ After the Marian reforms created a professional system, legions were commanded b
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,826 dn | `██████████` 99% |
-| Upkeep per turn | 88 dn | `█·········` 5% |
+| Recruitment cost | 5,720 dn | `██████████` 99% |
+| Upkeep per turn | 90 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -41,7 +41,7 @@ After the Marian reforms created a professional system, legions were commanded b
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 15 |
-| Charge bonus | 30 | 24 |
+| Charge bonus | 29 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -60,9 +60,9 @@ After the Marian reforms created a professional system, legions were commanded b
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

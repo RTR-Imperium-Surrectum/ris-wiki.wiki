@@ -20,7 +20,7 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 20 | `███████···` 69% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -28,7 +28,7 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 709 dn | `███████···` 67% |
+| Upkeep per turn | 710 dn | `███████···` 68% |
 
 </div>
 
@@ -37,7 +37,7 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 15 | 20 |
+| Charge bonus | 20 | 20 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

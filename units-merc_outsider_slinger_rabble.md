@@ -26,8 +26,8 @@ Slingers joined the Batavian revolt, they appear to have been among the reinforc
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,406 dn | `█·········` 13% |
-| Upkeep per turn | 326 dn | `█·········` 10% |
+| Recruitment cost | 1,410 dn | `█·········` 13% |
+| Upkeep per turn | 330 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -2,7 +2,7 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Germanic group. Held in **83** of 1,307 regions · its people live in **84** · the state belief of **16** factions
+Part of the Germanic group. Held in **83** of 1,307 regions · its people live in **84** · the state belief of **15** factions
 
 
 ## Where it is on the map
@@ -128,16 +128,16 @@ In **1** region its people live but do not hold the belief: [Volcaea](/RTR-Imper
 
 ## Who follows it
 
-**16** of the 239 factions hold this as their state belief. Between them they hold **24** settlements at the campaign start.
+**15** of the 234 factions hold this as their state belief. Between them they hold **24** settlements at the campaign start.
 
 <details>
-<summary>The 16 factions</summary>
+<summary>The 15 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 5 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/chatti.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 3 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gauts.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gothones.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 3 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/chauci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/bastarnae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/cherusci.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
@@ -147,10 +147,9 @@ In **1** region its people live but do not hold the belief: [Volcaea](/RTR-Imper
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/langobardi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/marcomanni.png" alt="" width="24" height="24" style="vertical-align:middle"> [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/quadi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/semnones.png" alt="" width="24" height="24" style="vertical-align:middle"> [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sugambri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/venedae.png" alt="" width="24" height="24" style="vertical-align:middle"> [Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/germanics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Germanics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-germanics) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | — |
 
 </details>
 

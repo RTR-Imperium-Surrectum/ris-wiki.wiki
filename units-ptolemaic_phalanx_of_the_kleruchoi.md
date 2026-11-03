@@ -24,7 +24,7 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -33,7 +33,7 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,000 dn | `█████·····` 50% |
-| Upkeep per turn | 732 dn | `███████···` 71% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>

@@ -11,7 +11,7 @@ belief conditions and carries a small bonus.
 | Priesthood | Effects |
 |---|---|
 | **High Priest of Astarte** | -1 Unrest, +5 Trading, +1 Farming |
-| **High Priest of Baal** | +2 Law, +1 Influence |
+| **High Priest of Baal** | +1 Law, +1 Influence |
 | **High Priestess of Astarte** | +1 Influence, +5 Tax Collection, -1 Unrest |
 | **Priest of Abgal** | +2 Cavalry Command, -2 Naval Command |
 | **Priest of Abnoba** | +1 Management, +2 Ambush, +1 Line of Sight |

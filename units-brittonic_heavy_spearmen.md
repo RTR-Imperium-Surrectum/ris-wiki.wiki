@@ -18,7 +18,7 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 31 | `█████████·` 93% |
+| Charge bonus | 31 | `█████████·` 92% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -26,8 +26,8 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,905 dn | `████······` 44% |
-| Upkeep per turn | 662 dn | `██████····` 56% |
+| Recruitment cost | 1,910 dn | `█████·····` 46% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>

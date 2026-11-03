@@ -20,15 +20,15 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 22 | `████████··` 77% |
+| Charge bonus | 26 | `████████··` 82% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 34% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 17 | `███·······` 33% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,341 dn | `█████████·` 89% |
+| Recruitment cost | 3,290 dn | `█████████·` 89% |
 | Upkeep per turn | 50 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 10 |
-| Charge bonus | 22 | 28 |
+| Charge bonus | 26 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -61,7 +61,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

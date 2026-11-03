@@ -38,14 +38,13 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 | Mine deposits | Lead (quantity 2), Silver (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
 What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
-| Cultural homeland | [Oretanian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#oretanian) |
+| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) |
 
 </details>
 

@@ -26,7 +26,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 22 | `████████··` 77% |
+| Charge bonus | 19 | `███████···` 68% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -34,8 +34,8 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,788 dn | `████······` 35% |
-| Upkeep per turn | 720 dn | `███████···` 69% |
+| Recruitment cost | 1,740 dn | `███·······` 34% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -45,7 +45,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 8 |
-| Charge bonus | 22 | 23 |
+| Charge bonus | 19 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -68,7 +68,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

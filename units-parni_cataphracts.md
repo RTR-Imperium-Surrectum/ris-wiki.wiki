@@ -17,29 +17,29 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 36 | `██████████` 97% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 30 | `█████████·` 91% |
 | Defence | 38 | `███████···` 68% |
-|   · armour | 20 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 37% |
+|   · armour | 22 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,106 dn | `█████████·` 86% |
-| Upkeep per turn | 1,250 dn | `██████████` 96% |
+| Recruitment cost | 2,970 dn | `████████··` 84% |
+| Upkeep per turn | 1,200 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 15.
+> Its **secondary** attack is the stronger one: 15 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 16 |
-| Charge bonus | 36 | 28 |
+| Attack | 13 | 15 |
+| Charge bonus | 30 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -48,8 +48,8 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | | Primary | Secondary |
 |---|---|---|
 | Total | 38 | — |
-| Armour | 20 | — |
-| Defence skill | 18 | — |
+| Armour | 22 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,8 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

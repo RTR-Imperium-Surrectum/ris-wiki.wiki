@@ -20,16 +20,16 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 45 | `█████████·` 87% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 26 | `████████··` 78% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,174 dn | `█████████·` 87% |
-| Upkeep per turn | 774 dn | `████████··` 75% |
+| Recruitment cost | 3,110 dn | `█████████·` 87% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 12 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -51,8 +51,8 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
-| Armour | 14 | — |
+| Total | 44 | — |
+| Armour | 13 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
 

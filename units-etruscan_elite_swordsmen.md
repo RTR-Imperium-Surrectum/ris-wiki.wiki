@@ -33,17 +33,17 @@ In this story, several moments of tension can be observed. First, some of the ma
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 44 | `█████████·` 85% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 44 | `█████████·` 86% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,094 dn | `█████·····` 53% |
-| Upkeep per turn | 766 dn | `███████···` 74% |
+| Recruitment cost | 2,120 dn | `██████····` 55% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -53,7 +53,7 @@ In this story, several moments of tension can be observed. First, some of the ma
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 12 |
-| Charge bonus | 13 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

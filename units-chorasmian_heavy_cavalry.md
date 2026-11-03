@@ -17,17 +17,17 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 31 | `█████████·` 93% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 43 | `██████████` 99% |
 | Defence | 33 | `█████·····` 52% |
-|   · armour | 19 | `██████████` 99% |
+|   · armour | 19 | `██████████` 98% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,324 dn | `█████████·` 93% |
-| Upkeep per turn | 1,741 dn | `██████████` 100% |
+| Recruitment cost | 4,340 dn | `█████████·` 93% |
+| Upkeep per turn | 1,750 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,8 +36,8 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 11 |
-| Charge bonus | 31 | 41 |
+| Attack | 13 | 10 |
+| Charge bonus | 43 | 43 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -59,7 +59,8 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -2 / -8 / -2 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

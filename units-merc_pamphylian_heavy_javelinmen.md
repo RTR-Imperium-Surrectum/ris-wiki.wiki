@@ -30,15 +30,15 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 403 dn | `██········` 15% |
+| Upkeep per turn | 400 dn | `█·········` 14% |
 
 </div>
 

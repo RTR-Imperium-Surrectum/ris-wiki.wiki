@@ -31,17 +31,17 @@ As we have seen, Artemonianios was ephebarch and paraphylax, which further cemen
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,241 dn | `█·········` 8% |
-| Upkeep per turn | 454 dn | `██········` 17% |
+| Recruitment cost | 1,240 dn | `█·········` 8% |
+| Upkeep per turn | 450 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
 </div>

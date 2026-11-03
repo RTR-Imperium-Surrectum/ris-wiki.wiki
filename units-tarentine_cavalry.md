@@ -20,7 +20,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 23 | `████████··` 80% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -28,8 +28,8 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,982 dn | `█████·····` 49% |
-| Upkeep per turn | 798 dn | `████████··` 78% |
+| Recruitment cost | 1,940 dn | `█████·····` 47% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 23 | 25 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -79,7 +79,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

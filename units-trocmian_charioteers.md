@@ -17,8 +17,8 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 8 | `███·······` 31% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 43 | `██████████` 99% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -26,8 +26,8 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,406 dn | `███████···` 65% |
-| Upkeep per turn | 881 dn | `████████··` 84% |
+| Recruitment cost | 2,410 dn | `███████···` 66% |
+| Upkeep per turn | 880 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 27 |
-| Charge bonus | 8 | 43 |
+| Charge bonus | 43 | 43 |
 | Type | thrown · blade | melee · other |
 | Damage | piercing | blunt |
 | Projectile | javelin | — |

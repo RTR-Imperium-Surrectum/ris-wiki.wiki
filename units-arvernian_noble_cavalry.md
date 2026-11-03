@@ -19,17 +19,17 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 26 | `████████··` 78% |
-|   · shield | 3 | `████······` 37% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 25 | `████████··` 75% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,019 dn | `████████··` 83% |
-| Upkeep per turn | 1,155 dn | `██████████` 95% |
+| Recruitment cost | 2,910 dn | `████████··` 82% |
+| Upkeep per turn | 1,110 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -41,7 +41,7 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 15 |
-| Charge bonus | 35 | 29 |
+| Charge bonus | 31 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -49,18 +49,18 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 44 | — |
+| Total | 45 | — |
 | Armour | 15 | — |
-| Defence skill | 26 | — |
-| Shield | 3 | — |
+| Defence skill | 25 | — |
+| Shield | 5 | — |
 
 ### Condition and terrain
 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -1 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -17,8 +17,8 @@ These young men make up for their lack of experience with their enthusiasm and l
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -26,8 +26,8 @@ These young men make up for their lack of experience with their enthusiasm and l
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,530 dn | `██········` 19% |
-| Upkeep per turn | 560 dn | `███·······` 31% |
+| Recruitment cost | 1,530 dn | `██········` 18% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ These young men make up for their lack of experience with their enthusiasm and l
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 7 |
-| Charge bonus | 2 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

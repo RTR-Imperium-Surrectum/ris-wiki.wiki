@@ -30,16 +30,16 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 12 | `█·········` 9% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,898 dn | `████······` 44% |
-| Upkeep per turn | 695 dn | `███████···` 65% |
+| Recruitment cost | 1,900 dn | `█████·····` 45% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 2 |  |
 
 </div>

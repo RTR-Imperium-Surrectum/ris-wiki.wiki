@@ -30,16 +30,16 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,756 dn | `███·······` 34% |
-| Upkeep per turn | 643 dn | `█████·····` 51% |
+| Recruitment cost | 1,760 dn | `███·······` 34% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>

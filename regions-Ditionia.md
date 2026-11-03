@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Dalmatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dalmatian), [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Dalmatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dalmatian), [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 
 </details>
 

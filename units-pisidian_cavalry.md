@@ -17,17 +17,17 @@ Pisidian Cavalry.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 28 | `█████████·` 88% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,977 dn | `█████·····` 49% |
-| Upkeep per turn | 796 dn | `████████··` 77% |
+| Recruitment cost | 1,950 dn | `█████·····` 48% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Pisidian Cavalry.
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 12 |
-| Charge bonus | 27 | 23 |
+| Charge bonus | 28 | 19 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ Pisidian Cavalry.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 15 | — |
+| Total | 32 | — |
+| Armour | 14 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
 
@@ -57,8 +57,9 @@ Pisidian Cavalry.
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -80,6 +81,29 @@ Pisidian Cavalry.
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| Building | Also requires |
+|---|---|
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pisidian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</details>
+
+### Areas of recruitment
+
+![Where Pisidian Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7baaecb743d8.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian) | 7 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

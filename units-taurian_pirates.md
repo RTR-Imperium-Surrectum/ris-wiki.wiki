@@ -31,17 +31,17 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 9 | `█████·····` 50% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 10 | `███·······` 31% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 27 | `████████··` 84% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,148 dn | `██████····` 55% |
-| Upkeep per turn | 747 dn | `███████···` 73% |
+| Recruitment cost | 2,120 dn | `██████····` 55% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -62,8 +62,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 9 | — |
+| Total | 37 | — |
+| Armour | 8 | — |
 | Defence skill | 27 | — |
 | Shield | 2 | — |
 
@@ -84,7 +84,7 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.02 |
+| Collision mass per man (1.0 is normal) | 1 |
 | Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
 | Default ranks | 5 |
 

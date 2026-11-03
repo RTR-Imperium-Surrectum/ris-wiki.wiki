@@ -25,8 +25,8 @@ The description could end here if there wasn't an inscription dated to 84 BC (IP
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -34,8 +34,8 @@ The description could end here if there wasn't an inscription dated to 84 BC (IP
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,530 dn | `██········` 19% |
-| Upkeep per turn | 560 dn | `███·······` 31% |
+| Recruitment cost | 1,530 dn | `██········` 18% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>

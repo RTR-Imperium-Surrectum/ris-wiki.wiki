@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when at least 5 battles have been fought by [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), against [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman#roman) armies.
+It fires when at least 5 battles have been fought by [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus), against [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman#italic) armies.
 
 The game checks this at the end of every round.
 

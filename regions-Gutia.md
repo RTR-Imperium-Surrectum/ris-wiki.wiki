@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Gutum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gutum)**, held at the campaign start by [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
+**Its settlement is [Gutum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gutum)**, held at the campaign start by [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **People:** [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Sheep ×2, Stone
 

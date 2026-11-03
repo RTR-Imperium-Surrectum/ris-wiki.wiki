@@ -17,8 +17,8 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 42% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 43 | `██████████` 99% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 15 | `██········` 23% |
@@ -26,8 +26,8 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 7,226 dn | `██████████` 99% |
-| Upkeep per turn | 793 dn | `████████··` 77% |
+| Recruitment cost | 7,230 dn | `██████████` 100% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 27 |
-| Charge bonus | 12 | 43 |
+| Charge bonus | 43 | 43 |
 | Type | thrown · blade | melee · other |
 | Damage | piercing | blunt |
 | Projectile | javelin | — |

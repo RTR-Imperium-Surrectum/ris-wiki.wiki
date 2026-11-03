@@ -23,17 +23,17 @@ Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 46 | `█████████·` 89% |
-|   · armour | 12 | `███████···` 69% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,896 dn | `████······` 44% |
-| Upkeep per turn | 694 dn | `██████····` 64% |
+| Recruitment cost | 1,860 dn | `████······` 42% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,8 +52,8 @@ Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 46 | — |
-| Armour | 12 | — |
+| Total | 45 | — |
+| Armour | 11 | — |
 | Defence skill | 29 | — |
 | Shield | 5 | — |
 

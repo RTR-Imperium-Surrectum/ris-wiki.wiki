@@ -19,8 +19,8 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 7 | `███·······` 29% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 27 | `████████··` 84% |
@@ -28,8 +28,8 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,743 dn | `███·······` 34% |
-| Upkeep per turn | 638 dn | `█████·····` 51% |
+| Recruitment cost | 1,740 dn | `███·······` 34% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

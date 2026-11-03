@@ -20,16 +20,16 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 2 | `█·········` 11% |
-| Defence | 28 | `████······` 37% |
-|   · armour | 14 | `████████··` 78% |
+| Charge bonus | 2 | `█·········` 9% |
+| Defence | 27 | `███·······` 34% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 13 | `█·········` 13% |
-|   · shield | 1 | `██········` 24% |
+|   · shield | 1 | `███·······` 25% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,068 dn | `█·········` 6% |
-| Upkeep per turn | 391 dn | `█·········` 14% |
+| Recruitment cost | 1,060 dn | `█·········` 5% |
+| Upkeep per turn | 390 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,8 +50,8 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
-| Armour | 14 | — |
+| Total | 27 | — |
+| Armour | 13 | — |
 | Defence skill | 13 | — |
 | Shield | 1 | — |
 

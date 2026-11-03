@@ -28,16 +28,16 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 19 | `████······` 44% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,142 dn | `██████····` 55% |
-| Upkeep per turn | 862 dn | `████████··` 83% |
+| Recruitment cost | 2,110 dn | `█████·····` 54% |
+| Upkeep per turn | 850 dn | `████████··` 82% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 12 |
-| Charge bonus | 28 | 24 |
+| Charge bonus | 29 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +57,8 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 14 | — |
+| Total | 32 | — |
+| Armour | 13 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
 
@@ -67,8 +67,9 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

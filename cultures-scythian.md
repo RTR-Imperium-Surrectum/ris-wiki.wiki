@@ -2,11 +2,11 @@
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**11** factions · **20** settlements at the start
+**10** factions · **20** settlements at the start
 
 ## Factions
 
-**11** factions are Scythian, holding **20** settlements at the start of the campaign (1.5% of the map).
+**10** factions are Scythian, holding **20** settlements at the start of the campaign (1.5% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -20,15 +20,14 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kucha.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scythians) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) |
 
 ## What its factions believe
 
-All 11 of its factions follow the same belief.
+All 10 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) | 11 | Chorasmia, Royal Scythians, Aorsi, Royal Sarmatians, Saka, Siraces, Arshi, Iazyges, Kucha, Rhoxolani, Scythians |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Scythian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) | 10 | Chorasmia, Royal Scythians, Aorsi, Royal Sarmatians, Saka, Siraces, Arshi, Iazyges, Kucha, Rhoxolani |
 
 ## Buildings Scythian factions cannot build
 

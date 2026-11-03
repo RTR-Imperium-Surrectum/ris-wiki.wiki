@@ -299,6 +299,7 @@ However, access to pure AOR units varies according to administrative structure: 
 <summary>Show the 51 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2 to +8
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2 to +8
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2 to +8
@@ -317,7 +318,6 @@ However, access to pure AOR units varies according to administrative structure: 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2 to +8
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2 to +8
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2 to +8
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2 to +8
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2 to +8
@@ -352,10 +352,10 @@ However, access to pure AOR units varies according to administrative structure: 
 
 </details>
 
-**Recruitment:** unlocks 449 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 456 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 449 units</summary>
+<summary>Show the 456 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -641,6 +641,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Median Light Cavalry
 - Median Spearmen
 - Mercenary Balearic Slingers
+- Mesembrian Hoplites
 - Messapian Heavy Cavalry
 - Messapian Hoplite
 - Messapian Javelinmen
@@ -712,7 +713,12 @@ However, access to pure AOR units varies according to administrative structure: 
 - Picentine Light Spearmen
 - Picentine Skirmishers
 - Picentine Swordsmen
+- Pisidian Brigands
+- Pisidian Cavalry
+- Pisidian Heavy Infantry
 - Pisidian Javelinmen
+- Pisidian Slingers
+- Pisidian Spearmen
 - Pisidian Thureophoroi
 - Prienian Epilektoi
 - Prienian Hippotrophoi
@@ -792,6 +798,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Thureophoroi
 - Thureophoroi Cavalry
 - Thynoi Clubmen
+- Tomian Epilektoi
 - Towered Forest Elephants
 - Tylisian Heavy Spearmen
 - Umbrian Heavy Cavalry

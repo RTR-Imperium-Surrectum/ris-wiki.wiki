@@ -19,16 +19,16 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 41 | `████████··` 76% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 4 | `██········` 17% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 32 | `██████████` 97% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 
 </div>
 

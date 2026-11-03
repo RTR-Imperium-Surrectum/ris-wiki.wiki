@@ -18,16 +18,16 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 4,920 dn | `██████████` 96% |
-| Upkeep per turn | 71 dn | `█·········` 2% |
+| Recruitment cost | 4,820 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 17 |
-| Charge bonus | 27 | 27 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -61,9 +61,9 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -5 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -78,14 +78,14 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 </details>
 
 
-**In battle:** A unit suitable for a general · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Powerful charge
 
 
 ## Who can recruit it
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi)
+[Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

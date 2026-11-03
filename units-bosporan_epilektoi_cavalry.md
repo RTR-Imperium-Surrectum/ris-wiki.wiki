@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_epilektoi_cavalry_info.png" alt="Bosporan Epilektoi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_epilektoi_cavalry.png" alt="Bosporan Epilektoi Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -26,18 +26,18 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 21 | `█████·····` 54% |
+| Men per unit | 32 | `██········` 23% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 28 | `█████████·` 88% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
-| Morale | 16 | `██████████` 98% |
+| Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,569 dn | `█████████·` 94% |
-| Upkeep per turn | 66 dn | `█·········` 1% |
+| Recruitment cost | 2,920 dn | `████████··` 83% |
+| Upkeep per turn | 1,120 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -47,7 +47,7 @@ Without shields, these riders would have relied on their armour for protection. 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 14 |
-| Charge bonus | 29 | 28 |
+| Charge bonus | 28 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -55,9 +55,9 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 15 | — |
-| Defence skill | 21 | — |
+| Total | 35 | — |
+| Armour | 13 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -65,8 +65,8 @@ Without shields, these riders would have relied on their armour for protection. 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -83,7 +83,7 @@ Without shields, these riders would have relied on their armour for protection. 
 </details>
 
 
-**In battle:** A unit suitable for a general · Good stamina · Powerful charge
+**In battle:** Very good stamina · Powerful charge
 
 
 ## Who can recruit it

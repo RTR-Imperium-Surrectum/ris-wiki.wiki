@@ -2,7 +2,7 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Celtic group. Held in **353** of 1,307 regions · its people live in **362** · the state belief of **63** factions
+Part of the Celtic group. Held in **353** of 1,307 regions · its people live in **362** · the state belief of **62** factions
 
 
 ## Where it is on the map
@@ -406,10 +406,10 @@ In **9** regions its people live but do not hold the belief: [Marcomannia Vetus]
 
 ## Who follows it
 
-**63** of the 239 factions hold this as their state belief. Between them they hold **147** settlements at the campaign start.
+**62** of the 234 factions hold this as their state belief. Between them they hold **147** settlements at the campaign start.
 
 <details>
-<summary>The 63 factions</summary>
+<summary>The 62 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -475,7 +475,6 @@ In **9** regions its people live but do not hold the belief: [Marcomannia Vetus]
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ubii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ubii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ubii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/usipetes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Usipetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-usipetes) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/veneti_gallia.png" alt="" width="24" height="24" style="vertical-align:middle"> [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gauls.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | — |
 
 </details>
 

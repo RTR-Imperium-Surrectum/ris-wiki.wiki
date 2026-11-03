@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian), [Paionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paionian), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian), [Paionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paionian) |
 | Specialty recruitment | [Thracian hillmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#thracian-hillmen) |
 | Cultural homeland | [Paionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#paionian) |
 

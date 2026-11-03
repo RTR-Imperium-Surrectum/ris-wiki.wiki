@@ -30,16 +30,16 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 41 | `████████··` 76% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 33 | `██████████` 97% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,852 dn | `████······` 41% |
-| Upkeep per turn | 678 dn | `██████····` 62% |
+| Recruitment cost | 1,850 dn | `████······` 42% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 12 |
-| Charge bonus | 11 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

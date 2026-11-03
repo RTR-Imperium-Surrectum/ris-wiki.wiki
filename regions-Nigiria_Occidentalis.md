@@ -10,7 +10,7 @@
 
 **Its settlement is [Cuphe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cuphe)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Livestock ×2, Elephants, Perfumes & Medicinal Herbs
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Livestock ×2, Elephants, Perfumes & Medicinal Herbs
 
 </div>
 
@@ -30,7 +30,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
 | Fertility | [**4** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) |

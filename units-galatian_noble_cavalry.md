@@ -18,16 +18,16 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 26 | `████████··` 78% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,037 dn | `█████████·` 85% |
-| Upkeep per turn | 1,162 dn | `██████████` 95% |
+| Recruitment cost | 2,960 dn | `████████··` 83% |
+| Upkeep per turn | 1,130 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 12 |
-| Charge bonus | 29 | 35 |
+| Charge bonus | 31 | 31 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,8 +59,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | heavy horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

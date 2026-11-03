@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Equestris early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
+| Recruitment zones | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 
 </details>
 

@@ -10,7 +10,7 @@
 
 **Its settlement is [Kandragori](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Kandragori)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Horses ×2, Sheep ×2, Gemstones
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Horses ×2, Sheep ×2, Gemstones
 
 </div>
 
@@ -31,7 +31,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
 | Fertility | [**5** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Grassland](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#grassland) |
 | Climate | [Hot semi arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#hot-semi-arid) |

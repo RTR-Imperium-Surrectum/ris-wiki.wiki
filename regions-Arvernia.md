@@ -46,7 +46,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Arvernian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arvernian), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Gallica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
+| Recruitment zones | [Arvernian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arvernian), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) |
 | Cultural homeland | [Arvernian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#arvernian) |
 
 </details>

@@ -17,7 +17,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
+| Attack | 10 | `██········` 20% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 3 | `██········` 21% |
@@ -26,8 +26,8 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 814 dn | `█·········` 2% |
-| Upkeep per turn | 298 dn | `█·········` 9% |
+| Recruitment cost | 810 dn | `█·········` 1% |
+| Upkeep per turn | 300 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>

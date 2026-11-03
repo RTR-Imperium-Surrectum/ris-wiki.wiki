@@ -17,17 +17,17 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,889 dn | `████······` 43% |
-| Upkeep per turn | 722 dn | `███████···` 69% |
+| Recruitment cost | 1,830 dn | `████······` 40% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 22 | 28 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -60,7 +60,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -77,7 +77,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

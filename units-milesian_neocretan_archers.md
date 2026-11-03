@@ -31,17 +31,17 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 15 | `██········` 23% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,591 dn | `██········` 23% |
-| Upkeep per turn | 582 dn | `████······` 36% |
+| Recruitment cost | 1,590 dn | `██········` 23% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -51,7 +51,7 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 3 | 6 |
+| Charge bonus | 6 | 6 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

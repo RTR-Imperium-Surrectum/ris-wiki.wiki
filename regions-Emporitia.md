@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Emporitan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#emporitan), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Emporitan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#emporitan), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Specialty recruitment | [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
 | Cultural homeland | [Emporitan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#emporitan) |
 

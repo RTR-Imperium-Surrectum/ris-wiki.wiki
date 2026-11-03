@@ -23,8 +23,8 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 18 | `███████···` 67% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -32,7 +32,7 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 524 dn | `██········` 23% |
+| Upkeep per turn | 520 dn | `██········` 23% |
 
 </div>
 
@@ -41,7 +41,7 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 6 |
-| Charge bonus | 13 | 20 |
+| Charge bonus | 18 | 18 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

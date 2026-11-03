@@ -34,16 +34,16 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 1 | `█·········` 4% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,980 dn | `█████·····` 49% |
-| Upkeep per turn | 483 dn | `██········` 19% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -53,7 +53,7 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 6 |
-| Charge bonus | 1 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |

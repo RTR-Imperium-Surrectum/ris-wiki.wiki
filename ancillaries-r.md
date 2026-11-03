@@ -18,7 +18,7 @@ Acquisition is tied to traits: [Pillager](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -152,7 +152,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wi
 <details>
 <summary>Cultures that never receive it (13)</summary>
 
-[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -229,7 +229,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 <details>
 <summary>Cultures that never receive it (8)</summary>
 
-[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -257,7 +257,7 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 <details>
 <summary>Cultures that never receive it (13)</summary>
 
-[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) · [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -276,14 +276,14 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Roman Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#roman-turncoat) · never for 1 of the cultures.
 
-**Effects:** +1 Combat vs Roman
+**Effects:** +1 Combat vs Italic
 
 > "Just a little something I brought back with me after enslaving their cities".
 
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -292,7 +292,7 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on enslaving a captured city | 10% | the target faction is of Roman culture · the target faction is not Free Peoples · not of Roman culture |
+| on enslaving a captured city | 10% | the target faction is of Italic culture · the target faction is not Free Peoples · not of Italic culture |
 
 </details>
 
@@ -302,14 +302,14 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/equestrian.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Fugitivi Romani](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fugitivi-romani) · never for 1 of the cultures.
 
-**Effects:** +1 Combat vs Roman
+**Effects:** +1 Combat vs Italic
 
 > Some Romans are willing to turn against their own kind for all sorts of reasons. Still, it's a terrible thing when a man turns against his own people, even for a Roman.
 
 <details>
 <summary>Cultures that never receive it (1)</summary>
 
-[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -318,7 +318,7 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | won the battle · killed at least 60% of the enemy · fought a faction of Roman culture · Influence 4 or more · is a general |
+| after a battle | 5% | won the battle · killed at least 60% of the enemy · fought a faction of Italic culture · Influence 4 or more · is a general |
 
 </details>
 
@@ -337,7 +337,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 <details>
 <summary>Cultures that never receive it (8)</summary>
 
-[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -365,7 +365,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 <details>
 <summary>Cultures that never receive it (8)</summary>
 
-[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 
@@ -393,7 +393,7 @@ Acquisition is tied to traits: [Rational Concerns](/RTR-Imperium-Surrectum/ris-w
 <details>
 <summary>Cultures that never receive it (3)</summary>
 
-[Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)
+[Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)
 
 </details>
 
@@ -402,7 +402,7 @@ Acquisition is tied to traits: [Rational Concerns](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Armourer (Industry) or better · does not belong to Sparta · does not belong to Pergamon · does not belong to Greek City States · does not belong to Seleucid Empire · does not belong to Antigonid Kingdom · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Armourer (Industry) or better · does not belong to Sparta · does not belong to Pergamon · does not belong to Seleucid Empire · does not belong to Antigonid Kingdom · has [Renowned](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#renowned) · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
 
 </details>
 
@@ -419,7 +419,7 @@ Acquisition is tied to traits: [Rational Concerns](/RTR-Imperium-Surrectum/ris-w
 <details>
 <summary>Cultures that never receive it (16)</summary>
 
-[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) · [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) · [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) · [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) · [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) · [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) · [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) · [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) · [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) · [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) · [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian) · [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) · [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 </details>
 

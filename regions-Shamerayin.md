@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian), [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#judaean), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian), [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#judaean) |
 
 </details>
 

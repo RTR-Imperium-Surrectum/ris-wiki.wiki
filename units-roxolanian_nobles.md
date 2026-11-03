@@ -17,29 +17,29 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 40 | `██████████` 99% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 22 | `██████████` 99% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,410 dn | `█████████·` 89% |
-| Upkeep per turn | 1,304 dn | `██████████` 97% |
+| Recruitment cost | 3,230 dn | `█████████·` 89% |
+| Upkeep per turn | 1,240 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 15.
+> Its **secondary** attack is the stronger one: 15 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 16 |
-| Charge bonus | 40 | 30 |
+| Attack | 13 | 15 |
+| Charge bonus | 34 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -48,8 +48,8 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | | Primary | Secondary |
 |---|---|---|
 | Total | 36 | — |
-| Armour | 20 | — |
-| Defence skill | 16 | — |
+| Armour | 22 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,8 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

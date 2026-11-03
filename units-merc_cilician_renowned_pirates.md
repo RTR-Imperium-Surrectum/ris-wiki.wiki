@@ -37,16 +37,16 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 36 | `██████····` 61% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Upkeep per turn | 788 dn | `████████··` 77% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 
 </div>
 
@@ -55,7 +55,7 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 12 |
-| Charge bonus | 13 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -88,7 +88,7 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.12 |
+| Collision mass per man (1.0 is normal) | 1.11 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

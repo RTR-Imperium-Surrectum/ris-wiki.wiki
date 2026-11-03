@@ -17,17 +17,17 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,549 dn | `██········` 20% |
-| Upkeep per turn | 567 dn | `███·······` 32% |
+| Recruitment cost | 1,550 dn | `██········` 20% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 
 </div>

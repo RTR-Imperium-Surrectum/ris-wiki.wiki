@@ -28,7 +28,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 24 | `████████··` 81% |
+| Charge bonus | 25 | `████████··` 80% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 15 | `██········` 23% |
@@ -36,8 +36,8 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,030 dn | `█████·····` 51% |
-| Upkeep per turn | 817 dn | `████████··` 79% |
+| Recruitment cost | 1,990 dn | `█████·····` 49% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -47,7 +47,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 24 | 28 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -87,7 +87,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

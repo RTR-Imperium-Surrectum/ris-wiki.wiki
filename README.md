@@ -7,8 +7,8 @@
 With 0.7, RIS greatly expands and revamps the whole base game:
 
 - A completely overhauled [map](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html) with 1,307 [settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions).
-- 230 playable [factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions), many of which [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) for v0.7.
-- 1,218 new [units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units), many of which remastered for v0.7.
+- 226 playable [factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions), many of which [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) for v0.7.
+- 1,236 new [units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units), many of which remastered for v0.7.
 - 22 unique [cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions), for more diverse governance and recruitment.
 - Revamped and expanded [building chains](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings), creating more unique and strategic settlements.
 
@@ -43,7 +43,7 @@ Pointers for first time players:
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](https://rtr-imperium-surrectum.github.io/ris-wiki/units-sortable.html): all 1,218 units, sortable by any stat
+- [Unit roster](https://rtr-imperium-surrectum.github.io/ris-wiki/units-sortable.html): all 1,236 units, sortable by any stat
 - [Regions](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,307, sortable and searchable
 - [Factions](https://rtr-imperium-surrectum.github.io/ris-wiki/factions-sortable.html): sortable by what each starts with
 
@@ -60,7 +60,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**Factions**](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ingauni.png" alt="" width="26"> | 231 | Grouped by culture: what each starts with, its roster, its characters, its territory |
+| [**Factions**](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/insubres.png" alt="" width="26"> | 227 | Grouped by culture: what each starts with, its roster, its characters, its territory |
 | [**Cultures**](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) | 23 | Who is in each, what its settlements are drawn with, and what the mod gates on being it |
 | [**Beliefs**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="22"> | 51 | Where each is on the map and at what strength, whose people it is, who follows it |
 | [**Traits**](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) | 30 | Every visible trait: its levels, effects, how it is gained, and the traits that pull against it |
@@ -72,14 +72,14 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_balearic_slingers_info.png" alt="" width="34"> | 1,218 | Stats, cards, who can recruit each one and what they need to build first |
-| [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 80 | Every chain: what each level does, what it costs, what it upgrades into |
+| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen_info.png" alt="" width="34"> | 1,236 | Stats, cards, who can recruit each one and what they need to build first |
+| [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="26"> | 81 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**Developer diaries**](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries) | 65 | Every diary the team has posted on the RIS Discord, with its pictures, newest first |
-| [**Community videos**](/RTR-Imperium-Surrectum/ris-wiki/wiki/community-videos) | 94 | Roster previews, faction guides, deep dives and campaigns by players and YouTubers |
+| [**Developer diaries**](/RTR-Imperium-Surrectum/ris-wiki/wiki/diaries) | 69 | Every diary the team has posted on the RIS Discord, with its pictures, newest first |
+| [**Community videos**](/RTR-Imperium-Surrectum/ris-wiki/wiki/community-videos) | 140 | Roster previews, faction guides, deep dives and campaigns by players and YouTubers |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

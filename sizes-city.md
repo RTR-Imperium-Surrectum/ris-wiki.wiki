@@ -24,7 +24,7 @@ These numbers are the same for every culture.
 
 ### Building levels first buildable here (73)
 
-**73** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **198** building levels are available at this size.
+**73** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **199** building levels are available at this size.
 
 <details>
 <summary>The 73 levels</summary>
@@ -109,7 +109,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (3)
 
-**3** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **748** units are raisable at this size.
+**3** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **796** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -141,7 +141,7 @@ At the start of the campaign **89** of the 1,307 settlements are this size, 6.8%
 | [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |
 | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 1 |
 | [Buri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-buri) | [Dacian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-dacian) | 1 |
-| [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |
 | [Cisalpine Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cisalpine_boii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
@@ -149,7 +149,7 @@ At the start of the campaign **89** of the 1,307 settlements are this size, 6.8%
 | [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 1 |
 | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
-| [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
 | [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |

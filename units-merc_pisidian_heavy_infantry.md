@@ -18,16 +18,16 @@ If you see this: Run!
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 12 | `███████···` 69% |
+| Charge bonus | 18 | `███████···` 67% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,960 dn | `████████··` 82% |
-| Upkeep per turn | 722 dn | `███████···` 69% |
+| Recruitment cost | 2,960 dn | `████████··` 83% |
+| Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ If you see this: Run!
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 14 |
-| Charge bonus | 12 | 18 |
+| Charge bonus | 18 | 18 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

@@ -70,7 +70,7 @@ Where a trait has more than one level, its effects are listed per level.
 | **Despises Elis Ways** | **Despises Elis Ways:** +1 Combat vs Elis · **Hates Elis:** +2 Combat vs Elis · **Loathes Vile Elis:** +3 Combat vs Elis |
 | **Despises Emporians** | **Despises Emporians:** +1 Combat vs Emporion · **Hates Emporion:** +2 Combat vs Emporion · **Loathes Vile Emporion:** +3 Combat vs Emporion |
 | **Despises Epirotes** | **Despises Epirotes:** +1 Combat vs Epirus · **Hates Epirotes:** +2 Combat vs Epirus · **Loathes Vile Epirotes:** +3 Combat vs Epirus |
-| **Despises Ethiopian Ways** | **Despises Ethiopian Ways:** +1 Combat vs Ethiopian · **Hates Ethiopians:** +2 Combat vs Ethiopian · **Loathes Vile Ethiopians:** +3 Combat vs Ethiopian |
+| **Despises Ethiopian Ways** | **Despises Ethiopian Ways:** +1 Combat vs Aethiopian · **Hates Ethiopians:** +2 Combat vs Aethiopian · **Loathes Vile Ethiopians:** +3 Combat vs Aethiopian |
 | **Despises Etruscan Ways** | **Despises Etruscan Ways:** +1 Combat vs Volsinii · **Hates Etruscans:** +2 Combat vs Volsinii · **Sworn Enemy of the Etruscans:** +3 Combat vs Volsinii |
 | **Despises Germanic Ways** | **Despises Germanic Ways:** +1 Combat vs Germanic · **Hates Germanics:** +2 Combat vs Germanic · **Loathes Vile Germanics:** +3 Combat vs Germanic |
 | **Despises Getae Ways** | **Despises Getae Ways:** +1 Combat vs Getae · **Hates the Getae:** +2 Combat vs Getae · **Loathes Vile Getae:** +3 Combat vs Getae |
@@ -210,7 +210,7 @@ Where a trait has more than one level, its effects are listed per level.
 | **Uncomfortable Near Elis** | **Uncomfortable Near Elis:** -1 Combat vs Elis · **Fears Elis:** -2 Combat vs Elis · **Terrified by Elis Ways:** -3 Combat vs Elis, -1 Troop Morale |
 | **Uncomfortable Near Emporians** | **Uncomfortable Near Emporians:** -1 Combat vs Emporion · **Fears Emporion:** -2 Combat vs Emporion · **Terrified by Emporion Ways:** -3 Combat vs Emporion, -1 Troop Morale |
 | **Uncomfortable Near Epirus** | **Uncomfortable Near Epirus:** -1 Combat vs Epirus · **Fears Epirotes:** -2 Combat vs Epirus · **Terrified by Epirotes:** -3 Combat vs Epirus, -1 Troop Morale |
-| **Uncomfortable Near Ethiopians** | **Uncomfortable Near Ethiopians:** -1 Combat vs Ethiopian · **Fears Ethiopians:** -2 Combat vs Ethiopian, -1 Troop Morale · **Terrified by Ethiopian ways:** -3 Combat vs Ethiopian, -2 Troop Morale |
+| **Uncomfortable Near Ethiopians** | **Uncomfortable Near Ethiopians:** -1 Combat vs Aethiopian · **Fears Ethiopians:** -2 Combat vs Aethiopian, -1 Troop Morale · **Terrified by Ethiopian ways:** -3 Combat vs Aethiopian, -2 Troop Morale |
 | **Uncomfortable Near Germanics** | **Uncomfortable Near Germanics:** -1 Combat vs Germanic · **Fears Germanics:** -2 Combat vs Germanic, -1 Troop Morale · **Terrified by Germanics:** -3 Combat vs Germanic, -2 Troop Morale |
 | **Uncomfortable Near Getae** | **Uncomfortable Near Getae:** -1 Combat vs Getae · **Fears the Getae:** -2 Combat vs Getae · **Terrified by Getae Ways:** -3 Combat vs Getae, -1 Troop Morale |
 | **Uncomfortable Near Gortyn** | **Uncomfortable Near Gortyn:** -1 Combat vs Gortyn · **Fears Gortyn:** -2 Combat vs Gortyn · **Terrified by Gortyn Ways:** -3 Combat vs Gortyn, -1 Troop Morale |

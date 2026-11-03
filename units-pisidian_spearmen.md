@@ -18,7 +18,7 @@ These spearmen are very Pisidian.
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 1 | `█·········` 4% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 23 | `███████···` 65% |
@@ -26,8 +26,8 @@ These spearmen are very Pisidian.
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,542 dn | `██········` 20% |
-| Upkeep per turn | 564 dn | `███·······` 32% |
+| Recruitment cost | 1,540 dn | `██········` 19% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ These spearmen are very Pisidian.
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 5 |
-| Charge bonus | 1 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -82,6 +82,30 @@ These spearmen are very Pisidian.
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge)
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (4)</summary>
+
+| Building | Also requires |
+|---|---|
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pisidian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</details>
+
+### Areas of recruitment
+
+![Where Pisidian Spearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7baaecb743d8.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Pisidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pisidian) | 7 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

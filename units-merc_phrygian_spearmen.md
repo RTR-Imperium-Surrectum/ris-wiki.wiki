@@ -34,15 +34,15 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 22 | `██████····` 60% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 
 </div>
 

@@ -24,7 +24,7 @@ These numbers are the same for every culture.
 
 ### Building levels first buildable here (21)
 
-**21** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **264** building levels are available at this size.
+**21** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **265** building levels are available at this size.
 
 <details>
 <summary>The 21 levels</summary>
@@ -57,7 +57,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (0)
 
-_No unit first becomes raisable at this size. 749 units are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. 797 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 

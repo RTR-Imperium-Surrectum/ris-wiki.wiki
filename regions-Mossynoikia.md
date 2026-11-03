@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#caucasian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#caucasian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) |
 | Cultural homeland | [Mossynoecian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#mossynoecian) |
 
 </details>

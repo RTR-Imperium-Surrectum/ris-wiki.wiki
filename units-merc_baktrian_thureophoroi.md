@@ -27,17 +27,17 @@ If you are playing as Parthia, you will be able to unlock Thureophoroi as your f
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `██████····` 64% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,578 dn | `███████···` 73% |
-| Upkeep per turn | 629 dn | `█████·····` 48% |
+| Recruitment cost | 2,580 dn | `███████···` 73% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ If you are playing as Parthia, you will be able to unlock Thureophoroi as your f
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

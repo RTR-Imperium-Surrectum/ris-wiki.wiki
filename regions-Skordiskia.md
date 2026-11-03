@@ -50,7 +50,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian), [Scordiscian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian), [Scordiscian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scordiscian) |
 | Cultural homeland | [Scordiscian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#scordiscian) |
 
 </details>

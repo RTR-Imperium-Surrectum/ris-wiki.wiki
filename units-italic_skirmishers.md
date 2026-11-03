@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_skirmishers_info.png" alt="Italic Skirmishers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_skirmishers.png" alt="Italic Skirmishers unit card" width="164" height="224" align="right">
+
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
@@ -11,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 1,091 dn | `█·········` 6% |
-| Upkeep per turn | 399 dn | `█·········` 14% |
+| Recruitment cost | 1,170 dn | `█·········` 7% |
+| Upkeep per turn | 430 dn | `██········` 15% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -31,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 3 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | velite_javelin | — |

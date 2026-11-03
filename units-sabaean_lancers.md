@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 35 | `██████····` 57% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 23 | `███████···` 65% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,949 dn | `█████·····` 47% |
-| Upkeep per turn | 785 dn | `████████··` 76% |
+| Recruitment cost | 2,010 dn | `█████·····` 50% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | — |
-| Charge bonus | 22 | — |
+| Charge bonus | 26 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 
@@ -41,9 +41,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
+| Total | 34 | — |
 | Armour | 8 | — |
-| Defence skill | 24 | — |
+| Defence skill | 23 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain
@@ -52,6 +52,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | camel |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / 4 / -8 / 3 |
 | Charge distance | 40 |
 | Formations | Square |

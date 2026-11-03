@@ -17,8 +17,8 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 21 | `████████··` 76% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 24 | `████████··` 78% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -26,8 +26,8 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,574 dn | `██········` 22% |
-| Upkeep per turn | 602 dn | `████······` 41% |
+| Recruitment cost | 1,540 dn | `██········` 19% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 8 |
-| Charge bonus | 21 | 27 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

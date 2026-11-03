@@ -34,16 +34,16 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 30 | `████······` 42% |
-|   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 15 | `██········` 23% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,179 dn | `██████····` 56% |
-| Upkeep per turn | 965 dn | `█████████·` 86% |
+| Recruitment cost | 2,120 dn | `██████····` 55% |
+| Upkeep per turn | 940 dn | `█████████·` 86% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -53,7 +53,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 24 | 29 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -65,9 +65,9 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
-| Armour | 10 | — |
-| Defence skill | 15 | — |
+| Total | 32 | — |
+| Armour | 11 | — |
+| Defence skill | 16 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -76,7 +76,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -10,7 +10,7 @@
 
 **Its settlement is [Berenike-Trogodytike](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Berenike-Trogodytike)**, held at the campaign start by [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 40%, [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 25%, [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 20%, [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) 15% · **Trade goods:** Gemstones ×4, Copper ×2, Incense ×2, Spices ×2, Dyes, Glass, Lead
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 40%, [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 25%, [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 20%, [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) 15% · **Trade goods:** Gemstones ×4, Copper ×2, Incense ×2, Spices ×2, Dyes, Glass, Lead
 
 </div>
 
@@ -34,7 +34,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 40%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 25%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 20%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) 15% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 40%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) 25%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) 20%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) 15% |
 | Fertility | [**2** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-2) |
 | Terrain | [Desert](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) |
@@ -48,7 +48,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ethiopian), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ethiopian) |
 
 </details>
 

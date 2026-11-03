@@ -17,29 +17,29 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 34 | `██████████` 96% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 21 | `██████████` 100% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 23 | `██████████` 100% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,708 dn | `█████████·` 90% |
-| Upkeep per turn | 1,493 dn | `██████████` 99% |
+| Recruitment cost | 3,630 dn | `█████████·` 91% |
+| Upkeep per turn | 1,460 dn | `██████████` 99% |
 | Turns to recruit | 16 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 14.
+> Its **secondary** attack is the stronger one: 14 against 12.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 15 |
-| Charge bonus | 34 | 25 |
+| Attack | 12 | 14 |
+| Charge bonus | 29 | 18 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -48,8 +48,8 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | | Primary | Secondary |
 |---|---|---|
 | Total | 37 | — |
-| Armour | 21 | — |
-| Defence skill | 16 | — |
+| Armour | 23 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,8 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

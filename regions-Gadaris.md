@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#judaean), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Judaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#judaean) |
 
 </details>
 

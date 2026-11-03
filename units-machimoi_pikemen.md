@@ -38,8 +38,8 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Morale | 9 | `███·······` 26% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,575 dn | `██········` 22% |
-| Upkeep per turn | 576 dn | `████······` 35% |
+| Recruitment cost | 1,580 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>

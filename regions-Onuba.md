@@ -10,7 +10,7 @@
 
 **Its settlement is [Onoba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Onoba)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 70%, [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Sulphur ×3, Copper ×2, Salt ×2, Purple Dye, Grapes
+**People:** [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 70%, [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Sulphur ×3, Copper ×2, Purple Dye, Salt, Grapes
 
 </div>
 
@@ -22,8 +22,8 @@
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sulphur.png" alt="" width="48"> | [**Sulphur**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sulphur) | 3 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="48"> | [**Purple Dye**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-purple_dye) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
@@ -48,7 +48,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) |
 
 </details>
 

@@ -21,10 +21,10 @@
 
 ## Where it is found
 
-**251** sites on the map, 456 in total quantity, across **251** regions.
+**250** sites on the map, 455 in total quantity, across **250** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (84 factions)</summary>
+<summary>Who holds those regions at the campaign start (83 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -40,7 +40,7 @@
 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | 2 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 2 |
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 2 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 2 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 2 |
 | [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 2 |
 | [Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians) | 2 |
 | [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) | 2 |
@@ -59,7 +59,6 @@
 | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) | 1 |
 | [Breuni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-breuni) | 1 |
 | [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) | 1 |
-| [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) | 1 |
 | [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani) | 1 |
 | [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) | 1 |
 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) | 1 |
@@ -71,6 +70,7 @@
 | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania) | 1 |
 | [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) | 1 |
 | [Durotriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-durotriges) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 1 |
 | [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae) | 1 |
@@ -86,7 +86,6 @@
 | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | 1 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 1 |
 | [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 1 |
 | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) | 1 |
 | [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paphlagonia) | 1 |
 | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | 1 |
@@ -116,7 +115,7 @@
 </details>
 
 <details>
-<summary>Every region that has it (251)</summary>
+<summary>Every region that has it (250)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -199,9 +198,9 @@
 | [Elisycia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elisycia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Ergavicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ergavicia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Estwediys](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Estwediys) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
-| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 2 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 2 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Garamantia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia_Occidentalis) | 2 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) |
-| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 2 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 2 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Harudia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Harudia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Hellas](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellas) | 2 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) |
 | [Hercuniatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hercuniatia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -213,7 +212,7 @@
 | [Iacetania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iacetania) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) | 2 | [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) |
 | [Idoumaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Idoumaia) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
-| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 2 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 2 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Kamisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kamisene) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legaia-Gelaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Legaia-Gelaia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) | 2 | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) |
@@ -305,7 +304,6 @@
 | [Blemmyia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Blemmyia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Boreia Minaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Minaia) | 1 | [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) |
 | [Boreia Sittakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Sittakene) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
-| [Bruttium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bruttium) | 1 | [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) |
 | [Camertia-Nahartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Camertia-Nahartia) | 1 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) |
 | [Camunnia-Venostia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Camunnia-Venostia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) | 1 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) |

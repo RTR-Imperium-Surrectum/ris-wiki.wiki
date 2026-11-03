@@ -32,16 +32,16 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 36 | `██████████` 97% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 17 | `██████████` 96% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 17 | `██████████` 97% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,096 dn | `█████████·` 92% |
-| Upkeep per turn | 1,100 dn | `█████████·` 93% |
+| Recruitment cost | 3,890 dn | `█████████·` 92% |
+| Upkeep per turn | 1,040 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -53,7 +53,7 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 13 |
-| Charge bonus | 36 | 28 |
+| Charge bonus | 31 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -72,7 +72,7 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -33,7 +33,7 @@
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 4 |
 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | 3 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 2 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 2 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 2 |
 | [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene) | 2 |
 | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | 2 |
 | [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui) | 1 |
@@ -170,9 +170,9 @@
 | [Eoritia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eoritia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Epetia-Salonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epetia-Salonitis) | 1 | [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa) |
 | [Epidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epidia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) | 1 | [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) |
-| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Kambysene-Gogarene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kambysene-Gogarene) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Mantineia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mantineia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Masaesylia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | 1 | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) |

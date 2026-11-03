@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Sicel](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sicel), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Sicel](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sicel) |
 
 </details>
 

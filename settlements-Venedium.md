@@ -41,7 +41,7 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,528 | 531 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,530 | 530 |
 
 </div>
 

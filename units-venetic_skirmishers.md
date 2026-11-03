@@ -18,7 +18,7 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -26,8 +26,8 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,035 dn | `█·········` 5% |
-| Upkeep per turn | 360 dn | `█·········` 12% |
+| Recruitment cost | 1,040 dn | `█·········` 5% |
+| Upkeep per turn | 360 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>

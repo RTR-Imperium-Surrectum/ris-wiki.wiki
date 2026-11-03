@@ -19,17 +19,17 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 7 | `███·······` 29% |
-| Defence | 42 | `████████··` 80% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 42 | `████████··` 83% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,826 dn | `████······` 39% |
-| Upkeep per turn | 668 dn | `██████····` 59% |
+| Recruitment cost | 1,830 dn | `████······` 40% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

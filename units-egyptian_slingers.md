@@ -32,8 +32,8 @@ The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of 
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 912 dn | `█·········` 3% |
-| Upkeep per turn | 334 dn | `█·········` 10% |
+| Recruitment cost | 910 dn | `█·········` 3% |
+| Upkeep per turn | 330 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
 
 </div>

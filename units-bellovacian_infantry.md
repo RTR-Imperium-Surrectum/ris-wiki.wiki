@@ -17,17 +17,17 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 35 | `██████····` 57% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,569 dn | `██········` 22% |
-| Upkeep per turn | 546 dn | `███·······` 28% |
+| Recruitment cost | 1,570 dn | `██········` 22% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 12 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

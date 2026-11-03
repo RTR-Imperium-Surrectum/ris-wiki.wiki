@@ -27,17 +27,17 @@ Their helmet is the bronze Samno-Attic helmet, a very interesting design that ca
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,396 dn | `█·········` 13% |
-| Upkeep per turn | 511 dn | `██········` 22% |
+| Recruitment cost | 1,400 dn | `█·········` 13% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ Their helmet is the bronze Samno-Attic helmet, a very interesting design that ca
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 7 |
-| Charge bonus | 2 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

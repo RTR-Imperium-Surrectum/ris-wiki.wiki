@@ -17,17 +17,17 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 44 | `█████████·` 85% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 44 | `█████████·` 86% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,823 dn | `████······` 39% |
-| Upkeep per turn | 667 dn | `██████····` 58% |
+| Recruitment cost | 1,820 dn | `████······` 39% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 2 |  |
 
 </div>

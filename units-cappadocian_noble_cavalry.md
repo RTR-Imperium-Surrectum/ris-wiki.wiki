@@ -15,27 +15,29 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 12 | `███████···` 69% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 35 | `██████████` 97% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,815 dn | `████████··` 79% |
-| Upkeep per turn | 1,133 dn | `█████████·` 94% |
+| Recruitment cost | 2,830 dn | `████████··` 81% |
+| Upkeep per turn | 1,140 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 13 against 12.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 13 |
-| Charge bonus | 35 | 28 |
+| Attack | 12 | 13 |
+| Charge bonus | 35 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -43,8 +45,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 12 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -54,7 +56,8 @@
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / 0 / -8 / 0 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -64,7 +67,7 @@
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 2 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

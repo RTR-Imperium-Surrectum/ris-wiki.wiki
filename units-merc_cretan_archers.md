@@ -20,15 +20,15 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 5 | `███·······` 26% |
+| Charge bonus | 7 | `███·······` 26% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 662 dn | `██████····` 56% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 
 </div>
 
@@ -37,7 +37,7 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 8 |
-| Charge bonus | 5 | 7 |
+| Charge bonus | 7 | 7 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

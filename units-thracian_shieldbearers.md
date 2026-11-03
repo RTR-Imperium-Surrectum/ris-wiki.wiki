@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_shieldbearers_info.png" alt="Thracian Shieldbearers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_shieldbearers.png" alt="Thracian Shieldbearers unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -27,8 +27,8 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 16 | `███████···` 69% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 16 | `██████····` 63% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -36,8 +36,8 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,984 dn | `█████·····` 49% |
-| Upkeep per turn | 726 dn | `███████···` 70% |
+| Recruitment cost | 1,980 dn | `█████·····` 49% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 2 |  |
 
 </div>

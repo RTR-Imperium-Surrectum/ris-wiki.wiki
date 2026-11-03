@@ -1,8 +1,8 @@
-# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Ethiopian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Aethiopian
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Ethiopian group. Held in **36** of 1,307 regions · its people live in **36** · the state belief of **3** factions
+Part of the Aethiopian group. Held in **36** of 1,307 regions · its people live in **36** · the state belief of **3** factions
 
 
 ## Where it is on the map
@@ -30,7 +30,7 @@ Part of the Ethiopian group. Held in **36** of 1,307 regions · its people live 
 
 ## The people it belongs to
 
-**Ethiopian** people live in **36** regions, and are the majority in 34 of them. The share is of each region's population.
+**Aethiopian** people live in **36** regions, and are the majority in 34 of them. The share is of each region's population.
 
 <details>
 <summary>Where its people live (36)</summary>
@@ -80,13 +80,13 @@ Part of the Ethiopian group. Held in **36** of 1,307 regions · its people live 
 
 ## Who follows it
 
-**3** of the 239 factions hold this as their state belief. Between them they hold **10** settlements at the campaign start.
+**3** of the 234 factions hold this as their state belief. Between them they hold **10** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 8 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/timbuktu.png" alt="" width="24" height="24" style="vertical-align:middle"> [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 8 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/nigirians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
 
 ## What builds it
 
@@ -106,8 +106,8 @@ These buildings add the belief only where it is **not** held yet; that is how it
 
 | Where | What |
 |---|---|
-| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Ethiopian belief +16 |
-| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Ethiopian belief +8 |
+| [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Aethiopian belief +16 |
+| [**Small Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | Aethiopian belief +8 |
 
 ### Other buildings that spread it
 
@@ -130,6 +130,6 @@ _**Nothing.** No building and no unit depends on a belief. Nor does any belief c
 
 ## Its group
 
-The **Ethiopian** group holds this belief alone.
+The **Aethiopian** group holds this belief alone.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

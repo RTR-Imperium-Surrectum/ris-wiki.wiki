@@ -19,13 +19,13 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 7 | `█·········` 0% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 5 | `█·········` 0% |
+|   · defence skill | 5 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 864 dn | `█·········` 3% |
-| Upkeep per turn | 215 dn | `█·········` 6% |
+| Recruitment cost | 860 dn | `█·········` 3% |
+| Upkeep per turn | 220 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
 
 </div>

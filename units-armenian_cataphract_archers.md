@@ -17,8 +17,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 26 | `████████··` 83% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 36 | `██████████` 97% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 18 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 17% |
@@ -26,8 +26,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,858 dn | `█████████·` 91% |
-| Upkeep per turn | 1,553 dn | `██████████` 99% |
+| Recruitment cost | 3,870 dn | `█████████·` 91% |
+| Upkeep per turn | 1,560 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,8 +36,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
-| Charge bonus | 26 | 34 |
+| Attack | 12 | 10 |
+| Charge bonus | 36 | 36 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -59,7 +59,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

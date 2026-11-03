@@ -28,16 +28,16 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 45 | `█████████·` 87% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,249 dn | `██████····` 59% |
-| Upkeep per turn | 823 dn | `████████··` 80% |
+| Recruitment cost | 2,210 dn | `██████····` 57% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -47,7 +47,7 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 11 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,8 +59,8 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
-| Armour | 14 | — |
+| Total | 44 | — |
+| Armour | 13 | — |
 | Defence skill | 24 | — |
 | Shield | 7 | — |
 

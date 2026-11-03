@@ -27,8 +27,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 19 | `███████···` 73% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 23 | `████████··` 76% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 15 | `██········` 23% |
@@ -36,8 +36,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,493 dn | `██········` 17% |
-| Upkeep per turn | 601 dn | `████······` 41% |
+| Recruitment cost | 1,470 dn | `██········` 15% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 8 |
-| Charge bonus | 19 | 25 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

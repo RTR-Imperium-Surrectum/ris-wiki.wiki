@@ -94,8 +94,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) | 3 |
 | [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) | 3 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 3 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 3 |
 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) | 3 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 3 |
 | [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | 3 |
 | [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) | 3 |
 | [Himyar](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-himyar) | 3 |
@@ -127,6 +127,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) | 2 |
 | [Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones) | 2 |
 | [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) | 2 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 2 |
 | [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) | 2 |
 | [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae) | 2 |
 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | 2 |
@@ -145,7 +146,6 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | 2 |
 | [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) | 2 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 2 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 2 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 2 |
 | [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) | 2 |
 | [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) | 2 |
@@ -221,6 +221,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) | 1 |
 | [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) | 1 |
 | [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 |
 | [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) | 1 |
 | [Osismii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osismii) | 1 |
 | [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) | 1 |
@@ -234,15 +235,14 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 1 |
 | [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) | 1 |
 | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) | 1 |
+| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | 1 |
 | [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) | 1 |
 | [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) | 1 |
 | [Sotiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sotiates) | 1 |
-| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | 1 |
 | [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri) | 1 |
 | [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) | 1 |
 | [Tencteri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tencteri) | 1 |
 | [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 |
 | [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | 1 |
 | [Tyragetae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyragetae) | 1 |
 | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | 1 |
@@ -733,8 +733,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Gabalia-Rutenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gabalia-Rutenia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Gadaris](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadaris) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Gadilonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gadilonitis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 1 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
-| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 1 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 1 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
+| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 1 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) | 1 | [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania) |
 | [Galindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galindia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Gandaritis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gandaritis) | 1 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
@@ -757,8 +757,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) | 1 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) |
 | [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia) | 1 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) |
 | [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) | 1 | [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) |
-| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
-| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
+| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Gylakeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gylakeia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Haemodae](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haemodae) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -849,7 +849,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Ingaunia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ingaunia) | 1 | [Ingauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ingauni) |
 | [Insubria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria) | 1 | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) |
 | [Insubria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insubria_Meridionalis) | 1 | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) |
-| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Insula Osiorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Osiorum) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Intimilia-Epanteria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Intimilia-Epanteria) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Iobaritaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iobaritaia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -1117,7 +1117,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Nigiria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Meridionalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Nigiria Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Occidentalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Nigiria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Orientalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) |
+| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) |
 | [Nikephoreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nikephoreia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Ninawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ninawa) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Nippour](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nippour) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
@@ -1340,7 +1340,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Segusinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segusinia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Seleucid Rebels 2 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Seleucid Rebels Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) |
 | [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) | 1 | [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni) |
 | [Senonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia) | 1 | [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones) |
 | [Senonia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Senonia_Orientalis) | 1 | [Senones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-senones) |

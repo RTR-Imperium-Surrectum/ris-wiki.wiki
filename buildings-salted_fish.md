@@ -114,7 +114,7 @@ The demand for garum enriches both the factory's owners and the local economy, m
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) or [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans)
+- You play an [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) or [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans)
 - The region has [Fish](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-fish)
 - Requires resource salt or salt supplied factionwide
 - [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here

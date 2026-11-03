@@ -26,8 +26,8 @@ The Leukaspides ("White Shields") appear as the second corps of the Antigonid Ph
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,923 dn | `█████·····` 46% |
-| Upkeep per turn | 774 dn | `████████··` 75% |
+| Recruitment cost | 1,920 dn | `█████·····` 46% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -45,6 +45,7 @@ The advantages are the balance between low cost and income, and access to both s
 <summary>Show the 51 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +3 to +12
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +3 to +12
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +3 to +12
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +3 to +12
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +3 to +12
@@ -63,7 +64,6 @@ The advantages are the balance between low cost and income, and access to both s
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +3 to +12
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +3 to +12
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +3 to +12
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +3 to +12
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +3 to +12
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +3 to +12
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +3 to +12
@@ -98,10 +98,10 @@ The advantages are the balance between low cost and income, and access to both s
 
 </details>
 
-**Recruitment:** unlocks 421 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 421 units</summary>
+<summary>Show the 422 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -406,7 +406,6 @@ The advantages are the balance between low cost and income, and access to both s
 - Outsider Skirmish Rabble
 - Outsider Slinger Rabble
 - Paionian Cavalry
-- Pamphylian Heavy Javelinmen
 - Paphlagonian Javelinmen
 - Paphlagonian Levy Spearmen
 - Paphlagonian Light Cavalry
@@ -430,7 +429,9 @@ The advantages are the balance between low cost and income, and access to both s
 - Picentine Light Cavalry
 - Picentine Light Spearmen
 - Picentine Skirmishers
+- Pisidian Brigands
 - Pisidian Javelinmen
+- Pisidian Spearmen
 - Pisidian Thureophoroi
 - Pontic Aspidophoroi
 - Pontic Chalkaspides

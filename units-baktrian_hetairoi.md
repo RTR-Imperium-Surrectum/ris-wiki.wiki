@@ -30,28 +30,28 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,244 dn | `█████████·` 88% |
-| Upkeep per turn | 1,306 dn | `██████████` 97% |
+| Recruitment cost | 3,120 dn | `█████████·` 87% |
+| Upkeep per turn | 1,260 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 14 against 11.
+> Its **secondary** attack is the stronger one: 13 against 11.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 14 |
-| Charge bonus | 28 | 35 |
+| Attack | 11 | 13 |
+| Charge bonus | 32 | 32 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -62,8 +62,8 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 16 | — |
+| Total | 37 | — |
+| Armour | 15 | — |
 | Defence skill | 22 | — |
 | Shield | 0 | — |
 
@@ -73,9 +73,10 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -88,6 +89,9 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Can form Cantabrian circle · Powerful charge
 
 
 ## Who can recruit it

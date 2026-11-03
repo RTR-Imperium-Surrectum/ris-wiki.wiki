@@ -30,16 +30,16 @@ While their independence ended and from then on, they remained subjects to Rome,
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 45 | `█████████·` 87% |
+| Charge bonus | 16 | `██████····` 63% |
+| Defence | 45 | `█████████·` 88% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,837 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ While their independence ended and from then on, they remained subjects to Rome,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 14 | 16 |
+| Charge bonus | 16 | 16 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

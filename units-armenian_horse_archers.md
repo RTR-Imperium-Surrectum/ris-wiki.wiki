@@ -17,8 +17,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 17% |
@@ -26,8 +26,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,603 dn | `██········` 24% |
-| Upkeep per turn | 645 dn | `█████·····` 51% |
+| Recruitment cost | 1,600 dn | `██········` 24% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 
 </div>

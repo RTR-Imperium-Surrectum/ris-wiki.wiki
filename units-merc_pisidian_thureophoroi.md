@@ -29,16 +29,16 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 11 | `███·······` 34% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 589 dn | `████······` 38% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 
 </div>
 
@@ -47,7 +47,7 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 9 |
-| Charge bonus | 10 | 11 |
+| Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

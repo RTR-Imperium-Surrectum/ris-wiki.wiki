@@ -19,16 +19,16 @@ The Agrianes are the special forces of the Macedonian army. Recruited from a Pai
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 8 | `███·······` 31% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 511 dn | `██········` 22% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Agrianes are the special forces of the Macedonian army. Recruited from a Pai
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 10 |
-| Charge bonus | 8 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

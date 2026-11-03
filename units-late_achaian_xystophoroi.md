@@ -29,17 +29,17 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 19 | `████······` 44% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,508 dn | `███████···` 71% |
-| Upkeep per turn | 1,010 dn | `█████████·` 89% |
+| Recruitment cost | 2,460 dn | `███████···` 68% |
+| Upkeep per turn | 990 dn | `█████████·` 89% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -51,7 +51,7 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 30 | 25 |
+| Charge bonus | 30 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,8 +59,8 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 14 | — |
+| Total | 32 | — |
+| Armour | 13 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
 
@@ -69,8 +69,9 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

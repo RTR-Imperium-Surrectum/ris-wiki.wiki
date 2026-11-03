@@ -19,8 +19,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 21 | `████████··` 76% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -28,8 +28,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,901 dn | `█████████·` 91% |
-| Upkeep per turn | 59 dn | `█·········` 0% |
+| Recruitment cost | 3,860 dn | `█████████·` 91% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 9 |
-| Charge bonus | 21 | 28 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -62,9 +62,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -5 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -79,7 +79,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 </details>
 
 
-**In battle:** A unit suitable for a general · Good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Good stamina · Powerful charge
 
 
 ## Who can recruit it

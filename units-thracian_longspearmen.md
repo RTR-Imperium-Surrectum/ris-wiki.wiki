@@ -28,7 +28,7 @@ Archaeological findings show different types of spear tips. Several large spearh
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -37,7 +37,7 @@ Archaeological findings show different types of spear tips. Several large spearh
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,500 dn | `██········` 17% |
-| Upkeep per turn | 549 dn | `███·······` 29% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -18,16 +18,16 @@ Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns i
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 51 | `██████████` 95% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 50 | `██████████` 95% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,030 dn | `████████··` 84% |
-| Upkeep per turn | 1,109 dn | `█████████·` 93% |
+| Recruitment cost | 2,990 dn | `████████··` 84% |
+| Upkeep per turn | 1,100 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns i
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 10 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |
@@ -49,8 +49,8 @@ Legio XXII Primigenia, was levied by emperor Caligula in 39, for his campaigns i
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 51 | — |
-| Armour | 16 | — |
+| Total | 50 | — |
+| Armour | 15 | — |
 | Defence skill | 28 | — |
 | Shield | 7 | — |
 

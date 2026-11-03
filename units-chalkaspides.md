@@ -18,7 +18,7 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -26,8 +26,8 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,094 dn | `█████·····` 53% |
-| Upkeep per turn | 843 dn | `████████··` 81% |
+| Recruitment cost | 2,090 dn | `█████·····` 53% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
 
 </div>

@@ -33,8 +33,8 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 9 | `███·······` 33% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 12 | `████······` 37% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -42,8 +42,8 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,691 dn | `████████··` 75% |
-| Upkeep per turn | 657 dn | `██████····` 55% |
+| Recruitment cost | 2,690 dn | `████████··` 75% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -53,7 +53,7 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 12 |
-| Charge bonus | 9 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

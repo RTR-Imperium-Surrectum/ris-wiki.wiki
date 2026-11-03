@@ -10,7 +10,7 @@
 
 **Its settlement is [Consentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Copper ×2, Timber ×2, Sheep, Grapes
+**People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Copper ×2, Timber ×2, Honey, Grapes
 
 </div>
 
@@ -23,7 +23,7 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) | 3 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="48"> | [**Copper**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-copper) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/timber.png" alt="" width="48"> | [**Timber**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-timber) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/honey.png" alt="" width="48"> | [**Honey**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="48"> | [**Grapes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan), [Oscan southern](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#oscan-southern) |
 | Cultural homeland | [Bruttian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#bruttian) |
 

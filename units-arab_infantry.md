@@ -14,7 +14,7 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 8 | `███·······` 31% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -22,8 +22,8 @@
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,602 dn | `██········` 24% |
-| Upkeep per turn | 586 dn | `████······` 37% |
+| Recruitment cost | 1,600 dn | `██········` 24% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 9 |
-| Charge bonus | 8 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

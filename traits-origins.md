@@ -2,7 +2,7 @@
 
 [← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**579** birthplace stamps: "From" a city for family members, "Native of" a city for
+**622** birthplace stamps: "From" a city for family members, "Native of" a city for
 agents. Most carry no stat effects at all (they exist so a character's biography names
 a home), and the handful that do are border-city stamps with a loyalty edge.
 
@@ -77,6 +77,8 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Arisa** | no stat effects |
 | **From Arkades** | no stat effects |
 | **From Aroubion** | no stat effects |
+| **From Arpi** | no stat effects |
+| **From Arretium** | no stat effects |
 | **From Arrhapa** | no stat effects |
 | **From Arsinoe** | no stat effects |
 | **From Arsinoe Kilikia** | no stat effects |
@@ -86,12 +88,15 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Artakana** | no stat effects |
 | **From Artakon Teichos** | no stat effects |
 | **From Artemita** | no stat effects |
+| **From Asculum** | no stat effects |
 | **From Askalon** | no stat effects |
 | **From Aspendos** | no stat effects |
 | **From Assur** | no stat effects |
 | **From Athens** | no stat effects |
 | **From Athribis** | no stat effects |
 | **From Atintanopolis** | no stat effects |
+| **From Aufidena** | no stat effects |
+| **From Aufinum** | no stat effects |
 | **From Augila** | no stat effects |
 | **From Azotos** | no stat effects |
 | **From Babylon** | no stat effects |
@@ -116,16 +121,26 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Bloukion** | no stat effects |
 | **From Bokeria** | no stat effects |
 | **From Boubastis** | no stat effects |
+| **From Bovianum** | no stat effects |
+| **From Brundisium** | no stat effects |
+| **From Butuntum** | no stat effects |
 | **From Byblos** | no stat effects |
 | **From Bylazora** | no stat effects |
 | **From Byzantion** | no stat effects |
+| **From Camerinum** | no stat effects |
 | **From Chalkis** | no stat effects |
 | **From Chalkis Belos** | no stat effects |
 | **From Chalkis Libanos** | no stat effects |
 | **From Characharta** | no stat effects |
 | **From Chersus** | no stat effects |
+| **From Clusium** | no stat effects |
+| **From Compsa** | no stat effects |
+| **From Consentia** | no stat effects |
+| **From Corfinium** | no stat effects |
 | **From Corinth** | no stat effects |
+| **From Cosa** | no stat effects |
 | **From Croton** | no stat effects |
+| **From Cumae** | no stat effects |
 | **From Curicum** | no stat effects |
 | **From Damascus** | no stat effects |
 | **From Darapsa** | no stat effects |
@@ -157,6 +172,9 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Eryx** | no stat effects |
 | **From Etenna-Kotenna** | no stat effects |
 | **From Europos Rhagai** | no stat effects |
+| **From Faesulae** | no stat effects |
+| **From Falerii** | no stat effects |
+| **From Fregellae** | no stat effects |
 | **From Gabai** | no stat effects |
 | **From Gadara** | no stat effects |
 | **From Gadilon** | no stat effects |
@@ -172,6 +190,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Gordion** | no stat effects |
 | **From Gordiou Kome** | no stat effects |
 | **From Gortyna** | no stat effects |
+| **From Grumentum** | no stat effects |
 | **From Gytheion** | no stat effects |
 | **From Harmozia** | no stat effects |
 | **From Hebron** | no stat effects |
@@ -197,7 +216,10 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Iamphorynna** | no stat effects |
 | **From Iasonion** | no stat effects |
 | **From Idomenai** | no stat effects |
+| **From Iguvium** | no stat effects |
 | **From Ikonion** | no stat effects |
+| **From Interamna Nahars** | no stat effects |
+| **From Interamna Praetuttiorum** | no stat effects |
 | **From Ioppe** | no stat effects |
 | **From Ioron** | no stat effects |
 | **From Ioulis** | no stat effects |
@@ -255,6 +277,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Laodikeia Paralos** | no stat effects |
 | **From Lapathos** | no stat effects |
 | **From Laranda** | no stat effects |
+| **From Larinum** | no stat effects |
 | **From Larissa** | no stat effects |
 | **From Lato** | no stat effects |
 | **From Leonton Polis** | no stat effects |
@@ -262,17 +285,20 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Letous Polis** | no stat effects |
 | **From Lilybaion** | no stat effects |
 | **From Limyra** | no stat effects |
+| **From Luceria** | no stat effects |
 | **From Lykon Polis** | no stat effects |
 | **From Lyktos** | no stat effects |
 | **From Madaba** | no stat effects |
 | **From Madouatenopolis** | no stat effects |
 | **From Magnesia Maiandros** | no stat effects |
 | **From Magnesia-Sipylos** | no stat effects |
+| **From Maleventum** | no stat effects |
 | **From Mallos** | no stat effects |
 | **From Mantineia** | no stat effects |
 | **From Marakanda** | no stat effects |
 | **From Marmarike Oasis** | no stat effects |
 | **From Marouka** | no stat effects |
+| **From Marruvium** | no stat effects |
 | **From Massaga** | no stat effects |
 | **From Mazaka** | no stat effects |
 | **From Megale Apollonos Polis** | no stat effects |
@@ -302,6 +328,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Nikephorion** | no stat effects |
 | **From Nikomedia** | no stat effects |
 | **From Nippur** | no stat effects |
+| **From Nola** | no stat effects |
 | **From Nora** | no stat effects |
 | **From Nora (Nora Kappadokia)** | no stat effects |
 | **From Nymphaion** | no stat effects |
@@ -345,7 +372,9 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Pergamon** | no stat effects |
 | **From Perge** | no stat effects |
 | **From Persepolis** | no stat effects |
+| **From Perusia** | no stat effects |
 | **From Pessinous** | no stat effects |
+| **From Petelia** | no stat effects |
 | **From Peukelaotis** | no stat effects |
 | **From Phalanna** | no stat effects |
 | **From Pharsalos** | no stat effects |
@@ -359,11 +388,14 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Pimolisa** | no stat effects |
 | **From Pinara** | no stat effects |
 | **From Piraeus** | no stat effects |
+| **From Pisae** | no stat effects |
 | **From Polyrrhenia** | no stat effects |
 | **From Pontikos Phourion** | no stat effects |
 | **From Poseideion** | no stat effects |
+| **From Potentia** | no stat effects |
 | **From Potidaion** | no stat effects |
 | **From Poura** | no stat effects |
+| **From Praeneste** | no stat effects |
 | **From Prasiai** | no stat effects |
 | **From Prosopis** | no stat effects |
 | **From Psophis** | no stat effects |
@@ -375,6 +407,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Ptolemais Theron** | no stat effects |
 | **From Raphia** | no stat effects |
 | **From Ratiaria** | no stat effects |
+| **From Reate** | no stat effects |
 | **From Rhaithou** | no stat effects |
 | **From Rhinokoloura** | no stat effects |
 | **From Rhodes** | no stat effects |
@@ -385,6 +418,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Samareia** | no stat effects |
 | **From Same** | no stat effects |
 | **From Sardis** | no stat effects |
+| **From Sarsina** | no stat effects |
 | **From Sebennytos Bousiris** | no stat effects |
 | **From Segesta** | no stat effects |
 | **From Seleucia** | no stat effects |
@@ -395,6 +429,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Seleukeia Tralleis** | no stat effects |
 | **From Selge** | no stat effects |
 | **From Selinous** | no stat effects |
+| **From Sena Gallica** | no stat effects |
 | **From Serdike** | no stat effects |
 | **From Seuthopolis** | no stat effects |
 | **From Side** | no stat effects |
@@ -427,6 +462,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Taouion** | no stat effects |
 | **From Tarsatica** | no stat effects |
 | **From Tarsos** | no stat effects |
+| **From Teate** | no stat effects |
 | **From Tegea** | no stat effects |
 | **From Telmessos** | no stat effects |
 | **From Temenouthyrai** | no stat effects |
@@ -458,7 +494,14 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **From Tyana** | no stat effects |
 | **From Tylis** | no stat effects |
 | **From Tyre** | no stat effects |
+| **From Uria** | no stat effects |
 | **From Uruk** | no stat effects |
+| **From Uzentum** | no stat effects |
+| **From Venusia** | no stat effects |
+| **From Vetulonia** | no stat effects |
+| **From Volaterrae** | no stat effects |
+| **From Volsinii** | no stat effects |
+| **From Vulci** | no stat effects |
 | **From Xanthos** | no stat effects |
 | **From Xois** | no stat effects |
 | **From Zadrakarta** | no stat effects |

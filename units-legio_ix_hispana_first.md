@@ -18,16 +18,16 @@ Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,847 dn | `████████··` 80% |
-| Upkeep per turn | 1,042 dn | `█████████·` 90% |
+| Recruitment cost | 2,820 dn | `████████··` 80% |
+| Upkeep per turn | 1,030 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 12 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |
@@ -49,8 +49,8 @@ Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 46 | — |
-| Armour | 15 | — |
+| Total | 45 | — |
+| Armour | 14 | — |
 | Defence skill | 24 | — |
 | Shield | 7 | — |
 

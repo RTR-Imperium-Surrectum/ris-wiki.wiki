@@ -17,17 +17,17 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,941 dn | `█████·····` 47% |
-| Upkeep per turn | 781 dn | `████████··` 76% |
+| Recruitment cost | 1,880 dn | `████······` 43% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 11 |
-| Charge bonus | 29 | 24 |
+| Charge bonus | 25 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -58,7 +58,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

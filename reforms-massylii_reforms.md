@@ -6,7 +6,7 @@
 
 </div>
 
-**Who gets it:** [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii), [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli), [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri), [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii), [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes), [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) and [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans)
+**Who gets it:** [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii), [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli), [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri), [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli), [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes), [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) and [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans)
 
 > Hail, my king! Over time, our soldiers have encountered and slain many foes. This has also resulted in adopting new military strategies and equipment, that are represented through a number of reformed units that have now become available for recruitment.
 

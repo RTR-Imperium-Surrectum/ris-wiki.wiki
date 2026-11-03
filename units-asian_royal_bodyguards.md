@@ -17,27 +17,29 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 15 | `███████···` 72% |
+| Attack | 14 | `███████···` 67% |
 | Charge bonus | 37 | `██████████` 98% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 19 | `██████████` 99% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 20 | `██████████` 99% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,161 dn | `██████████` 97% |
-| Upkeep per turn | 78 dn | `█·········` 4% |
+| Recruitment cost | 5,100 dn | `██████████` 97% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 15 against 14.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 15 |
-| Charge bonus | 37 | 35 |
+| Attack | 14 | 15 |
+| Charge bonus | 37 | 33 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +47,8 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 19 | — |
+| Total | 43 | — |
+| Armour | 20 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
 
@@ -56,9 +58,10 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

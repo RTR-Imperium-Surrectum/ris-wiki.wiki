@@ -18,16 +18,16 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 5 | `███·······` 26% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,840 dn | `████······` 41% |
-| Upkeep per turn | 673 dn | `██████····` 61% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 4 |  |
 
 </div>

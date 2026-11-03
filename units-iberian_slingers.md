@@ -18,7 +18,7 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -26,8 +26,8 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,324 dn | `█·········` 11% |
-| Upkeep per turn | 485 dn | `██········` 19% |
+| Recruitment cost | 1,320 dn | `█·········` 10% |
+| Upkeep per turn | 490 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 7 |
-| Charge bonus | 2 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |

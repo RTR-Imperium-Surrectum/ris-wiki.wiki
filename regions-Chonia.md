@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan), [Oscan southern](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#oscan-southern) |
 | Cultural homeland | [Bruttian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#bruttian) |
 

@@ -18,16 +18,16 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 46 | `█████████·` 89% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 46 | `█████████·` 91% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,592 dn | `███████···` 73% |
-| Upkeep per turn | 1,044 dn | `█████████·` 91% |
+| Recruitment cost | 2,590 dn | `███████···` 73% |
+| Upkeep per turn | 1,040 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

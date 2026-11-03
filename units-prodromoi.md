@@ -17,17 +17,17 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 14 | `█·········` 6% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 15 | `█·········` 8% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,346 dn | `█·········` 11% |
-| Upkeep per turn | 542 dn | `███·······` 26% |
+| Recruitment cost | 1,340 dn | `█·········` 11% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 15 | 19 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -49,9 +49,9 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 14 | — |
+| Total | 15 | — |
 | Armour | 2 | — |
-| Defence skill | 12 | — |
+| Defence skill | 13 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

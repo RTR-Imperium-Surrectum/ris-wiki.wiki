@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 21 | `████████··` 76% |
+| Charge bonus | 21 | `███████···` 72% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,128 dn | `██████····` 55% |
-| Upkeep per turn | 779 dn | `████████··` 75% |
+| Recruitment cost | 2,130 dn | `██████····` 55% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -77,7 +77,7 @@
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu)
+[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

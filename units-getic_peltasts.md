@@ -18,16 +18,16 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 17 | `█·········` 12% |
+| Charge bonus | 4 | `██········` 17% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,032 dn | `█·········` 5% |
-| Upkeep per turn | 359 dn | `█·········` 12% |
+| Recruitment cost | 1,030 dn | `█·········` 5% |
+| Upkeep per turn | 360 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -17,8 +17,8 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -26,8 +26,8 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,672 dn | `███·······` 30% |
-| Upkeep per turn | 639 dn | `█████·····` 51% |
+| Recruitment cost | 1,670 dn | `███·······` 29% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>

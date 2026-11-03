@@ -17,16 +17,16 @@ Burebista, the first who united the Dacian tribes, had an army of 200,000 men. H
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 16 | `███████···` 69% |
-| Defence | 40 | `███████···` 74% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 16 | `██████····` 63% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,841 dn | `████······` 41% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
 | Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 3 |  |
 

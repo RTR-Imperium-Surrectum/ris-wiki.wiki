@@ -41,7 +41,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic), [Germanica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanica-early) |
+| Recruitment zones | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) |
 
 </details>
 

@@ -29,17 +29,17 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 17 | `██████████` 96% |
-|   · defence skill | 21 | `█████·····` 54% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 33 | `██████████` 95% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 18 | `██████████` 97% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,176 dn | `██████████` 97% |
-| Upkeep per turn | 78 dn | `█·········` 4% |
+| Recruitment cost | 5,110 dn | `██████████` 97% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 35 | 29 |
+| Charge bonus | 33 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,9 +59,9 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 17 | — |
-| Defence skill | 21 | — |
+| Total | 40 | — |
+| Armour | 18 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,9 +70,9 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

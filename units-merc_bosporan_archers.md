@@ -28,16 +28,16 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 23 | `███·······` 25% |
-|   · armour | 6 | `████······` 38% |
+| Charge bonus | 6 | `███·······` 25% |
+| Defence | 22 | `██········` 23% |
+|   · armour | 5 | `████······` 35% |
 |   · defence skill | 15 | `██········` 23% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,518 dn | `███████···` 71% |
-| Upkeep per turn | 615 dn | `█████·····` 46% |
+| Recruitment cost | 2,510 dn | `███████···` 71% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -47,7 +47,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 7 |
-| Charge bonus | 4 | 6 |
+| Charge bonus | 6 | 6 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -58,8 +58,8 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
-| Armour | 6 | — |
+| Total | 22 | — |
+| Armour | 5 | — |
 | Defence skill | 15 | — |
 | Shield | 2 | — |
 
@@ -79,7 +79,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.94 |
+| Collision mass per man (1.0 is normal) | 0.93 |
 | Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
 | Default ranks | 5 |
 

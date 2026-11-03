@@ -34,12 +34,12 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 | Defence | 15 | `█·········` 8% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,247 dn | `█·········` 9% |
-| Upkeep per turn | 456 dn | `██········` 17% |
+| Recruitment cost | 1,250 dn | `█·········` 9% |
+| Upkeep per turn | 460 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
 </div>

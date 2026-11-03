@@ -40,16 +40,16 @@ The establishment of municipia initiated a period of rapid economic growth and a
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 41 | `████████··` 76% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 41 | `████████··` 77% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,088 dn | `█████·····` 53% |
-| Upkeep per turn | 764 dn | `███████···` 74% |
+| Recruitment cost | 2,090 dn | `█████·····` 53% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -59,7 +59,7 @@ The establishment of municipia initiated a period of rapid economic growth and a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

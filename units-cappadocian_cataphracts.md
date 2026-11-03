@@ -27,27 +27,29 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 39 | `██████████` 99% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 33 | `██████████` 95% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 22 | `██████████` 99% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,061 dn | `█████████·` 86% |
-| Upkeep per turn | 1,232 dn | `██████████` 96% |
+| Recruitment cost | 2,930 dn | `████████··` 83% |
+| Upkeep per turn | 1,180 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 12 against 11.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 13 |
-| Charge bonus | 39 | 29 |
+| Attack | 11 | 12 |
+| Charge bonus | 33 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -56,8 +58,8 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | | Primary | Secondary |
 |---|---|---|
 | Total | 36 | — |
-| Armour | 20 | — |
-| Defence skill | 16 | — |
+| Armour | 22 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -66,7 +68,8 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -35,8 +35,8 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
@@ -44,8 +44,8 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,553 dn | `██········` 21% |
-| Upkeep per turn | 568 dn | `███·······` 33% |
+| Recruitment cost | 1,550 dn | `██········` 20% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 
 </div>

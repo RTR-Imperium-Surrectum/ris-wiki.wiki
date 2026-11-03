@@ -31,16 +31,16 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 23 | `████████··` 80% |
-| Defence | 27 | `███·······` 34% |
-|   · armour | 11 | `██████····` 64% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 26 | `███·······` 31% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,038 dn | `█████████·` 90% |
+| Upkeep per turn | 1,010 dn | `█████████·` 90% |
 
 </div>
 
@@ -49,7 +49,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 9 |
-| Charge bonus | 23 | 29 |
+| Charge bonus | 27 | 27 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -60,8 +60,8 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
-| Armour | 11 | — |
+| Total | 26 | — |
+| Armour | 10 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -71,7 +71,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -81,7 +81,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 3 |
+| Extra fatigue in hot climates | 2 |
 | Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
 | Default ranks | 5 |
 

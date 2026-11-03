@@ -37,17 +37,17 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 30 | `████······` 42% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 14 | `██········` 17% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,776 dn | `████······` 35% |
-| Upkeep per turn | 715 dn | `███████···` 68% |
+| Recruitment cost | 1,740 dn | `███·······` 34% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -57,7 +57,7 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 10 |
-| Charge bonus | 22 | 27 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -69,9 +69,9 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 31 | — |
 | Armour | 11 | — |
-| Defence skill | 14 | — |
+| Defence skill | 15 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

@@ -19,42 +19,40 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 43 | `████████··` 84% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 24 | `███████···` 68% |
+| Attack | 17 | `█████████·` 87% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 42 | `████████··` 83% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,021 dn | `████████··` 84% |
-| Upkeep per turn | 1,155 dn | `██████████` 95% |
+| Recruitment cost | 2,900 dn | `████████··` 82% |
+| Upkeep per turn | 1,110 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 17 against 15.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 17 |
-| Charge bonus | 31 | 31 |
+| Attack | 17 | 17 |
+| Charge bonus | 26 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | pilum_imperial | — |
 | Range | 40 | — |
 | Ammunition | 5 | — |
-| Properties | Armour-piercing (counts only half the target's armour) · thrown | — |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 14 | — |
+| Total | 42 | — |
+| Armour | 13 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
 
@@ -65,7 +63,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | -2 / -2 / -5 / -2 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / -5 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -89,7 +87,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

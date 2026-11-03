@@ -27,17 +27,17 @@ The hastati’s most famous explicit battle appearance is probably that in the b
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 16 | `███████···` 69% |
-| Defence | 37 | `██████····` 64% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,358 dn | `█·········` 11% |
-| Upkeep per turn | 497 dn | `██········` 20% |
+| Recruitment cost | 1,370 dn | `█·········` 12% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ The hastati’s most famous explicit battle appearance is probably that in the b
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 13 |
-| Charge bonus | 16 | 17 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

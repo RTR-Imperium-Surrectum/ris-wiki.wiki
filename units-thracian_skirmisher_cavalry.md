@@ -29,8 +29,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 13 | `████······` 41% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -38,8 +38,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,352 dn | `█·········` 11% |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Recruitment cost | 1,340 dn | `█·········` 11% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 15 | 15 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

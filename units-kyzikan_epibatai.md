@@ -31,11 +31,11 @@ Superior organisation, superior defences, and superior experience in naval siege
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 12 | `████······` 42% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 13 | `████······` 41% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -51,7 +51,7 @@ Superior organisation, superior defences, and superior experience in naval siege
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

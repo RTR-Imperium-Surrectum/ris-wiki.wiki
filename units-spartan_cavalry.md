@@ -18,7 +18,7 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 24 | `████████··` 81% |
+| Charge bonus | 21 | `███████···` 72% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -26,8 +26,8 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,491 dn | `██········` 16% |
-| Upkeep per turn | 600 dn | `████······` 41% |
+| Recruitment cost | 1,450 dn | `█·········` 14% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 10 |
-| Charge bonus | 24 | 19 |
+| Charge bonus | 21 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 

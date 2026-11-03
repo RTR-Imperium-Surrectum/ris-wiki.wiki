@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,486 dn | `██········` 16% |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Recruitment cost | 1,490 dn | `██········` 16% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -77,7 +77,7 @@
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu)
+[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians)
 
 Any faction holding one of the provinces below can field it.
 

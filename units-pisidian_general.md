@@ -1,14 +1,16 @@
-# Pisidian General
+# Pisidian General's Bodyguard
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_general_info.png" alt="Pisidian General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_general.png" alt="Pisidian General unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_general_info.png" alt="Pisidian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pisidian_general.png" alt="Pisidian General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
 
-These men are Pisidians in general
+This general has a bodyguard of loyal spear-armed cavalry to accompany him onto the field. Armed with spears, these men are shock cavalry, able to deliver a devastating charge attack; they are then well trained enough to fight effectively in continued hand-to-hand combat.
+
+Like all general's guards, this unit is best committed to the fight at the point of crisis, when the general's inspirational leadership and the combat power of his men can tip the balance.
 
 ## Stats
 
@@ -17,17 +19,17 @@ These men are Pisidians in general
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 15 | `████████··` 82% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,476 dn | `█████████·` 93% |
-| Upkeep per turn | 68 dn | `█·········` 1% |
+| Recruitment cost | 4,480 dn | `█████████·` 94% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +41,7 @@ These men are Pisidians in general
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 14 |
-| Charge bonus | 29 | 25 |
+| Charge bonus | 32 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +49,8 @@ These men are Pisidians in general
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 15 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -57,10 +59,11 @@ These men are Pisidians in general
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

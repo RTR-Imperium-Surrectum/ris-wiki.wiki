@@ -94,6 +94,7 @@
 | [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 1 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 1 |
 | [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 |
 | [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) | 1 |
 | [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia) | 1 |
 | [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) | 1 |
@@ -103,7 +104,6 @@
 | [Sotiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sotiates) | 1 |
 | [Taurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taurisci) | 1 |
 | [Tencteri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tencteri) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 |
 | [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi) | 1 |
 | [Vaccaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vaccaei) | 1 |
 | [Vindelici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vindelici) | 1 |
@@ -314,7 +314,7 @@
 | [Mykale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mykale) | 1 | [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) |
 | [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia) | 1 | [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) |
 | [Nigiria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Meridionalis) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) |
+| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) |
 | [Nikephoreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nikephoreia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Notia Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Bithynia) | 1 | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
 | [Notia Parthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Parthia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |

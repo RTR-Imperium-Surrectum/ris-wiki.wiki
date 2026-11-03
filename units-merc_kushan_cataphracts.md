@@ -19,16 +19,16 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 32 | `█████·····` 49% |
-|   · armour | 18 | `██████████` 97% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 43 | `██████████` 99% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 19 | `██████████` 98% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,637 dn | `██████████` 99% |
+| Upkeep per turn | 1,750 dn | `██████████` 99% |
 
 </div>
 
@@ -36,8 +36,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 11 |
-| Charge bonus | 31 | 41 |
+| Attack | 13 | 10 |
+| Charge bonus | 43 | 43 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -48,8 +48,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 32 | — |
-| Armour | 18 | — |
+| Total | 33 | — |
+| Armour | 19 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 
@@ -59,7 +59,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -2 / -8 / -2 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -31,16 +31,16 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 38% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 23 | `████████··` 76% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 610 dn | `█████·····` 45% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 
 </div>
 
@@ -49,7 +49,7 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 11 | 23 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

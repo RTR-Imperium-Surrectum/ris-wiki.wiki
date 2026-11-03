@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_general_info.png" alt="Kushite General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_general.png" alt="Kushite General's Bodyguard unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
+**Class:** light · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
 
@@ -19,17 +19,17 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 2 | `███·······` 25% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,216 dn | `█████████·` 93% |
-| Upkeep per turn | 64 dn | `█·········` 1% |
+| Recruitment cost | 4,030 dn | `█████████·` 92% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | — |
-| Charge bonus | 28 | — |
+| Charge bonus | 26 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 
@@ -47,9 +47,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 10 | — |
-| Defence skill | 22 | — |
+| Total | 32 | — |
+| Armour | 7 | — |
+| Defence skill | 23 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain
@@ -58,9 +58,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -68,7 +68,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
-| Extra fatigue in hot climates | 0 |
+| Extra fatigue in hot climates | -1 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
@@ -82,7 +82,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu)
+[Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) · [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

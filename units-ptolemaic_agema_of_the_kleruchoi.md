@@ -28,16 +28,16 @@ The size of the kleroi would have made the agema into one of the biggest propert
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 22 | `██████████` 99% |
-| Charge bonus | 6 | `███·······` 28% |
+| Charge bonus | 6 | `███·······` 25% |
 | Defence | 30 | `████······` 42% |
-|   · armour | 12 | `███████···` 69% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 15 | `██········` 23% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,373 dn | `██████····` 64% |
-| Upkeep per turn | 869 dn | `████████··` 83% |
+| Recruitment cost | 2,370 dn | `██████····` 64% |
+| Upkeep per turn | 870 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>

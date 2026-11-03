@@ -30,16 +30,16 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 1 | `█·········` 4% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 12 | `█·········` 9% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,373 dn | `█·········` 12% |
-| Upkeep per turn | 503 dn | `██········` 20% |
+| Recruitment cost | 1,370 dn | `█·········` 12% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 9 | 6 |
-| Charge bonus | 1 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

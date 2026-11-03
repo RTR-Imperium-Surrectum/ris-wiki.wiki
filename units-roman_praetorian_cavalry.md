@@ -19,17 +19,17 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,651 dn | `█████████·` 90% |
-| Upkeep per turn | 1,470 dn | `██████████` 98% |
+| Recruitment cost | 3,510 dn | `█████████·` 90% |
+| Upkeep per turn | 1,410 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -41,7 +41,7 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 15 |
-| Charge bonus | 33 | 27 |
+| Charge bonus | 29 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -60,7 +60,7 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -77,7 +77,7 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Very good stamina · Powerful charge
 
 
 ## Who can recruit it

@@ -42,8 +42,8 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,306 dn | `█·········` 10% |
-| Upkeep per turn | 478 dn | `██········` 19% |
+| Recruitment cost | 1,310 dn | `█·········` 10% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
 </div>

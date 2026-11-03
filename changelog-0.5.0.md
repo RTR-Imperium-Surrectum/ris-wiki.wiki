@@ -16,7 +16,7 @@
 - All new faction icons, campaign and battle map banners for the Seleucids, Armenians, [Arverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arverni), [Arevaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arevaci), etc., including a new varieties for the rebels.
 - New trait systems from RS2, VE, and other sources including: Roman Leadership, Roman Provincial Governors, Carthaginian Leadership, Barbarian Leadership, Hellenistic Dynasties and Satrapies, and Personality traits. In this mod, a character's ethnicity will contribute to religious growth and unrest.
 - Unit stats have been overhauled to make battles more enjoyable and tactical. All units have less morale and armour so they are more susceptible to morale shocks. Missile units have been improved to be more effective but need to attack on the flanks to deal significant damage. Some units have also had their costs adjusted in order to better reflect their capabilities and value.
-- The [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks) faction is no longer on the map, but it can appear during a revolt in a Greek region.
+- The Greek City States faction is no longer on the map, but it can appear during a revolt in a Greek region.
 - A challenging economic system, focused on farming early and trade later. This is a much more difficult system than vanilla, but not impossible by any means. We will expand upon these features in later versions of the mod.
 - Removed Roman named legions to be remastered and re-added in a future release.
 - Slight RIS-ification of the Vanilla UI, including a new main menu video in the spirit of Vanilla's.

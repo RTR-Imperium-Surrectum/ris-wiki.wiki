@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 22 | `████████··` 77% |
+| Charge bonus | 25 | `████████··` 80% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,084 dn | `█████·····` 52% |
-| Upkeep per turn | 839 dn | `████████··` 80% |
+| Recruitment cost | 2,020 dn | `█████·····` 51% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 22 | 29 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -73,7 +73,7 @@
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

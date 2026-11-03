@@ -128,7 +128,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus), only when you play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
+- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus), only when you play an [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 
 </details>
 

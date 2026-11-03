@@ -16,8 +16,8 @@ _Any campaign, whoever holds the Lycian cities, human or AI._
 
 - If one of the six Lycian cities rebels, and [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) has held 3 or more of the six at the end of more than 10 Seleucid turns in total (not necessarily in a row), the whole of Lycia revolts.
 - From turn 72 (253 BC), if one of the six cities rebels while 4 or more of the six were held, at the end of the last Seleucid turn, by factions other than the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) and Rhodes (rebels included), the whole of Lycia revolts.
-- If it has not yet happened and the Seleucid Empire still exists, the revolt fires at the end of the Seleucid Empire's turn in turn 102 (245 BC), whoever holds the cities.
-- From turn 152 (233 BC), if the Seleucid Empire is gone and the revolt has still not happened, any one of the six cities rebelling sets it off.
+- If it has not yet happened, the revolt fires at the end of the Seleucid Empire's turn in turn 102 (245 BC), or at the end of its first turn after that, whoever holds the cities.
+- From turn 152 (233 BC), if the revolt has still not happened (which means the Seleucid Empire has had no turn since turn 102 (245 BC)), any one of the six cities rebelling sets it off.
 
 ## What happens
 
@@ -40,7 +40,7 @@ _Any campaign, whoever holds the Lycian cities, human or AI._
 
 ## Playing as the rebels
 
-If you, the human player, held at least one of the six Lycian cities at the last check before the revolt (made at the end of each Seleucid turn), a message titled 'The [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) declares its independence!' appears at the end of the next Seleucid turn and offers to let you play as the Lycian League. If you accept, you switch to playing the Lycian League and a government building is placed in [Patara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patara), [Xanthos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Xanthos), [Tlos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tlos), [Limyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Limyra), [Myra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Myra) and [Telmessos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Telmessos). No offer is made if you held none of the six cities, or if the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) has no further turn.
+If you, the human player, held at least one of the six Lycian cities at the last check before the revolt (made at the end of each Seleucid turn), a message titled 'The [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) declares its independence!' appears at the end of the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid)'s next turn after the revolt and offers to let you play as the Lycian League. If you accept, you switch to playing the Lycian League and a government building is placed in every settlement it holds. If it holds no settlement at that moment, the switch is tried once more at the start of the next turn. Declining changes nothing. No offer is made if you held none of the six cities, or if the Seleucid Empire has no further turn.
 
 <details>
 <summary>The in-game message: The Lycian League declares its independence!</summary>

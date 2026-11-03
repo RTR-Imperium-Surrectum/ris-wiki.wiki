@@ -29,13 +29,13 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,319 dn | `█·········` 10% |
-| Upkeep per turn | 483 dn | `██········` 19% |
+| Recruitment cost | 1,320 dn | `█·········` 10% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
 
 </div>

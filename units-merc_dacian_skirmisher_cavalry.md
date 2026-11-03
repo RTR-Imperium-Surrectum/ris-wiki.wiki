@@ -19,8 +19,8 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 20 | `███████···` 74% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 23 | `████████··` 76% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -28,7 +28,7 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 617 dn | `█████·····` 47% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 8 |
-| Charge bonus | 20 | 26 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -60,7 +60,7 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

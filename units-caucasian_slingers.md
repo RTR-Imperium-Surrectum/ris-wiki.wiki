@@ -19,15 +19,15 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 17 | `█·········` 12% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,333 dn | `█·········` 11% |
-| Upkeep per turn | 488 dn | `██········` 20% |
+| Recruitment cost | 1,330 dn | `█·········` 11% |
+| Upkeep per turn | 490 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -23,17 +23,17 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 32 | `█████████·` 94% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 15 | `████████··` 82% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,912 dn | `██████████` 96% |
-| Upkeep per turn | 74 dn | `█·········` 4% |
+| Recruitment cost | 4,780 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -42,8 +42,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 13 |
-| Charge bonus | 32 | 27 |
+| Attack | 13 | 13 |
+| Charge bonus | 32 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -51,8 +51,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 15 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -61,10 +61,11 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

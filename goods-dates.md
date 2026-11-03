@@ -38,8 +38,8 @@
 | [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) | 2 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 1 |
 | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 1 |
 | [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 1 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 1 |
 | [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) | 1 |
 | [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) | 1 |
@@ -72,7 +72,7 @@
 | [Boreia Minaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Minaia) | 2 | [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) |
 | [Chattenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattenia) | 2 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) |
 | [Euesperidai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Euesperidai) | 2 | [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) |
-| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 2 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 2 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Garamantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia) | 2 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) |
 | [Machlya](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Machlya) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Maxya-Ausea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maxya-Ausea) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

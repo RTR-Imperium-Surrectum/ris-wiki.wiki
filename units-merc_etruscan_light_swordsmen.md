@@ -27,8 +27,8 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -36,7 +36,7 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Upkeep per turn | 531 dn | `██········` 24% |
+| Upkeep per turn | 530 dn | `██········` 24% |
 
 </div>
 

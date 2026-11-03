@@ -24,16 +24,16 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,554 dn | `██········` 21% |
-| Upkeep per turn | 569 dn | `███·······` 34% |
+| Recruitment cost | 1,550 dn | `██········` 20% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -43,7 +43,7 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 6 |
-| Charge bonus | 3 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

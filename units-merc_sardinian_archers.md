@@ -20,15 +20,15 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 6 | `███·······` 28% |
-| Defence | 34 | `██████····` 55% |
+| Charge bonus | 8 | `███·······` 27% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 536 dn | `███·······` 25% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 
 </div>
 
@@ -39,7 +39,7 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 10 |
-| Charge bonus | 6 | 8 |
+| Charge bonus | 8 | 8 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

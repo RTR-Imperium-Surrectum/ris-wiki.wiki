@@ -18,16 +18,16 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 40 | `███████···` 74% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 11,928 dn | `██████████` 100% |
-| Upkeep per turn | 156 dn | `█·········` 6% |
+| Recruitment cost | 6,170 dn | `██████████` 99% |
+| Upkeep per turn | 300 dn | `█·········` 8% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 19 |
-| Charge bonus | 22 | 27 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

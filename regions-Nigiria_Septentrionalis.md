@@ -8,9 +8,9 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis)**, held at the campaign start by [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
+**Its settlement is [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis)**, held at the campaign start by [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Fish ×2, Slave Trade ×2, Glass, Grain, Livestock
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Fish ×2, Slave Trade ×2, Glass, Grain, Livestock
 
 </div>
 
@@ -32,7 +32,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
 | Fertility | [**7** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Floodplains delta](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) |

@@ -20,16 +20,16 @@ The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 13 | `████······` 41% |
 | Defence | 43 | `████████··` 84% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,035 dn | `█████·····` 51% |
-| Upkeep per turn | 745 dn | `███████···` 72% |
+| Recruitment cost | 2,040 dn | `█████·····` 52% |
+| Upkeep per turn | 750 dn | `███████···` 72% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

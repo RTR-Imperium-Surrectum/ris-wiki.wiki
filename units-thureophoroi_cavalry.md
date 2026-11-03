@@ -19,17 +19,17 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 21 | `████████··` 76% |
-| Defence | 20 | `██········` 18% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 23 | `████████··` 76% |
+| Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 14 | `██········` 17% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,621 dn | `███·······` 25% |
-| Upkeep per turn | 653 dn | `█████·····` 53% |
+| Recruitment cost | 1,590 dn | `██········` 23% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 10 |
-| Charge bonus | 21 | 25 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -51,9 +51,9 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 20 | — |
+| Total | 21 | — |
 | Armour | 1 | — |
-| Defence skill | 14 | — |
+| Defence skill | 15 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

@@ -19,8 +19,8 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 20 | `███████···` 74% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -28,7 +28,7 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 801 dn | `████████··` 78% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 
 </div>
 
@@ -36,8 +36,8 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 10 |
-| Charge bonus | 20 | 27 |
+| Attack | 12 | 9 |
+| Charge bonus | 27 | 27 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -59,6 +59,7 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |

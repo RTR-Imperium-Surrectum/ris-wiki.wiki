@@ -5,7 +5,7 @@
 A homeland is the land a faction comes from. Every homeland does the same thing:
 
 - **Only the faction the homeland belongs to benefits, and only it can install the [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) government there.** Anyone else holding the region gets nothing from it.
-- **In your own homeland you cannot build** [Abandon Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation), [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Large Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint). It cannot be given a lesser government, made a colony, or given a local mint.
+- **In your own homeland you cannot build** [Liberate Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation), [Abandon Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-abandon), [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [Small Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Large Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-autonomous_mint). It cannot be given a lesser government, made a colony, or given a local mint.
 
 | Homeland | Faction | Regions |
 |---|---|---:|
@@ -100,7 +100,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Gerrhaean](#gerrhaean) | Gerrha | 3 |
 | [Getic](#getic) | Getae | 2 |
 | [Gortynian](#gortynian) | Gortyn | 1 |
-| [Gothonic](#gothonic) | Gauts | 3 |
+| [Gothonic](#gothonic) | Gothones | 3 |
 | [Hadhramite](#hadhramite) | Hadhramaut | 5 |
 | [Hasmonean](#hasmonean) | Hasmonean Kingdom | 1 |
 | [Helvetian](#helvetian) | Helvetii | 1 |
@@ -158,7 +158,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Milesian](#milesian) | Miletus | 1 |
 | [Minaean](#minaean) | Minaeans | 6 |
 | [Mossynoecian](#mossynoecian) | Mossynoeci | 1 |
-| [Musulamian](#musulamian) | Musulamii | 5 |
+| [Musulamian](#musulamian) | Gaetuli | 5 |
 | [Nabataean](#nabataean) | Nabataea | 2 |
 | [Nasamonian](#nasamonian) | Nasamones | 1 |
 | [Nervian](#nervian) | Nervii | 1 |
@@ -166,7 +166,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Odrysian](#odrysian) | Odrysian Kingdom | 6 |
 | [Olbian](#olbian) | Olbia | 1 |
 | [Ordovician](#ordovician) | Ordovices | 3 |
-| [Oretanian](#oretanian) | Oretani | 4 |
+| [Oretanian](#oretanian) | Oretani | 3 |
 | [Osismian](#osismian) | Osismii | 1 |
 | [Osrhoenian](#osrhoenian) | Osrhoene | 3 |
 | [Paionian](#paionian) | Paeonia | 5 |
@@ -213,7 +213,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Teuriscian](#teuriscian) | Teurisci | 2 |
 | [Thamudean](#thamudean) | Thamud | 1 |
 | [Thessalian](#thessalian) | Thessalian League | 4 |
-| [Timbuktuan](#timbuktuan) | Timbuktu | 1 |
+| [Timbuktuan](#timbuktuan) | Nigirians | 1 |
 | [Trapezountine](#trapezountine) | Trapezus | 1 |
 | [Treverian](#treverian) | Treveri | 2 |
 | [Triballian](#triballian) | Triballi | 2 |
@@ -688,7 +688,7 @@ Region: [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia)
 
 ## Gothonic
 
-The homeland of **Gauts**.
+The homeland of **Gothones**.
 Regions: [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) · [Insula Gutarum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Insula_Gutarum)
 
 ## Hadhramite
@@ -978,7 +978,7 @@ Region: [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia)
 
 ## Musulamian
 
-The homeland of **Musulamii**.
+The homeland of **Gaetuli**.
 Regions: [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Melanogaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Musulamia) · [Nicivia-Suburburia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nicivia-Suburburia)
 
 ## Nabataean
@@ -1019,7 +1019,7 @@ Regions: [Mona](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mona) · [Ordovici
 ## Oretanian
 
 The homeland of **Oretani**.
-Regions: [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Orientalis) · [Turdulia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Turdulia_Orientalis)
+Regions: [Oretania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oretania_Orientalis)
 
 ## Osismian
 
@@ -1252,7 +1252,7 @@ Regions: [Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis
 
 ## Timbuktuan
 
-The homeland of **Timbuktu**.
+The homeland of **Nigirians**.
 Region: [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis)
 
 ## Trapezountine

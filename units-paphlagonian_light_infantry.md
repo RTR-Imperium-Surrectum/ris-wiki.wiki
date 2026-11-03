@@ -27,17 +27,17 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 48% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 20 | `█████·····` 47% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 1,193 dn | `█·········` 7% |
-| Upkeep per turn | 437 dn | `██········` 16% |
+| Recruitment cost | 1,190 dn | `█·········` 7% |
+| Upkeep per turn | 440 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 </div>

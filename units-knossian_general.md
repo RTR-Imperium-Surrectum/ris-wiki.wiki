@@ -21,17 +21,17 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 25 | `████████··` 82% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,753 dn | `██████████` 95% |
-| Upkeep per turn | 72 dn | `█·········` 3% |
+| Recruitment cost | 4,660 dn | `██████████` 95% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -43,21 +43,21 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 25 | 29 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Used just before charging into combat · thrown | — |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 14 | — |
-| Defence skill | 18 | — |
+| Total | 38 | — |
+| Armour | 13 | — |
+| Defence skill | 20 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -66,9 +66,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -83,7 +83,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 </details>
 
 
-**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

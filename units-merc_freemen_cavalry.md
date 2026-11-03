@@ -20,15 +20,15 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 45% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 795 dn | `████████··` 77% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 
 </div>
 
@@ -36,8 +36,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 10 |
-| Charge bonus | 24 | 31 |
+| Attack | 16 | 11 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -61,7 +61,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +7 · chariot +7 · camel +7 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -76,9 +76,6 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Default ranks | 5 |
 
 </details>
-
-
-**In battle:** Can form Cantabrian circle
 
 
 ## Where to hire it

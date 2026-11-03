@@ -10,7 +10,7 @@
 
 **Its settlement is [Beleia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Beleia)**, held at the campaign start by [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
-**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 90%, [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 10% · **Trade goods:** Iron ×2, Sheep
+**People:** [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 90%, [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 10% · **Trade goods:** Iron ×2, Salt ×2, Sheep
 
 </div>
 
@@ -21,6 +21,7 @@
 | | Trade good | Amount |
 |:-:|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="48"> | [**Sheep**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
@@ -44,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) |
 
 </details>
 

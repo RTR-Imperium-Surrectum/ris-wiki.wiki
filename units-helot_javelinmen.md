@@ -17,7 +17,7 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
+| Attack | 10 | `██········` 20% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
@@ -26,8 +26,8 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 807 dn | `█·········` 1% |
-| Upkeep per turn | 295 dn | `█·········` 8% |
+| Recruitment cost | 810 dn | `█·········` 1% |
+| Upkeep per turn | 300 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>

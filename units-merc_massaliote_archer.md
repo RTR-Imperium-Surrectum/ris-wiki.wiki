@@ -20,16 +20,16 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 15 | `██········` 23% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,262 dn | `██████····` 59% |
-| Upkeep per turn | 552 dn | `███·······` 29% |
+| Recruitment cost | 2,260 dn | `██████····` 59% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 3 |  |
 
 </div>

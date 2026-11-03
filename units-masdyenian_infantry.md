@@ -27,17 +27,17 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 40 | `███████···` 74% |
-|   · armour | 11 | `██████····` 64% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 27 | `████████··` 84% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,939 dn | `█████·····` 47% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Recruitment cost | 1,910 dn | `█████·····` 46% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -47,7 +47,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 11 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,8 +59,8 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 40 | — |
-| Armour | 11 | — |
+| Total | 39 | — |
+| Armour | 10 | — |
 | Defence skill | 27 | — |
 | Shield | 2 | — |
 
@@ -80,7 +80,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.03 |
+| Collision mass per man (1.0 is normal) | 1.01 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

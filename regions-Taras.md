@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Italiote](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#italiote), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Germanica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanica-early), [Tarentine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#tarentine) |
+| Recruitment zones | [Italiote](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#italiote), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Tarentine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#tarentine) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan), [Deuteroi](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#deuteroi), [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
 | Cultural homeland | [Tarentine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#tarentine) |
 

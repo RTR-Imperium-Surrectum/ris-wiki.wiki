@@ -31,27 +31,29 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 42 | `██████████` 100% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 20 | `██████████` 99% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 42 | `██████████` 99% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 22 | `██████████` 99% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,824 dn | `██████████` 99% |
-| Upkeep per turn | 88 dn | `█·········` 5% |
+| Recruitment cost | 5,820 dn | `██████████` 99% |
+| Upkeep per turn | 90 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 42 | 32 |
+| Attack | 13 | 14 |
+| Charge bonus | 42 | 30 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,8 +61,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 20 | — |
+| Total | 43 | — |
+| Armour | 22 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -70,9 +72,10 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

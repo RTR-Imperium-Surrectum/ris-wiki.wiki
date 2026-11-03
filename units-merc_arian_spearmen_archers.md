@@ -19,16 +19,16 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 564 dn | `███·······` 32% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 
 </div>
 

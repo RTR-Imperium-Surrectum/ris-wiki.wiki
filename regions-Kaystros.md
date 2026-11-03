@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Lydian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lydian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Lydian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lydian), [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) |
 
 </details>
 

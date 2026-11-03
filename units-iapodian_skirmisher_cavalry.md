@@ -25,8 +25,8 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 13 | `████······` 41% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -34,8 +34,8 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,246 dn | `█·········` 9% |
-| Upkeep per turn | 502 dn | `██········` 20% |
+| Recruitment cost | 1,240 dn | `█·········` 8% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -45,7 +45,7 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 4 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

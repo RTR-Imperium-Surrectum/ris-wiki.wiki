@@ -28,16 +28,16 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 36 | `██████····` 61% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,986 dn | `████████··` 83% |
-| Upkeep per turn | 729 dn | `███████···` 70% |
+| Recruitment cost | 2,990 dn | `████████··` 84% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 10 |
-| Charge bonus | 10 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |

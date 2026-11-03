@@ -18,16 +18,16 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 34 | `██████····` 55% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,741 dn | `███·······` 34% |
-| Upkeep per turn | 637 dn | `█████·····` 50% |
+| Recruitment cost | 1,740 dn | `███·······` 34% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 10 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

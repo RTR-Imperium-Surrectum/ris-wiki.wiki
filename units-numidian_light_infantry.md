@@ -18,16 +18,16 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 7 | `███·······` 29% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,608 dn | `██········` 24% |
-| Upkeep per turn | 589 dn | `████······` 38% |
+| Recruitment cost | 1,610 dn | `██········` 24% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -84,7 +84,7 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

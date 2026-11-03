@@ -6,7 +6,7 @@ A trade good is a resource placed on the campaign map at a fixed spot. Whoever h
 region around it has it, and it does three things: it is worth trade income, it may let the
 settlement build something, and it may let the region raise troops nobody else can.
 
-RIS has **42** of them, on 5,550 sites; between them they reach **every one of the 1,307 regions**, because one of them is on all of them.
+RIS has **42** of them, on 5,552 sites; between them they reach **every one of the 1,307 regions**, because one of them is on all of them.
 
 [Slaves](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slaves) is needed by no building or unit.
 
@@ -33,8 +33,8 @@ is the amounts on those sites added up.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.png" alt="" width="24"> | [Grain](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | traded | 2 | 1 | 249 | 410 | 7 | 38 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [Grapes](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-wine) | traded | 3 | 2 | 173 | 314 | 4 | 17 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/hemp.png" alt="" width="24"> | [Hemp](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-hemp) | traded | 2 | 1 | 74 | 120 | 3 | 26 | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) | traded | 2 | 1 | 116 | 192 | 4 | 26 | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | traded | 3 | 2 | 137 | 272 | 5 | 31 | 98 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [Honey](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-honey) | traded | 2 | 1 | 117 | 193 | 4 | 26 | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [Horses](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | traded | 3 | 2 | 137 | 272 | 5 | 31 | 97 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/incense.png" alt="" width="24"> | [Incense](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-incense) | traded | 5 | 3 | 38 | 83 | 4 | — | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [Iron](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron) | mined | 3 | 1 | 137 | 224 | 9 | 19 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [Lead](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead) | mined | 3 | 1 | 63 | 102 | 6 | 12 | — |
@@ -46,8 +46,8 @@ is the amounts on those sites added up.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pitch.png" alt="" width="24"> | [Pitch, Bitumen & Tars](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) | traded | 2 | 1 | 85 | 142 | 3 | 17 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pottery.png" alt="" width="24"> | [Pottery](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pottery) | traded | 2 | 1 | 126 | 213 | 3 | — | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/purple_dye.png" alt="" width="24"> | [Purple Dye](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-purple_dye) | traded | 5 | 3 | 34 | 50 | 4 | 6 | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | traded | 4 | 2 | 157 | 289 | 4 | 29 | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [Sheep](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | traded | 2 | 1 | 251 | 456 | 3 | 34 | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="24"> | [Salt](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | traded | 4 | 2 | 159 | 292 | 4 | 29 | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/sheep.png" alt="" width="24"> | [Sheep](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-sheep) | traded | 2 | 1 | 250 | 455 | 3 | 34 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [Silk](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silk) | traded | 5 | 3 | 78 | 124 | 4 | — | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [Silver](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) | mined | 5 | 3 | 90 | 132 | 6 | 23 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [Slave Trade](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-slave_trade) | traded | 4 | 2 | 100 | 135 | 3 | 36 | — |

@@ -22,14 +22,14 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Attack | 19 | `█████████·` 92% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 27 | `███·······` 34% |
-|   · armour | 12 | `███████···` 69% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 12 | `█·········` 9% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,876 dn | `████······` 43% |
-| Upkeep per turn | 687 dn | `██████····` 63% |
+| Recruitment cost | 1,880 dn | `████······` 43% |
+| Upkeep per turn | 690 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
 
 </div>

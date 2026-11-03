@@ -46,7 +46,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Chersonesian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chersonesian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Chersonesian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chersonesian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Cultural homeland | [Chersonesian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#chersonesian) |
 
 </details>

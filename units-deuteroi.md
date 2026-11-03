@@ -28,8 +28,8 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Morale | 9 | `███·······` 26% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,652 dn | `███·······` 28% |
-| Upkeep per turn | 605 dn | `████······` 43% |
+| Recruitment cost | 1,650 dn | `███·······` 27% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -27,17 +27,17 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 19 | `███████···` 73% |
-| Defence | 31 | `█████·····` 45% |
-|   · armour | 12 | `███████···` 69% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 31 | `████······` 44% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,522 dn | `██········` 18% |
-| Upkeep per turn | 613 dn | `█████·····` 46% |
+| Recruitment cost | 1,500 dn | `██········` 17% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | — |
-| Charge bonus | 19 | — |
+| Charge bonus | 17 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
 
@@ -66,7 +66,7 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

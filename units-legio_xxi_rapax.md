@@ -18,16 +18,16 @@ This legion, whose name means 'Predator', was probably founded after 31BC by Emp
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 51 | `██████████` 95% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 50 | `██████████` 95% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,908 dn | `████······` 44% |
-| Upkeep per turn | 698 dn | `███████···` 65% |
+| Recruitment cost | 1,880 dn | `████······` 43% |
+| Upkeep per turn | 690 dn | `██████····` 64% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ This legion, whose name means 'Predator', was probably founded after 31BC by Emp
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 10 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |
@@ -49,8 +49,8 @@ This legion, whose name means 'Predator', was probably founded after 31BC by Emp
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 51 | — |
-| Armour | 16 | — |
+| Total | 50 | — |
+| Armour | 15 | — |
 | Defence skill | 28 | — |
 | Shield | 7 | — |
 

@@ -63,6 +63,7 @@
 | [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) | 1 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 1 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 |
 | [Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paphlagonia) | 1 |
 | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | 1 |
 | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) | 1 |
@@ -70,7 +71,6 @@
 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) | 1 |
 | [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | 1 |
 | [Sotiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sotiates) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 |
 | [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri) | 1 |
 | [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes) | 1 |
 | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | 1 |
@@ -101,7 +101,7 @@
 | [Legaia-Gelaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Legaia-Gelaia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Lepqi Adir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lepqi_Adir) | 2 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Nasamonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nasamonia) | 2 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) |
-| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 2 | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) |
+| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 2 | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) |
 | [Notia Elisaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Elisaria) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Oponis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oponis) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Pamphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pamphylia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |

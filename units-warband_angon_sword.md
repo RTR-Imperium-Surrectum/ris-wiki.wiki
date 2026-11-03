@@ -20,16 +20,16 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 43 | `████████··` 84% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,378 dn | `██████····` 64% |
-| Upkeep per turn | 827 dn | `████████··` 80% |
+| Recruitment cost | 2,410 dn | `███████···` 66% |
+| Upkeep per turn | 840 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 17 |
-| Charge bonus | 15 | 22 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | pilum_imperial | — |
@@ -86,7 +86,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

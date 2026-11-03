@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#libyan), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#libyan) |
 
 </details>
 

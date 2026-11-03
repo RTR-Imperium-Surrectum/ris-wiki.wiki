@@ -30,16 +30,16 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 16 | `███·······` 28% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,107 dn | `█████·····` 54% |
-| Upkeep per turn | 848 dn | `████████··` 82% |
+| Recruitment cost | 2,040 dn | `█████·····` 52% |
+| Upkeep per turn | 820 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 8 |
-| Charge bonus | 27 | 24 |
+| Charge bonus | 24 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Properties | — | Armour-piercing (counts only half the target's armour) |
@@ -59,8 +59,8 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 | | Primary | Secondary |
 |---|---|---|
 | Total | 34 | — |
-| Armour | 13 | — |
-| Defence skill | 16 | — |
+| Armour | 12 | — |
+| Defence skill | 17 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -69,7 +69,7 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -17,29 +17,29 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 41 | `██████████` 100% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 19 | `██████████` 99% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 35 | `██████████` 97% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 20 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,309 dn | `█████████·` 88% |
-| Upkeep per turn | 1,332 dn | `██████████` 97% |
+| Recruitment cost | 3,070 dn | `█████████·` 86% |
+| Upkeep per turn | 1,240 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 16 against 15.
+> Its **secondary** attack is the stronger one: 15 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 16 |
-| Charge bonus | 41 | 32 |
+| Attack | 13 | 15 |
+| Charge bonus | 35 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,9 +47,9 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 19 | — |
-| Defence skill | 18 | — |
+| Total | 36 | — |
+| Armour | 20 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,8 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -2 / -8 / -2 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

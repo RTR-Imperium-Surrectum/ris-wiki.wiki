@@ -32,16 +32,16 @@ There have also been attempts to connect the infantry types of the manipular bat
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 37% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 808 dn | `█·········` 1% |
-| Upkeep per turn | 296 dn | `█·········` 8% |
+| Recruitment cost | 810 dn | `█·········` 1% |
+| Upkeep per turn | 300 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
 
 </div>

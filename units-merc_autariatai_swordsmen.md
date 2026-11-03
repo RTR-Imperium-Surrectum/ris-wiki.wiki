@@ -29,16 +29,16 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 14 | `██████····` 60% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 14 | `█████·····` 51% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 587 dn | `████······` 37% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 
 </div>
 

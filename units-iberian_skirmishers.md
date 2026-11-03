@@ -18,16 +18,16 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,032 dn | `█·········` 5% |
-| Upkeep per turn | 378 dn | `█·········` 13% |
+| Recruitment cost | 1,030 dn | `█·········` 5% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>

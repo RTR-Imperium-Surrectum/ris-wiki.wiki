@@ -6,6 +6,8 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1)
+
 ## Description
 
 The bows of Artemis are ready to defend the Greek cities of the Kimmerian Bosporos. While the Hellenes have already used composite bows for centuries, the Bosporans have taken a lesson or two from the Scythians to improve their archery. Aside from gorytos and bow, these soldiers carry small round pelte shields and curved machaira swords into battle, allowing them to fend off lightly equipped infantry in melee. Shiny bronze greaves protect their legs, and some have cladded themselves in the ever-reliable linothorakes, cuirasses made out of layers of clothes. Underneath, they are wearing typically Greek chitones with long sleeves, and chlamydes. Helmets round off their panoply: (crested or plumed) Chalcidian and pilos types are preferred, with some being made of iron to better resist blows against the head and deflect enemy missiles. All in all, these well-trained warriors are impressively armed archers, who are an asset to any Bosporan commander.
@@ -26,16 +28,16 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 23 | `███·······` 25% |
-|   · armour | 6 | `████······` 38% |
+| Charge bonus | 6 | `███·······` 25% |
+| Defence | 22 | `██········` 23% |
+|   · armour | 5 | `████······` 35% |
 |   · defence skill | 15 | `██········` 23% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,679 dn | `███·······` 31% |
-| Upkeep per turn | 615 dn | `█████·····` 46% |
+| Recruitment cost | 1,670 dn | `███·······` 29% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -45,7 +47,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 7 |
-| Charge bonus | 4 | 6 |
+| Charge bonus | 6 | 6 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -56,8 +58,8 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
-| Armour | 6 | — |
+| Total | 22 | — |
+| Armour | 5 | — |
 | Defence skill | 15 | — |
 | Shield | 2 | — |
 
@@ -77,7 +79,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.94 |
+| Collision mass per man (1.0 is normal) | 0.93 |
 | Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
 | Default ranks | 5 |
 
@@ -100,11 +102,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Bosporan Thureos Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_1) · [Bosporan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#bosporan) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

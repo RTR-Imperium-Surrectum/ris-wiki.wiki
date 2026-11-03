@@ -27,17 +27,17 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 32 | `█████████·` 94% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 16 | `█████████·` 90% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,989 dn | `████████··` 83% |
-| Upkeep per turn | 1,203 dn | `██████████` 96% |
+| Recruitment cost | 2,950 dn | `████████··` 83% |
+| Upkeep per turn | 1,190 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 32 | 27 |
+| Charge bonus | 32 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +57,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 16 | — |
+| Total | 36 | — |
+| Armour | 15 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -68,6 +68,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
@@ -83,6 +84,9 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Powerful charge
 
 
 ## Who can recruit it

@@ -16,15 +16,15 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 9 | `███·······` 33% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 25 | `███████···` 74% |
+| Charge bonus | 11 | `███·······` 34% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 693 dn | `██████····` 64% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 
 </div>
 
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 9 | 11 |
+| Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -45,8 +45,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 9 | — |
+| Total | 38 | — |
+| Armour | 8 | — |
 | Defence skill | 25 | — |
 | Shield | 5 | — |
 
@@ -66,7 +66,7 @@
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.12 |
+| Collision mass per man (1.0 is normal) | 1.11 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

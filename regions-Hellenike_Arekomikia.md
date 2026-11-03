@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Massaliote](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#massaliote), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Alaudae early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alaudae-early) |
+| Recruitment zones | [Massaliote](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#massaliote), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Specialty recruitment | [Euzonoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
 | Cultural homeland | [Massaliote](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#massaliote) |
 

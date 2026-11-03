@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**, held at the campaign start by [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)), **their capital**.
+**Its settlement is [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**, held at the campaign start by [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
 **People:** [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Horses ×3, Livestock ×2, Wild Animals
 

@@ -34,8 +34,8 @@ Finally, it is worth addressing the equipment used by Greek archers. Powerful co
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,082 dn | `█·········` 6% |
-| Upkeep per turn | 396 dn | `█·········` 14% |
+| Recruitment cost | 1,080 dn | `█·········` 6% |
+| Upkeep per turn | 400 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 </div>

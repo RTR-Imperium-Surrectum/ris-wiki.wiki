@@ -20,7 +20,7 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 16 | `███████···` 69% |
+| Charge bonus | 16 | `██████····` 63% |
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 33 | `██████████` 97% |
@@ -28,7 +28,7 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,076 dn | `█████·····` 52% |
+| Recruitment cost | 2,080 dn | `█████·····` 53% |
 | Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 

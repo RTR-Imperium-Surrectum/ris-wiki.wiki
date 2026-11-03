@@ -55,6 +55,7 @@
 | [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) | 1 |
 | [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) | 1 |
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Getae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-getae) | 1 |
 | [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | 1 |
@@ -73,7 +74,6 @@
 | [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi) | 1 |
 | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | 1 |
 | [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 1 |
 | [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) | 1 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 1 |
 | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | 1 |
@@ -81,9 +81,9 @@
 | [Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians) | 1 |
 | [Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) | 1 |
 | [Seleucid Dynasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 1 |
+| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | 1 |
 | [Sequani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sequani) | 1 |
 | [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | 1 |
-| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | 1 |
 | [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | 1 |
 | [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri) | 1 |
 | [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi) | 1 |
@@ -180,7 +180,7 @@
 | [Polyrhen](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Polyrhen) | 2 | [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) |
 | [Predavensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Predavensia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Salda](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Salda) | 2 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
-| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 2 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) |
+| [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) | 2 | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) |
 | [Sequania Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sequania_Orientalis) | 2 | [Sequani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sequani) |
 | [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene) | 2 | [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) |
 | [Soanaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Soanaia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
@@ -217,7 +217,7 @@
 | [Erythra Thalassa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erythra_Thalassa) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Etennia-Kotennia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Etennia-Kotennia) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Eudosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eudosia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 1 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 1 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) | 1 | [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) |
 | [Hesperos Arabia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Arabia) | 1 | [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) |
 | [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia) | 1 | [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi) |

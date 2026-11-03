@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata)**, held at the campaign start by [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
+**Its settlement is [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata)**, held at the campaign start by [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **People:** [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Livestock ×2, Wild Animals ×2, Timber
 

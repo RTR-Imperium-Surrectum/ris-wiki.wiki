@@ -99,7 +99,7 @@ The straight-line simplicity of these roads hides the genius that has gone into 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- You play an [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
 - Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**

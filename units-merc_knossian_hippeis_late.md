@@ -39,16 +39,16 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 35 | `██████████` 96% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 33 | `██████████` 95% |
 | Defence | 32 | `█████·····` 49% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 19 | `████······` 44% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,071 dn | `█████████·` 92% |
+| Upkeep per turn | 1,030 dn | `█████████·` 91% |
 
 </div>
 
@@ -56,8 +56,8 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 12 |
-| Charge bonus | 35 | 29 |
+| Attack | 12 | 12 |
+| Charge bonus | 33 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -76,6 +76,7 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |

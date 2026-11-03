@@ -30,16 +30,16 @@ Despite their long military service as allies of Rome, like other Italic allies,
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 30 | `█████████·` 91% |
+| Charge bonus | 26 | `████████··` 82% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,711 dn | `█████████·` 90% |
-| Upkeep per turn | 996 dn | `█████████·` 87% |
+| Recruitment cost | 3,590 dn | `█████████·` 90% |
+| Upkeep per turn | 960 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ Despite their long military service as allies of Rome, like other Italic allies,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 30 | 24 |
+| Charge bonus | 26 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -68,7 +68,7 @@ Despite their long military service as allies of Rome, like other Italic allies,
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

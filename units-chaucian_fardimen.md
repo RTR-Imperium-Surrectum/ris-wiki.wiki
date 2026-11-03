@@ -18,16 +18,16 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 10 | `████······` 35% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,632 dn | `███·······` 26% |
-| Upkeep per turn | 567 dn | `███·······` 32% |
+| Recruitment cost | 1,630 dn | `███·······` 26% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>

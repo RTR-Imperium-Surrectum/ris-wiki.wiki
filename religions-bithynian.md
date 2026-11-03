@@ -46,7 +46,7 @@ In **2** regions its people live but do not hold the belief: [Astia](/RTR-Imperi
 
 ## Who follows it
 
-**1** of the 239 factions hold this as their state belief. Between them they hold **2** settlements at the campaign start.
+**1** of the 234 factions hold this as their state belief. Between them they hold **2** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|

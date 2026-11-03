@@ -25,17 +25,17 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 38% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 12 | `████······` 37% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,628 dn | `███·······` 26% |
-| Upkeep per turn | 596 dn | `████······` 40% |
+| Recruitment cost | 1,630 dn | `███·······` 26% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -45,7 +45,7 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 9 |
-| Charge bonus | 11 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

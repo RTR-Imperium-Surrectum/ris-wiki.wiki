@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Sabellian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sabellian), [Hispana early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
+| Recruitment zones | [Sabellian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sabellian) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
 
 </details>

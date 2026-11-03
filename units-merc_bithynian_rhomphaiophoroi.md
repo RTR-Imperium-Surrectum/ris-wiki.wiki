@@ -25,17 +25,17 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 38% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 23 | `████████··` 76% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,499 dn | `███████···` 70% |
-| Upkeep per turn | 610 dn | `█████·····` 45% |
+| Recruitment cost | 2,500 dn | `███████···` 71% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -45,7 +45,7 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 11 |
-| Charge bonus | 11 | 23 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

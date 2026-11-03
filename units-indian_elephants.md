@@ -32,7 +32,7 @@ The serpent for a hand."
 |---|---:|---|
 | Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 3% |
-| Charge bonus | 0 | `█·········` 0% |
+| Charge bonus | 1 | `█·········` 4% |
 | Defence | 10 | `█·········` 1% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 1 | `█·········` 0% |
@@ -40,8 +40,8 @@ The serpent for a hand."
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 4,579 dn | `█████████·` 94% |
-| Upkeep per turn | 1,676 dn | `██████████` 99% |
+| Recruitment cost | 4,580 dn | `█████████·` 94% |
+| Upkeep per turn | 1,680 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -53,7 +53,7 @@ The serpent for a hand."
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 6 | 15 |
-| Charge bonus | 0 | 1 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |
@@ -67,7 +67,7 @@ The serpent for a hand."
 |---|---|---|
 | Total | 10 | — |
 | Armour | 9 | 13 |
-| Defence skill | 1 | 38 |
+| Defence skill | 1 | 37 |
 | Shield | 0 | — |
 
 ### Condition and terrain

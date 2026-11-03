@@ -25,7 +25,7 @@
    - Egypt gets Halicarnassus
    - [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) gets [Leptis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Leptis) and [Tingi](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tingi)
    - All other factions are reduced to their historical starting points, and had starting armies nerfed to keep costs balanced
-   - [Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls) represent: [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui), [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae), [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) & [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians)
+   - Gauls represent: [Aedui](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aedui), [Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae), [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) & [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians)
 
 5. Adjusted culture/faction ownerships of settlements, regions and rebels for more accuracy and immersion
 

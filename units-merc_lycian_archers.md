@@ -44,7 +44,7 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 478 dn | `██········` 19% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 
 </div>
 

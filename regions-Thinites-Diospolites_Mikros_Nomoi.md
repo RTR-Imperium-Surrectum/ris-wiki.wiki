@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Cultural homeland | [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#macedonian) |
 
 </details>

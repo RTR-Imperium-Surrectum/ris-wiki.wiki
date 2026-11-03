@@ -23,17 +23,17 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 5 | `███·······` 26% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 5 | `██········` 22% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,568 dn | `██········` 22% |
-| Upkeep per turn | 545 dn | `███·······` 28% |
+| Recruitment cost | 1,570 dn | `██········` 22% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

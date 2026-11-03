@@ -27,8 +27,8 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -36,7 +36,7 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 375 dn | `█·········` 12% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 
 </div>
 

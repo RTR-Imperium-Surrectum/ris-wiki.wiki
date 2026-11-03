@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#egyptian), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#egyptian) |
 | Cultural homeland | [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#egyptian) |
 
 </details>

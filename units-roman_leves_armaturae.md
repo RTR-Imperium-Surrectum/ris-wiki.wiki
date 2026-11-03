@@ -15,17 +15,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 4 | `██········` 21% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 887 dn | `█·········` 3% |
-| Upkeep per turn | 325 dn | `█·········` 10% |
+| Recruitment cost | 950 dn | `█·········` 4% |
+| Upkeep per turn | 350 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -35,7 +35,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 5 |
-| Charge bonus | 4 | 5 |
+| Charge bonus | 5 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | velite_javelin | — |

@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Syrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#syrian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Syrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#syrian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 
 </details>
 

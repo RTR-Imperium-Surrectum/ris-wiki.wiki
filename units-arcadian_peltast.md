@@ -30,16 +30,16 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 14 | `██········` 17% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,062 dn | `█·········` 5% |
-| Upkeep per turn | 389 dn | `█·········` 14% |
+| Recruitment cost | 1,060 dn | `█·········` 5% |
+| Upkeep per turn | 390 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 7 |
-| Charge bonus | 2 | 4 |
+| Charge bonus | 4 | 4 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

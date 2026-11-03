@@ -21,12 +21,12 @@ A mob of people angry at the incompetence of the powers that be, and seeking to 
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 6 | `█·········` 0% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 5 | `█·········` 0% |
+|   · defence skill | 5 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 2 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 460,594 dn | `██████████` 100% |
+| Recruitment cost | 460,590 dn | `██████████` 100% |
 | Upkeep per turn | 0 dn | `█·········` 0% |
 | Turns to recruit | 16 |  |
 

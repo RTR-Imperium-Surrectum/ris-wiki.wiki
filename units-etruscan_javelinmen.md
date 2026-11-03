@@ -29,17 +29,17 @@ Archaeological finds reveal further information about Etruscan skirmishers: a th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
+| Attack | 10 | `██········` 20% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 10 | `█·········` 5% |
-|   · shield | 1 | `██········` 24% |
+|   · shield | 1 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 736 dn | `█·········` 1% |
-| Upkeep per turn | 269 dn | `█·········` 7% |
+| Recruitment cost | 740 dn | `█·········` 0% |
+| Upkeep per turn | 270 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
 
 </div>

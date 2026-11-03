@@ -17,17 +17,17 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 26 | `████████··` 78% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,039 dn | `█████████·` 85% |
-| Upkeep per turn | 1,162 dn | `██████████` 95% |
+| Recruitment cost | 2,920 dn | `████████··` 83% |
+| Upkeep per turn | 1,120 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,20 +37,20 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 12 |
-| Charge bonus | 29 | 35 |
+| Charge bonus | 31 | 31 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Used just before charging into combat · thrown | — |
+| Properties | Thrown | — |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 44 | — |
-| Armour | 15 | — |
+| Total | 43 | — |
+| Armour | 14 | — |
 | Defence skill | 26 | — |
 | Shield | 3 | — |
 
@@ -60,7 +60,7 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -77,7 +77,7 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

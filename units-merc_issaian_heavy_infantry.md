@@ -30,15 +30,15 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 45 | `█████████·` 87% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 45 | `█████████·` 88% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 847 dn | `████████··` 82% |
+| Upkeep per turn | 850 dn | `████████··` 82% |
 
 </div>
 
@@ -47,7 +47,7 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 12 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

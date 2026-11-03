@@ -24,16 +24,16 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 7 | `███·······` 29% |
-| Defence | 40 | `███████···` 74% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,636 dn | `███·······` 26% |
-| Upkeep per turn | 599 dn | `████······` 40% |
+| Recruitment cost | 1,640 dn | `███·······` 26% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -43,7 +43,7 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

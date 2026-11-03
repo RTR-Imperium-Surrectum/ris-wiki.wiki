@@ -25,17 +25,17 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 37 | `██████····` 64% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,373 dn | `█·········` 12% |
-| Upkeep per turn | 503 dn | `██········` 20% |
+| Recruitment cost | 1,390 dn | `█·········` 12% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -45,7 +45,7 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 11 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

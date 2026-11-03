@@ -18,16 +18,16 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 45% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,078 dn | `█████·····` 52% |
-| Upkeep per turn | 795 dn | `████████··` 77% |
+| Recruitment cost | 2,000 dn | `█████·····` 50% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -36,8 +36,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 10 |
-| Charge bonus | 24 | 31 |
+| Attack | 16 | 11 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -61,7 +61,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +7 · chariot +7 · camel +7 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -78,14 +78,11 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 </details>
 
 
-**In battle:** Can form Cantabrian circle
-
-
 ## Who can recruit it
 
 A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 Any faction holding one of the provinces below can field it.
 

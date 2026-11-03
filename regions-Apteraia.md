@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Cretan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cretan), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Cretan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cretan), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 
 </details>
 

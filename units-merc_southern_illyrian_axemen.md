@@ -27,16 +27,16 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 21 | `███████···` 72% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 615 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 46% |
 
 </div>
 
@@ -45,7 +45,7 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 9 |
-| Charge bonus | 13 | 21 |
+| Charge bonus | 21 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

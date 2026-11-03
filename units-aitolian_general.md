@@ -28,16 +28,16 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 25 | `████████··` 82% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 23 | `███████···` 65% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,689 dn | `██████████` 95% |
-| Upkeep per turn | 71 dn | `█·········` 2% |
+| Recruitment cost | 4,570 dn | `█████████·` 94% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -47,7 +47,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 25 | 29 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -60,8 +60,8 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | | Primary | Secondary |
 |---|---|---|
 | Total | 36 | — |
-| Armour | 13 | — |
-| Defence skill | 23 | — |
+| Armour | 12 | — |
+| Defence skill | 24 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,9 +70,9 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

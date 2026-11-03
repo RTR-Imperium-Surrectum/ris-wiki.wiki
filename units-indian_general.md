@@ -19,17 +19,17 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 21 | `█████·····` 54% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 9 | `█████·····` 50% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,263 dn | `█████████·` 93% |
-| Upkeep per turn | 64 dn | `█·········` 1% |
+| Recruitment cost | 4,350 dn | `█████████·` 93% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | — |
-| Charge bonus | 29 | — |
+| Charge bonus | 32 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
 
@@ -47,9 +47,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 10 | — |
-| Defence skill | 21 | — |
+| Total | 32 | — |
+| Armour | 9 | — |
+| Defence skill | 20 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain
@@ -57,10 +57,11 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -68,7 +69,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
-| Extra fatigue in hot climates | 0 |
+| Extra fatigue in hot climates | 1 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

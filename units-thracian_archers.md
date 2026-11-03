@@ -30,8 +30,8 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,211 dn | `█·········` 7% |
-| Upkeep per turn | 443 dn | `██········` 17% |
+| Recruitment cost | 1,210 dn | `█·········` 7% |
+| Upkeep per turn | 440 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 </div>

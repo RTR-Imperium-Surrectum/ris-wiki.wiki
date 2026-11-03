@@ -54,6 +54,7 @@ The advantages are the unlocking the full economic potential of the region and r
 <summary>Show the 51 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2 to +8
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2 to +8
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2 to +8
@@ -72,7 +73,6 @@ The advantages are the unlocking the full economic potential of the region and r
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2 to +8
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2 to +8
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2 to +8
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2 to +8
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2 to +8
@@ -107,10 +107,10 @@ The advantages are the unlocking the full economic potential of the region and r
 
 </details>
 
-**Recruitment:** unlocks 688 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 737 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 688 units</summary>
+<summary>Show the 737 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -313,6 +313,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Deuteroi
 - Dii Swordsmen
 - Dismounted Bodyguard (Swords and Angons)
+- Early Praetorian Cohort
 - Egyptian General's Bodyguard
 - Egyptian Longspearmen
 - Egyptian Skirmishers
@@ -477,6 +478,46 @@ The advantages are the unlocking the full economic potential of the region and r
 - Labeataean Thureophoroi
 - Late Praetorian Cohort
 - Legatus Legionis
+- Legio I
+- Legio I 1st Cohort
+- Legio I Senatoria
+- Legio I Senatoria 1st Cohort
+- Legio III Cyrenaica
+- Legio III Cyrenaica 1st Cohort
+- Legio III Gallica
+- Legio III Gallica 1st Cohort
+- Legio IIII
+- Legio IIII 1st Cohort
+- Legio IIII Macedonica
+- Legio IIII Macedonica 1st Cohort
+- Legio IX
+- Legio IX 1st Cohort
+- Legio V
+- Legio V 1st Cohort
+- Legio V Alaudae
+- Legio V Alaudae 1st Cohort
+- Legio VI Ferrata
+- Legio VI Ferrata 1st Cohort
+- Legio VII Paterna Macedonica
+- Legio VII Paterna Macedonica 1st Cohort
+- Legio VIII Gallica
+- Legio VIII Gallica 1st Cohort
+- Legio X Equestris
+- Legio X Equestris 1st Cohort
+- Legio X Fretensis
+- Legio X Fretensis 1st Cohort
+- Legio XI
+- Legio XI 1st Cohort
+- Legio XII Antiqua Paterna Fulminata
+- Legio XII Antiqua Paterna Fulminata 1st Cohort
+- Legio XIII Gemina
+- Legio XIII Gemina 1st Cohort
+- Legio XIIII
+- Legio XIIII 1st Cohort
+- Legio XV
+- Legio XV 1st Cohort
+- Legio XV Apollinaris
+- Legio XV Apollinaris 1st Cohort
 - Legionary Cohort
 - Leukaspides
 - Leves
@@ -628,8 +669,13 @@ The advantages are the unlocking the full economic potential of the region and r
 - Picentine Light Spearmen
 - Picentine Skirmishers
 - Picentine Swordsmen
-- Pisidian General
+- Pisidian Brigands
+- Pisidian Cavalry
+- Pisidian General's Bodyguard
+- Pisidian Heavy Infantry
 - Pisidian Javelinmen
+- Pisidian Slingers
+- Pisidian Spearmen
 - Pisidian Thureophoroi
 - Pontic Aspidophoroi
 - Pontic Chalkaspides
@@ -639,6 +685,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Pontic Imitation Legionaries
 - Pontic Scythed Chariots
 - Pontic Thorakitai
+- Praetorian Caetrati
 - Prienian Ephebes
 - Prienian Epilektoi
 - Prienian General's Bodyguard
@@ -662,6 +709,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Rhodian Neoteroi
 - Rhodian Slingers
 - Roman General's Bodyguard
+- Roman Late Republican General's Bodyguard
 - Roman Praetorian Cavalry
 - Rorarii
 - Royal Peltasts (Assault Infantry)
@@ -694,6 +742,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Scutarii Cavalry
 - Scutarii Spearmen
 - Scythian Archers
+- Scythian Cataphracts
 - Scythian General
 - Scythian Horse Archers
 - Scythian Noble Cavalry

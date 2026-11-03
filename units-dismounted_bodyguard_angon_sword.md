@@ -20,16 +20,16 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 16 | `███████···` 69% |
-| Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 78% |
+| Charge bonus | 23 | `████████··` 76% |
+| Defence | 49 | `█████████·` 94% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 14,623 dn | `██████████` 100% |
-| Upkeep per turn | 191 dn | `█·········` 6% |
+| Recruitment cost | 7,490 dn | `██████████` 100% |
+| Upkeep per turn | 360 dn | `█·········` 11% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 19 |
-| Charge bonus | 16 | 23 |
+| Charge bonus | 23 | 23 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | pilum_imperial | — |
@@ -51,8 +51,8 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 50 | — |
-| Armour | 14 | — |
+| Total | 49 | — |
+| Armour | 13 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
 
@@ -84,7 +84,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 A core roster unit for 13 factions, each able to raise it anywhere they hold the right building:
 
-[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
+[Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

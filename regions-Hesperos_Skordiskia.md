@@ -46,7 +46,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Autariataian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#autariataian), [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Autariataian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#autariataian), [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 
 </details>
 

@@ -15,29 +15,29 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 31 | `████······` 44% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,902 dn | `████████··` 81% |
-| Upkeep per turn | 1,168 dn | `██████████` 95% |
+| Recruitment cost | 2,760 dn | `████████··` 78% |
+| Upkeep per turn | 1,110 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 17 against 15.
+> Its **secondary** attack is the stronger one: 16 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 17 |
-| Charge bonus | 31 | 28 |
+| Attack | 13 | 16 |
+| Charge bonus | 26 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,9 +45,9 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 16 | — |
-| Defence skill | 18 | — |
+| Total | 31 | — |
+| Armour | 15 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -56,7 +56,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -29,17 +29,17 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 21 | `██········` 21% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 22 | `██········` 23% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,463 dn | `██········` 15% |
-| Upkeep per turn | 589 dn | `████······` 38% |
+| Recruitment cost | 1,460 dn | `██········` 15% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,7 +49,7 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 14 | 19 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -61,9 +61,9 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 21 | — |
+| Total | 22 | — |
 | Armour | 9 | — |
-| Defence skill | 12 | — |
+| Defence skill | 13 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

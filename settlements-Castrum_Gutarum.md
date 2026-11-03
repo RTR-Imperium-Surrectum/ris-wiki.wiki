@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis)**, held at the campaign start by [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)).
+The settlement of the region of **[Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis)**, held at the campaign start by [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 4
 

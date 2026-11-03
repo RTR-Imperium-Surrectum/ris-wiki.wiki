@@ -32,16 +32,16 @@ Towards the end of the 2nd century BC Chersonesos would be incorporated into the
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 42 | `████████··` 80% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 42 | `████████··` 83% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,676 dn | `███·······` 30% |
-| Upkeep per turn | 613 dn | `█████·····` 46% |
+| Recruitment cost | 1,680 dn | `███·······` 30% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>

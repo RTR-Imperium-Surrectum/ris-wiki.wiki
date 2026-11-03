@@ -71,6 +71,7 @@
 | [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) | 1 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 1 |
 | [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 |
 | [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) | 1 |
 | [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) | 1 |
 | [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) | 1 |
@@ -81,7 +82,6 @@
 | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | 1 |
 | [Teurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-teurisci) | 1 |
 | [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 |
 | [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | 1 |
 | [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes) | 1 |
 | [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis) | 1 |
@@ -176,7 +176,7 @@
 | [Namnetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Namnetia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Nea Ionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Ionia) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Nigiria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Meridionalis) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 2 | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) |
+| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 2 | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) |
 | [Notia Karmania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Karmania) | 2 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Notios Rhodos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notios_Rhodos) | 2 | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) |
 | [Olkinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olkinia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

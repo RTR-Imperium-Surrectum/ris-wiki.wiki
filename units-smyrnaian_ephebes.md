@@ -29,8 +29,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -38,8 +38,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,557 dn | `██········` 21% |
-| Upkeep per turn | 570 dn | `████······` 35% |
+| Recruitment cost | 1,560 dn | `██········` 21% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>

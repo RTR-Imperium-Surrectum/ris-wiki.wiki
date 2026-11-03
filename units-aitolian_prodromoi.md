@@ -25,17 +25,17 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 21 | `████████··` 76% |
-| Defence | 17 | `█·········` 12% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,626 dn | `███·······` 26% |
-| Upkeep per turn | 655 dn | `█████·····` 53% |
+| Recruitment cost | 1,600 dn | `██········` 24% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -45,7 +45,7 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 9 |
-| Charge bonus | 21 | 25 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -57,9 +57,9 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 18 | — |
 | Armour | 2 | — |
-| Defence skill | 15 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

@@ -47,7 +47,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Volcaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Alaudae early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alaudae-early) |
+| Recruitment zones | [Volcaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#volcaean), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) |
 | Cultural homeland | [Volcaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#volcaean) |
 
 </details>

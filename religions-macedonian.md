@@ -2,7 +2,7 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Hellenic group. Held in **137** of 1,307 regions · its people live in **182** · the state belief of **10** factions
+Part of the Hellenic group. Held in **137** of 1,307 regions · its people live in **182** · the state belief of **9** factions
 
 
 ## Where it is on the map
@@ -226,7 +226,7 @@ In **45** regions its people live but do not hold the belief: [Paionia](/RTR-Imp
 
 ## Who follows it
 
-**10** of the 239 factions hold this as their state belief. Between them they hold **247** settlements at the campaign start.
+**9** of the 234 factions hold this as their state belief. Between them they hold **247** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -237,7 +237,6 @@ In **45** regions its people live but do not hold the belief: [Paionia](/RTR-Imp
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/seleucid_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Seleucid Dynasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 4 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/lysiad.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/hellenistic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hellenistic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ptolemaic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ptolemaic Dynasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/seleucid_rebels2.png" alt="" width="24" height="24" style="vertical-align:middle"> [Seleucid Satraps](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | — |
 

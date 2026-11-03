@@ -32,7 +32,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 |---|---:|---|
 | Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 3% |
-| Charge bonus | 0 | `█·········` 0% |
+| Charge bonus | 1 | `█·········` 4% |
 | Defence | 10 | `█·········` 1% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 1 | `█·········` 0% |
@@ -40,8 +40,8 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 6,868 dn | `██████████` 99% |
-| Upkeep per turn | 1,676 dn | `██████████` 99% |
+| Recruitment cost | 6,870 dn | `██████████` 99% |
+| Upkeep per turn | 1,680 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -53,7 +53,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 6 | 15 |
-| Charge bonus | 0 | 1 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |
@@ -67,7 +67,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 |---|---|---|
 | Total | 10 | — |
 | Armour | 9 | 13 |
-| Defence skill | 1 | 38 |
+| Defence skill | 1 | 37 |
 | Shield | 0 | — |
 
 ### Condition and terrain

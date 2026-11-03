@@ -39,16 +39,16 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 46 | `█████████·` 89% |
-|   · armour | 12 | `███████···` 69% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 46 | `█████████·` 91% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 694 dn | `██████····` 64% |
+| Upkeep per turn | 690 dn | `██████····` 64% |
 
 </div>
 

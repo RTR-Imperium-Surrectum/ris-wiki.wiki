@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Belgic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Belgic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic), [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic), [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) |
 | Cultural homeland | [Treverian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#treverian) |
 
 </details>

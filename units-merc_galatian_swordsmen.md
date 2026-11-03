@@ -19,8 +19,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 4 | `██········` 21% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 23% |
@@ -28,7 +28,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 534 dn | `███·······` 25% |
+| Upkeep per turn | 530 dn | `██········` 24% |
 
 </div>
 
@@ -37,7 +37,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 4 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

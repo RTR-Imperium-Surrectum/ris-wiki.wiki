@@ -29,17 +29,17 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 14 | `████████··` 78% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,734 dn | `██████████` 95% |
-| Upkeep per turn | 71 dn | `█·········` 2% |
+| Recruitment cost | 4,710 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 30 | 25 |
+| Charge bonus | 32 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,8 +59,8 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 14 | — |
+| Total | 34 | — |
+| Armour | 13 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -69,10 +69,11 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

@@ -2,7 +2,7 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Hellenic group. Held in **84** of 1,307 regions · its people live in **91** · the state belief of **16** factions
+Part of the Hellenic group. Held in **84** of 1,307 regions · its people live in **91** · the state belief of **15** factions
 
 
 ## Where it is on the map
@@ -135,10 +135,10 @@ In **7** regions its people live but do not hold the belief: [Kyrnos](/RTR-Imper
 
 ## Who follows it
 
-**16** of the 239 factions hold this as their state belief. Between them they hold **524** settlements at the campaign start.
+**15** of the 234 factions hold this as their state belief. Between them they hold **524** settlements at the campaign start.
 
 <details>
-<summary>The 16 factions</summary>
+<summary>The 15 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -156,7 +156,6 @@ In **7** regions its people live but do not hold the belief: [Kyrnos](/RTR-Imper
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/priene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/trapezus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/greeks.png" alt="" width="24" height="24" style="vertical-align:middle"> [Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | — |
 
 </details>

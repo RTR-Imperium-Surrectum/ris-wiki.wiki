@@ -34,15 +34,15 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,018 dn | `█████████·` 89% |
+| Upkeep per turn | 980 dn | `█████████·` 88% |
 
 </div>
 
@@ -51,7 +51,7 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 29 | 25 |
+| Charge bonus | 26 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -59,8 +59,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 14 | — |
+| Total | 35 | — |
+| Armour | 13 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
 
@@ -70,7 +70,7 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -36,11 +36,11 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 | Defence | 13 | `█·········` 5% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 9 | `█·········` 3% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 459 dn | `██········` 18% |
+| Upkeep per turn | 460 dn | `██········` 17% |
 
 </div>
 

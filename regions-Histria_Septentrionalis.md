@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Histrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#histrian), [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Histrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#histrian), [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) |
 | Cultural homeland | [Histrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#histrian) |
 
 </details>

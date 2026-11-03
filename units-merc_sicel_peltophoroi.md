@@ -28,7 +28,7 @@ This Sicel element is especially present on the selected shield designs, which h
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -36,7 +36,7 @@ This Sicel element is especially present on the selected shield designs, which h
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 344 dn | `█·········` 11% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 
 </div>
 

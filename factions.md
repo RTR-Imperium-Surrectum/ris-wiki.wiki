@@ -2,11 +2,11 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions)
 
-230 playable factions in 22 cultures. **81** of them have been [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) by the mod team and carry a red **(R)** after their name.
+226 playable factions in 22 cultures. **81** of them have been [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) by the mod team and carry a red **(R)** after their name.
 
 No faction page lists victory conditions: RIS sets them only to steer the computer-run factions, so they are not goals for the player.
 
-Eight more factions appear in a campaign but are not playable. They are listed on
+Seven more factions appear in a campaign but are not playable. They are listed on
 [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 A faction's culture guides which architecture a settlement is drawn with, which government levels the faction can install, and much of what the roster looks like. Factions in the same culture play more like each other than two neighbours in different ones do. 
@@ -17,9 +17,9 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 
 <div class="ptabs"><span>All factions</span><a href="/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered">Remastered</a></div>
 
-**Jump to:** [Gallic](#gallic-43-factions-42-hold-territory-at-the-start) 43 · [Greek](#greek-37-factions-34-hold-territory-at-the-start) 37 · [Germanic](#germanic-16-factions-15-hold-territory-at-the-start) 16 · [Celtiberian](#celtiberian-11-factions-11-hold-territory-at-the-start) 11 · [Roman](#roman-11-factions-10-hold-territory-at-the-start) 11 · [Scythian](#scythian-11-factions-10-hold-territory-at-the-start) 11 · [Arab](#arab-10-factions-10-hold-territory-at-the-start) 10 · [Brittonic](#brittonic-10-factions-10-hold-territory-at-the-start) 10 · [Iberian](#iberian-10-factions-10-hold-territory-at-the-start) 10 · [Caucasian](#caucasian-9-factions-8-hold-territory-at-the-start) 9 · [Illyrian](#illyrian-9-factions-9-hold-territory-at-the-start) 9 · [Thracian](#thracian-9-factions-9-hold-territory-at-the-start) 9 · [Iranian](#iranian-7-factions-6-hold-territory-at-the-start) 7 · [Libyan](#libyan-7-factions-6-hold-territory-at-the-start) 7 · [Anatolian](#anatolian-5-factions-2-hold-territory-at-the-start) 5 · [Dacian](#dacian-5-factions-5-hold-territory-at-the-start) 5 · [Eastern Hellenistic](#eastern-hellenistic-5-factions-4-hold-territory-at-the-start) 5 · [Phoenician](#phoenician-5-factions-5-hold-territory-at-the-start) 5 · [Western Hellenistic](#western-hellenistic-4-factions-4-hold-territory-at-the-start) 4 · [Ethiopian](#ethiopian-3-factions-3-hold-territory-at-the-start) 3 · [Indian](#indian-2-factions-2-hold-territory-at-the-start) 2 · [Egyptian](#egyptian-1-faction-0-hold-territory-at-the-start) 1
+**Jump to:** [Gallic](#gallic-42-factions-42-hold-territory-at-the-start) 42 · [Greek](#greek-36-factions-34-hold-territory-at-the-start) 36 · [Germanic](#germanic-15-factions-15-hold-territory-at-the-start) 15 · [Celtiberian](#celtiberian-11-factions-11-hold-territory-at-the-start) 11 · [Italic](#italic-11-factions-10-hold-territory-at-the-start) 11 · [Arab](#arab-10-factions-10-hold-territory-at-the-start) 10 · [Brittonic](#brittonic-10-factions-10-hold-territory-at-the-start) 10 · [Iberian](#iberian-10-factions-10-hold-territory-at-the-start) 10 · [Scythian](#scythian-10-factions-10-hold-territory-at-the-start) 10 · [Caucasian](#caucasian-9-factions-8-hold-territory-at-the-start) 9 · [Illyrian](#illyrian-9-factions-9-hold-territory-at-the-start) 9 · [Thracian](#thracian-9-factions-9-hold-territory-at-the-start) 9 · [Iranian](#iranian-7-factions-6-hold-territory-at-the-start) 7 · [Libyan](#libyan-7-factions-6-hold-territory-at-the-start) 7 · [Anatolian](#anatolian-5-factions-2-hold-territory-at-the-start) 5 · [Dacian](#dacian-5-factions-5-hold-territory-at-the-start) 5 · [Eastern Hellenistic](#eastern-hellenistic-5-factions-4-hold-territory-at-the-start) 5 · [Phoenician](#phoenician-5-factions-5-hold-territory-at-the-start) 5 · [Western Hellenistic](#western-hellenistic-4-factions-4-hold-territory-at-the-start) 4 · [Aethiopian](#aethiopian-3-factions-3-hold-territory-at-the-start) 3 · [Indian](#indian-2-factions-2-hold-territory-at-the-start) 2 · [Egyptian](#egyptian-1-faction-0-hold-territory-at-the-start) 1
 
-### Gallic · 43 factions · 42 hold territory at the start
+### Gallic · 42 factions · 42 hold territory at the start
 
 [What being Gallic decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian)
 
@@ -43,7 +43,6 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/eburones.png" alt="" width="24" height="24" style="vertical-align:middle"> Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones) | 2 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/eravisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | 4 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | 6 | 6 | 21 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gauls.png" alt="" width="24" height="24" style="vertical-align:middle"> Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls) | 0 | 0 | 3 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/helvetii.png" alt="" width="24" height="24" style="vertical-align:middle"> Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | 3 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ingauni.png" alt="" width="24" height="24" style="vertical-align:middle"> Ingauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ingauni) | 1 | 2 | 19 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/insubres.png" alt="" width="24" height="24" style="vertical-align:middle"> Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | 2 | 3 | 19 |
@@ -69,7 +68,7 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/volcae.png" alt="" width="24" height="24" style="vertical-align:middle"> Volcae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae) | 4 | 4 | 19 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/volcae_gallia.png" alt="" width="24" height="24" style="vertical-align:middle"> Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia) | 2 | 2 | 19 |
 
-### Greek · 37 factions · 34 hold territory at the start
+### Greek · 36 factions · 34 hold territory at the start
 
 [What being Greek decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek)
 
@@ -90,7 +89,6 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/elis.png" alt="" width="24" height="24" style="vertical-align:middle"> Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) | 2 | 3 | 15 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) | 3 | 4 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gortyn.png" alt="" width="24" height="24" style="vertical-align:middle"> Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | 2 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/greeks.png" alt="" width="24" height="24" style="vertical-align:middle"> Greek City States](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-greeks) | 0 | 0 | 3 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) | 3 | 4 | 16 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) | 1 | 4 | 14 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/issa.png" alt="" width="24" height="24" style="vertical-align:middle"> Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa) | 4 | 6 | 16 |
@@ -113,7 +111,7 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/thessaly.png" alt="" width="24" height="24" style="vertical-align:middle"> Thessalian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thessaly) | 0 | 0 | 16 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/trapezus.png" alt="" width="24" height="24" style="vertical-align:middle"> Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | 1 | 3 | 12 |
 
-### Germanic · 16 factions · 15 hold territory at the start
+### Germanic · 15 factions · 15 hold territory at the start
 
 [What being Germanic decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)
 
@@ -125,14 +123,13 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/cherusci.png" alt="" width="24" height="24" style="vertical-align:middle"> Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/cimbri.png" alt="" width="24" height="24" style="vertical-align:middle"> Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) | 1 | 3 | 16 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/frisii.png" alt="" width="24" height="24" style="vertical-align:middle"> Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) | 1 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gauts.png" alt="" width="24" height="24" style="vertical-align:middle"> Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 3 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/germanics.png" alt="" width="24" height="24" style="vertical-align:middle"> Germanics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-germanics) | 0 | 0 | 3 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gothones.png" alt="" width="24" height="24" style="vertical-align:middle"> Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 3 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/hermunduri.png" alt="" width="24" height="24" style="vertical-align:middle"> Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/langobardi.png" alt="" width="24" height="24" style="vertical-align:middle"> Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) | 5 | 3 | 18 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/marcomanni.png" alt="" width="24" height="24" style="vertical-align:middle"> Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) | 1 | 2 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/quadi.png" alt="" width="24" height="24" style="vertical-align:middle"> Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) | 1 | 2 | 17 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | 1 | 3 | 17 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/semnones.png" alt="" width="24" height="24" style="vertical-align:middle"> Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | 1 | 3 | 17 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sugambri.png" alt="" width="24" height="24" style="vertical-align:middle"> Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri) | 1 | 2 | 18 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/venedae.png" alt="" width="24" height="24" style="vertical-align:middle"> Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae) | 1 | 2 | 4 |
 
@@ -154,9 +151,9 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/vascones.png" alt="" width="24" height="24" style="vertical-align:middle"> Vascones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vascones) | 2 | 2 | 15 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/vettones.png" alt="" width="24" height="24" style="vertical-align:middle"> Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones) | 2 | 2 | 15 |
 
-### Roman · 11 factions · 10 hold territory at the start
+### Italic · 11 factions · 10 hold territory at the start
 
-[What being Roman decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
+[What being Italic decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
@@ -167,28 +164,10 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mamertines.png" alt="" width="24" height="24" style="vertical-align:middle"> Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) | 1 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/picentes.png" alt="" width="24" height="24" style="vertical-align:middle"> Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) | 1 | 2 | 10 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 26 | 34 | 21 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 26 | 34 | 22 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/samnites.png" alt="" width="24" height="24" style="vertical-align:middle"> Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) | 2 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sarsinates.png" alt="" width="24" height="24" style="vertical-align:middle"> Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) | 1 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) | 1 | 2 | 13 |
-
-### Scythian · 11 factions · 10 hold territory at the start
-
-[What being Scythian decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
-
-| Faction | Provinces | Characters | Units |
-|---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/aorsi.png" alt="" width="24" height="24" style="vertical-align:middle"> Aorsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aorsi) | 2 | 2 | 12 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/arshi.png" alt="" width="24" height="24" style="vertical-align:middle"> Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi) | 1 | 2 | 10 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/chorasmia.png" alt="" width="24" height="24" style="vertical-align:middle"> Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | 4 | 2 | 10 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges) | 1 | 2 | 12 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kucha.png" alt="" width="24" height="24" style="vertical-align:middle"> Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) | 1 | 2 | 10 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani) | 1 | 2 | 12 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians) | 2 | 2 | 12 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) | 4 | 2 | 11 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/saka.png" alt="" width="24" height="24" style="vertical-align:middle"> Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) | 2 | 4 | 10 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scythians) | 0 | 0 | 3 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/siraces.png" alt="" width="24" height="24" style="vertical-align:middle"> Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | 2 | 3 | 12 |
 
 ### Arab · 10 factions · 10 hold territory at the start
 
@@ -240,6 +219,23 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/lacetani.png" alt="" width="24" height="24" style="vertical-align:middle"> Lacetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lacetani) | 1 | 2 | 15 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/oretani.png" alt="" width="24" height="24" style="vertical-align:middle"> Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) | 2 | 2 | 15 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/sardinians.png" alt="" width="24" height="24" style="vertical-align:middle"> Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians) | 2 | 2 | 16 |
+
+### Scythian · 10 factions · 10 hold territory at the start
+
+[What being Scythian decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian)
+
+| Faction | Provinces | Characters | Units |
+|---|---:|---:|---:|
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/aorsi.png" alt="" width="24" height="24" style="vertical-align:middle"> Aorsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aorsi) | 2 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/arshi.png" alt="" width="24" height="24" style="vertical-align:middle"> Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi) | 1 | 2 | 10 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/chorasmia.png" alt="" width="24" height="24" style="vertical-align:middle"> Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | 4 | 2 | 10 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges) | 1 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kucha.png" alt="" width="24" height="24" style="vertical-align:middle"> Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) | 1 | 2 | 10 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani) | 1 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians) | 2 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) | 4 | 2 | 12 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/saka.png" alt="" width="24" height="24" style="vertical-align:middle"> Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) | 2 | 4 | 10 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/siraces.png" alt="" width="24" height="24" style="vertical-align:middle"> Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | 2 | 3 | 12 |
 
 ### Caucasian · 9 factions · 8 hold territory at the start
 
@@ -309,12 +305,12 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gaetuli.png" alt="" width="24" height="24" style="vertical-align:middle"> Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/garamantes.png" alt="" width="24" height="24" style="vertical-align:middle"> Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 3 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/libyans.png" alt="" width="24" height="24" style="vertical-align:middle"> Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) | 0 | 0 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | 2 | 3 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) | 2 | 3 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauri.png" alt="" width="24" height="24" style="vertical-align:middle"> Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) | 1 | 2 | 12 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/musulamii.png" alt="" width="24" height="24" style="vertical-align:middle"> Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/nasamones.png" alt="" width="24" height="24" style="vertical-align:middle"> Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 2 | 2 | 12 |
 
 ### Anatolian · 5 factions · 2 hold territory at the start
@@ -327,7 +323,7 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/cilicians.png" alt="" width="24" height="24" style="vertical-align:middle"> Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) | 0 | 0 | 12 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/lycia.png" alt="" width="24" height="24" style="vertical-align:middle"> Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) | 0 | 0 | 16 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/paphlagonia.png" alt="" width="24" height="24" style="vertical-align:middle"> Paphlagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paphlagonia) | 1 | 2 | 11 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/selge.png" alt="" width="24" height="24" style="vertical-align:middle"> Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) | 1 | 2 | 8 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/selge.png" alt="" width="24" height="24" style="vertical-align:middle"> Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) | 1 | 2 | 13 |
 
 ### Dacian · 5 factions · 5 hold territory at the start
 
@@ -376,15 +372,15 @@ Factional **Units** are also listed below, which can be recruited alongside AOR 
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 9 | 10 | 20 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | 2 | 4 | 21 |
 
-### Ethiopian · 3 factions · 3 hold territory at the start
+### Aethiopian · 3 factions · 3 hold territory at the start
 
-[What being Ethiopian decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
+[What being Aethiopian decides](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | 1 | 2 | 11 |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 8 | 4 | 11 |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/timbuktu.png" alt="" width="24" height="24" style="vertical-align:middle"> Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 | 2 | 11 |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/nigirians.png" alt="" width="24" height="24" style="vertical-align:middle"> Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 | 2 | 11 |
 
 ### Indian · 2 factions · 2 hold territory at the start
 

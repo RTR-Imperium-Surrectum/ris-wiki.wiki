@@ -27,7 +27,7 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,090 dn | `█·········` 6% |
-| Upkeep per turn | 399 dn | `█·········` 14% |
+| Upkeep per turn | 400 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 </div>

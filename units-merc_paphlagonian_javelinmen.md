@@ -29,16 +29,16 @@ Accordingly, these javelinmen are recruited from the free peasantry and fierce m
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
+| Attack | 10 | `██········` 20% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 17% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 300 dn | `█·········` 9% |
+| Upkeep per turn | 300 dn | `█·········` 8% |
 
 </div>
 

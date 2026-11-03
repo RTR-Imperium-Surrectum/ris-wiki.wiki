@@ -17,8 +17,8 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 16 | `███████···` 69% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 20 | `███████···` 69% |
 | Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
@@ -26,8 +26,8 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,412 dn | `█·········` 14% |
-| Upkeep per turn | 568 dn | `███·······` 33% |
+| Recruitment cost | 1,400 dn | `█·········` 13% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 16 | 22 |
+| Charge bonus | 20 | 20 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

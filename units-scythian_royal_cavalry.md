@@ -17,17 +17,17 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 26 | `████████··` 83% |
-| Defence | 30 | `████······` 42% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 14 | `██········` 17% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 31 | `████······` 44% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 15 | `██········` 23% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,567 dn | `█████████·` 90% |
-| Upkeep per turn | 1,364 dn | `██████████` 98% |
+| Recruitment cost | 3,620 dn | `█████████·` 91% |
+| Upkeep per turn | 1,380 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 10 |
-| Charge bonus | 26 | 31 |
+| Charge bonus | 31 | 31 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -48,9 +48,9 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 31 | — |
 | Armour | 16 | — |
-| Defence skill | 14 | — |
+| Defence skill | 15 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -59,7 +59,7 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

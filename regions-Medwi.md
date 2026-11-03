@@ -10,7 +10,7 @@
 
 **Its settlement is [Meroe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meroe)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Iron ×4, Cotton ×2, Dates ×2, Copper, Gold, Grain, Pottery
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Iron ×4, Cotton ×2, Dates ×2, Copper, Gold, Grain, Pottery
 
 </div>
 
@@ -34,7 +34,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
 | Fertility | [**9** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [Floodplains delta](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Hot semi arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#hot-semi-arid) |

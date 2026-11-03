@@ -26,8 +26,8 @@ A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It ha
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,797 dn | `████······` 37% |
-| Upkeep per turn | 658 dn | `██████····` 56% |
+| Recruitment cost | 1,800 dn | `████······` 37% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>

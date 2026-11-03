@@ -36,11 +36,11 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 9 | `█·········` 3% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 477 dn | `██········` 18% |
+| Upkeep per turn | 480 dn | `██········` 18% |
 
 </div>
 

@@ -19,16 +19,16 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 16 | `███████···` 69% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 21 | `███████···` 72% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 558 dn | `███·······` 31% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 15 |
-| Charge bonus | 16 | 21 |
+| Charge bonus | 21 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Equestris early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
+| Recruitment zones | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) |
 | Cultural homeland | [Catuvellaunian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#catuvellaunian) |
 
 </details>

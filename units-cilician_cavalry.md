@@ -28,16 +28,16 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 27 | `███·······` 34% |
-|   · armour | 6 | `████······` 38% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 26 | `███·······` 31% |
+|   · armour | 5 | `████······` 35% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,864 dn | `████······` 42% |
-| Upkeep per turn | 750 dn | `███████···` 73% |
+| Recruitment cost | 1,800 dn | `████······` 37% |
+| Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -47,7 +47,7 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 9 |
-| Charge bonus | 22 | 29 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,8 +59,8 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
-| Armour | 6 | — |
+| Total | 26 | — |
+| Armour | 5 | — |
 | Defence skill | 18 | — |
 | Shield | 3 | — |
 
@@ -87,7 +87,7 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

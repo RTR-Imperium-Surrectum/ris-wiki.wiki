@@ -40,7 +40,7 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 418 dn | `██········` 15% |
+| Upkeep per turn | 420 dn | `██········` 15% |
 
 </div>
 

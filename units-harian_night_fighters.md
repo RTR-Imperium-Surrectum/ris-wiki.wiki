@@ -17,8 +17,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 23 | `███████···` 65% |
@@ -26,8 +26,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,633 dn | `███·······` 26% |
-| Upkeep per turn | 568 dn | `███·······` 33% |
+| Recruitment cost | 1,630 dn | `███·······` 26% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 
 </div>

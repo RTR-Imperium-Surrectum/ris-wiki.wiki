@@ -62,6 +62,7 @@ This racing course is not much more than a leveled field with a length of severa
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +1
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +1
@@ -79,7 +80,6 @@ This racing course is not much more than a leveled field with a length of severa
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +1
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +1
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +1
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +1
@@ -152,6 +152,7 @@ With the growing popularity of races, it has become necessary to build a permane
 <summary>Show the 41 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +3
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +3
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +3
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2
@@ -169,7 +170,6 @@ With the growing popularity of races, it has become necessary to build a permane
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +3
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +3
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +3
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2
 - [Illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-illyrian) +2
@@ -212,7 +212,7 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play an [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
+- You play an [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-egyptian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) or [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 - [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one leisure building allowed
@@ -239,6 +239,7 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +3
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +3
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +3
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2
@@ -256,7 +257,6 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +3
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +3
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +3
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2
@@ -299,7 +299,7 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play an [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) or [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
+- You play an [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) or [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) faction
 - [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one leisure building allowed
@@ -327,6 +327,7 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +5
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +3
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +4
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +5
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +3
@@ -344,7 +345,6 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +5
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +3
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +5
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +3
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +3
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +5
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +3

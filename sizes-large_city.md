@@ -24,7 +24,7 @@ These numbers are the same for every culture.
 
 ### Building levels first buildable here (45)
 
-**45** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **243** building levels are available at this size.
+**45** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **244** building levels are available at this size.
 
 <details>
 <summary>The 45 levels</summary>
@@ -81,7 +81,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (1)
 
-**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **749** units are raisable at this size.
+**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **797** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -103,7 +103,7 @@ At the start of the campaign **15** of the 1,307 settlements are this size, 1.1%
 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
 | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
-| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 
 </details>

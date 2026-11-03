@@ -40,7 +40,7 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 25 | `████████··` 82% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -48,7 +48,7 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Upkeep per turn | 646 dn | `█████·····` 52% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 
 </div>
 
@@ -57,7 +57,7 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 8 |
-| Charge bonus | 25 | 20 |
+| Charge bonus | 22 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 

@@ -35,8 +35,8 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 12 | `████······` 37% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 17% |
@@ -44,8 +44,8 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,113 dn | `█·········` 6% |
-| Upkeep per turn | 448 dn | `██········` 17% |
+| Recruitment cost | 1,110 dn | `█·········` 6% |
+| Upkeep per turn | 450 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -55,7 +55,7 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 8 |
-| Charge bonus | 13 | 13 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -95,7 +95,7 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

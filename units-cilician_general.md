@@ -19,8 +19,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 23 | `████████··` 80% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -28,8 +28,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,169 dn | `█████████·` 92% |
-| Upkeep per turn | 63 dn | `█·········` 1% |
+| Recruitment cost | 4,080 dn | `█████████·` 92% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,13 +39,13 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 23 | 29 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Properties | Used just before charging into combat · thrown | — |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -62,9 +62,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -79,7 +79,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 </details>
 
 
-**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

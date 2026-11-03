@@ -27,17 +27,17 @@ At last, a few words on the word ‘hypaspistos’ itself. It can be presumed to
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 13 | `████······` 41% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 12 | `███████···` 69% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,348 dn | `██████····` 63% |
-| Upkeep per turn | 859 dn | `████████··` 83% |
+| Recruitment cost | 2,350 dn | `██████····` 63% |
+| Upkeep per turn | 860 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>

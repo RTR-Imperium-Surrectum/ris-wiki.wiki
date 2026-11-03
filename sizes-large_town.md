@@ -24,7 +24,7 @@ These numbers are the same for every culture.
 
 ### Building levels first buildable here (79)
 
-**79** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **125** building levels are available at this size.
+**79** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **126** building levels are available at this size.
 
 <details>
 <summary>The 79 levels</summary>
@@ -115,7 +115,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (0)
 
-_No unit first becomes raisable at this size. 745 units are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. 793 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 
@@ -130,13 +130,13 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 49 |
 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 41 |
 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 16 |
-| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 16 |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 16 |
 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) | 14 |
 | [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic) | 6 |
 | [Syracuse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-syracuse) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 5 |
 | [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 4 |
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 4 |
-| [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 4 |
+| [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 4 |
 | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 3 |
 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 3 |
 | [Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 3 |
@@ -153,7 +153,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 2 |
 | [Belli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belli) | [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 2 |
 | [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 2 |
-| [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 2 |
+| [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 2 |
 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 2 |
 | [Cenomani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cenomani) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 2 |
 | [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 2 |
@@ -187,7 +187,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 1 |
 | [Aulerci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aulerci) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
-| [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
 | [Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-basti) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |
 | [Belgae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belgae) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
@@ -228,11 +228,12 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) | [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
 | [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 1 |
@@ -255,24 +256,24 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Lacetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lacetani) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |
 | [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
-| [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Lusitanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lusitani) | [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 1 |
 | [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lyttos) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Maedi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-maedi) | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 1 |
-| [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
-| [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
 | [Odrysian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-odrysians) | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 1 |
 | [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 1 |
@@ -282,7 +283,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 1 |
 | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic) | 1 |
 | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) | 1 |
-| [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Priene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-priene) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
 | [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
@@ -291,12 +292,12 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 1 |
 | [Salassi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salassi) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Salluvii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salluvii) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
-| [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians) | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iberian) | 1 |
-| [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Selge](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-selge) | [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian) | 1 |
-| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) | 1 |
 | [Silures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-silures) | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 1 |
 | [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 1 |
 | [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene) | [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) | 1 |
@@ -307,7 +308,6 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Tencteri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tencteri) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Teurisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-teurisci) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-arab) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian) | 1 |
 | [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus) | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek) | 1 |
 | [Triballi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-triballi) | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-thracian) | 1 |
 | [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes) | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-brittonic) | 1 |
@@ -320,7 +320,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
 | [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones) | [Celtiberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-celtiberian) | 1 |
 | [Volcae (Gaul)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volcae_gallia) | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-barbarian) | 1 |
-| [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) | [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
+| [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) | [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) | 1 |
 
 </details>
 
@@ -425,7 +425,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Castrum Cantiacorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Cantiacorum) ★ | [Cantiaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantiaci) | 2,250 | 10 |
 | [Castrum Dumnoniorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Dumnoniorum) ★ | [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) | 1,800 | 10 |
 | [Castrum Durotrigum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Durotrigum) ★ | [Durotriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-durotriges) | 1,900 | 12 |
-| [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum) ★ | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 2,000 | 8 |
+| [Castrum Gaetulorum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Gaetulorum) ★ | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 2,000 | 8 |
 | [Castrum Ordovicum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Ordovicum) ★ | [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) | 1,700 | 9 |
 | [Castrum Trinobantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Castrum_Trinobantium) ★ | [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes) | 2,400 | 11 |
 | [Catuvellaunium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Catuvellaunium) ★ | [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) | 2,100 | 11 |
@@ -502,7 +502,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Gorgippia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gorgippia) | [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | 3,000 | 11 |
 | [Gortyna](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gortyna) ★ | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | 5,000 | 11 |
 | [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum) ★ | [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) | 2,500 | 9 |
-| [Gutum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gutum) ★ | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 1,900 | 9 |
+| [Gutum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gutum) ★ | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 1,900 | 9 |
 | [Gymnias](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Gymnias) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 2,600 | 7 |
 | [Harmozike-Seusamora](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Harmozike-Seusamora) ★ | [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) | 2,600 | 9 |
 | [Hekatompylos-Numidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Hekatompylos-Numidia) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) | 2,600 | 7 |
@@ -631,7 +631,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Neapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Neapolis) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | 4,000 | 12 |
 | [Nervium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nervium) ★ | [Nervii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nervii) | 3,500 | 9 |
 | [Nesactium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nesactium) ★ | [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri) | 2,600 | 10 |
-| [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis) ★ | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 4,300 | 8 |
+| [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis) ★ | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 4,300 | 8 |
 | [Nikaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nikaia) ★ | [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) | 4,000 | 10 |
 | [Ninos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ninos) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 1,600 | 9 |
 | [Nippur](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nippur) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 3,000 | 12 |
@@ -746,7 +746,7 @@ At the start of the campaign **480** of the 1,307 settlements are this size, 36.
 | [Stratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Stratos) ★ | [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) | 3,600 | 10 |
 | [Sugambrium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sugambrium) ★ | [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri) | 2,600 | 9 |
 | [Sulci](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sulci) | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) | 2,500 | 11 |
-| [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata) ★ | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) | 4,600 | 10 |
+| [Susudata](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Susudata) ★ | [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | 4,600 | 10 |
 | [Syene-Elephantine](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Syene-Elephantine) | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | 3,700 | 11 |
 | [Synnada](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Synnada) ★ | [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | 3,600 | 10 |
 | [Tagai](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tagai) | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | 1,800 | 8 |

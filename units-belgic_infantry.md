@@ -20,16 +20,16 @@ Having a band of these spearmen within Belgae army forces is a must. For an enem
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 14 | `██████····` 60% |
+| Charge bonus | 14 | `█████·····` 51% |
 | Defence | 38 | `███████···` 68% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 26 | `████████··` 78% |
+|   · defence skill | 26 | `████████··` 79% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,597 dn | `██········` 24% |
-| Upkeep per turn | 555 dn | `███·······` 30% |
+| Recruitment cost | 1,600 dn | `██········` 24% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>

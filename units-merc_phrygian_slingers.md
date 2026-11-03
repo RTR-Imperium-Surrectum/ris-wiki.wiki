@@ -36,11 +36,11 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 | Defence | 11 | `█·········` 2% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 7 | `█·········` 1% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 344 dn | `█·········` 11% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 
 </div>
 

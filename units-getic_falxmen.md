@@ -18,16 +18,16 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 41 | `██████████` 100% |
-| Defence | 24 | `███·······` 26% |
-|   · armour | 4 | `███·······` 33% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Charge bonus | 40 | `██████████` 99% |
+| Defence | 20 | `██········` 18% |
+|   · armour | 0 | `█·········` 0% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,998 dn | `█████·····` 50% |
-| Upkeep per turn | 695 dn | `███████···` 65% |
+| Recruitment cost | 1,950 dn | `█████·····` 48% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | — |
-| Charge bonus | 41 | — |
+| Charge bonus | 40 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
 | Properties | Armour-piercing (counts only half the target's armour) | — |
@@ -46,8 +46,8 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 24 | — |
-| Armour | 4 | — |
+| Total | 20 | — |
+| Armour | 0 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
 
@@ -68,7 +68,7 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.85 |
+| Collision mass per man (1.0 is normal) | 0.8 |
 | Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
 | Default ranks | 5 |
 

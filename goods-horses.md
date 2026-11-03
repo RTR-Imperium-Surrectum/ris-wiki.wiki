@@ -16,15 +16,15 @@
 
 
 - **Lets you build:** 5 building levels: [Horse Trainer (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer), [Horse Breeder (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer), [Fine Horses Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer), [Hippodrome (Leisure)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium), [Huge Hippodrome (Leisure)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium)
-- **Bonuses where it is present:** trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +2 to +3 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); public order (happiness) +6 (Hippodrome (Leisure)); may stage races (+1) (Hippodrome (Leisure)); public order (happiness) +9 (Huge Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure)); trade income +1 (Huge Hippodrome (Leisure))
-- **Bonuses only where it is absent:** trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +1 (Livestock Estates (Husbandry)); farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); public order (happiness) +4 (Hippodrome (Leisure)); public order (happiness) +7 (Huge Hippodrome (Leisure))
+- **Bonuses where it is present:** trade income +1 (Open Field Pasturing (Husbandry)); trade income +1 to +2 (Enclosures (Husbandry)); trade income +1 to +2 (Breeding Farms (Husbandry)); trade income +2 to +3 (Great Droveways (Husbandry)); trade income +2 to +3 (Livestock Estates (Husbandry)); farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +7 (Breeding Stock Exchanges (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); public order (happiness) +6 (Hippodrome (Leisure)); may stage races (+1) (Hippodrome (Leisure)); public order (happiness) +9 (Huge Hippodrome (Leisure)); may stage races (+1) (Huge Hippodrome (Leisure)); trade income +1 (Huge Hippodrome (Leisure))
+- **Bonuses only where it is absent:** trade income +1 (Enclosures (Husbandry)); trade income +1 (Breeding Farms (Husbandry)); trade income +1 (Great Droveways (Husbandry)); trade income +1 (Livestock Estates (Husbandry)); farming level +2 (Nomad Communal Herding (Husbandry)); farming level +4 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +6 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure)); public order (happiness) +4 (Hippodrome (Leisure)); public order (happiness) +7 (Huge Hippodrome (Leisure))
 
 ## What it lets you raise
 
-**98** units are gated on a region having Horses.
+**97** units are gated on a region having Horses.
 
 <details>
-<summary>98 units</summary>
+<summary>97 units</summary>
 
 | Unit | Raised at |
 |---|---|
@@ -109,7 +109,6 @@
 | [**Sarmatian Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_noble_archers) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
 | [**Scordiscian Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scordiscian_noble_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
 | [**Scutarii Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_heavy_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
-| [**Scythian Cataphracts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_heavy_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | [**Seleucid Cataphracts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_cataphracts) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
 | [**Seleucid Hetairoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_hetairoi) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
 | [**Seleucid Scythed Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-seleucid_scythed_chariot) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) |
@@ -172,6 +171,7 @@
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 1 |
 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | 1 |
 | [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 1 |
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | 1 |
 | [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) | 1 |
@@ -188,7 +188,6 @@
 | [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) | 1 |
 | [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) | 1 |
 | [Messapians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messapians) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 1 |
 | [Paeonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-paeonia) | 1 |
 | [Parni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-parni) | 1 |
 | [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) | 1 |
@@ -233,7 +232,7 @@
 | [Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brenaia) | 3 | [Seleucid Dynasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania) | 3 | [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) |
 | [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) | 3 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) |
-| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 3 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia) | 3 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Garamantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Garamantia) | 3 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) |
 | [Kappadokia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokia) | 3 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
 | [Kirthan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kirthan) | 3 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

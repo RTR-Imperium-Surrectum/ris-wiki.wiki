@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_cohort_info.png" alt="Italic Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/italic_cohort.png" alt="Italic Cohort unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
@@ -11,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 11 | `████······` 38% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 12 | `████······` 37% |
 | Defence | 39 | `███████···` 70% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,922 dn | `█████·····` 46% |
-| Upkeep per turn | 703 dn | `███████···` 67% |
+| Recruitment cost | 1,940 dn | `█████·····` 47% |
+| Upkeep per turn | 710 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -31,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 12 |
-| Charge bonus | 11 | 12 |
+| Charge bonus | 12 | 12 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

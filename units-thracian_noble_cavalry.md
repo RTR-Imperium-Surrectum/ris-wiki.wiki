@@ -30,16 +30,16 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `████······` 44% |
-|   · shield | 4 | `█████·····` 48% |
+| Charge bonus | 30 | `█████████·` 91% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 20 | `█████·····` 47% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,950 dn | `████████··` 82% |
-| Upkeep per turn | 1,188 dn | `██████████` 96% |
+| Recruitment cost | 2,880 dn | `████████··` 82% |
+| Upkeep per turn | 1,160 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 29 | 34 |
+| Charge bonus | 30 | 30 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -60,10 +60,10 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 16 | — |
-| Defence skill | 19 | — |
-| Shield | 4 | — |
+| Total | 40 | — |
+| Armour | 15 | — |
+| Defence skill | 20 | — |
+| Shield | 5 | — |
 
 ### Condition and terrain
 
@@ -71,7 +71,7 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -88,7 +88,7 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 </details>
 
 
-**In battle:** Good stamina · Powerful charge
+**In battle:** Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

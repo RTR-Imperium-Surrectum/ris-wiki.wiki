@@ -34,16 +34,16 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 10 | `████······` 35% |
+| Charge bonus | 11 | `███·······` 34% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,694 dn | `███·······` 32% |
-| Upkeep per turn | 620 dn | `█████·····` 48% |
+| Recruitment cost | 1,690 dn | `███·······` 31% |
+| Upkeep per turn | 620 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -52,14 +52,14 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
-| Charge bonus | 10 | 13 |
+| Attack | 11 | 7 |
+| Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Properties | Thrown | — |
+| Properties | Thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 

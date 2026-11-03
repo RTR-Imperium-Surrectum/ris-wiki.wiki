@@ -18,16 +18,16 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 5 | `███·······` 26% |
-| Defence | 17 | `█·········` 12% |
+| Charge bonus | 5 | `██········` 22% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 17% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,808 dn | `████······` 38% |
-| Upkeep per turn | 662 dn | `██████····` 56% |
+| Recruitment cost | 1,810 dn | `████······` 38% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>

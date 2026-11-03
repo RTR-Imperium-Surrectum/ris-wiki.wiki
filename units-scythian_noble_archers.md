@@ -17,17 +17,17 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 26 | `████████··` 83% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 34 | `██████████` 96% |
 | Defence | 30 | `████······` 42% |
-|   · armour | 17 | `██████████` 96% |
+|   · armour | 17 | `██████████` 97% |
 |   · defence skill | 13 | `█·········` 13% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,530 dn | `█████████·` 90% |
-| Upkeep per turn | 1,350 dn | `██████████` 97% |
+| Recruitment cost | 3,540 dn | `█████████·` 90% |
+| Upkeep per turn | 1,360 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,8 +36,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 11 |
-| Charge bonus | 26 | 34 |
+| Attack | 13 | 10 |
+| Charge bonus | 34 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -59,7 +59,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

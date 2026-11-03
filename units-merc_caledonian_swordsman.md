@@ -19,16 +19,16 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 21 | `███████···` 72% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 
 </div>
 
@@ -39,7 +39,7 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 15 |
-| Charge bonus | 15 | 21 |
+| Charge bonus | 21 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

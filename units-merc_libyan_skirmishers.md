@@ -22,7 +22,7 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -30,7 +30,7 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 372 dn | `█·········` 12% |
+| Upkeep per turn | 370 dn | `█·········` 12% |
 
 </div>
 

@@ -32,16 +32,16 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 43 | `████████··` 84% |
-|   · armour | 8 | `█████·····` 47% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 42 | `████████··` 83% |
+|   · armour | 7 | `████······` 42% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,185 dn | `██████····` 56% |
-| Upkeep per turn | 800 dn | `████████··` 78% |
+| Recruitment cost | 2,150 dn | `██████····` 56% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 11 |
-| Charge bonus | 10 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -63,8 +63,8 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 8 | — |
+| Total | 42 | — |
+| Armour | 7 | — |
 | Defence skill | 30 | — |
 | Shield | 5 | — |
 
@@ -84,7 +84,7 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.09 |
+| Collision mass per man (1.0 is normal) | 1.07 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

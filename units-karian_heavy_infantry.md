@@ -26,16 +26,16 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,141 dn | `██████····` 55% |
-| Upkeep per turn | 784 dn | `████████··` 76% |
+| Recruitment cost | 2,140 dn | `██████····` 55% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

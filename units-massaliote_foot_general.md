@@ -36,16 +36,16 @@ Massaliote and Roman history became closely intertwined. Justin, in the second c
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 17 | `███████···` 71% |
+| Charge bonus | 17 | `███████···` 65% |
 | Defence | 56 | `██████████` 100% |
-|   · armour | 12 | `███████···` 69% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 37 | `██████████` 99% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 14,568 dn | `██████████` 100% |
-| Upkeep per turn | 200 dn | `█·········` 6% |
+| Recruitment cost | 7,530 dn | `██████████` 100% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 4 |  |
 
 </div>

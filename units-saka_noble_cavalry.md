@@ -17,27 +17,29 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 40 | `██████████` 99% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 22 | `██████████` 99% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,564 dn | `█████████·` 90% |
-| Upkeep per turn | 1,363 dn | `██████████` 98% |
+| Recruitment cost | 3,350 dn | `█████████·` 89% |
+| Upkeep per turn | 1,280 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 15 |
-| Charge bonus | 40 | 37 |
+| Attack | 13 | 14 |
+| Charge bonus | 34 | 29 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -46,8 +48,8 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | | Primary | Secondary |
 |---|---|---|
 | Total | 36 | — |
-| Armour | 20 | — |
-| Defence skill | 16 | — |
+| Armour | 22 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -56,7 +58,8 @@ Many writers over the years have become lost in the complicated mire of steppe p
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

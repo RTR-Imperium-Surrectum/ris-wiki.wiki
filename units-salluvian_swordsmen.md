@@ -18,16 +18,16 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 20 | `███████···` 74% |
-| Defence | 41 | `████████··` 76% |
-|   · armour | 14 | `████████··` 78% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,976 dn | `█████·····` 49% |
-| Upkeep per turn | 687 dn | `██████····` 63% |
+| Recruitment cost | 1,940 dn | `█████·····` 47% |
+| Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 16 |
-| Charge bonus | 20 | 26 |
+| Charge bonus | 26 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -49,8 +49,8 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 14 | — |
+| Total | 40 | — |
+| Armour | 13 | — |
 | Defence skill | 22 | — |
 | Shield | 5 | — |
 

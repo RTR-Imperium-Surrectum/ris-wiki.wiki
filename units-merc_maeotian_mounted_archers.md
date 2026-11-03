@@ -29,8 +29,8 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 19 | `███████···` 73% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 14 | `██········` 17% |
@@ -47,7 +47,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 7 |
-| Charge bonus | 19 | 26 |
+| Charge bonus | 24 | 24 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -70,7 +70,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

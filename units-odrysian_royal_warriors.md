@@ -18,16 +18,16 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 17 | `███████···` 71% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 24 | `███████···` 68% |
+| Charge bonus | 19 | `███████···` 68% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,487 dn | `███████···` 69% |
-| Upkeep per turn | 910 dn | `█████████·` 85% |
+| Recruitment cost | 2,450 dn | `███████···` 68% |
+| Upkeep per turn | 900 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 16 |
-| Charge bonus | 17 | 19 |
+| Charge bonus | 19 | 19 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -49,8 +49,8 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 13 | — |
+| Total | 41 | — |
+| Armour | 12 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
 

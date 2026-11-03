@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Numidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#numidian), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Numidian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#numidian) |
 | Cultural homeland | [Massylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#massylian) |
 
 </details>

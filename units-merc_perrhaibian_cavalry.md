@@ -27,16 +27,16 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 20 | `███████···` 74% |
-| Defence | 18 | `██········` 15% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 20 | `██········` 18% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 13 | `█·········` 13% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 15 | `██········` 23% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 637 dn | `█████·····` 50% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 
 </div>
 
@@ -45,7 +45,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 9 |
-| Charge bonus | 20 | 25 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -57,9 +57,9 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
+| Total | 20 | — |
 | Armour | 3 | — |
-| Defence skill | 13 | — |
+| Defence skill | 15 | — |
 | Shield | 2 | — |
 
 ### Condition and terrain

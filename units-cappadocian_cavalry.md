@@ -29,17 +29,17 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 28 | `█████████·` 86% |
-| Defence | 31 | `█████·····` 45% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 18 | `████······` 37% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,948 dn | `█████·····` 47% |
-| Upkeep per turn | 784 dn | `████████··` 76% |
+| Recruitment cost | 1,940 dn | `█████·····` 47% |
+| Upkeep per turn | 780 dn | `████████··` 76% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 11 |
-| Charge bonus | 28 | 23 |
+| Charge bonus | 26 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,9 +59,9 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 13 | — |
-| Defence skill | 18 | — |
+| Total | 33 | — |
+| Armour | 14 | — |
+| Defence skill | 19 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,7 +70,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -5 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -80,7 +80,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 2 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

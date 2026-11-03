@@ -31,16 +31,16 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 8 | `███·······` 31% |
-| Defence | 42 | `████████··` 80% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 10 | `███·······` 31% |
+| Defence | 42 | `████████··` 83% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 699 dn | `███████···` 66% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 
 </div>
 
@@ -49,7 +49,7 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 12 |
-| Charge bonus | 8 | 10 |
+| Charge bonus | 10 | 10 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

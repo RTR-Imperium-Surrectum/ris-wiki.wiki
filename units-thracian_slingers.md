@@ -32,8 +32,8 @@ There are, nonetheless, a few mentions that indicate the sling being used in war
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 934 dn | `█·········` 3% |
-| Upkeep per turn | 342 dn | `█·········` 10% |
+| Recruitment cost | 930 dn | `█·········` 3% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>

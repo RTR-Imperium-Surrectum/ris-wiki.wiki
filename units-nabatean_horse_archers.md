@@ -17,8 +17,8 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 15 | `██████····` 64% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 23% |
@@ -26,8 +26,8 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,661 dn | `███·······` 28% |
-| Upkeep per turn | 669 dn | `██████····` 59% |
+| Recruitment cost | 1,660 dn | `███·······` 28% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 15 | 22 |
+| Charge bonus | 22 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |

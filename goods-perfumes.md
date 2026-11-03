@@ -58,6 +58,7 @@
 | [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) | 1 |
 | [Durotriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-durotriges) | 1 |
 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) | 1 |
+| [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | 1 |
 | [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) | 1 |
 | [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) | 1 |
 | [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) | 1 |
@@ -66,7 +67,6 @@
 | [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | 1 |
 | [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) | 1 |
 | [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) | 1 |
-| [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | 1 |
 | [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) | 1 |
 | [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | 1 |
 | [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) | 1 |
@@ -187,7 +187,7 @@
 | [Elymia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymia) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Eraviscia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eraviscia_Septentrionalis) | 1 | [Eravisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eravisci) |
 | [Esuvia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Esuvia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
-| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 1 | [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) |
+| [Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | 1 | [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) |
 | [Hermunduria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hermunduria) | 1 | [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) |
 | [Hesperos Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Skordiskia) | 1 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) |
 | [Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |

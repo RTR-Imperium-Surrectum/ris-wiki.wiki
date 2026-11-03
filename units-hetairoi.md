@@ -17,27 +17,29 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 15 | `████████··` 82% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 33 | `██████████` 95% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,213 dn | `█████████·` 87% |
-| Upkeep per turn | 1,423 dn | `██████████` 98% |
+| Recruitment cost | 3,070 dn | `█████████·` 86% |
+| Upkeep per turn | 1,360 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 35 | 28 |
+| Attack | 13 | 14 |
+| Charge bonus | 33 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +47,8 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 15 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -56,7 +58,8 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -71,6 +74,9 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Powerful charge
 
 
 ## Who can recruit it

@@ -31,8 +31,8 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 1 | `█·········` 4% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 9 | `███·······` 28% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 11 | `█·········` 6% |
@@ -40,8 +40,8 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,443 dn | `█·········` 14% |
-| Upkeep per turn | 502 dn | `██········` 20% |
+| Recruitment cost | 1,440 dn | `█·········` 14% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 4 |
-| Charge bonus | 1 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

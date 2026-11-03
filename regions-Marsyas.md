@@ -42,7 +42,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian), [Alabandian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alabandian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian), [Alabandian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#alabandian) |
 | Cultural homeland | [Chrysaorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#chrysaorian) |
 
 </details>

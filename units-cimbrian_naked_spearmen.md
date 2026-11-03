@@ -18,7 +18,7 @@ Large-scale deployment of naked warriors was a Celtic custom rather than a Germa
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 31 | `█████████·` 93% |
+| Charge bonus | 31 | `█████████·` 92% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 22 | `██████····` 60% |
@@ -26,8 +26,8 @@ Large-scale deployment of naked warriors was a Celtic custom rather than a Germa
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,913 dn | `█████·····` 46% |
-| Upkeep per turn | 665 dn | `██████····` 58% |
+| Recruitment cost | 1,910 dn | `█████·····` 46% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
 
 </div>

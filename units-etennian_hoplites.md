@@ -32,16 +32,16 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 20 | `███████···` 74% |
+| Charge bonus | 20 | `███████···` 69% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,688 dn | `███·······` 31% |
-| Upkeep per turn | 618 dn | `█████·····` 47% |
+| Recruitment cost | 1,690 dn | `███·······` 31% |
+| Upkeep per turn | 620 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>

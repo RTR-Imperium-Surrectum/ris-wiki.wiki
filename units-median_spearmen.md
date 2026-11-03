@@ -18,16 +18,16 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 9 | `███·······` 33% |
-| Defence | 36 | `██████····` 61% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 36 | `██████····` 62% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,670 dn | `███·······` 30% |
-| Upkeep per turn | 611 dn | `█████·····` 45% |
+| Recruitment cost | 1,670 dn | `███·······` 29% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>

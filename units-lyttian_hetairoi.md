@@ -40,16 +40,16 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 37% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 39 | `███████···` 70% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,071 dn | `█████████·` 86% |
-| Upkeep per turn | 1,236 dn | `██████████` 96% |
+| Recruitment cost | 2,960 dn | `████████··` 83% |
+| Upkeep per turn | 1,190 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -59,7 +59,7 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 29 | 34 |
+| Charge bonus | 29 | 29 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -70,9 +70,9 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 15 | — |
-| Defence skill | 18 | — |
+| Total | 39 | — |
+| Armour | 14 | — |
+| Defence skill | 20 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -81,7 +81,7 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -4 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -98,7 +98,7 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 </details>
 
 
-**In battle:** Powerful charge
+**In battle:** Can form Cantabrian circle · Powerful charge
 
 
 ## Who can recruit it

@@ -19,16 +19,16 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 446 dn | `██········` 17% |
+| Upkeep per turn | 450 dn | `██········` 17% |
 
 </div>
 

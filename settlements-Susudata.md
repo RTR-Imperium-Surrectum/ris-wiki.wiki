@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)**, held at the campaign start by [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-suebi) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
+The settlement of the region of **[Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)**, held at the campaign start by [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) ([Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,600 · **Buildings:** 10
 
@@ -41,12 +41,12 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,678 | 583 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,651 | 574 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,935 | 673 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 833 | 290 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/suebian_bodyguard.png" alt="" width="41" height="56"> | [**Suebian Bodyguard (Frameae and Swords)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-suebian_bodyguard) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,920 | 71 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/suebian_freemen_cavalry.png" alt="" width="41" height="56"> | [**Suebian Freemen Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,179 | 833 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56"> | [**Freemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,680 | 580 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56"> | [**Freemen Hundred**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen_hundred) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,650 | 570 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,940 | 670 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 830 | 290 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/suebian_bodyguard.png" alt="" width="41" height="56"> | [**Suebian Bodyguard (Frameae and Swords)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-suebian_bodyguard) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,820 | 70 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/suebian_freemen_cavalry.png" alt="" width="41" height="56"> | [**Suebian Freemen Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,030 | 780 |
 
 </div>
 

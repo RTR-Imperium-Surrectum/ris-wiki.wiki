@@ -2,7 +2,7 @@
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-Part of the Scythian group. Held in **88** of 1,307 regions · its people live in **95** · the state belief of **11** factions
+Part of the Scythian group. Held in **88** of 1,307 regions · its people live in **95** · the state belief of **10** factions
 
 
 ## Where it is on the map
@@ -139,7 +139,7 @@ In **7** regions its people live but do not hold the belief: [Hesperos Getaia](/
 
 ## Who follows it
 
-**11** of the 239 factions hold this as their state belief. Between them they hold **20** settlements at the campaign start.
+**10** of the 234 factions hold this as their state belief. Between them they hold **20** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -153,7 +153,6 @@ In **7** regions its people live but do not hold the belief: [Hesperos Getaia](/
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> [Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kucha.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scythians) | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) | — |
 
 ## What builds it
 

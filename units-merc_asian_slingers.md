@@ -24,11 +24,11 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 8 | `█·········` 2% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 343 dn | `█·········` 11% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 
 </div>
 

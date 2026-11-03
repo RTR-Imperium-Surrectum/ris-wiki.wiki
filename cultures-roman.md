@@ -1,4 +1,4 @@
-# Roman
+# Italic
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
@@ -6,7 +6,7 @@
 
 ## Factions
 
-**14** factions are Roman, holding **41** settlements at the start of the campaign (3.1% of the map). 3 of them are not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
+**14** factions are Italic, holding **41** settlements at the start of the campaign (3.1% of the map). 3 of them are not playable; see [factions you cannot play](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 14 factions</summary>
@@ -38,17 +38,17 @@ All 14 of its factions follow the same belief.
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Roman Rebels (first civil war), Roman Rebels (second civil war), Sarsinates, Volsinii, Italics, The Roman Senate |
 
-## Buildings only Roman factions can build
+## Buildings only Italic factions can build
 
-**1** building level is open only to Roman factions.
+**1** building level is open only to Italic factions.
 
 | | Building | Chain |
 |:-:|---|---|
 |  | [**Great Bathhouse (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 
-## Bonuses for being Roman
+## Bonuses for being Italic
 
-These bonuses apply in a settlement only when its owner is Roman.
+These bonuses apply in a settlement only when its owner is Italic.
 
 | Effect | Where |
 |---|---|
@@ -56,7 +56,7 @@ These bonuses apply in a settlement only when its owner is Roman.
 | Italic belief +4 | [**Great Bathhouse (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 | Italic belief +2 | [**Public Baths (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 
-And these apply only when the owner is *not* Roman:
+And these apply only when the owner is *not* Italic:
 
 <details>
 <summary>The 13 effects it misses out on</summary>
@@ -81,7 +81,7 @@ And these apply only when the owner is *not* Roman:
 
 ## Agents and forts
 
-What it costs a Roman faction to recruit an agent or put up a fort.
+What it costs a Italic faction to recruit an agent or put up a fort.
 
 | | Cost |
 |---|---:|

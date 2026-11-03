@@ -10,7 +10,7 @@
 
 **Its settlement is [Auxoume](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Auxoume)**, held at the campaign start by [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**People:** [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Gemstones ×2, Gold ×2, Perfumes & Medicinal Herbs ×2, Elephants, Grain
+**People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Gemstones ×2, Gold ×2, Perfumes & Medicinal Herbs ×2, Elephants, Grain
 
 </div>
 
@@ -32,7 +32,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% |
 | Fertility | [**6** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-6) |
 | Terrain | [Plateau](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#plateau) |
 | Climate | [Monsoon](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#monsoon) |

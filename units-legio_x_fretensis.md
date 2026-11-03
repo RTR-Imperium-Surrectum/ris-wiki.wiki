@@ -18,16 +18,16 @@ One of the original 28 Augustan Legions (Legion of the sea straights)
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 51 | `██████████` 95% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 51 | `██████████` 97% |
+|   · armour | 16 | `██████████` 95% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,908 dn | `████······` 44% |
-| Upkeep per turn | 698 dn | `███████···` 65% |
+| Recruitment cost | 1,930 dn | `█████·····` 47% |
+| Upkeep per turn | 710 dn | `███████···` 68% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -37,7 +37,7 @@ One of the original 28 Augustan Legions (Legion of the sea straights)
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 19 | 10 |
-| Charge bonus | 12 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_imperial | — |

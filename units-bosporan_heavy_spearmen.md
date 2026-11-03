@@ -34,16 +34,16 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 57 | `██████████` 100% |
-|   · armour | 16 | `█████████·` 90% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 55 | `██████████` 100% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,927 dn | `████████··` 82% |
-| Upkeep per turn | 1,071 dn | `█████████·` 92% |
+| Recruitment cost | 2,780 dn | `████████··` 79% |
+| Upkeep per turn | 1,020 dn | `█████████·` 91% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -62,8 +62,8 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 57 | — |
-| Armour | 16 | — |
+| Total | 55 | — |
+| Armour | 14 | — |
 | Defence skill | 34 | — |
 | Shield | 7 | — |
 
@@ -83,7 +83,7 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | 4 |
-| Collision mass per man (1.0 is normal) | 1.36 |
+| Collision mass per man (1.0 is normal) | 1.35 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

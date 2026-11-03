@@ -17,29 +17,27 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 13 | `████████··` 75% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 4 | `█████·····` 48% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 30 | `█████████·` 91% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,491 dn | `█████████·` 93% |
-| Upkeep per turn | 68 dn | `█·········` 1% |
+| Recruitment cost | 4,410 dn | `█████████·` 94% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 14 against 13.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 14 |
-| Charge bonus | 33 | 29 |
+| Attack | 14 | 14 |
+| Charge bonus | 30 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,10 +45,10 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 13 | — |
-| Defence skill | 22 | — |
-| Shield | 4 | — |
+| Total | 40 | — |
+| Armour | 14 | — |
+| Defence skill | 23 | — |
+| Shield | 3 | — |
 
 ### Condition and terrain
 
@@ -58,9 +56,9 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 |---|---|
 | Hit points | 1 |
 | Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -68,7 +66,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 0 |
+| Extra fatigue in hot climates | 2 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
@@ -82,7 +80,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

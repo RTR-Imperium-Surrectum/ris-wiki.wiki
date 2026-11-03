@@ -21,10 +21,10 @@
 
 ## Where it is found
 
-**116** sites on the map, 192 in total quantity, across **116** regions.
+**117** sites on the map, 193 in total quantity, across **117** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (45 factions)</summary>
+<summary>Who holds those regions at the campaign start (46 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
@@ -44,6 +44,7 @@
 | [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) | 1 |
 | [Boii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boii) | 1 |
 | [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) | 1 |
+| [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) | 1 |
 | [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) | 1 |
 | [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) | 1 |
 | [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) | 1 |
@@ -54,8 +55,8 @@
 | [Eburones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-eburones) | 1 |
 | [Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-edeta) | 1 |
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 1 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 1 |
 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gortyn) | 1 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 1 |
 | [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) | 1 |
 | [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom) | 1 |
 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 1 |
@@ -77,7 +78,7 @@
 </details>
 
 <details>
-<summary>Every region that has it (116)</summary>
+<summary>Every region that has it (117)</summary>
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
@@ -154,6 +155,7 @@
 | [Boreia Palaistine](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Palaistine) | 1 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Brigantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia) | 1 | [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) |
 | [Brigantia-Alpes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brigantia-Alpes) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Bruttium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bruttium) | 1 | [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) |
 | [Carnutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carnutia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Catalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catalia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Catenatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Catenatia) | 1 | [Vindelici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vindelici) |
@@ -167,7 +169,7 @@
 | [Elymia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymia) | 1 | [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) |
 | [Euantheia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Euantheia) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Gordyene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gordyene) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
-| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 1 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 1 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Haria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haria) | 1 | [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) |
 | [Hellenike Tyragetia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Tyragetia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Hesperos Chersonesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chersonesos) | 1 | [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) |

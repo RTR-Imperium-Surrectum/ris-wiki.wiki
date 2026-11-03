@@ -18,7 +18,7 @@ These excellent archers come originally from Syria which has been famous for its
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 5 | `███·······` 26% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -26,8 +26,8 @@ These excellent archers come originally from Syria which has been famous for its
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,815 dn | `████······` 38% |
-| Upkeep per turn | 664 dn | `██████····` 57% |
+| Recruitment cost | 1,820 dn | `████······` 39% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 4 |  |
 
 </div>

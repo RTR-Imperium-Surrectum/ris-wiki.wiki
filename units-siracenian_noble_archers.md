@@ -17,17 +17,17 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 45% |
-|   · armour | 15 | `████████··` 82% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 29 | `█████████·` 89% |
+| Defence | 30 | `████······` 42% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,225 dn | `█████████·` 88% |
-| Upkeep per turn | 1,233 dn | `██████████` 96% |
+| Recruitment cost | 3,080 dn | `█████████·` 87% |
+| Upkeep per turn | 1,180 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 9 |
-| Charge bonus | 24 | 31 |
+| Charge bonus | 29 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -48,8 +48,8 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 15 | — |
+| Total | 30 | — |
+| Armour | 14 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -59,7 +59,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

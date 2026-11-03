@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#libyan), [Kyrenaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#kyrenaean), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Cyrenaica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
+| Recruitment zones | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#libyan), [Kyrenaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#kyrenaean), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Cultural homeland | [Kyrenaean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#kyrenaean) |
 
 </details>

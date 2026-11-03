@@ -18,16 +18,16 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,507 dn | `██········` 17% |
-| Upkeep per turn | 552 dn | `███·······` 29% |
+| Recruitment cost | 1,510 dn | `██········` 17% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 6 |
-| Charge bonus | 4 | 6 |
+| Charge bonus | 6 | 6 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

@@ -19,8 +19,8 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 2 | `█·········` 11% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -28,7 +28,7 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 497 dn | `██········` 20% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 3 |
-| Charge bonus | 2 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |

@@ -20,15 +20,15 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 28 | `█████████·` 86% |
+| Charge bonus | 24 | `████████··` 78% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 788 dn | `████████··` 77% |
+| Upkeep per turn | 760 dn | `███████···` 73% |
 
 </div>
 
@@ -37,7 +37,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 28 | 28 |
+| Charge bonus | 24 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 | Properties | — | Armour-piercing (counts only half the target's armour) |
@@ -57,7 +57,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

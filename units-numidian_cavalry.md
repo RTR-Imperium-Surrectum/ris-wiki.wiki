@@ -17,17 +17,17 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 21 | `████████··` 76% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,670 dn | `███·······` 30% |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Recruitment cost | 1,620 dn | `███·······` 25% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 21 | 27 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -78,11 +78,14 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 </details>
 
 
+**In battle:** Can form Cantabrian circle
+
+
 ## Who can recruit it
 
 A core roster unit for 9 factions, each able to raise it anywhere they hold the right building:
 
-[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

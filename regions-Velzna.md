@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Etruscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#etruscan), [Gallica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
+| Recruitment zones | [Etruscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#etruscan) |
 | Specialty recruitment | [Camillan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
 | Cultural homeland | [Volsinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#volsinian) |
 

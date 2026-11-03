@@ -46,8 +46,8 @@
 | [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia) | 1 |
 | [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) | 1 |
 | [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) | 1 |
-| [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) | 1 |
 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) | 1 |
+| [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) | 1 |
 | [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) | 1 |
 | [Helvetii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-helvetii) | 1 |
 | [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 1 |
@@ -93,7 +93,7 @@
 | [Erythra Thalassa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erythra_Thalassa) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Finnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Finnia) | 2 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Gerrhaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gerrhaia) | 2 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) |
-| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 2 | [Gauts](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauts) |
+| [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) | 2 | [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) |
 | [Hesperos Tracheiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Tracheiotis) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Idoumaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Idoumaia) | 2 | [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) |
 | [Kappadokia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kappadokia) | 2 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |

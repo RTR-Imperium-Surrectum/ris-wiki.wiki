@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**, held at the campaign start by [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
+The settlement of the region of **[Gaetulia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**, held at the campaign start by [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) ([Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 4
 

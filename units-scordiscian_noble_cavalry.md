@@ -18,16 +18,16 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 31 | `█████·····` 45% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,894 dn | `████······` 43% |
-| Upkeep per turn | 724 dn | `███████···` 70% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 10 |
-| Charge bonus | 22 | 28 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -60,7 +60,7 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -8 / 0 |
+| Ground: scrub / sand / forest / snow | -1 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -77,7 +77,7 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

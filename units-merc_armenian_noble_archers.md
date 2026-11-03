@@ -20,7 +20,7 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 5 | `███·······` 26% |
+| Charge bonus | 5 | `██········` 22% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -28,7 +28,7 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 658 dn | `██████····` 56% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 
 </div>
 

@@ -31,17 +31,17 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 11 | `███·······` 34% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,498 dn | `███████···` 70% |
-| Upkeep per turn | 609 dn | `████······` 44% |
+| Recruitment cost | 2,500 dn | `███████···` 71% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 7 |
-| Charge bonus | 10 | 11 |
+| Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

@@ -26,8 +26,8 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,154 dn | `█·········` 7% |
-| Upkeep per turn | 422 dn | `██········` 15% |
+| Recruitment cost | 1,150 dn | `█·········` 6% |
+| Upkeep per turn | 420 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
 
 </div>

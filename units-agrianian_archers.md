@@ -24,16 +24,16 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 4 | `██········` 21% |
-| Defence | 14 | `█·········` 6% |
+| Charge bonus | 5 | `██········` 22% |
+| Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 11 | `█·········` 6% |
+|   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,624 dn | `███·······` 26% |
-| Upkeep per turn | 594 dn | `████······` 39% |
+| Recruitment cost | 1,640 dn | `███·······` 26% |
+| Upkeep per turn | 600 dn | `████······` 40% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -43,20 +43,21 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 4 |
-| Charge bonus | 4 | 4 |
-| Type | missile · archery | melee · simple |
-| Damage | piercing | piercing |
+| Charge bonus | 5 | 5 |
+| Type | missile · archery | melee · blade |
+| Damage | piercing | slashing |
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 14 | — |
+| Total | 15 | — |
 | Armour | 3 | — |
-| Defence skill | 11 | — |
+| Defence skill | 12 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

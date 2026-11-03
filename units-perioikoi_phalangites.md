@@ -20,7 +20,7 @@ Even the Perioikoi from the towns of Lakonia were eventually trained to fight in
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 2 | `█·········` 9% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
@@ -28,8 +28,8 @@ Even the Perioikoi from the towns of Lakonia were eventually trained to fight in
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,014 dn | `█████·····` 50% |
-| Upkeep per turn | 737 dn | `███████···` 71% |
+| Recruitment cost | 2,010 dn | `█████·····` 50% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 | Turns to recruit | 4 |  |
 
 </div>

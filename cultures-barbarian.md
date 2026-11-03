@@ -2,14 +2,14 @@
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**43** factions · **103** settlements at the start
+**42** factions · **103** settlements at the start
 
 ## Factions
 
-**43** factions are Gallic, holding **103** settlements at the start of the campaign (7.9% of the map).
+**42** factions are Gallic, holding **103** settlements at the start of the campaign (7.9% of the map).
 
 <details>
-<summary>The 43 factions</summary>
+<summary>The 42 factions</summary>
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -55,7 +55,6 @@
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/ubii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ubii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ubii) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/usipetes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Usipetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-usipetes) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/veneti_gallia.png" alt="" width="24" height="24" style="vertical-align:middle"> [Veneti (Gauls)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti_gallia) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gauls.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gauls](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gauls) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) |
 
 </details>
 
@@ -65,7 +64,7 @@ Its factions follow **2** different beliefs: a culture does not decide a faction
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 42 | Galatians, Belgae, Taurisci, Boii, Eravisci, Scordisci, Vindelici, Volcae, Aedui, Allobroges, Anartes, Arverni, Aulerci, Bituriges, Cenomani, Helvetii, Norici, Senones, Sequani, Cisalpine Boii, Eburones, Insubres, Salassi, Salluvii, Teurisci, Treveri, Tylis, Volcae (Gaul), Ambrones, Apuani, Breuni, Cadurci, Corsi, Ingauni, Nervii, Osismii, Sotiates, Tencteri, Ubii, Usipetes, Veneti (Gauls), Gauls |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 41 | Galatians, Belgae, Taurisci, Boii, Eravisci, Scordisci, Vindelici, Volcae, Aedui, Allobroges, Anartes, Arverni, Aulerci, Bituriges, Cenomani, Helvetii, Norici, Senones, Sequani, Cisalpine Boii, Eburones, Insubres, Salassi, Salluvii, Teurisci, Treveri, Tylis, Volcae (Gaul), Ambrones, Apuani, Breuni, Cadurci, Corsi, Ingauni, Nervii, Osismii, Sotiates, Tencteri, Ubii, Usipetes, Veneti (Gauls) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Venetic**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-venetic) | 1 | Veneti |
 
 ## Buildings Gallic factions cannot build

@@ -46,7 +46,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian) |
 
 </details>
 

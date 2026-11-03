@@ -20,15 +20,15 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 17 | `█·········` 12% |
+| Charge bonus | 21 | `███████···` 72% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 697 dn | `███████···` 65% |
+| Upkeep per turn | 700 dn | `███████···` 66% |
 
 </div>
 
@@ -37,7 +37,7 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 7 |
-| Charge bonus | 15 | 21 |
+| Charge bonus | 21 | 21 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |

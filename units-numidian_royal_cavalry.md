@@ -17,17 +17,17 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 36 | `██████████` 97% |
-| Defence | 36 | `██████····` 61% |
-|   · armour | 10 | `█████·····` 54% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 42 | `████████··` 83% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 22 | `██████····` 60% |
-|   · shield | 4 | `█████·····` 48% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,871 dn | `████████··` 81% |
-| Upkeep per turn | 1,156 dn | `██████████` 95% |
+| Recruitment cost | 2,920 dn | `████████··` 83% |
+| Upkeep per turn | 1,180 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -36,27 +36,27 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 13 |
-| Charge bonus | 36 | 29 |
-| Type | melee · blade | melee · blade |
+| Attack | 13 | 11 |
+| Charge bonus | 34 | 26 |
+| Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 10 | — |
+| Total | 42 | — |
+| Armour | 15 | — |
 | Defence skill | 22 | — |
-| Shield | 4 | — |
+| Shield | 5 | — |
 
 ### Condition and terrain
 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -7 / -1 |
+| Mount | half armoured horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -66,7 +66,7 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 0 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
@@ -80,7 +80,7 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

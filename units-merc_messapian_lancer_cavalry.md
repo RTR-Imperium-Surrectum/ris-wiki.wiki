@@ -15,16 +15,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 28 | `█████████·` 86% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 846 dn | `████████··` 81% |
+| Upkeep per turn | 830 dn | `████████··` 81% |
 
 </div>
 
@@ -32,8 +32,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 10 |
-| Charge bonus | 28 | 22 |
+| Attack | 11 | 10 |
+| Charge bonus | 27 | 19 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -51,8 +51,9 @@
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

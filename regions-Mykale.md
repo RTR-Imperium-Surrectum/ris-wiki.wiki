@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Prienian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#prienian), [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ionian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Ferrata early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
+| Recruitment zones | [Prienian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#prienian), [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#ionian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Cultural homeland | [Prienian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#prienian) |
 
 </details>

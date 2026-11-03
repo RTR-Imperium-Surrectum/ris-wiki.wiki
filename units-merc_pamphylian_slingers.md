@@ -28,15 +28,15 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 1 | `█·········` 4% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 25 | `███·······` 28% |
-|   · armour | 13 | `████████··` 75% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 12 | `█·········` 9% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 510 dn | `██········` 21% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 
 </div>
 
@@ -45,7 +45,7 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 5 |
-| Charge bonus | 1 | 3 |
+| Charge bonus | 3 | 3 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | piercing |
 | Projectile | stone | — |

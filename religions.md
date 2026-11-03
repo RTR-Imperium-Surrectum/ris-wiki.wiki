@@ -46,9 +46,9 @@ belief, so a faction with forty provinces counts once.
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) | 35 | 102 | 10 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-macedonian) | 35 | 102 | 9 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) | 78 | 27 | 17 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) | 66 | 18 | 16 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) | 66 | 18 | 15 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indo_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indo-Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indo_greek) | — | 28 | — |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) | 16 | 5 | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) | 2 | 16 | 1 |
@@ -112,7 +112,7 @@ belief, so a faction with forty provinces counts once.
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 299 | 54 | 63 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) | 299 | 54 | 62 |
 
 ### Egyptian group · 1 belief · 29 regions
 
@@ -120,17 +120,17 @@ belief, so a faction with forty provinces counts once.
 |---|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) | 20 | 9 | 1 |
 
-### Ethiopian group · 1 belief · 36 regions
+### Aethiopian group · 1 belief · 36 regions
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) | 35 | 1 | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) | 35 | 1 | 3 |
 
 ### Germanic group · 1 belief · 83 regions
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) | 56 | 27 | 16 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) | 56 | 27 | 15 |
 
 ### Iberian group · 1 belief · 109 regions
 
@@ -184,7 +184,7 @@ belief, so a faction with forty provinces counts once.
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) | 60 | 28 | 11 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) | 60 | 28 | 10 |
 
 ## Beliefs no faction defaults to
 

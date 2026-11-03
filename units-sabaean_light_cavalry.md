@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 8 | `███·······` 31% |
+| Charge bonus | 8 | `███·······` 27% |
 | Defence | 27 | `███·······` 34% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 20 | `█████·····` 48% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 20 | `█████·····` 47% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,249 dn | `█·········` 9% |
-| Upkeep per turn | 503 dn | `██········` 20% |
+| Recruitment cost | 1,250 dn | `█·········` 9% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -58,7 +58,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | camel |
-| Ground: scrub / sand / forest / snow | -1 / 5 / -4 / 4 |
+| Ground: scrub / sand / forest / snow | 0 / 5 / -4 / 4 |
 | Charge distance | 40 |
 | Formations | Square |
 

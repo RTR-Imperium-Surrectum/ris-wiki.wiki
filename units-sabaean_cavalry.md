@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 9 | `█·········` 13% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Charge bonus | 15 | `██████····` 60% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 23 | `███████···` 65% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,607 dn | `██········` 24% |
-| Upkeep per turn | 647 dn | `█████·····` 52% |
+| Recruitment cost | 1,610 dn | `██········` 24% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -35,7 +35,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 9 | 10 |
-| Charge bonus | 13 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -58,7 +58,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | camel |
-| Ground: scrub / sand / forest / snow | -1 / 4 / -4 / 3 |
+| Ground: scrub / sand / forest / snow | 0 / 4 / -4 / 3 |
 | Charge distance | 40 |
 | Formations | Square |
 

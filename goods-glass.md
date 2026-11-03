@@ -45,13 +45,13 @@
 | [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | 1 |
 | [Insubres](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-insubres) | 1 |
 | [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) | 1 |
+| [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 |
 | [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) | 1 |
 | [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | 1 |
 | [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) | 1 |
 | [Salluvii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-salluvii) | 1 |
 | [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) | 1 |
 | [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) | 1 |
-| [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 |
 | [Treveri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-treveri) | 1 |
 | [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | 1 |
 | [Veneti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-veneti) | 1 |
@@ -103,7 +103,7 @@
 | [Korinthia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korinthia) | 1 | [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) |
 | [Media](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Media) | 1 | [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) |
 | [Morimene-Chammanene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Morimene-Chammanene) | 1 | [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) |
-| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) |
+| [Nigiria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) |
 | [Olcadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olcadia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Pictonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pictonia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Potulatensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Potulatensia) | 1 | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

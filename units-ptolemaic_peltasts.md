@@ -27,17 +27,17 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 35 | `██████····` 57% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 11 | `███·······` 34% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,231 dn | `██████····` 58% |
-| Upkeep per turn | 817 dn | `████████··` 79% |
+| Recruitment cost | 2,230 dn | `██████····` 58% |
+| Upkeep per turn | 820 dn | `████████··` 80% |
 | Turns to recruit | 4 |  |
 
 </div>

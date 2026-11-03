@@ -27,17 +27,17 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 14 | `██████····` 60% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 17 | `███████···` 65% |
 | Defence | 30 | `████······` 42% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,174 dn | `█·········` 7% |
-| Upkeep per turn | 430 dn | `██········` 16% |
+| Recruitment cost | 1,190 dn | `█·········` 7% |
+| Upkeep per turn | 440 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 12 |
-| Charge bonus | 14 | 17 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

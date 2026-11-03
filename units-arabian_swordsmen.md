@@ -18,16 +18,16 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Charge bonus | 14 | `█████·····` 51% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,165 dn | `██████····` 56% |
-| Upkeep per turn | 792 dn | `████████··` 77% |
+| Recruitment cost | 2,170 dn | `██████····` 56% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 11 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

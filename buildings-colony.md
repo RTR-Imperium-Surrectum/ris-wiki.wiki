@@ -65,6 +65,7 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 <summary>Show the 41 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2 to +8
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2 to +8
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2 to +8
@@ -81,7 +82,6 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2 to +8
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2 to +8
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2 to +8
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2 to +8
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2 to +8
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2 to +8
@@ -146,6 +146,7 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 <summary>Show the 41 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +4 to +16
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +4 to +16
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +4 to +16
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +4 to +16
@@ -162,7 +163,6 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +4 to +16
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +4 to +16
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +4 to +16
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +4 to +16
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +4 to +16

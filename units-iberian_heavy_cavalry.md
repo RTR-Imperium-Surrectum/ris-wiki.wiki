@@ -17,33 +17,35 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 19 | `█████████·` 92% |
-| Charge bonus | 24 | `████████··` 81% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `█████████·` 85% |
 | Defence | 29 | `████······` 39% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 17 | `███·······` 34% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,271 dn | `██████····` 59% |
-| Upkeep per turn | 914 dn | `█████████·` 85% |
+| Recruitment cost | 2,190 dn | `██████····` 57% |
+| Upkeep per turn | 880 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 12 against 11.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 19 | 12 |
-| Charge bonus | 24 | 31 |
-| Type | thrown · blade | melee · blade |
+| Attack | 11 | 12 |
+| Charge bonus | 27 | 27 |
+| Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 40 | — |
-| Ammunition | 1 | — |
-| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -60,7 +62,7 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -77,7 +79,7 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

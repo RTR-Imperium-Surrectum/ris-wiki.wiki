@@ -15,17 +15,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 45 | `█████████·` 87% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 15 | `██████····` 60% |
+| Defence | 45 | `█████████·` 88% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,819 dn | `████······` 39% |
-| Upkeep per turn | 666 dn | `██████····` 58% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -35,7 +35,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 14 |
-| Charge bonus | 14 | 15 |
+| Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |

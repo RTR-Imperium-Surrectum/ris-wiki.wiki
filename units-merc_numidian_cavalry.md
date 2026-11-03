@@ -19,16 +19,16 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 21 | `████████··` 76% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 21 | 27 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -76,6 +76,9 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Can form Cantabrian circle
 
 
 ## Where to hire it

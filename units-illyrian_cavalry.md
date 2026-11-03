@@ -27,8 +27,8 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 13 | `█████·····` 52% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 18 | `███████···` 67% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 13 | `█·········` 13% |
@@ -36,8 +36,8 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,301 dn | `█·········` 10% |
-| Upkeep per turn | 524 dn | `██········` 23% |
+| Recruitment cost | 1,290 dn | `█·········` 10% |
+| Upkeep per turn | 520 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -47,7 +47,7 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 6 |
-| Charge bonus | 13 | 20 |
+| Charge bonus | 18 | 18 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

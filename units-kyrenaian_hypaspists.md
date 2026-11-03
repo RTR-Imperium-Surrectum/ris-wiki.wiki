@@ -25,17 +25,17 @@ When Alexander the Great passed away, his famed elite soldiers, the Hypaspists a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 12 | `████······` 42% |
-| Defence | 50 | `█████████·` 94% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 12 | `████······` 37% |
+| Defence | 50 | `██████████` 95% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,372 dn | `██████····` 64% |
-| Upkeep per turn | 868 dn | `████████··` 83% |
+| Recruitment cost | 2,370 dn | `██████····` 64% |
+| Upkeep per turn | 870 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>

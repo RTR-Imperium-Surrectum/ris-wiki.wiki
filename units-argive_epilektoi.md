@@ -30,16 +30,16 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 17 | `███████···` 71% |
-| Defence | 51 | `██████████` 95% |
-|   · armour | 12 | `███████···` 69% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 51 | `██████████` 97% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 32 | `██████████` 97% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,149 dn | `██████····` 56% |
-| Upkeep per turn | 787 dn | `████████··` 76% |
+| Recruitment cost | 2,150 dn | `██████····` 56% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>

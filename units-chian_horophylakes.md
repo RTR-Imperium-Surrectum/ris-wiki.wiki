@@ -33,17 +33,17 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 3 | `██········` 16% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 3 | `█·········` 12% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 24 | `███████···` 68% |
-|   · shield | 2 | `███·······` 25% |
+|   · defence skill | 24 | `███████···` 69% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,241 dn | `█·········` 8% |
-| Upkeep per turn | 454 dn | `██········` 17% |
+| Recruitment cost | 1,240 dn | `█·········` 8% |
+| Upkeep per turn | 450 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -120,8 +120,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Chian Horophylakes can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-22fd9b762fe8.webp)
+
 | Zone | Provinces |
 |---|---:|
-| [Chian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chian) | 0 |
+| [Chian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chian) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

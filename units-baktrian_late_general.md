@@ -19,27 +19,29 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 42 | `██████████` 100% |
-| Defence | 43 | `████████··` 84% |
-|   · armour | 20 | `██████████` 99% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 43 | `██████████` 99% |
+| Defence | 45 | `█████████·` 88% |
+|   · armour | 22 | `██████████` 99% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,923 dn | `██████████` 99% |
-| Upkeep per turn | 89 dn | `█·········` 5% |
+| Recruitment cost | 5,980 dn | `██████████` 99% |
+| Upkeep per turn | 90 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 42 | 33 |
+| Attack | 13 | 14 |
+| Charge bonus | 43 | 31 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +49,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 20 | — |
+| Total | 45 | — |
+| Armour | 22 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
 
@@ -58,9 +60,10 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

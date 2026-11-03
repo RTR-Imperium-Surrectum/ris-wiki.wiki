@@ -34,15 +34,15 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 2 | `█·········` 11% |
+| Charge bonus | 8 | `███·······` 27% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
-|   · shield | 2 | `███·······` 25% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 384 dn | `█·········` 13% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 
 </div>
 
@@ -51,7 +51,7 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 9 |
-| Charge bonus | 2 | 8 |
+| Charge bonus | 8 | 8 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

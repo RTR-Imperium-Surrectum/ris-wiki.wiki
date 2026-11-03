@@ -17,7 +17,7 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
+| Attack | 10 | `██········` 20% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 3 | `██········` 21% |
@@ -26,8 +26,8 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,425 dn | `█·········` 14% |
-| Upkeep per turn | 495 dn | `██········` 20% |
+| Recruitment cost | 1,430 dn | `█·········` 14% |
+| Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>

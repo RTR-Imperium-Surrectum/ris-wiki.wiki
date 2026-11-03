@@ -32,16 +32,16 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 30 | `████······` 42% |
-|   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 15 | `██········` 23% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 11 | `██████····` 64% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,089 dn | `█████·····` 53% |
-| Upkeep per turn | 841 dn | `████████··` 81% |
+| Recruitment cost | 2,040 dn | `█████·····` 52% |
+| Upkeep per turn | 820 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -51,7 +51,7 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 24 | 29 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -63,9 +63,9 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
-| Armour | 10 | — |
-| Defence skill | 15 | — |
+| Total | 32 | — |
+| Armour | 11 | — |
+| Defence skill | 16 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -74,7 +74,7 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

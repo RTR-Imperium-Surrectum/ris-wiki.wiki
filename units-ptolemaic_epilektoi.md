@@ -38,8 +38,8 @@ A picked force of machimoi guarded the royal Ptolemaic court and acted as garris
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,758 dn | `███·······` 34% |
-| Upkeep per turn | 643 dn | `█████·····` 51% |
+| Recruitment cost | 1,760 dn | `███·······` 34% |
+| Upkeep per turn | 640 dn | `█████·····` 51% |
 | Turns to recruit | 3 |  |
 
 </div>

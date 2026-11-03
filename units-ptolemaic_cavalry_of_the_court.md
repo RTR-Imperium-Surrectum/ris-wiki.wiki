@@ -25,17 +25,17 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 37 | `██████····` 64% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 21 | `█████·····` 54% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 31 | `█████████·` 92% |
+| Defence | 38 | `███████···` 68% |
+|   · armour | 16 | `██████████` 95% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,018 dn | `██████████` 97% |
-| Upkeep per turn | 76 dn | `█·········` 4% |
+| Recruitment cost | 4,900 dn | `██████████` 97% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -47,7 +47,7 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 33 | 28 |
+| Charge bonus | 31 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -55,9 +55,9 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
+| Total | 38 | — |
 | Armour | 16 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -66,9 +66,9 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

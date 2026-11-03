@@ -28,16 +28,16 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 16 | `███████···` 69% |
-| Defence | 35 | `██████····` 57% |
+| Charge bonus | 17 | `███████···` 65% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,815 dn | `████······` 38% |
-| Upkeep per turn | 664 dn | `██████····` 57% |
+| Recruitment cost | 1,820 dn | `████······` 39% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -47,7 +47,7 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 9 |
-| Charge bonus | 16 | 17 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

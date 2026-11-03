@@ -46,6 +46,7 @@ The advantages are the low cost of installing this government, the public order 
 <summary>Show the 51 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +4 to +16
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +4 to +16
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +4 to +16
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +4 to +16
@@ -64,7 +65,6 @@ The advantages are the low cost of installing this government, the public order 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +4 to +16
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +4 to +16
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +4 to +16
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +4 to +16
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +4 to +16
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +4 to +16

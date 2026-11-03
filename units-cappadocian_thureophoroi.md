@@ -30,16 +30,16 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 11 | `████······` 38% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,835 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Recruitment cost | 1,810 dn | `████······` 38% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,7 +49,7 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 11 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -61,8 +61,8 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 8 | — |
+| Total | 32 | — |
+| Armour | 7 | — |
 | Defence skill | 20 | — |
 | Shield | 5 | — |
 
@@ -82,7 +82,7 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.08 |
+| Collision mass per man (1.0 is normal) | 1.07 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

@@ -19,17 +19,17 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 65% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 20 | `█████·····` 48% |
+| Attack | 14 | `███████···` 67% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,725 dn | `███·······` 32% |
-| Upkeep per turn | 631 dn | `█████·····` 49% |
+| Recruitment cost | 1,710 dn | `███·······` 32% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 13 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | pilum_early | — |
@@ -51,8 +51,8 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 15 | — |
+| Total | 41 | — |
+| Armour | 14 | — |
 | Defence skill | 20 | — |
 | Shield | 7 | — |
 

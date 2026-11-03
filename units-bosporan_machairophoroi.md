@@ -6,6 +6,8 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
+**Reforms:** Unlocked by [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2)
+
 ## Description
 
 These heavy infantrymen are machairophoroi, named after their primary weapon, the machaira. This curved, single-edged sword is the most popular weapon in the Bosporan kingdom. The machairophoroi combine their sword with typical thureophoroi equipment: thureos shields, linothorakes – some with metal scales common in Scythia – cloaks, bronze greaves, and Chalcidian helmets. The metal scales and greaves make them a bit heavier than Thureophoroi, and in turn they do not carry javelins, but specialise in melee. As proud citizens of the Greek cities of the Kimmerian Bosporos, they have a high morale, as they would rather die in honour than live in shame.
@@ -25,17 +27,17 @@ In addition to the machaira and the thureos, the Machairophoroi bear Chalcidian 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 42 | `████████··` 80% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 25 | `███████···` 74% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 42 | `████████··` 83% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,988 dn | `█████·····` 49% |
-| Upkeep per turn | 728 dn | `███████···` 70% |
+| Recruitment cost | 1,990 dn | `█████·····` 49% |
+| Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -95,8 +97,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
 
 </details>
 

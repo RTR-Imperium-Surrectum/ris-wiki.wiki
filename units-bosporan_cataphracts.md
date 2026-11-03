@@ -33,27 +33,29 @@ While most of the horses on the illustrations have very little or no body armour
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 39 | `██████████` 99% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 19 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 33 | `██████████` 95% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 21 | `██████████` 99% |
+|   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,328 dn | `█████████·` 88% |
-| Upkeep per turn | 1,273 dn | `██████████` 97% |
+| Recruitment cost | 3,150 dn | `█████████·` 88% |
+| Upkeep per turn | 1,210 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 15 |
-| Charge bonus | 39 | 30 |
+| Attack | 13 | 14 |
+| Charge bonus | 33 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -62,8 +64,8 @@ While most of the horses on the illustrations have very little or no body armour
 | | Primary | Secondary |
 |---|---|---|
 | Total | 35 | — |
-| Armour | 19 | — |
-| Defence skill | 16 | — |
+| Armour | 21 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -72,7 +74,8 @@ While most of the horses on the illustrations have very little or no body armour
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -8 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

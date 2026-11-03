@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Sardinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian), [Gemina early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
+| Recruitment zones | [Sardinian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#sardinian) |
 
 </details>
 

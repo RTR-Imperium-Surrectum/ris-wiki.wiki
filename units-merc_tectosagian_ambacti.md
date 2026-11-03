@@ -16,16 +16,16 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 22 | `████████··` 77% |
-| Defence | 44 | `█████████·` 85% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 25 | `███████···` 74% |
+| Charge bonus | 28 | `█████████·` 88% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 3,484 dn | `█████████·` 89% |
-| Upkeep per turn | 808 dn | `████████··` 78% |
+| Recruitment cost | 3,420 dn | `█████████·` 89% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -35,7 +35,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 17 |
-| Charge bonus | 22 | 28 |
+| Charge bonus | 28 | 28 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -47,8 +47,8 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 44 | — |
-| Armour | 14 | — |
+| Total | 43 | — |
+| Armour | 13 | — |
 | Defence skill | 25 | — |
 | Shield | 5 | — |
 

@@ -30,16 +30,16 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
-| Charge bonus | 16 | `███████···` 69% |
+| Charge bonus | 22 | `███████···` 74% |
 | Defence | 25 | `███·······` 28% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 18 | `████······` 37% |
+|   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,823 dn | `████······` 39% |
-| Upkeep per turn | 634 dn | `█████·····` 50% |
+| Recruitment cost | 1,820 dn | `████······` 39% |
+| Upkeep per turn | 630 dn | `█████·····` 48% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -51,7 +51,7 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 7 | 15 |
-| Charge bonus | 16 | 22 |
+| Charge bonus | 22 | 22 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | stone | — |

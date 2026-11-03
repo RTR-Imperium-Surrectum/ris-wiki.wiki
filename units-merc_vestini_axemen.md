@@ -32,7 +32,7 @@ Despite extensive military service, the Vestini suffered military subordination,
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 11 | `████······` 38% |
+| Charge bonus | 20 | `███████···` 69% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 23 | `███████···` 65% |
@@ -40,7 +40,7 @@ Despite extensive military service, the Vestini suffered military subordination,
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 608 dn | `████······` 44% |
+| Upkeep per turn | 610 dn | `████······` 43% |
 
 </div>
 
@@ -49,7 +49,7 @@ Despite extensive military service, the Vestini suffered military subordination,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 10 |
-| Charge bonus | 11 | 20 |
+| Charge bonus | 20 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

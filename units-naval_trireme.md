@@ -21,13 +21,13 @@ A trireme is a powerful warship, propelled by three banks of oars and a sail. It
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 8 | `█·········` 0% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 5 | `█·········` 0% |
+|   · defence skill | 5 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 756 dn | `█·········` 1% |
-| Upkeep per turn | 188 dn | `█·········` 6% |
+| Recruitment cost | 760 dn | `█·········` 1% |
+| Upkeep per turn | 190 dn | `█·········` 6% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -77,11 +77,11 @@ A trireme is a powerful warship, propelled by three banks of oars and a sail. It
 
 ## Who can recruit it
 
-A core roster unit for 121 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 119 factions, each able to raise it anywhere they hold the right building:
 
 [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) · [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) · [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas) · [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) · [Albanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-albanians) · [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid) · [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) · [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) · [Asti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asti) · [Athens](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-athens) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) · [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) · [Bessi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bessi) · [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) · [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) · [Cabyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cabyle) · [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) · [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) · [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) · [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) · [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) · [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene) · [Cyrene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) · [Dentheletae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dentheletae) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) · [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) · [Epirus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-epirus) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades)
 
-_…and 81 more._
+_…and 79 more._
 
 <details>
 <summary>Exactly what a settlement must have, route by route (4)</summary>

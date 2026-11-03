@@ -30,8 +30,8 @@ That the institution of the epilektoi remained intact for a long time is demonst
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 14 | `██████····` 60% |
-| Defence | 47 | `█████████·` 92% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 47 | `█████████·` 93% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 57% |
@@ -39,7 +39,7 @@ That the institution of the epilektoi remained intact for a long time is demonst
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,030 dn | `█████·····` 51% |
-| Upkeep per turn | 743 dn | `███████···` 72% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 | Turns to recruit | 4 |  |
 
 </div>

@@ -12,7 +12,7 @@ To construct buildings, recruit, or make any money from a settlement, you first 
 
 [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd#homeland) - The best government type, with easier recruitment of your factional troops, faster construction, a morale bonus, a tax bonus, full building options (except colonies), and heavy conversion to your own culture. However, Homeland is only available in regions considered your people's ancestral homeland. Some factions may have homeland regions outside their starting control, which, if taken, will allow the Homeland government type.
 
-[Abandon Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation#abandon-settlement) - This is not really a government but a button you can push to release control of the settlement. Your troops will withdraw and control will change to either rebels or another faction, based on whether the settlement was originally 'built' by an existing faction. Be careful! This may be a faction you are at war with, and gifting them a region will also spawn a few units in it for them.
+Abandon Settlement - This is not really a government but a button you can push to release control of the settlement. Your troops will withdraw and control will change to either rebels or another faction, based on whether the settlement was originally 'built' by an existing faction. Be careful! This may be a faction you are at war with, and gifting them a region will also spawn a few units in it for them.
 
 ## Treasury
 
@@ -24,12 +24,12 @@ In your capital, and only your capital, you can build treasury buildings offerin
 
 | | Chain | Levels | Excl. | What it is |
 |---|---|---:|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__liberation.png" alt="" width="48"> | [Government (liberation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation) | 1 | 1 | A choice has been made to grant the citizens of this settlement full autonomy! |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__liberation.png" alt="" width="48"> | [Government (liberation)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation) | 1 | 1 | To free a people is to keep them as friends |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov1.png" alt="" width="48"> | [Government (dependency)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) | 1 | 1 | Dependent polity or integrated ally |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov2.png" alt="" width="48"> | [Government (indirect rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | 1 | 1 | Indirect Rule through local elites |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov3.png" alt="" width="48"> | [Government (direct rule)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | 1 | 1 | Direct Rule |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov4.png" alt="" width="48"> | [Government (homeland)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1 |  | Homeland |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.png" alt="" width="48"> | [Capital Treasury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) | 4 |  | This building represents the wealth this region has amassed. |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.png" alt="" width="48"> | [Capital Treasury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) | 4 |  | Where we store all our gold! |
 
 </div>
 

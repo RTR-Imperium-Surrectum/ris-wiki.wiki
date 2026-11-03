@@ -34,16 +34,16 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 13 | `█████·····` 52% |
-| Defence | 47 | `█████████·` 92% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 46 | `█████████·` 91% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 7 | `█████████·` 91% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,368 dn | `██████····` 64% |
-| Upkeep per turn | 867 dn | `████████··` 83% |
+| Recruitment cost | 2,350 dn | `██████····` 63% |
+| Upkeep per turn | 860 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -53,7 +53,7 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 12 |
-| Charge bonus | 13 | 14 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -65,10 +65,10 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 47 | — |
+| Total | 46 | — |
 | Armour | 11 | — |
-| Defence skill | 29 | — |
-| Shield | 7 | — |
+| Defence skill | 30 | — |
+| Shield | 5 | — |
 
 ### Condition and terrain
 
@@ -86,7 +86,7 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.23 |
+| Collision mass per man (1.0 is normal) | 1.2 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

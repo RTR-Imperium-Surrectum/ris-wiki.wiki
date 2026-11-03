@@ -44,7 +44,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian), [Dii](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dii), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian), [Dii](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#dii) |
 | Cultural homeland | [Bessian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#bessian) |
 
 </details>

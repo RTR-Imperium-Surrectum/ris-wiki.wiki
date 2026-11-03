@@ -45,7 +45,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian), [Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pannonian), [Paterna early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
+| Recruitment zones | [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian), [Pannonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pannonian) |
 
 </details>
 

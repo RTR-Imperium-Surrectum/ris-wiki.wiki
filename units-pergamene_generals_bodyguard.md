@@ -21,17 +21,17 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 34 | `██████████` 96% |
-| Defence | 39 | `███████···` 70% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 40 | `████████··` 75% |
 |   · armour | 18 | `██████████` 97% |
-|   · defence skill | 21 | `█████·····` 54% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 5,184 dn | `██████████` 97% |
-| Upkeep per turn | 78 dn | `█·········` 4% |
+| Recruitment cost | 5,040 dn | `██████████` 97% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -43,7 +43,7 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 34 | 29 |
+| Charge bonus | 32 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -51,9 +51,9 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
+| Total | 40 | — |
 | Armour | 18 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -62,9 +62,9 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

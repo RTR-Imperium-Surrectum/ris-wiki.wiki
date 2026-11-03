@@ -29,16 +29,16 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 9 | `███·······` 33% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 7 | `████······` 42% |
-|   · defence skill | 26 | `████████··` 78% |
-|   · shield | 2 | `███·······` 25% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 6 | `████······` 38% |
+|   · defence skill | 26 | `████████··` 79% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 575 dn | `████······` 35% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 
 </div>
 
@@ -56,8 +56,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 7 | — |
+| Total | 34 | — |
+| Armour | 6 | — |
 | Defence skill | 26 | — |
 | Shield | 2 | — |
 
@@ -77,7 +77,7 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | 0 |
-| Collision mass per man (1.0 is normal) | 0.94 |
+| Collision mass per man (1.0 is normal) | 0.92 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

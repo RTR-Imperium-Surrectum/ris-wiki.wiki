@@ -32,15 +32,15 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 7 | `███·······` 29% |
-| Defence | 31 | `█████·····` 45% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 31 | `████······` 44% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 589 dn | `████······` 38% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 
 </div>
 
@@ -49,7 +49,7 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 9 |
-| Charge bonus | 7 | 9 |
+| Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |

@@ -24,16 +24,16 @@ Not much is known about the army of Kyrene under Magas, but since the city was a
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 30 | `████······` 42% |
-|   · armour | 12 | `███████···` 69% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 15 | `██········` 23% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,209 dn | `██████····` 57% |
-| Upkeep per turn | 808 dn | `████████··` 78% |
+| Recruitment cost | 2,210 dn | `██████····` 57% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>

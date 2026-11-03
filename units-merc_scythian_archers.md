@@ -20,7 +20,7 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 3 | `██········` 16% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 12 | `█·········` 9% |
@@ -28,7 +28,7 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 568 dn | `███·······` 33% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 
 </div>
 

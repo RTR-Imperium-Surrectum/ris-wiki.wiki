@@ -19,16 +19,16 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 15 | `███████···` 72% |
-| Charge bonus | 10 | `████······` 35% |
+| Attack | 15 | `███████···` 74% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `███████···` 74% |
+|   · defence skill | 25 | `████████··` 75% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 583 dn | `████······` 36% |
+| Upkeep per turn | 580 dn | `████······` 35% |
 
 </div>
 

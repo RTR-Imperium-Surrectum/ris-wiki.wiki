@@ -43,7 +43,7 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Thessalian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thessalian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek), [Parthica early](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
+| Recruitment zones | [Thessalian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thessalian), [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) |
 | Cultural homeland | [Thessalian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-cultural-homeland#thessalian) |
 
 </details>

@@ -17,17 +17,17 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 29 | `█████████·` 88% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 14 | `████████··` 78% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 32 | `█████████·` 93% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 13 | `████████··` 77% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,672 dn | `█████████·` 94% |
-| Upkeep per turn | 71 dn | `█·········` 2% |
+| Recruitment cost | 4,690 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 29 | 24 |
+| Charge bonus | 32 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 14 | — |
+| Total | 34 | — |
+| Armour | 13 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -57,10 +57,11 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>

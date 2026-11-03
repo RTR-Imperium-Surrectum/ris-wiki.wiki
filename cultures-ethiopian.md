@@ -1,4 +1,4 @@
-# Ethiopian
+# Aethiopian
 
 [← all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
@@ -6,13 +6,13 @@
 
 ## Factions
 
-**3** factions are Ethiopian, holding **10** settlements at the start of the campaign (0.8% of the map).
+**3** factions are Aethiopian, holding **10** settlements at the start of the campaign (0.8% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 8 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/timbuktu.png" alt="" width="24" height="24" style="vertical-align:middle"> [Timbuktu](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-timbuktu) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) | 8 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/axum.png" alt="" width="24" height="24" style="vertical-align:middle"> [Axum](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-axum) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/nigirians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) | 1 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) |
 
 ## What its factions believe
 
@@ -20,15 +20,15 @@ All 3 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) | 3 | Kush, Axum, Timbuktu |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Aethiopian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) | 3 | Kush, Axum, Nigirians |
 
-## Buildings Ethiopian factions cannot build
+## Buildings Aethiopian factions cannot build
 
 [**Aqueduct (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health).
 
 ## Agents and forts
 
-What it costs a Ethiopian faction to recruit an agent or put up a fort.
+What it costs a Aethiopian faction to recruit an agent or put up a fort.
 
 | | Cost |
 |---|---:|

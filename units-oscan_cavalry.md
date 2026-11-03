@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 21 | `████████··` 76% |
-| Defence | 27 | `███·······` 34% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,992 dn | `█████·····` 50% |
-| Upkeep per turn | 802 dn | `████████··` 78% |
+| Recruitment cost | 1,960 dn | `█████·····` 48% |
+| Upkeep per turn | 790 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 21 | 25 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -45,9 +45,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
+| Total | 28 | — |
 | Armour | 7 | — |
-| Defence skill | 16 | — |
+| Defence skill | 17 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -56,7 +56,7 @@
 |---|---|
 | Hit points | 1 |
 | Mount | medium horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -73,7 +73,7 @@
 </details>
 
 
-**In battle:** Good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Who can recruit it

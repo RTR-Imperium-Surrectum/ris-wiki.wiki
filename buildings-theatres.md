@@ -49,6 +49,7 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +2
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +2
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +2
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +2
@@ -66,7 +67,6 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +2
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +2
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +2
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +2
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +2
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +2
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +2
@@ -125,6 +125,7 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +5
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +5
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +5
@@ -142,7 +143,6 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +5
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +5
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +5
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5
@@ -186,7 +186,7 @@ The Greeks have admittedly brought the world many things, not least of which is 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
+- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern), [Iranian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-iranian) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -195,8 +195,8 @@ The Greeks have admittedly brought the world many things, not least of which is 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
-- +6 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +5 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman), [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian), [Anatolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-anatolian), [Caucasian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-eastern) or [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
@@ -206,6 +206,7 @@ The Greeks have admittedly brought the world many things, not least of which is 
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +7
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +7
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +7
@@ -223,7 +224,6 @@ The Greeks have admittedly brought the world many things, not least of which is 
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +7
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +7
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +7
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5
@@ -266,7 +266,7 @@ The artform of drama and music have long since stopped to be the sole province o
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
+- You play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 - Government Building ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd))
 - Only one leisure building allowed
 - [Large Forum](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -279,8 +279,8 @@ The artform of drama and music have long since stopped to be the sole province o
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
-- +7 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
+- +6 public order (happiness), only when you do not play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
+- +7 public order (happiness), only when you play a [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-e_hellenistic), [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman) or [Indian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -290,6 +290,7 @@ The artform of drama and music have long since stopped to be the sole province o
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-aeolian) +9
+- [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arab) +5
 - [Arcadian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-arcadian) +9
 - [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) +9
@@ -307,7 +308,6 @@ The artform of drama and music have long since stopped to be the sole province o
 - [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) +9
 - [Egyptian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) +5
 - [Epirote](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-epirote) +9
-- [Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) +5
 - [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-germanic) +5
 - [Greco-Bactrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-greco_bactrian) +9
 - [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) +5

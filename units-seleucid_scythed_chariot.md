@@ -54,16 +54,16 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 |---|---:|---|
 | Men per unit | 18 | `█·········` 7% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 16 | `█████████·` 90% |
-|   · defence skill | 19 | `████······` 44% |
+| Charge bonus | 40 | `██████████` 99% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 19 | `████······` 43% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,468 dn | `██████████` 98% |
-| Upkeep per turn | 2,001 dn | `██████████` 100% |
+| Recruitment cost | 5,320 dn | `██████████` 98% |
+| Upkeep per turn | 1,950 dn | `██████████` 100% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -75,7 +75,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 17 |
-| Charge bonus | 15 | 40 |
+| Charge bonus | 40 | 40 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | arrow | — |
@@ -87,8 +87,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 16 | 14 |
+| Total | 34 | — |
+| Armour | 15 | 14 |
 | Defence skill | 19 | 8 |
 | Shield | 0 | — |
 

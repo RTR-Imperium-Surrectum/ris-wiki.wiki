@@ -28,8 +28,8 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | Morale | 8 | `██········` 19% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,486 dn | `██········` 16% |
-| Upkeep per turn | 544 dn | `███·······` 26% |
+| Recruitment cost | 1,490 dn | `██········` 16% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>

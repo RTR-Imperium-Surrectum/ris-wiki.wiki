@@ -30,15 +30,15 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 26 | `████████··` 83% |
-| Defence | 30 | `████······` 42% |
+| Charge bonus | 27 | `█████████·` 85% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 20 | `█████·····` 48% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 985 dn | `█████████·` 87% |
+| Upkeep per turn | 960 dn | `█████████·` 86% |
 
 </div>
 
@@ -47,7 +47,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 12 |
-| Charge bonus | 26 | 31 |
+| Charge bonus | 27 | 27 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,9 +59,9 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 32 | — |
 | Armour | 10 | — |
-| Defence skill | 20 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

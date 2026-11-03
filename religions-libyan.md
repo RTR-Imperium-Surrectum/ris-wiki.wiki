@@ -120,14 +120,14 @@ In **4** regions its people live but do not hold the belief: [Barke](/RTR-Imperi
 
 ## Who follows it
 
-**7** of the 239 factions hold this as their state belief. Between them they hold **12** settlements at the campaign start.
+**7** of the 234 factions hold this as their state belief. Between them they hold **12** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/garamantes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/gaetuli.png" alt="" width="24" height="24" style="vertical-align:middle"> [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/musulamii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/nasamones.png" alt="" width="24" height="24" style="vertical-align:middle"> [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 2 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauri.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | 1 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/libyans.png" alt="" width="24" height="24" style="vertical-align:middle"> [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) | [Libyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-libyan) | — |

@@ -26,15 +26,15 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 15 | `██████····` 64% |
+| Charge bonus | 17 | `███████···` 65% |
 | Defence | 39 | `███████···` 70% |
-|   · armour | 12 | `███████···` 69% |
-|   · defence skill | 24 | `███████···` 68% |
+|   · armour | 12 | `███████···` 70% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 826 dn | `████████··` 80% |
+| Upkeep per turn | 830 dn | `████████··` 81% |
 
 </div>
 
@@ -43,7 +43,7 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 12 |
-| Charge bonus | 15 | 17 |
+| Charge bonus | 17 | 17 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

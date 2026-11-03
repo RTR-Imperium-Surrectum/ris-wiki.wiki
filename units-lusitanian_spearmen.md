@@ -18,7 +18,7 @@ These men are Celtic natives of Iberia who can also be recruited to support Cart
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
-| Charge bonus | 4 | `██········` 21% |
+| Charge bonus | 4 | `██········` 17% |
 | Defence | 26 | `███·······` 31% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -26,8 +26,8 @@ These men are Celtic natives of Iberia who can also be recruited to support Cart
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,481 dn | `██········` 15% |
-| Upkeep per turn | 542 dn | `███·······` 26% |
+| Recruitment cost | 1,480 dn | `██········` 16% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>

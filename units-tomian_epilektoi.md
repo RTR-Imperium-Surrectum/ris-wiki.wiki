@@ -30,16 +30,16 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 10 | `████······` 35% |
-| Defence | 51 | `██████████` 95% |
-|   · armour | 12 | `███████···` 69% |
+| Charge bonus | 13 | `████······` 41% |
+| Defence | 51 | `██████████` 97% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 35 | `██████████` 99% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,473 dn | `███████···` 69% |
-| Upkeep per turn | 905 dn | `█████████·` 85% |
+| Recruitment cost | 2,470 dn | `███████···` 69% |
+| Upkeep per turn | 910 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 13 |
-| Charge bonus | 10 | 13 |
+| Charge bonus | 13 | 13 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -98,14 +98,25 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis)
 
+Any faction holding one of the provinces below can field it.
+
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | Building | Also requires |
 |---|---|
 | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pentapolitan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pentapolis_reforms) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pentapolitan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pentapolis_reforms) |
+| [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pentapolitan Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pentapolis_reforms) · [Tomian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#tomian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
+
+### Areas of recruitment
+
+![Where Tomian Epilektoi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0d1e8757e5d2.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Tomian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#tomian) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

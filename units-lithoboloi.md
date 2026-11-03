@@ -26,8 +26,8 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,592 dn | `███████···` 73% |
-| Upkeep per turn | 949 dn | `█████████·` 86% |
+| Recruitment cost | 2,590 dn | `███████···` 73% |
+| Upkeep per turn | 950 dn | `█████████·` 86% |
 | Turns to recruit | 2 |  |
 
 </div>

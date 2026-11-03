@@ -18,7 +18,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |---|---:|---|
 | Men per unit | 24 | `█·········` 7% |
 | Attack | 6 | `█·········` 3% |
-| Charge bonus | 0 | `█·········` 0% |
+| Charge bonus | 1 | `█·········` 4% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 1 | `█·········` 0% |
@@ -26,8 +26,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 4,656 dn | `█████████·` 94% |
-| Upkeep per turn | 1,704 dn | `██████████` 99% |
+| Recruitment cost | 4,660 dn | `██████████` 95% |
+| Upkeep per turn | 1,700 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 6 | 15 |
-| Charge bonus | 0 | 1 |
+| Charge bonus | 1 | 1 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |
@@ -53,7 +53,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |---|---|---|
 | Total | 11 | — |
 | Armour | 10 | 13 |
-| Defence skill | 1 | 38 |
+| Defence skill | 1 | 37 |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -86,7 +86,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 A core roster unit for 10 factions, each able to raise it anywhere they hold the right building:
 
-[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Musulamii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-musulamii) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
+[Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) · [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) · [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) · [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 Any faction holding one of the provinces below can field it.
 

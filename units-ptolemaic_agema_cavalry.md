@@ -27,17 +27,17 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 31 | `█████████·` 93% |
-| Defence | 35 | `██████····` 57% |
-|   · armour | 14 | `████████··` 78% |
-|   · defence skill | 21 | `█████·····` 54% |
+| Attack | 13 | `██████····` 59% |
+| Charge bonus | 26 | `████████··` 82% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,899 dn | `████████··` 81% |
-| Upkeep per turn | 1,167 dn | `██████████` 95% |
+| Recruitment cost | 2,800 dn | `████████··` 79% |
+| Upkeep per turn | 1,130 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 31 | 26 |
+| Charge bonus | 26 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,9 +57,9 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
+| Total | 36 | — |
 | Armour | 14 | — |
-| Defence skill | 21 | — |
+| Defence skill | 22 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -68,7 +68,7 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -83,6 +83,9 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Powerful charge
 
 
 ## Who can recruit it

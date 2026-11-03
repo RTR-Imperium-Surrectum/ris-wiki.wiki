@@ -19,17 +19,17 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 48% |
-| Charge bonus | 23 | `████████··` 80% |
-| Defence | 31 | `█████·····` 45% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 25 | `████████··` 80% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 19 | `████······` 44% |
+|   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,510 dn | `█████████·` 94% |
-| Upkeep per turn | 68 dn | `█·········` 1% |
+| Recruitment cost | 4,440 dn | `█████████·` 94% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -41,7 +41,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 23 | 27 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -53,9 +53,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
+| Total | 32 | — |
 | Armour | 8 | — |
-| Defence skill | 19 | — |
+| Defence skill | 20 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain
@@ -64,9 +64,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
@@ -81,7 +81,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 </details>
 
 
-**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge
 
 
 ## Who can recruit it

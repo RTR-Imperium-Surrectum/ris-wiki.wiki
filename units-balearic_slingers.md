@@ -18,7 +18,7 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 8 | `███·······` 31% |
+| Charge bonus | 10 | `███·······` 31% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 17% |
@@ -26,8 +26,8 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,835 dn | `████······` 40% |
-| Upkeep per turn | 672 dn | `██████····` 60% |
+| Recruitment cost | 1,840 dn | `████······` 40% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 9 |
-| Charge bonus | 8 | 10 |
+| Charge bonus | 10 | 10 |
 | Type | missile · archery | melee · blade |
 | Damage | blunt | slashing |
 | Projectile | lead_bullet | — |

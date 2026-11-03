@@ -62,7 +62,7 @@ Part of the Illyrian group. Held in **18** of 1,307 regions · its people live i
 
 ## Who follows it
 
-**3** of the 239 factions hold this as their state belief. Between them they hold **5** settlements at the campaign start.
+**3** of the 234 factions hold this as their state belief. Between them they hold **5** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|

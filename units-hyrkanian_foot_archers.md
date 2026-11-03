@@ -17,8 +17,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 10 | `██········` 19% |
-| Charge bonus | 3 | `██········` 16% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 3 | `█·········` 12% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 11 | `█·········` 6% |
@@ -26,8 +26,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,522 dn | `██········` 18% |
-| Upkeep per turn | 557 dn | `███·······` 31% |
+| Recruitment cost | 1,520 dn | `██········` 18% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 3 |  |
 
 </div>

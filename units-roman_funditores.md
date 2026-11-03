@@ -40,8 +40,8 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Morale | 5 | `█·········` 4% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 729 dn | `█·········` 0% |
-| Upkeep per turn | 267 dn | `█·········` 7% |
+| Recruitment cost | 730 dn | `█·········` 0% |
+| Upkeep per turn | 270 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -19,27 +19,27 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 57% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 34 | `██████····` 55% |
-|   · armour | 15 | `████████··` 82% |
-|   · defence skill | 19 | `████······` 44% |
+| Attack | 12 | `█████·····` 49% |
+| Charge bonus | 24 | `████████··` 78% |
+| Defence | 31 | `████······` 44% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 17 | `███·······` 33% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,093 dn | `█████████·` 93% |
+| Upkeep per turn | 1,040 dn | `█████████·` 92% |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 15 against 13.
+> Its **secondary** attack is the stronger one: 14 against 12.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 15 |
-| Charge bonus | 30 | 24 |
+| Attack | 12 | 14 |
+| Charge bonus | 24 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,9 +47,9 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 15 | — |
-| Defence skill | 19 | — |
+| Total | 31 | — |
+| Armour | 14 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 |---|---|
 | Hit points | 1 |
 | Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

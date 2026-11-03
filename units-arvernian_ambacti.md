@@ -24,16 +24,16 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 46 | `█████████·` 89% |
-|   · armour | 14 | `████████··` 78% |
+| Charge bonus | 30 | `█████████·` 91% |
+| Defence | 46 | `█████████·` 91% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,526 dn | `███████···` 71% |
-| Upkeep per turn | 878 dn | `████████··` 84% |
+| Recruitment cost | 2,530 dn | `███████···` 72% |
+| Upkeep per turn | 880 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -45,7 +45,7 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 18 |
-| Charge bonus | 24 | 30 |
+| Charge bonus | 30 | 30 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

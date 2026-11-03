@@ -44,15 +44,15 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 15 | `██████····` 64% |
-| Defence | 34 | `██████····` 55% |
+| Charge bonus | 20 | `███████···` 69% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 673 dn | `██████····` 61% |
+| Upkeep per turn | 670 dn | `██████····` 58% |
 
 </div>
 
@@ -61,7 +61,7 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 15 |
-| Charge bonus | 15 | 20 |
+| Charge bonus | 20 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |

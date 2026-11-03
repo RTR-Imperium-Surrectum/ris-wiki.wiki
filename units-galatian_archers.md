@@ -27,7 +27,7 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,090 dn | `█·········` 6% |
-| Upkeep per turn | 379 dn | `█·········` 13% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>

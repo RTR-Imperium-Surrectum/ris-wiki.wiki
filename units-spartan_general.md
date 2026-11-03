@@ -20,7 +20,7 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 16 | `███████···` 69% |
+| Charge bonus | 16 | `██████····` 63% |
 | Defence | 58 | `██████████` 100% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 40 | `██████████` 100% |
@@ -28,8 +28,8 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 | Morale | 17 | `██████████` 100% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 16,327 dn | `██████████` 100% |
-| Upkeep per turn | 224 dn | `█·········` 6% |
+| Recruitment cost | 8,440 dn | `██████████` 100% |
+| Upkeep per turn | 430 dn | `██········` 15% |
 | Turns to recruit | 4 |  |
 
 </div>

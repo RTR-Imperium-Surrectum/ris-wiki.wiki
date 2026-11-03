@@ -18,16 +18,16 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 9 | `███·······` 33% |
-| Defence | 42 | `████████··` 80% |
+| Charge bonus | 9 | `███·······` 28% |
+| Defence | 42 | `████████··` 83% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 57% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,791 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 1,790 dn | `████······` 37% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>

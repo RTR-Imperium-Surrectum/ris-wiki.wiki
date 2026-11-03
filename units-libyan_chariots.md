@@ -18,7 +18,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
 | Attack | 8 | `█·········` 9% |
-| Charge bonus | 7 | `███·······` 29% |
+| Charge bonus | 43 | `██████████` 99% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 23% |
@@ -26,8 +26,8 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,111 dn | `█████·····` 54% |
-| Upkeep per turn | 773 dn | `████████··` 75% |
+| Recruitment cost | 2,110 dn | `█████·····` 54% |
+| Upkeep per turn | 770 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -39,7 +39,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 8 | 27 |
-| Charge bonus | 7 | 43 |
+| Charge bonus | 43 | 43 |
 | Type | missile · archery | melee · other |
 | Damage | piercing | blunt |
 | Projectile | arrow | — |

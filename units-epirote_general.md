@@ -17,7 +17,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 65% |
+| Attack | 13 | `██████····` 59% |
 | Charge bonus | 39 | `██████████` 99% |
 | Defence | 39 | `███████···` 70% |
 |   · armour | 18 | `██████████` 97% |
@@ -26,18 +26,20 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 5,217 dn | `██████████` 97% |
-| Upkeep per turn | 79 dn | `█·········` 5% |
+| Recruitment cost | 5,110 dn | `██████████` 97% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
+> Its **secondary** attack is the stronger one: 14 against 13.
+
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 39 | 30 |
+| Attack | 13 | 14 |
+| Charge bonus | 39 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -56,9 +58,10 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
-| Formations | Square · Wedge |
+| Formations | Square |
 
 <details>
 <summary>Technical stats</summary>
