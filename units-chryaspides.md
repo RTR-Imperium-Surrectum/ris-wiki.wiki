@@ -88,11 +88,11 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) |
 
 </details>
 

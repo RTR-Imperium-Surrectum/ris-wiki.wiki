@@ -92,10 +92,12 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 10 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 10 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Brigantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-brigantes) · [Caledonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-caledonii) · [Cantiaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantiaci) · [Catuvellauni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-catuvellauni) · [Dumnonii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dumnonii) · [Durotriges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-durotriges) · [Iverni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iverni) · [Ordovices](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ordovices) · [Silures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-silures) · [Trinovantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trinovantes)
 
 </details>
 

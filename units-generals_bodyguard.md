@@ -102,12 +102,12 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (4)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_2) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_2) |
+| [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Adoption of the Thorakitai](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-seleucid_reforms_1) |
 
 </details>
 

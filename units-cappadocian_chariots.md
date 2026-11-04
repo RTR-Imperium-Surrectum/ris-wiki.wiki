@@ -88,10 +88,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

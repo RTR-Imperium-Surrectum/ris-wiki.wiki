@@ -101,11 +101,11 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [The Great Reforms of Philopoimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_2) |
 
 </details>
 

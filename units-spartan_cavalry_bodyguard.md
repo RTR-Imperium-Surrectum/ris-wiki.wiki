@@ -89,10 +89,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-sparta_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-sparta_reforms_1) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Kleomenean Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-sparta_reforms_1) |
 
 </details>
 

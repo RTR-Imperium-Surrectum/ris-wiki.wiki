@@ -98,11 +98,11 @@ A core roster unit for 3 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Mobilization of the Machimoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-ptolemaic_reforms_1) |
 
 </details>
 

@@ -92,12 +92,12 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (4)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Cappadocian Cataphract Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_3) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Cappadocian Cataphract Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_3) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Cappadocian Cataphract Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_3) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Cappadocian Cataphract Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-cappadocia_reforms_3) |
+| [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
 </details>
 

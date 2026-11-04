@@ -97,11 +97,13 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 9 factions in note a | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 9 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 9 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei) · [Daesitiates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-daesitiates) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania) · [Delmatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-delmatae) · [Histri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histri) · [Iapodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iapodes) · [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom) · [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) · [Liburni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-liburni)
 
 </details>
 

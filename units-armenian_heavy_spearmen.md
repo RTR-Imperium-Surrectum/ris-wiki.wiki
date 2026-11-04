@@ -86,10 +86,12 @@ A core roster unit for 9 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 9 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 9 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Albanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-albanians) · [Armenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-armenia_minor) · [Colchians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-colchians) · [Commagene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-commagene) · [Heniochi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heniochi) · [Iberians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iberians) · [Mossynoeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mossynoeci) · [Sophene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sophene)
 
 </details>
 

@@ -92,11 +92,13 @@ A core roster unit for 14 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| The 14 factions in note a | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 14 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 14 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_1) |
+
+**a.** [Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Cimbri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cimbri) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 </details>
 

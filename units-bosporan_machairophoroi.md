@@ -95,10 +95,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
+| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2) |
 
 </details>
 

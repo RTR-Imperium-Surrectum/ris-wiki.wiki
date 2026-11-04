@@ -88,10 +88,10 @@ A core roster unit for 2 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-carthage_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-carthage_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-carthage_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage), [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Barcid Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-carthage_reforms_2) |
 
 </details>
 

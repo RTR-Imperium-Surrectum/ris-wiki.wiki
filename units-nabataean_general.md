@@ -88,10 +88,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan), [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea), [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra), [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan), [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea), [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra), [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

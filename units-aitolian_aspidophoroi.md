@@ -103,11 +103,11 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_1) |
 
 </details>
 

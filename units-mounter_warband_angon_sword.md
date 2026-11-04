@@ -92,10 +92,12 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| The 13 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| The 13 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Spoils of War](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-suebi_reforms_2) |
+
+**a.** [Bastarnae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bastarnae) · [Chatti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chatti) · [Chauci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chauci) · [Cherusci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cherusci) · [Frisii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-frisii) · [Gothones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gothones) · [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri) · [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi) · [Lugii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lugii) · [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni) · [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi) · [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) · [Sugambri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sugambri)
 
 </details>
 

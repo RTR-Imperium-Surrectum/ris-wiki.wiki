@@ -90,10 +90,10 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri), [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi), [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni), [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi), [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Hermunduri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hermunduri), [Langobardi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-langobardi), [Marcomanni](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-marcomanni), [Quadi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-quadi), [Semnones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-semnones) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

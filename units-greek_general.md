@@ -85,10 +85,12 @@ A core roster unit for 27 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 27 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 27 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Acarnanian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acarnania) · [Acragas](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-acragas) · [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) · [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) · [Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-byzantium) · [Chersonesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chersonesus) · [Chios](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Cius](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cius) · [Cyzicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cyzicus) · [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-elis) · [Emporion](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-emporion) · [Heraclea Pontica](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-heraclea_pontica) · [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-histria) · [Issa](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-issa) · [Kydonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kydonia) · [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) · [Massalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massalia) · [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) · [Messene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-messene) · [Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-miletus) · [Olbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-olbia) · [Pontic Pentapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pentapolis) · [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) · [Sinope](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sinope) · [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-taras) · [Trapezus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-trapezus)
 
 </details>
 

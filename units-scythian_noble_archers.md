@@ -89,10 +89,10 @@ A core roster unit for 5 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Aorsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aorsi), [Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges), [Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani), [Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians), [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Aorsi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aorsi), [Iazyges](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-iazyges), [Rhoxolani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhoxolani), [Royal Sarmatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_sarmatians), [Siraces](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-siraces) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

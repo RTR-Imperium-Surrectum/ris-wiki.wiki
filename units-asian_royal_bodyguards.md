@@ -88,10 +88,12 @@ A core roster unit for 8 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 8 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 8 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados) · [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene) · [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene) · [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene) · [Persis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-persis) · [Sidon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sidon) · [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre)
 
 </details>
 

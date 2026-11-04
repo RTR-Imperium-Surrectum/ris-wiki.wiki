@@ -88,11 +88,11 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) |
+| For | Building | Also requires |
+|---|---|---|
+| [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Boeotians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-boeotia) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Boiotian Macedonian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-boeotia_reforms_1) |
 
 </details>
 

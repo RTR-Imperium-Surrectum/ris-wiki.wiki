@@ -87,10 +87,12 @@ A core roster unit for 21 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 21 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 21 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Arevaci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arevaci) · [Arse](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arse) · [Asta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-asta) · [Astures](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-astures) · [Basti](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-basti) · [Belli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-belli) · [Cantabri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cantabri) · [Carmo](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carmo) · [Carpetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carpetani) · [Celtici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-celtici) · [Edeta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-edeta) · [Gallaeci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gallaeci) · [Ilergetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilergetes) · [Ilici](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ilici) · [Lacetani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lacetani) · [Lusitanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lusitani) · [Oretani](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-oretani) · [Sardinians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sardinians) · [Vaccaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vaccaei) · [Vascones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vascones) · [Vettones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-vettones)
 
 </details>
 

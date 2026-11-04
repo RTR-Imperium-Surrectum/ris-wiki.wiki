@@ -86,10 +86,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei), [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania), [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom), [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Ardiaei](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ardiaei), [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-dardania), [Illyrian Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-illyrian_kingdom), [Labeatae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-labeatae) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

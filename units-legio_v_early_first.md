@@ -87,10 +87,10 @@ A further 4 factions can raise it in the provinces below.
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · in a [Legio v early region](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-other#legio-v-early) · [Named Legions are now available](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-named_legions_reform) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · in a [Legio v early region](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-other#legio-v-early) · [Named Legions are now available](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-named_legions_reform) |
+| For | Building | Also requires |
+|---|---|---|
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · in a [Legio v early region](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-other#legio-v-early) · [Named Legions are now available](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-named_legions_reform) |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · in a [Legio v early region](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-other#legio-v-early) · [Named Legions are now available](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-named_legions_reform) |
 
 </details>
 

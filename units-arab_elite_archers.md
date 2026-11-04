@@ -84,10 +84,12 @@ A core roster unit for 10 factions, each able to raise it anywhere they hold the
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 10 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 10 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gerrha) · [Hadhramaut](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hadhramaut) · [Himyar](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-himyar) · [Lihyan](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lihyan) · [Minaeans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-minaeans) · [Nabataea](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nabataea) · [Palmyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-palmyra) · [Qataban](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-qataban) · [Saba](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saba) · [Thamud](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-thamud)
 
 </details>
 

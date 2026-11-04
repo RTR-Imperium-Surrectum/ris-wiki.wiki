@@ -88,10 +88,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Pergamon](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pergamon) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pergamene Military Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pergamon_reforms_2) |
 
 </details>
 

@@ -96,10 +96,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) |
+| For | Building | Also requires |
+|---|---|---|
+| [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Pontus](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-pontus) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Pontic Hellenistic Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
 </details>
 

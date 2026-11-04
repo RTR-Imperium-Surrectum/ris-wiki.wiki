@@ -85,10 +85,12 @@ A core roster unit for 7 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| The 7 factions in note a | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| The 7 factions in note a | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+**a.** [Gaetuli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gaetuli) · [Garamantes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-garamantes) · [Libyans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-libyans) · [Masaesyli](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-masaesyli) · [Massylii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-massylii) · [Mauri](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauri) · [Nasamones](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nasamones)
 
 </details>
 

@@ -89,10 +89,10 @@ A core roster unit for 6 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene), [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene), [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean), [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene), [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Arados](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arados), [Atropatene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-atropatene), [Characene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-characene), [Hasmonean Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-hasmonean), [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-osrhoene), [Tyre](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tyre) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

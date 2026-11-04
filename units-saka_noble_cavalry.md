@@ -88,10 +88,10 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| For | Building | Also requires |
+|---|---|---|
+| [Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi), [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia), [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha), [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Arshi](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-arshi), [Chorasmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chorasmia), [Kucha](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kucha), [Saka](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-saka) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
 

@@ -103,11 +103,11 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>
 
-| Building | Also requires |
-|---|---|
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) |
+| For | Building | Also requires |
+|---|---|---|
+| [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Knossos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-knossos) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Knossian Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-knossos_reforms) |
 
 </details>
 
