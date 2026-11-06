@@ -2,7 +2,9 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
 
-To construct buildings, recruit, or make any money from a settlement, you first need one of these [governments](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) to be built:
+To construct buildings, recruit, or make any money from a settlement, you first need one of the below [governments](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) to be built.
+
+Note that governments will determine the available options for building, recruitment, and cultural conversion.
 
 [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency) - Meant for quick control and for [AOR](/RTR-Imperium-Surrectum/ris-wiki/wiki/aor) recruitment (see the recruitment system), but it puts severe limits on the region's profitability and its further development: dependency does not allow grain imports, [colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) or resource export buildings, and it limits garrisons and law courts. Culture is also unlikely to switch from the local culture.
 
