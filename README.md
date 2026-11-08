@@ -1,10 +1,10 @@
-# Welcome to RIS: Wiki
+# Welcome to RIS 0.7
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/ris-logo-wide.png" alt="Rome: Total Realism, Imperium Surrectum" width="560" height="168" style="display:block;float:none;margin:.4rem auto 1.4rem;max-width:100%;height:auto">
 
-**RTR: Imperium Surrectum** is a total overhaul mod for Rome: Total War Remastered with a focus on historical accuracy alongside fun and challenging gameplay. RIS 0.7 marks a major new release, reflecting over two years of research and hard work to refine and expand the mod.
+**RTR: Imperium Surrectum** is a total overhaul mod for Rome: Total War Remastered with a focus on historical accuracy alongside fun and challenging gameplay.
 
-With 0.7, RIS greatly expands and revamps the whole base game:
+RIS 0.7 marks a major new release, reflecting over two years of research and hard work to expand and revamp the whole base game:
 
 - A completely overhauled [map](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html) with 1,307 [settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions).
 - 226 playable [factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions), many of which [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) for v0.7.
@@ -19,15 +19,20 @@ On top of this, RIS 0.7 adds major new systems for:
 - [Traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) and [retinue](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries)
 - [Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms) and [revolts](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts)
 
-These changes ensure a far richer campaign, with a scale and diversity that far surpasses the original game.
+## Campaign options
 
-The main RIS experience has two separate campaigns, one for a unified Roman faction and one with four Roman factions and senate missions closer to the vanilla set-up.
+These changes ensure a far richer campaign, with a scale and diversity that far surpasses the original game. However, RIS 0.7 looks to streamline the huge map of previous versions with three new campaign types, all reflecting similar campaign depth and mechanics, but with various map sizes and settlement density, so players can find the right size campaign for them:
 
-The new release also launches a new RIS Light campaign with similar depth and mechanics but a smaller scale. 600 settlements and a half-sized map make for quicker and more decisive campaigns. The Light campaign also features a 1Roman or 4Roman campaign.
+- RIS Main. Over 1,300 settlements.
+- RIS Light. A smaller map with close to 650 settlements.
+- RIS Classic. The same RIS Light map, but with fewer than 300 settlements for quicker campaigns.
 
-Each of the campaigns has its own mod folders.
+Each of the Main, Light, and Classic campaigns also have two options for how the Roman faction plays:
 
-This wiki documents the new additions and the main systems found in RIS 0.7, for the main campaign.
+- The familiar four Roman experience from vanilla with Allied Roman factions, senate missions and civil war.
+- A new Unified Rome experience with a single Roman faction.
+
+The main mod loads the RIS Main (Unified Rome) campaign, with the other campaign options available as sub-mods with their own mod folders.
 
 ## I'm new: where do I start?
 
@@ -37,7 +42,8 @@ Pointers for first time players:
 
 - RIS gameplay is optimised for Hard/Hard difficulty
 - To ensure optimal AI behavior and maintain a dynamic campaign experience, it is advisable to save and reload your game frequently. This action addresses a known issue where the AI may become passive. For best results, reload your saved game every 8 turns.
-- Settings changed to remastered
+- Ensure Rome Remastered settings are toggled to remastered.
+- Make sure that sub-mods sit above the Main mod in the launcher.
 
 ## Sortable tables
 

@@ -3119,4 +3119,485 @@ Has no effect in the current version.
 | [**Scythian Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_horse_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Scythian Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_royal_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Scythian Royal Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_royal_infantry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
-| [**Steppe Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sarmatian_ar
+| [**Steppe Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sarmatian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Steppe Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_axemen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Steppe Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_medium_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (68)</summary>
+
+[Achasa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achasa) · [Agathyrsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agathyrsia) · [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni) · [Akibia-Sauaria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Akibia-Sauaria) · [Amyrgia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amyrgia) · [Anatolike Amyrgia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Amyrgia) · [Anatolike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Skythia) · [Androphagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Androphagia) · [Ano Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aorsia) · [Apasiakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apasiakaia) · [Argippaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Argippaia) · [Arpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arpia) · [Asaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Asaia) · [Aspourgiania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspourgiania) · [Attasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Attasia) · [Auxakitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auxakitis) · [Bariy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bariy) · [Basilike Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Skythia) · [Boreia Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Borysthenes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Chaurania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaurania) · [Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorasmene) · [Gerrhoia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gerrhoia) · [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) · [Hesperos Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Hesperos Georgike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hylaia) · [Iaxamataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Issedonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Issedonia) · [Kallippidia-Alazonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Kamuk](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kasiane) · [Maiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maiotis) · [Massagetaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massagetaia) · [Megale Chersonesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megale_Chersonesos) · [Melanchlainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Melanchlainia) · [Mpraysnrarqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mpraysnrarqak) · [Naskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naskia) · [Neuria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Neuria) · [Nisaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nisaia) · [Nomadike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Basilike_Skythia) · [Nroysoqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ottorochora) · [Oudia-Orgasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pandaia) · [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) · [Perierbidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Perierbidia) · [Qudsdo](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsrilqak) · [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania) · [Sakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sakaraulia) · [Sauromataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirakene) · [Snergaks](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Snergaks) · [Tanaitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tanaitis) · [Taurike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taurike) · [Thyssagetaia-Iyrkaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia) · [Toornaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Toornaia) · [Tsatsene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsatsene) · [Tsendzot](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsendzot) · [Xandia-Paria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xandia-Paria)
+
+</details>
+
+</details>
+
+<details id="scytho-bosporan">
+<summary>Scytho-bosporan · 5 regions · 3 units</summary>
+
+![Regions carrying Scytho-bosporan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ffae3165edda.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Scytho-Bosporan Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Scytho-Bosporan Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Scytho-Bosporan Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_infantry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (5)</summary>
+
+[Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Korokondamitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sindike) · [Stenopos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Stenopos)
+
+</details>
+
+</details>
+
+<details id="selgian">
+<summary>Selgian · 1 region · 1 unit</summary>
+
+![Regions carrying Selgian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8818ba495b6a.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Selgian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-selgian_slingers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Eurymedoneia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eurymedoneia)
+
+</details>
+
+</details>
+
+<details id="sicel">
+<summary>Sicel · 8 regions · 2 units</summary>
+
+![Regions carrying Sicel](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dd24c6bde1ae.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Sicel Peltophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sicel_peltophoroi) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Sicel Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sicel_thureophoroi) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 3** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (8)</summary>
+
+[Arik](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arik) · [Dytike Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epikrateia) · [Maleth](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maleth) · [Sikania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikania) · [Sikelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sikelia) · [Ziz](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ziz)
+
+</details>
+
+</details>
+
+<details id="sindian">
+<summary>Sindian · 1 region · 3 units</summary>
+
+![Regions carrying Sindian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-e90e3dd71206.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Sindian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sindian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Sindian Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sindian_infantry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Sindian Mounted Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sindian_mounted_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Sindike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sindike)
+
+</details>
+
+</details>
+
+<details id="sinopian">
+<summary>Sinopian · 1 region · 3 units</summary>
+
+![Regions carrying Sinopian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-57a557cb4e0f.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Sinopian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sinopian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Sinopian Epibatai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sinopian_epibatai) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Sinopian Epilektoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sinopian_epilektoi) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 2** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Sinopeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinopeia)
+
+</details>
+
+</details>
+
+<details id="smyrnaian">
+<summary>Smyrnaian · 1 region · 1 unit</summary>
+
+![Regions carrying Smyrnaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-cac47065d2a6.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Smyrnaian Ephebes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-smyrnaian_ephebes) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Nea Ionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Ionia)
+
+</details>
+
+</details>
+
+<details id="sogdian">
+<summary>Sogdian · 6 regions · 1 unit</summary>
+
+![Regions carrying Sogdian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-171980d61f04.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Sogdian Heavy Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sogdian_heavy_horse_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (6)</summary>
+
+[Anatolike Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Sogdiane) · [Iaxartes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iaxartes) · [Kyreschata](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mardyenia) · [Sogdia-Indos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdia-Indos) · [Sogdiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sogdiane)
+
+</details>
+
+</details>
+
+<details id="southern-illyrian">
+<summary>Southern illyrian · 29 regions · 7 units</summary>
+
+![Regions carrying Southern illyrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-1a3f61c22b88.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Illyrian Epilektoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Illyrian Thureophoroi Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Southern Illyrian Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-southern_illyrian_axemen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Southern Illyrian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Southern Illyrian Levy**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-southern_illyrian_warband) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Southern Illyrian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_warband) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Southern Illyrian Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (29)</summary>
+
+[Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Ardiaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ardiaia) · [Atintania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atintania) · [Autariataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Autariataia) · [Basilike Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Boreia Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreios_Labeataia) · [Byllionia-Amantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Byllionia-Amantia) · [Daorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Daorsia) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dassaretia) · [Delmatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ditionia) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria) · [Hesperos Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Illyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Illyria) · [Kaouia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kaouia) · [Labeataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Labeataia) · [Liburnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Naissitania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Naissitania) · [Narensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Narensia) · [Olkinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Olkinia) · [Orestike Dassaretia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orestike_Dassaretia) · [Parthinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthinia) · [Penestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Penestia) · [Seniensia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sinus_Liburnicus) · [Taulantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taulantia)
+
+</details>
+
+</details>
+
+<details id="suebian">
+<summary>Suebian · 1 region · 1 unit</summary>
+
+![Regions carrying Suebian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-22347584f1e9.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Suebian Freemen Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia)
+
+</details>
+
+</details>
+
+<details id="sugambrian">
+<summary>Sugambrian · 1 region · 1 unit</summary>
+
+![Regions carrying Sugambrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-97f3db35cfbe.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Sugambrian Wolf Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sugambrian_wolf_warriors) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria)
+
+</details>
+
+</details>
+
+<details id="syracusan">
+<summary>Syracusan · 1 region · 2 units</summary>
+
+![Regions carrying Syracusan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-309a3be10599.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Syracusan Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_hoplites) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Syracusan Thorakitai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syracusan_thorakitai) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 2** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Trinakria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinakria)
+
+</details>
+
+</details>
+
+<details id="syrian">
+<summary>Syrian · 24 regions · 1 unit</summary>
+
+![Regions carrying Syrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ae7a10e98373.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Syrian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syrian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 3** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (24)</summary>
+
+[Anatolike Chalybonitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chalybonitis) · [Anthemousia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anthemousia) · [Apamene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apamene) · [Arbelitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arbelitis) · [Arrhapachitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arrhapachitis) · [Artakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Artakene) · [Assyria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assyria) · [Bambyke](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bambyke) · [Belos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Belos) · [Damashq](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damashq) · [Emesene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Emesene) · [Khalab](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khalab) · [Khamat](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Khamat) · [Kharranu](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kharranu) · [Kyrrhestike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Leuke_Akte) · [Massyas Pedion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Massyas_Pedion) · [Mygdonia-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mygdonia-Syria) · [Nikephoreia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nikephoreia) · [Ninawa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ninawa) · [Osrhoene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Osrhoene) · [Pieria-Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Zeugma-Euphrates](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zeugma-Euphrates)
+
+</details>
+
+</details>
+
+<details id="tarentine">
+<summary>Tarentine · 2 regions · 1 unit</summary>
+
+![Regions carrying Tarentine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-9c3fbb09ba2d.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Tarantine Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tarentine_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (2)</summary>
+
+[Metapontion](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Metapontion) · [Taras](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taras)
+
+</details>
+
+</details>
+
+<details id="taurian">
+<summary>Taurian · 1 region · 3 units</summary>
+
+![Regions carrying Taurian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2701ffa7e6e9.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Taurian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Taurian Pirates**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_pirates) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Taurian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_skirmishers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Taurike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taurike)
+
+</details>
+
+</details>
+
+<details id="thessalian">
+<summary>Thessalian · 4 regions · 2 units</summary>
+
+![Regions carrying Thessalian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4f7253989e54.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Thessalian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thessalian_lancers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thessalian Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thessalian_peltast) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 2** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (4)</summary>
+
+[Histiaiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histiaiotis) · [Pelasgiotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pelasgiotis) · [Thessalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thessaliotis)
+
+</details>
+
+</details>
+
+<details id="thracian">
+<summary>Thracian · 28 regions · 10 units</summary>
+
+![Regions carrying Thracian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-6f61b7609b68.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Thracian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_archers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Hippakontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_skirmisher_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Light Lancers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_light_lancers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Longspearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_longspearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_noble_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Peltasts (Reform)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_peltasts_reform) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Rhomphaiophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_infantry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Sica Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_sica_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Thracian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thracian_slingers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (28)</summary>
+
+[Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Artakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Artakia) · [Astia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Astia) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) · [Bisaltia-Krestonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Brenaia) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Diotike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Diotike) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Eumolpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eumolpia) · [Hebros](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hebros) · [Hesperos Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Triballia) · [Kabylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kabylia) · [Kainia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kainia) · [Koilaletia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koilaletia) · [Korelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Korelia) · [Kyrmianaia-Nipsaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kyrmianaia-Nipsaia) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia) · [Basilike Brenaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Odrysia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia) · [Pyrogeria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pyrogeria) · [Sapaia-Bistonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sintike-Odomantike) · [Thynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thynia) · [Treria-Tilataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treria-Tilataia) · [Triballia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Triballia)
+
+</details>
+
+</details>
+
+<details id="thynian">
+<summary>Thynian · 1 region · 1 unit</summary>
+
+![Regions carrying Thynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-60b5f2a8d839.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Thynoi Clubmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-thynoi_clubmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Thynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Thynia)
+
+</details>
+
+</details>
+
+<details id="tomian">
+<summary>Tomian · 1 region · 1 unit</summary>
+
+![Regions carrying Tomian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-0d1e8757e5d2.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Tomian Epilektoi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tomian_epilektoi) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Tomea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tomea)
+
+</details>
+
+</details>
+
+<details id="tylisian">
+<summary>Tylisian · 1 region · 1 unit</summary>
+
+![Regions carrying Tylisian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ca771c4bebc6.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Tylisian Heavy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-segobrigian_heavy_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 2** units that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (1)</summary>
+
+[Tyle](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tyle)
+
+</details>
+
+</details>
+
+<details id="umbrian">
+<summary>Umbrian · 3 regions · 7 units</summary>
+
+![Regions carrying Umbrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-6c1b652a0dac.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Umbrian Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_heavy_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [**Umbrian Heavy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_heavy_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Umbrian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_hoplites) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [**Umbrian Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_light_cavalry) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Umbrian Light Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_light_spearmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Umbrian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_skirmishers) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+| [**Umbrian Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-umbrian_swordsmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (3)</summary>
+
+[Camertia-Nahartia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Camertia-Nahartia) · [Sassinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sassinia) · [Umbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Umbria)
+
+</details>
+
+</details>
+
+<details id="venedic">
+<summary>Venedic · 6 regions · 1 unit</summary>
+
+![Regions carrying Venedic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3b7e6254855d.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Venedic Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (6)</summary>
+
+[Borouskia-Pagyritaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Careotaea-Stavania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Careotaea-Stavania) · [Galindia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Igyllionia) · [Sudenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sudenia) · [Venedia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Venedia)
+
+</details>
+
+</details>
+
+<details id="volcaean">
+<summary>Volcaean · 6 regions · 1 unit</summary>
+
+![Regions carrying Volcaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d9df21dd6668.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Volcaean Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-volcaean_axemen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
+
+<details>
+<summary>Regions in this zone (6)</summary>
+
+[Arecomicia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arecomicia) · [Hercynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hercynia) · [Tectosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tectosagia) · [Volcaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea) · [Volcaea Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Orientalis) · [Volcaea Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Volcaea_Septentrionalis)
+
+</details>
+
+</details>
+
+<details id="yuezhi">
+<summary>Yuezhi · 16 regions · 1 unit</summary>
+
+![Regions carrying Yuezhi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4d56b98c9e3d.webp)
+
+| Unit | Raised at |
+|---|---|
+| [**Yuezhi Cataphracts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushan_cataphracts) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
+
+<details>
+<summary>Regions in this zone (16)</summary>
+
+[Achasa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achasa) · [Agni](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agni) · [Auxakitis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Auxakitis) · [Bariy](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bariy) · [Chaurania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaurania) · [Gusan](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gusan) · [Kamuk](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kasiane) · [Mpraysnrarqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mpraysnrarqak) · [Nroysoqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ottorochora) · [Qudsdo](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Qudsrilqak) · [Snergaks](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Snergaks) · [Toornaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Toornaia) · [Tsendzot](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tsendzot)
+
+</details>
+
+</details>
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
