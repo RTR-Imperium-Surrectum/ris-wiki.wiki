@@ -16,6 +16,7 @@ Save, and the menu on every page updates within a minute or two.
 ## Economy
 
 - [Trade income](Trade-income)
+- [Empire size](Empire-size)
 
 ## Community
 
