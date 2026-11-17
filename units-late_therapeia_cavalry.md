@@ -29,17 +29,17 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 18 | `██████████` 97% |
-|   · defence skill | 22 | `██████····` 60% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 35 | `██████····` 59% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,110 dn | `██████████` 97% |
-| Upkeep per turn | 80 dn | `█·········` 4% |
+| Recruitment cost | 4,820 dn | `██████████` 97% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 33 | 27 |
+| Charge bonus | 33 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,9 +59,9 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 40 | — |
-| Armour | 18 | — |
-| Defence skill | 22 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
+| Defence skill | 21 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,6 +70,7 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 |---|---|
 | Hit points | 1 |
 | Mount | hetairoi horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
@@ -80,7 +81,7 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

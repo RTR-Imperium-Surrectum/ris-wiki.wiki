@@ -21,7 +21,7 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 31 | `████······` 44% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |

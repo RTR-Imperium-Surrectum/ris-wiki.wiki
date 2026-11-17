@@ -41,9 +41,9 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 7 | `███·······` 26% |
-| Defence | 20 | `██········` 18% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |

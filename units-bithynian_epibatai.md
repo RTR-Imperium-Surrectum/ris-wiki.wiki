@@ -35,14 +35,14 @@ The reader may still have one question, though: why slings? According to the int
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,970 dn | `█████·····` 49% |
+| Recruitment cost | 1,970 dn | `█████·····` 48% |
 | Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
 

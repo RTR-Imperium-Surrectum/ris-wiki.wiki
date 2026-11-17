@@ -119,10 +119,11 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 - (Faction) Enables recruitment of factional elite cavalry across all your regions
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
 - +2 public order (happiness), only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
 - Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-scythian) faction
+- (Faction) Enables races on racing & athletics buildings and additional happiness and trade on higher tier stadiums, only when you do not play a [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-germanic) faction
 
 </details>
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna)**, held at the campaign start by [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Velzna](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Velzna)**, held at the campaign start by [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 5,200 · **Buildings:** 9
 
@@ -48,7 +48,7 @@ _Nothing can be raised here at the campaign start._
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_lancer_cavalry.png" alt="" width="41" height="56"> | [**Etruscan Lancer Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_lancer_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,060 | 830 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_light_swordsmen.png" alt="" width="41" height="56"> | [**Etruscan Light Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_light_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,450 | 530 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_slingers.png" alt="" width="41" height="56"> | [**Etruscan Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,190 | 440 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_spearmen.png" alt="" width="41" height="56"> | [**Etruscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,390 | 510 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_spearmen.png" alt="" width="41" height="56"> | [**Etruscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,400 | 510 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/etruscan_thureophoroi.png" alt="" width="41" height="56"> | [**Etruscan Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-etruscan_thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,720 | 630 |
 
 </div>

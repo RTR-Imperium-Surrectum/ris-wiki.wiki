@@ -21,9 +21,9 @@ These men are the elite unit of the Attalid army, hand picked from the ranks of 
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 3 | `█·········` 12% |
-| Defence | 30 | `████······` 42% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

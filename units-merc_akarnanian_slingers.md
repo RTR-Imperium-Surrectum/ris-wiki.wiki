@@ -31,11 +31,11 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |

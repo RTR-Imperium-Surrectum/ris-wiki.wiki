@@ -17,16 +17,16 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 37 | `██████████` 98% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 20 | `██████████` 99% |
+| Attack | 14 | `███████···` 68% |
+| Charge bonus | 42 | `██████████` 99% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 22 | `██████████` 100% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,200 dn | `██████████` 97% |
+| Recruitment cost | 5,700 dn | `██████████` 99% |
 | Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
@@ -37,7 +37,7 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 14 |
-| Charge bonus | 37 | 31 |
+| Charge bonus | 42 | 35 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +45,8 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 20 | — |
+| Total | 43 | — |
+| Armour | 22 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -55,9 +55,9 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | armoured horse |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

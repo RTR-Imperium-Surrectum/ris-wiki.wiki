@@ -26,7 +26,7 @@ Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,820 dn | `████████··` 80% |
+| Recruitment cost | 2,820 dn | `████████··` 79% |
 | Upkeep per turn | 1,030 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
 

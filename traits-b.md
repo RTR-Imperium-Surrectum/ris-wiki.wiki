@@ -362,7 +362,7 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +3 Tax Collection, +2 Training Units, +1 Influence
+**Effects:** +1 Influence, +1 Loyalty
 
 > The Barcid faction dominates the politics at the Carthaginian senate and as one of the members of this political group, this man career profits greatly from that reality, enjoying a good amount of stability and opportunities for his career development that his rivals won't certainly have.
 
@@ -540,7 +540,6 @@ Retinue whose arrival is tied to this trait: [Demetrius of Pharos](/RTR-Imperium
 | when offered for adoption as a man of the hour | +1 | 20% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | at the start of the character's turn | +1 | 30% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
 | on coming of age | +1 | 20% | his father has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) |
-| on coming of age | +1 | 20% | his father has [Strict](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict) |
 | on coming of age | +1 | 80% | his father has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 10 or more |
 | at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · has [No Enemies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#no-enemies) |

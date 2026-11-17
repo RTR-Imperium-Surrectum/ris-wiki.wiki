@@ -18,7 +18,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Charge bonus | 31 | `█████████·` 90% |
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 26 | `████████··` 79% |
@@ -27,7 +27,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,960 dn | `████████··` 83% |
-| Upkeep per turn | 1,130 dn | `██████████` 95% |
+| Upkeep per turn | 1,130 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>

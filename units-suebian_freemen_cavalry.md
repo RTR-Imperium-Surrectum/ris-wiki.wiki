@@ -19,15 +19,15 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 22 | `███████···` 74% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 9 | `█████·····` 50% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 2,030 dn | `█████·····` 51% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Recruitment cost | 2,060 dn | `█████·····` 52% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,8 +49,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 9 | — |
+| Total | 36 | — |
+| Armour | 10 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
 
@@ -61,7 +61,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -6 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

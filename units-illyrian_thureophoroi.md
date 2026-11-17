@@ -26,7 +26,7 @@ Although the thureophoroi type of heavy skirmisher only became popular in Greece
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 21 | `███████···` 72% |
+| Charge bonus | 21 | `███████···` 71% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `████████··` 75% |
@@ -34,8 +34,8 @@ Although the thureophoroi type of heavy skirmisher only became popular in Greece
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,680 dn | `███·······` 30% |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Recruitment cost | 1,740 dn | `███·······` 33% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Although the thureophoroi type of heavy skirmisher only became popular in Greece
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 15 | 9 |
+| Attack | 15 | 8 |
 | Charge bonus | 21 | 21 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

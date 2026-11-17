@@ -1,8 +1,14 @@
-# Legionary Cohort Legacy
+# Legionary Cohort (Legacy)
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legionary_cohort_legacy_info.png" alt="Legionary Cohort (Legacy) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legionary_cohort_legacy.png" alt="Legionary Cohort (Legacy) unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
+
+## Description
+
+Each of these newly reformed legionnaires are well-trained heavy infantry, able to fight head-on against most other infantry units. They are equipped with a short sword (gladius), a heavy wooden shield (scutum), and armed with javelins (pila). In addition, most of these soldiers would wear armour provided by the state, most likely chainmail (lorica) and a helmet.
 
 ## Stats
 

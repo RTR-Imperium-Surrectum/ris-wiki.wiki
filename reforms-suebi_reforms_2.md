@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Spoils of War](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_germanic.png)
+![Spoils of War](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/suebi_reform_2.png)
 
 </div>
 

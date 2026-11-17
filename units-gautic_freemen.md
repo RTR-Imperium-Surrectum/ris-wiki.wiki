@@ -17,18 +17,18 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,790 dn | `████······` 37% |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
-| Turns to recruit | 3 |  |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
+| Turns to recruit | 2 |  |
 
 </div>
 

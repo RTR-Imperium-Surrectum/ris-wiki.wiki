@@ -20,15 +20,15 @@ The Iberian heavy spearmen were so named for their large oval scutarii shields a
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 19 | `█████████·` 92% |
-| Charge bonus | 21 | `███████···` 72% |
+| Charge bonus | 21 | `███████···` 71% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 
 </div>
 

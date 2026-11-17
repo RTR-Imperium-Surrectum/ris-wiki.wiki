@@ -49,7 +49,7 @@ The rule of law reigns in this city and every ne'er-do-well knowns that only one
 - +2 public order (law), only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) is built here
 - +3 public order (law), only when [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 - +1 public order (happiness), only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) is built here
-- Local law (client state or indirect rule): gives +10% happiness bonus but -5% law bonus, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) is built here
+- Local law (client state or indirect rule): gives +5% happiness bonus but -5% law bonus, only when [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) is built here
 - State law (homeland or direct rule): gives +5% law bonus, only when [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) or [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) is built here
 
 </details>

@@ -27,8 +27,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 8 | `█·········` 9% |
-| Charge bonus | 22 | `███████···` 74% |
+| Attack | 9 | `█·········` 12% |
+| Charge bonus | 26 | `████████··` 81% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -36,7 +36,7 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 
 </div>
 
@@ -44,8 +44,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 8 |
-| Charge bonus | 22 | 17 |
+| Attack | 9 | 8 |
+| Charge bonus | 26 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -64,7 +64,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

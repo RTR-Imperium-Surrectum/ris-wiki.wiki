@@ -17,17 +17,17 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 29 | `█████████·` 89% |
-| Defence | 37 | `███████···` 65% |
-|   · armour | 23 | `██████████` 100% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 39 | `███████···` 71% |
+|   · armour | 25 | `██████████` 100% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,630 dn | `█████████·` 91% |
-| Upkeep per turn | 1,460 dn | `██████████` 99% |
+| Recruitment cost | 3,880 dn | `█████████·` 91% |
+| Upkeep per turn | 1,560 dn | `██████████` 99% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -39,7 +39,7 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 14 |
-| Charge bonus | 29 | 18 |
+| Charge bonus | 33 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 23 | — |
+| Total | 39 | — |
+| Armour | 25 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 
@@ -57,9 +57,9 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | armoured horse |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

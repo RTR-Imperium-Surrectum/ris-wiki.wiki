@@ -50,7 +50,7 @@ And these apply only when the owner is *not* Western Hellenistic:
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +6 | [**Great Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) |
 | public order (law) +2 to +3 | [**Magnificent Court of Law (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-justice_court) |
-| public order (happiness) +2 | [**Paradise of Daphne**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
+| public order (happiness) +3 | [**Paradise of Daphne**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-theatres) |
 
 ## Agents and forts

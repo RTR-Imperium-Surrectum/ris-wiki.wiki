@@ -1067,7 +1067,7 @@ Appears on family members (generals, governors, leaders) · never on 16 of the c
 
 Appears on family members (generals, governors, leaders).
 
-**Effects:** +1 Law
+**Effects:** +1 Law, +1 Loyalty
 
 > This General has openly expressed his consent regarding the last decision of the Council of the One Hundred and Four.
 
@@ -1392,7 +1392,7 @@ Appears on family members (generals, governors, leaders).
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +2 Tax Collection
+**Effects:** +1 Loyalty
 
 > While this man is not directly under the influence of the Gisqo family that currently assert dominance in Carthage, his friendship and political or marriage ties with this political group have allowed him to benefit from their influence and have an opinion on the great decisions of his time as well as gain some other benefits for his career in exchange of some political favours...
 
@@ -1411,7 +1411,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +3 Tax Collection
+**Effects:** +1 Loyalty
 
 > While this man does not directly follow the Hannonids, his friendship and ties with this political group allow him to benefit from their dominance and to still have his opinions respected as well as gain some benefits...
 
@@ -1430,7 +1430,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +3 Tax Collection
+**Effects:** +1 Loyalty
 
 > While this man is not directly under the influence of the Magonnids that control the political power in Carthage, his friendship and political ties with this political group have allowed him to benefit from their influence on the great decisions of his time and to have his opinions respected as well as gain some other benefits for his career in exchange of some political favours...
 
@@ -1449,7 +1449,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +5 Tax Collection
+**Effects:** +1 Loyalty
 
 > While this man does not directly follow the party that has the political power in Carthage, his friendship and political ties with the political group have allowed him to benefit from their influence on the great decisions of his time and to have his opinions respected as well as gain some other benefits for his career...
 
@@ -1469,7 +1469,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +2 Tax Collection
+**Effects:** +1 Loyalty
 
 > While this man does not directly follow the Barcids, his friendship and marriage or political ties with this political group have allowed him to benefit from their influence on the Carthage affairs and to have his opinions respected as well as gain some benefits for his career...
 
@@ -2006,7 +2006,6 @@ Retinue whose arrival is tied to this trait: [Wrestler](/RTR-Imperium-Surrectum/
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · has less than level 6 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) · distance to the capital above 160 · is not the faction leader · is not the faction heir · has [Far from the Capital](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#far-from-the-capital) at level 2 or higher · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance |
 | at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Anger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#anger) · 45% chance |
 | at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) |
-| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Strict](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict) |
 | at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Unusual](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unusual) · 45% chance |
 | at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) · 45% chance |
 | at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Strong Language](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strong-language) · has less than level 3 of [Strong Language](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strong-language) |
@@ -3561,12 +3560,13 @@ _Granted by events, at birth or by inheritance._
 
 ### Athletic
 
-Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Well-fed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#well-fed), [In Shape](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#in-shape).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Well-fed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#well-fed), [In Shape](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#in-shape). Once it reaches **Godlike Body** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
 | **Athletic** | 1 | +1 Hit Points |
-| **Muscular** | 12 | +2 Hit Points, +1 Influence, +1 Fertility |
+| **Muscular** | 12 | +2 Hit Points, +1 Fertility |
+| **Godlike Body** | 24 | +2 Hit Points, +1 Influence, +1 Fertility |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -3574,6 +3574,8 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 **Athletic**: This man has a solid, firm body, shaped by constant activity and disciplined exercise.
 
 **Muscular**: This man has a strong body and his very appearance seems made for battle. He is admired for his physical strength and discipline.
+
+**Godlike Body**: This man is admired for his impressive and muscular body. His physical strength and discipline is the subject of talks and much admiration.
 
 
 </details>
@@ -3583,13 +3585,16 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when selected | +2 | 20% | does not have [In Shape](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#in-shape) · does not have [Well-fed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#well-fed) · does not have [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · is a general |
-| at the end of the character's turn | +2 | 1% | does not belong to Free Peoples · ended the turn outside a settlement · has less than level 2 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) (plus hidden conditions) |
-| at the end of the character's turn | +2 | 1% | does not belong to Free Peoples · ended the turn outside a settlement · has less than level 2 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) at level 2 or higher |
-| at the end of the character's turn | +2 | 1% | does not belong to Free Peoples · under 25% of his movement left · ended the turn outside a settlement · has less than level 2 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) |
-| at the end of the character's turn | +2 | 1% | does not belong to Free Peoples · under 50% of his movement left · has less than level 2 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · ended the turn outside a settlement |
-| on coming of age | +2 | 30% | always |
+| when selected | +2 | 30% | does not have [In Shape](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#in-shape) · does not have [Well-fed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#well-fed) · does not have [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · is a general |
+| at the end of the character's turn | +2 | 3% | does not belong to Free Peoples · ended the turn outside a settlement · has less than level 3 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) (plus hidden conditions) |
+| at the end of the character's turn | +2 | 5% | does not belong to Free Peoples · ended the turn outside a settlement · has less than level 3 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · has [Dedicated Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#dedicated-trainer) (plus hidden conditions) |
+| at the end of the character's turn | +2 | 2% | does not belong to Free Peoples · ended the turn outside a settlement · has less than level 3 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · has [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#healthy) |
+| at the end of the character's turn | +2 | 3% | does not belong to Free Peoples · under 30% of his movement left · ended the turn outside a settlement · has less than level 3 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) |
+| at the end of the character's turn | +2 | 1% | does not belong to Free Peoples · under 50% of his movement left · has less than level 3 of [Athletic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#athletic) · ended the turn outside a settlement |
+| on coming of age | +2 | 40% | always |
+| on coming of age | +4 | 30% | always |
 | when offered for marriage | +2 | 30% | always |
+| when offered for marriage | +4 | 30% | always |
 | when offered for adoption | +2 | 30% | always |
 | when offered for adoption as a man of the hour | +2 | 30% | always |
 | when offered for adoption as a man of the hour | +4 | 30% | always |

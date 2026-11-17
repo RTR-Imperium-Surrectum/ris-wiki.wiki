@@ -15,16 +15,16 @@ Immobile unit used as target practice for tests
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 12 | `████······` 37% |
 | Defence | 43 | `████████··` 84% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,810 dn | `████······` 38% |
+| Recruitment cost | 1,810 dn | `████······` 37% |
 | Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 

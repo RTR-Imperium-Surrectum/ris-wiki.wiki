@@ -27,15 +27,15 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 12 | `████······` 37% |
-| Defence | 26 | `███·······` 31% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,630 dn | `███·······` 26% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Recruitment cost | 1,690 dn | `███·······` 30% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -57,9 +57,9 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
+| Total | 25 | — |
 | Armour | 4 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain

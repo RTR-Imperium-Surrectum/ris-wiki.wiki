@@ -24,7 +24,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Defence | 43 | `████████··` 84% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |

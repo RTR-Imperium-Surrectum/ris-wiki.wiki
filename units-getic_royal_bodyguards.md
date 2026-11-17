@@ -17,17 +17,17 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 34 | `██████████` 96% |
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 19 | `██████████` 98% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 5,040 dn | `██████████` 97% |
-| Upkeep per turn | 70 dn | `█·········` 1% |
+| Recruitment cost | 5,280 dn | `██████████` 98% |
+| Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -56,8 +56,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals armoured horse |
-| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
+| Mount | half cataphract horse |
+| Ground: scrub / sand / forest / snow | -2 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 

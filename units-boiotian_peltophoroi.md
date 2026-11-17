@@ -21,7 +21,7 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 9% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |

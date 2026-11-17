@@ -26,7 +26,7 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,030 dn | `█·········` 5% |
+| Recruitment cost | 1,030 dn | `█·········` 4% |
 | Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 

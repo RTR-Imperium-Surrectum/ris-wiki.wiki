@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Neapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Neapolis)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Neapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Neapolis)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) 70%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Stone ×4, Glass ×3, Grapes ×3, Pottery ×2, Sulphur ×2, Fish
 

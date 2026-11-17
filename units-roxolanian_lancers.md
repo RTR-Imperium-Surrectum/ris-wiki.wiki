@@ -17,17 +17,17 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 29 | `█████████·` 89% |
-| Defence | 23 | `███·······` 25% |
-|   · armour | 8 | `█████·····` 47% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Defence | 24 | `███·······` 26% |
+|   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 2,530 dn | `███████···` 72% |
-| Upkeep per turn | 970 dn | `█████████·` 88% |
+| Recruitment cost | 2,590 dn | `███████···` 73% |
+| Upkeep per turn | 990 dn | `█████████·` 88% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -48,8 +48,8 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 23 | — |
-| Armour | 8 | — |
+| Total | 24 | — |
+| Armour | 9 | — |
 | Defence skill | 14 | — |
 | Shield | 1 | — |
 

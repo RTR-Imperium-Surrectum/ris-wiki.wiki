@@ -20,15 +20,15 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 26 | `████████··` 82% |
+| Charge bonus | 26 | `████████··` 81% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 
 </div>
 

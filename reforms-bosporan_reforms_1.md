@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Bosporan Thureos Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+![Bosporan Thureos Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_1.png)
 
 </div>
 

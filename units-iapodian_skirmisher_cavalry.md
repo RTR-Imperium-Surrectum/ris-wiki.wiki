@@ -27,15 +27,15 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 13 | `████······` 41% |
-| Defence | 14 | `█·········` 6% |
+| Defence | 13 | `█·········` 5% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,240 dn | `█·········` 8% |
-| Upkeep per turn | 500 dn | `██········` 20% |
+| Recruitment cost | 1,290 dn | `█·········` 9% |
+| Upkeep per turn | 520 dn | `██········` 22% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -57,9 +57,9 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 14 | — |
+| Total | 13 | — |
 | Armour | 2 | — |
-| Defence skill | 12 | — |
+| Defence skill | 11 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

@@ -32,10 +32,10 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 18 | `███████···` 67% |
+| Charge bonus | 18 | `███████···` 66% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |

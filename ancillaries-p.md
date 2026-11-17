@@ -1609,7 +1609,7 @@ Acquisition is tied to the trait: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki
 | ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) · over 90% of his movement left · the settlement has Great Academy (Civic) or better · the settlement has Basin Irrigation (Crops) or better · belongs to Ptolemaic Empire |
 | ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Ptolemaic Empire · over 90% of his movement left · the settlement has Sewers (Sanitation) or better · the settlement has Basin Irrigation (Crops) or better |
 | ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Ptolemaic Empire · over 90% of his movement left · the settlement has Great Academy (Civic) or better · the settlement has Qanat Network (Crops) or better |
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Mouseion and the Great Library · the settlement has Contour Furrows (Crops) or better · the settlement has Large Grain Imports (Food trade) or better · 10% chance · is a general · belongs to Ptolemaic Empire |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Mouseion and the Great Library · the settlement has Contour Furrows (Crops) or better · the settlement has Large Grain Imports (Grain trade) or better · 10% chance · is a general · belongs to Ptolemaic Empire |
 
 </details>
 

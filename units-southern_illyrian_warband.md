@@ -27,16 +27,16 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 7 | `█·········` 6% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 30 | `████······` 42% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,550 dn | `██········` 20% |
+| Recruitment cost | 1,550 dn | `██········` 19% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
@@ -46,13 +46,13 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 6 |
+| Attack | 9 | 6 |
 | Charge bonus | 5 | 5 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 5 | — |
+| Range | 50 | — |
+| Ammunition | 4 | — |
 | Properties | Used just before charging into combat · thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence

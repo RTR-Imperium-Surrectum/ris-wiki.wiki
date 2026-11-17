@@ -19,16 +19,16 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 16 | `██████████` 95% |
-|   · defence skill | 17 | `███·······` 33% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 37 | `██████████` 97% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 17 | `██████████` 97% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,320 dn | `██████████` 98% |
+| Upkeep per turn | 1,410 dn | `██████████` 98% |
 
 </div>
 
@@ -37,7 +37,7 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 30 | 30 |
+| Charge bonus | 37 | 37 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -48,9 +48,9 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 16 | — |
-| Defence skill | 17 | — |
+| Total | 32 | — |
+| Armour | 17 | — |
+| Defence skill | 15 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -58,7 +58,8 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
+| Mount | half cataphract horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

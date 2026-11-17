@@ -29,16 +29,16 @@ Towards the end of the 2nd and into the 1st century BC, the maniple seems to hav
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,570 dn | `██········` 22% |
+| Recruitment cost | 1,570 dn | `██········` 21% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 

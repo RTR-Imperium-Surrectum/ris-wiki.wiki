@@ -33,15 +33,15 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 6 | `███·······` 25% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,720 dn | `███·······` 33% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 1,720 dn | `███·······` 32% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 3 |  |
 
 </div>

@@ -35,17 +35,17 @@ The more unique features for this unit are their shield and the sword, as they b
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 15 | `██████····` 60% |
-| Defence | 32 | `█████·····` 49% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 25 | `████████··` 75% |
+|   · defence skill | 24 | `███████···` 69% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,790 dn | `████······` 37% |
-| Upkeep per turn | 660 dn | `██████····` 55% |
+| Recruitment cost | 1,850 dn | `████······` 41% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -67,9 +67,9 @@ The more unique features for this unit are their shield and the sword, as they b
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 32 | — |
+| Total | 31 | — |
 | Armour | 3 | — |
-| Defence skill | 25 | — |
+| Defence skill | 24 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain

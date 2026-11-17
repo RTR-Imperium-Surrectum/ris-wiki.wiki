@@ -26,7 +26,7 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,520 dn | `██········` 18% |
+| Recruitment cost | 1,520 dn | `██········` 17% |
 | Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 3 |  |
 

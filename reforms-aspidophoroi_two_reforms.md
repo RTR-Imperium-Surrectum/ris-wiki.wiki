@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks2_reform.png)
+![Greek Reforms: Aspidophoroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks3_reform.png)
 
 </div>
 

@@ -25,12 +25,12 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 12 | `████······` 37% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 23 | `███████···` 66% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
@@ -94,14 +94,25 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
+Any faction holding one of the provinces below can field it.
+
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
+| Every faction except [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Roman area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#roman) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
+
+### Areas of recruitment
+
+![Where Principes (Early) can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-de5429d6f4fa.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#roman) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

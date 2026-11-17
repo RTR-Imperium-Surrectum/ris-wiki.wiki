@@ -168,6 +168,7 @@ These also add the belief, depending on who owns the settlement, what government
 | [**Amber Exports (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-amber_trader) | +2 |
 | [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | +16 |
 | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | +16 |
+| [**Paradise of Daphne**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | +2 |
 
 ## What it unlocks
 

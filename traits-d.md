@@ -816,7 +816,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 | Level | At points | Effects |
 |---|---:|---|
 | **Determined** | 1 | +1 Management |
-| **Ambitious** | 3 | +1 Management, +1 Influence |
+| **Ambitious** | 3 | +1 Management, +1 Influence, -1 Loyalty |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -1170,7 +1170,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 Appears on family members (generals, governors, leaders).
 
-**Effects:** +1 Unrest
+**Effects:** +1 Unrest, -1 Loyalty
 
 > This General has made clear to everyone that he and his supporters disagree entirely with the last decision of the Council of the One Hundred and Four.
 

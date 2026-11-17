@@ -30,10 +30,10 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 37 | `███████···` 65% |
-|   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 22 | `██████····` 60% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -51,7 +51,7 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 13 |
-| Charge bonus | 32 | 32 |
+| Charge bonus | 33 | 33 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -62,8 +62,8 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 15 | — |
+| Total | 36 | — |
+| Armour | 14 | — |
 | Defence skill | 22 | — |
 | Shield | 0 | — |
 

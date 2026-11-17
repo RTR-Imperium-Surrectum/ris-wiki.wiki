@@ -19,7 +19,7 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 3 | `██········` 21% |

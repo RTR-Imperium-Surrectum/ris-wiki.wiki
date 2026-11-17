@@ -21,13 +21,13 @@ Legio IV Scythica was levied by Mark Antony around 42 BC, for his campaign again
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 51 | `██████████` 97% |
 |   · armour | 16 | `██████████` 95% |
-|   · defence skill | 28 | `█████████·` 86% |
+|   · defence skill | 28 | `█████████·` 87% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,930 dn | `█████·····` 47% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Recruitment cost | 1,930 dn | `█████·····` 46% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 16 |  |
 
 </div>

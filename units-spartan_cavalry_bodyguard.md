@@ -19,29 +19,29 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 10 | `██········` 20% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 18 | `██████████` 97% |
-|   · defence skill | 20 | `█████·····` 47% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 31 | `█████████·` 90% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,300 dn | `█████████·` 93% |
-| Upkeep per turn | 70 dn | `█·········` 1% |
+| Recruitment cost | 4,100 dn | `█████████·` 92% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 12 against 10.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 12 |
-| Charge bonus | 32 | 24 |
+| Attack | 11 | 12 |
+| Charge bonus | 31 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -49,9 +49,9 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 18 | — |
-| Defence skill | 20 | — |
+| Total | 34 | — |
+| Armour | 15 | — |
+| Defence skill | 19 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -60,7 +60,8 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

@@ -16,16 +16,16 @@ Doom is here.
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 28 | `█████████·` 88% |
-| Defence | 31 | `████······` 44% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,920 dn | `█████·····` 46% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -79,6 +79,25 @@ Doom is here.
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| Every faction | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Kibyrate area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#kibyrate) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</details>
+
+### Areas of recruitment
+
+![Where Kibyrate Xystophoroi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-e7f773511913.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Kibyrate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#kibyrate) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

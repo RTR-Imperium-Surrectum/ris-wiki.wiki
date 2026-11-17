@@ -17,12 +17,12 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 11 | `███·······` 34% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 9 | `███·······` 28% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
@@ -36,7 +36,7 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

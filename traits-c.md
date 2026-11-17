@@ -502,7 +502,7 @@ Retinue whose arrival is tied to this trait: [Agallis of Corcyra](/RTR-Imperium-
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Arena (Leisure) or better |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Odeon (Leisure) or better |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Tavern (Leisure) or better |
-| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 5% chance |
 | on coming of age | +3 | 10% | his father has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) |
 | on coming of age | +3 | 2% | always |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Awesome Temple or better · does not have [Humble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#humble) · 10% chance (plus hidden conditions) |
@@ -4216,7 +4216,6 @@ Retinue whose arrival is tied to this trait: [Fisherman](/RTR-Imperium-Surrectum
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 50% | his father has [Strict Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict-governor) |
-| on coming of age | +1 | 50% | his father has [Strict](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict) |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 10 or more |
 | at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · has [Considerate Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#considerate-governor) |
 | at the end of the character's turn | +1 | 2% | does not belong to Free Peoples · has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) |

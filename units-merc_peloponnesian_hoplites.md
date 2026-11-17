@@ -26,7 +26,7 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

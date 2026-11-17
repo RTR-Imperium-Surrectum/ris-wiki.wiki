@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Mithridatic Romanized Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+![Mithridatic Romanized Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pontus_reform_3.png)
 
 </div>
 

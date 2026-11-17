@@ -18,16 +18,16 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 19 | `██········` 17% |
-|   · armour | 3 | `██········` 21% |
+| Charge bonus | 25 | `████████··` 79% |
+| Defence | 20 | `██········` 19% |
+|   · armour | 4 | `███·······` 33% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,660 dn | `███·······` 28% |
-| Upkeep per turn | 670 dn | `██████····` 58% |
+| Recruitment cost | 1,640 dn | `███·······` 26% |
+| Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -39,7 +39,7 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 11 |
-| Charge bonus | 27 | 18 |
+| Charge bonus | 25 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 19 | — |
-| Armour | 3 | — |
+| Total | 20 | — |
+| Armour | 4 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 

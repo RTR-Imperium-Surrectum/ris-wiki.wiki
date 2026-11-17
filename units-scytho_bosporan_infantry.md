@@ -36,7 +36,7 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,630 dn | `███·······` 26% |
+| Recruitment cost | 1,630 dn | `███·······` 25% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 

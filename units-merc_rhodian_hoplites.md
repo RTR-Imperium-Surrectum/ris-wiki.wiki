@@ -24,7 +24,7 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

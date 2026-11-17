@@ -13,9 +13,9 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 12 | `████······` 37% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 13 | `████████··` 77% |
 |   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 6 | `█████████·` 89% |
@@ -23,7 +23,7 @@
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,940 dn | `█████·····` 47% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -78,6 +78,19 @@
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dravidian_warriors_info.png" alt="Dravidian Warriors info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/dravidian_warriors.png" alt="Dravidian Warriors unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
@@ -16,7 +18,7 @@
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |

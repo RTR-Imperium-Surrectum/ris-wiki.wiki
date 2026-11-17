@@ -32,7 +32,7 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 37 | `██████████` 99% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |

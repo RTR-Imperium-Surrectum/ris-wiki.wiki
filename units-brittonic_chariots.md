@@ -27,7 +27,7 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,410 dn | `███████···` 66% |
-| Upkeep per turn | 880 dn | `████████··` 84% |
+| Upkeep per turn | 880 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
 
 </div>

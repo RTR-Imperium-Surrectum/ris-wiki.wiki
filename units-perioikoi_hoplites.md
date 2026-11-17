@@ -34,7 +34,7 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

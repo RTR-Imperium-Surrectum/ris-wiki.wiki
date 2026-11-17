@@ -30,15 +30,15 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 30 | `█████████·` 91% |
+| Charge bonus | 30 | `█████████·` 89% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,160 dn | `██████████` 96% |
+| Upkeep per turn | 1,160 dn | `██████████` 95% |
 
 </div>
 

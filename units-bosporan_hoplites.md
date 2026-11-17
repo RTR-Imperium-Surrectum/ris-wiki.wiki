@@ -23,17 +23,17 @@ Fittingly, the equipment of the Bosporan warriors was rather classical. Iron spe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 43 | `████████··` 84% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,710 dn | `███·······` 32% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 1,710 dn | `███·······` 31% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -25,11 +25,11 @@ Since they trained while hunting, we have designed the agela as a mixed archer/l
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 26 | `███·······` 31% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |

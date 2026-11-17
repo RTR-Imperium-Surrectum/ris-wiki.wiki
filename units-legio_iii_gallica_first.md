@@ -26,8 +26,8 @@ Legio III Gallica was a Roman legion levied by Julius Caesar around 49 BC, for h
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,880 dn | `████████··` 82% |
-| Upkeep per turn | 1,060 dn | `█████████·` 93% |
+| Recruitment cost | 2,880 dn | `████████··` 81% |
+| Upkeep per turn | 1,060 dn | `█████████·` 92% |
 | Turns to recruit | 16 |  |
 
 </div>

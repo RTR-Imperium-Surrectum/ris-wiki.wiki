@@ -31,7 +31,7 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 55 | `██████████` 100% |
 |   · armour | 14 | `████████··` 82% |

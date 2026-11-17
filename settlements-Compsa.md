@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+The settlement of the region of **[Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 2
 

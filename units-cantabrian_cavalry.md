@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cantabrian_cavalry.png" alt="Cantabrian Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cantabrian_cavalry_info.png" alt="Cantabrian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/cantabrian_cavalry.png" alt="Cantabrian Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
@@ -21,13 +21,13 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,320 dn | `█·········` 10% |
-| Upkeep per turn | 530 dn | `██········` 24% |
+| Upkeep per turn | 530 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 </div>

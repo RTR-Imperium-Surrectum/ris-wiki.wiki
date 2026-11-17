@@ -19,12 +19,12 @@
 | Charge bonus | 20 | `███████···` 69% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 23 | `███████···` 65% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 
 </div>
 
@@ -32,7 +32,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 16 | 10 |
+| Attack | 16 | 9 |
 | Charge bonus | 20 | 20 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

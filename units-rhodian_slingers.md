@@ -26,7 +26,7 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,810 dn | `████······` 38% |
+| Recruitment cost | 1,810 dn | `████······` 37% |
 | Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 

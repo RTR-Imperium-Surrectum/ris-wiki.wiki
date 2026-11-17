@@ -26,8 +26,8 @@ These mercenaries are spearmen, though their lack of armour and training means t
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,630 dn | `███·······` 26% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Recruitment cost | 1,630 dn | `███·······` 25% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>

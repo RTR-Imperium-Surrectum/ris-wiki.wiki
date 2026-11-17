@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Bovianum)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Sheep ×2, Copper, Honey
 

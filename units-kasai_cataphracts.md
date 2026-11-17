@@ -28,16 +28,16 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 23 | `████████··` 76% |
-| Defence | 29 | `████······` 39% |
-|   · armour | 15 | `█████████·` 89% |
+| Charge bonus | 27 | `████████··` 83% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 16 | `██████████` 95% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,350 dn | `██████····` 63% |
-| Upkeep per turn | 940 dn | `█████████·` 86% |
+| Recruitment cost | 2,460 dn | `███████···` 68% |
+| Upkeep per turn | 990 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 12 |
-| Charge bonus | 23 | 14 |
+| Charge bonus | 27 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +57,8 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
-| Armour | 15 | — |
+| Total | 30 | — |
+| Armour | 16 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 

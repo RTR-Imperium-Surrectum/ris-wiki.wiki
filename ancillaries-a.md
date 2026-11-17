@@ -1419,7 +1419,7 @@ Acquisition is tied to the trait: [Proudly Scarred](/RTR-Imperium-Surrectum/ris-
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Poisoner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poisoner).
 
-**Effects:** +2 Subterfuge
+**Effects:** +1 Subterfuge
 
 > The element of fire causes havoc and destruction by its nature, it also clears paths for new things, especially opportunity.
 

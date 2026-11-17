@@ -23,7 +23,7 @@ It fires when the conditions below are met.
 For 2 turns, counted at the start of each turn, all of these hold:
 
 - at some point, checked at the end of a faction's turn, all of these hold:
-  - it is turn 120 (241 BC) or later
+  - it is turn 240 (211 BC) or later
   - `italic_gracchi` = 1
   - at least 20 of these buildings stand in settlements held by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) between them: **Small Colony** or **Large Colony**
   - a 35% chance each time it is checked
@@ -35,12 +35,13 @@ Comes after: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-i
 
 ## What it unlocks
 
-**2 units can be recruited once it fires:**
+**3 units can be recruited once it fires:**
 
 | Unit | Who can raise it |
 |---|---|
 | [Legionary Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legionary_cohort) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Leves Armaturae](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_leves_armaturae) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Roman Late Republican General's Bodyguard](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-roman_late_republican_general) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 

@@ -19,11 +19,11 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

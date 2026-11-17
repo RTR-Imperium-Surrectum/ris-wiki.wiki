@@ -21,12 +21,12 @@ The Libyan Hoplites were the standard line infantry of Carthaginian armies who f
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 45 | `█████████·` 88% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 30 | `█████████·` 94% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,970 dn | `█████·····` 49% |
+| Recruitment cost | 1,970 dn | `█████·····` 48% |
 | Upkeep per turn | 720 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 

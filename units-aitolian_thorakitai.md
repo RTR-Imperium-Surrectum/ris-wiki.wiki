@@ -31,10 +31,10 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

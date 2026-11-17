@@ -19,7 +19,7 @@ The Aspendians march and Rome trembles.
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
@@ -79,6 +79,25 @@ The Aspendians march and Rome trembles.
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| Every faction | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Aspendian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#aspendian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</details>
+
+### Areas of recruitment
+
+![Where Aspendian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-825769421bc4.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Aspendian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#aspendian) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

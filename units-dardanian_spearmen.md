@@ -29,15 +29,15 @@ Supporting evidence for Dardanian Spearmen and their equipment in RIS can be fou
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 13 | `████······` 41% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 30 | `█████████·` 93% |
+|   · defence skill | 30 | `█████████·` 94% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,650 dn | `███·······` 27% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Recruitment cost | 1,650 dn | `███·······` 26% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>

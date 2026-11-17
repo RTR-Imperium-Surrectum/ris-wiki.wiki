@@ -33,18 +33,16 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 25 | `████████··` 80% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 25 | `████████··` 79% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,640 dn | `████████··` 75% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
-| Turns to recruit | 2 |  |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 
 </div>
 
@@ -98,22 +96,21 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 
 ## Where to hire it
 
-**No mercenary pool on the campaign map offers this unit**, so it cannot be hired. It can only be recruited from a building, as below.
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **1 pool** covering **1 region**, at **3,784 dn** to hire and **2 experience**.
 
-## Who can recruit it
+**Mercenary pool:** [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center)
 
-A core roster unit for one faction, which can raise it anywhere it holds the right building:
+![Where Mercenary Paphlagonian Skirmisher Cavalry can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-62221fc1f6cb.webp)
+
+Every pool offering it is restricted. Only these factions can hire it:
 
 [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan)
 
 <details>
-<summary>Exactly what a settlement must have, route by route (3)</summary>
+<summary>The 1 region where this unit appears in a mercenary pool</summary>
 
-| For | Building | Also requires |
-|---|---|---|
-| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+[Kimmerikos Bosporos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kimmerikos_Bosporos)
 
 </details>
 

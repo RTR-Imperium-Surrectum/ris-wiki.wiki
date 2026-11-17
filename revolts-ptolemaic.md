@@ -21,7 +21,7 @@ _It can happen in any campaign once the Egyptian revolt has broken out, whether 
 
 ## Playing as the rebels
 
-No offer to take over the rebels is made when the revolt breaks out. The Ptolemaic Rebels are a playable faction.
+No offer to take over the rebels is made when the revolt breaks out, and the Ptolemaic Rebels cannot be chosen as a player faction.
 
 **Comes after:** [The Great Egyptian Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-egyptian), [The Hellenistic Rebellions](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-hellenistic_rebellions).
 

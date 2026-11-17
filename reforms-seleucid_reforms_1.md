@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thorakitai](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+![Adoption of the Thorakitai](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/seleucid_reform_1.png)
 
 </div>
 

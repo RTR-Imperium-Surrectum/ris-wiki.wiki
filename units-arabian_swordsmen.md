@@ -19,15 +19,15 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 14 | `█████·····` 51% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,170 dn | `██████····` 56% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

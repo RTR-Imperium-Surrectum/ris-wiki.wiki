@@ -29,17 +29,17 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 38 | `██████████` 98% |
-| Defence | 39 | `███████···` 70% |
-|   · armour | 18 | `██████████` 97% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,290 dn | `██████████` 98% |
-| Upkeep per turn | 80 dn | `█·········` 4% |
+| Recruitment cost | 4,850 dn | `██████████` 97% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -51,7 +51,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 38 | 27 |
+| Charge bonus | 33 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,8 +59,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
-| Armour | 18 | — |
+| Total | 36 | — |
+| Armour | 15 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -71,7 +71,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Hit points | 1 |
 | Mount | hetairoi horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -81,7 +81,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

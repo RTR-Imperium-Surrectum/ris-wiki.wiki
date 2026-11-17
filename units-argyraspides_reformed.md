@@ -32,7 +32,7 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,610 dn | `███████···` 74% |
+| Recruitment cost | 2,610 dn | `███████···` 73% |
 | Upkeep per turn | 960 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 

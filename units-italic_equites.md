@@ -20,16 +20,16 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 27 | `█████████·` 85% |
+| Charge bonus | 27 | `████████··` 83% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,490 dn | `███████···` 70% |
-| Upkeep per turn | 1,000 dn | `█████████·` 89% |
+| Upkeep per turn | 1,000 dn | `█████████·` 88% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -82,6 +82,19 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

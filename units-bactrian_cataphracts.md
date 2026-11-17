@@ -27,17 +27,17 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 34 | `██████████` 96% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 22 | `██████████` 99% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 31 | `█████████·` 90% |
+| Defence | 36 | `██████····` 62% |
+|   · armour | 20 | `██████████` 99% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,200 dn | `█████████·` 88% |
-| Upkeep per turn | 1,290 dn | `██████████` 97% |
+| Recruitment cost | 3,030 dn | `█████████·` 85% |
+| Upkeep per turn | 1,220 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,7 +49,7 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 13 |
-| Charge bonus | 34 | 22 |
+| Charge bonus | 31 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +57,8 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 22 | — |
+| Total | 36 | — |
+| Armour | 20 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -67,9 +67,9 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | horse cataphract |
+| Mount | half cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -2 / -8 / -2 |
+| Ground: scrub / sand / forest / snow | -3 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

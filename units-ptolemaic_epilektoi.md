@@ -31,15 +31,15 @@ A picked force of machimoi guarded the royal Ptolemaic court and acted as garris
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,760 dn | `███·······` 34% |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
 
 </div>

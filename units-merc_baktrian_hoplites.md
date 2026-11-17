@@ -30,7 +30,7 @@ The Greek influence in Bactria remained strong until at least the late second ce
 | Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

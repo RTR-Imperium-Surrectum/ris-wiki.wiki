@@ -31,29 +31,29 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 11 | `███·······` 34% |
-| Charge bonus | 31 | `█████████·` 92% |
-| Defence | 37 | `███████···` 65% |
-|   · armour | 17 | `██████████` 97% |
-|   · defence skill | 20 | `█████·····` 47% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 30 | `█████████·` 89% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,890 dn | `█████████·` 92% |
-| Upkeep per turn | 1,040 dn | `█████████·` 92% |
+| Recruitment cost | 3,680 dn | `█████████·` 91% |
+| Upkeep per turn | 990 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 13 against 11.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 13 |
-| Charge bonus | 31 | 24 |
+| Attack | 12 | 13 |
+| Charge bonus | 30 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -61,9 +61,9 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 17 | — |
-| Defence skill | 20 | — |
+| Total | 32 | — |
+| Armour | 13 | — |
+| Defence skill | 19 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -71,8 +71,9 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | hetairoi horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | heavy lancer horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -82,11 +83,14 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 5 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
+
+
+**In battle:** Very good stamina
 
 
 ## Where to hire it

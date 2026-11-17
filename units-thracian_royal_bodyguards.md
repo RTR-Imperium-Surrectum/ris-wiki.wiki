@@ -17,16 +17,16 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 26 | `████████··` 82% |
-| Defence | 38 | `███████···` 68% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 26 | `████████··` 81% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 18 | `████······` 38% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 17 | `███·······` 34% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,420 dn | `█████████·` 94% |
+| Recruitment cost | 4,710 dn | `██████████` 95% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
@@ -49,9 +49,9 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
+| Total | 37 | — |
 | Armour | 15 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

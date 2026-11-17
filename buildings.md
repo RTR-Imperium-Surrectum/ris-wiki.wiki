@@ -97,7 +97,7 @@ You can force-boost growth in your settlements by importing grain, which is done
 
 | | Chain | Levels | Excl. | What it is |
 |---|---|---:|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="48"> | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | 4 | 4 | Stores harvested crops for times of need and for export. Higher tiers give grain surplus points |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="48"> | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | 4 | 4 | Granaries store harvested crops for times of need and for export. Higher tiers give grain surplus points |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.png" alt="" width="48"> | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | 4 | 4 | Increases the available local food with imported grains. Uses grain surplus points |
 
 </div>

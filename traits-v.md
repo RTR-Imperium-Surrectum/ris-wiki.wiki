@@ -822,7 +822,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · neve
 
 **Vanquisher of the Sarsinates**: By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Sarsinates, his first step towards receiving a Triumphus in Rome!
 
-**Victor Sarsinates**: By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man has subjugated the last of the Umbrian people before the might of Rome, and now deserves the acclamation of the Senate in a Triumphus!
+**Victor Sarsinates**: By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man has subjugated the last of the Umbrian cities before the might of Rome, and now deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>

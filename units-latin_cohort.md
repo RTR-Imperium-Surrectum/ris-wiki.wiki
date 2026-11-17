@@ -15,16 +15,16 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,570 dn | `██········` 22% |
+| Recruitment cost | 1,570 dn | `██········` 21% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
 
@@ -95,10 +95,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Latin Cohort can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
+![Where Latin Cohort can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8a7115cba24f.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
+| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 2 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

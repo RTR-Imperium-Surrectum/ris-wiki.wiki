@@ -43,8 +43,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 30 | `█████████·` 94% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |

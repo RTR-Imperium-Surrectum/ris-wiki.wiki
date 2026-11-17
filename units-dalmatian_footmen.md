@@ -30,16 +30,16 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 18 | `███████···` 67% |
-| Defence | 36 | `██████····` 62% |
+| Charge bonus | 18 | `███████···` 66% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 26 | `████████··` 79% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,840 dn | `████······` 40% |
-| Upkeep per turn | 670 dn | `██████····` 58% |
+| Recruitment cost | 1,900 dn | `█████·····` 45% |
+| Upkeep per turn | 690 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -61,9 +61,9 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
+| Total | 35 | — |
 | Armour | 4 | — |
-| Defence skill | 27 | — |
+| Defence skill | 26 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

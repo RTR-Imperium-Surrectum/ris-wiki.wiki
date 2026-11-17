@@ -28,7 +28,7 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,830 dn | `████████··` 81% |
+| Recruitment cost | 2,830 dn | `████████··` 80% |
 | Upkeep per turn | 1,030 dn | `█████████·` 91% |
 | Turns to recruit | 3 |  |
 

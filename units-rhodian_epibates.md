@@ -8,7 +8,7 @@
 
 ## Description
 
-Rhodes was one of the major and most successful naval powers of the Hellenistic period. Despite the small size of the island and its population, the Rhodians became an influential player in 'world' politics from the end of the 4th century on. The reasons were manifold, but the base of its power lay in the synoicism of is three poleis Ialysos, Kamiros and Lindos into a single city-state, also named Rhodos (Ῥόδος) in 408/407 BC ((Diod. XIII, 75, 1), probably as a measure to strengthen the island's defenses against a possible Athenian invasion. The layout of the city followed the grid plan devised by Hippodamos of Miletos, which would later be used for hundreds of cities in North America. A large artificial harbour strengthened the impression of a wealthy and powerful polis (Strab. XIV, 2, 5).
+Rhodes was one of the major and most successful naval powers of the Hellenistic period. Despite the small size of the island and its population, the Rhodians became an influential player in 'world' politics from the end of the 4th century on. The reasons were manifold, but the base of its power lay in the synoicism of is three poleis Ialysos, Kamiros and Lindos into a single city-state, also named Rhodos (Ῥόδος) in 408/407 BC ((Diod. XIII, 75, 1), probably as a measure to strengthen the island's defences against a possible Athenian invasion. The layout of the city followed the grid plan devised by Hippodamos of Miletos, which would later be used for hundreds of cities in North America. A large artificial harbour strengthened the impression of a wealthy and powerful polis (Strab. XIV, 2, 5).
 
 ## Stats
 
@@ -17,16 +17,16 @@ Rhodes was one of the major and most successful naval powers of the Hellenistic 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 14 | `█████·····` 51% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 23 | `███████···` 66% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,910 dn | `█████·····` 46% |
+| Recruitment cost | 1,910 dn | `█████·····` 45% |
 | Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 

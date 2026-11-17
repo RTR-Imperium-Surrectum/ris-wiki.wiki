@@ -34,12 +34,12 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 | Defence | 45 | `█████████·` 88% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,860 dn | `████······` 42% |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -17,17 +17,17 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 4 | `█·········` 0% |
+| Attack | 3 | `█·········` 0% |
 | Charge bonus | 11 | `███·······` 34% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,500 dn | `██········` 17% |
-| Upkeep per turn | 520 dn | `██········` 23% |
+| Recruitment cost | 1,540 dn | `██········` 19% |
+| Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 4 | — |
+| Attack | 3 | — |
 | Charge bonus | 11 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |

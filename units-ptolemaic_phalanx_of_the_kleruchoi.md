@@ -25,9 +25,9 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 9% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

@@ -17,17 +17,17 @@ Even though military service had become voluntary in Hellenistic Athens, its you
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,650 dn | `███·······` 27% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Recruitment cost | 1,650 dn | `███·······` 26% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>

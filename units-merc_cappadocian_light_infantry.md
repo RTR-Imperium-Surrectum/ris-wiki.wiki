@@ -27,16 +27,16 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 11 | `███·······` 34% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 29 | `████······` 39% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `████████··` 75% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 
 </div>
 
@@ -44,7 +44,7 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

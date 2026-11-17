@@ -27,14 +27,14 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 15 | `█·········` 8% |
+| Defence | 14 | `█·········` 6% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 
 </div>
 
@@ -55,9 +55,9 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 15 | — |
+| Total | 14 | — |
 | Armour | 3 | — |
-| Defence skill | 12 | — |
+| Defence skill | 11 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Polybian Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![Polybian Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/polybian_reform.png)
 
 </div>
 

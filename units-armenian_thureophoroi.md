@@ -19,16 +19,16 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 12 | `████······` 37% |
-| Defence | 38 | `███████···` 68% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 19 | `████······` 43% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,840 dn | `████······` 40% |
 | Upkeep per turn | 670 dn | `██████····` 58% |
-| Turns to recruit | 3 |  |
+| Turns to recruit | 2 |  |
 
 </div>
 

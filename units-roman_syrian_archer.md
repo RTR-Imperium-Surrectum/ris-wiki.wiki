@@ -19,7 +19,7 @@ When the Emperor Augustus' reformed the Roman army and created the Auxilia, vari
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |

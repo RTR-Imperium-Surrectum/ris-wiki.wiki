@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina)**, held at the campaign start by [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina)**, held at the campaign start by [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,100 · **Buildings:** 10
 
@@ -41,13 +41,13 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,020 | 810 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_cavalry.png" alt="" width="41" height="56"> | [**Campanian Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,690 | 1,080 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_general.png" alt="" width="41" height="56"> | [**Campanian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,660 | 70 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Campanian Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,440 | 980 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Campanian Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,880 | 1,160 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_hoplites.png" alt="" width="41" height="56"> | [**Campanian Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,640 | 600 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_javelinmen.png" alt="" width="41" height="56"> | [**Campanian Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 940 | 350 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/campanian_thureophoroi.png" alt="" width="41" height="56"> | [**Campanian Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-campanian_thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,550 | 570 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,440 | 580 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,460 | 590 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,400 | 510 |
 
 </div>

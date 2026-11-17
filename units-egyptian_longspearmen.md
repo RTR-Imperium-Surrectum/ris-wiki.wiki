@@ -29,14 +29,14 @@ This style of fighting might have been used by Egyptian infantrymen during the s
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 24 | `███████···` 69% |
 |   · shield | 6 | `█████████·` 89% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,550 dn | `██········` 20% |
+| Recruitment cost | 1,550 dn | `██········` 19% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 

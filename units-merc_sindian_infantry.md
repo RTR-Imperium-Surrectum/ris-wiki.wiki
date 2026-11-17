@@ -35,12 +35,12 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 14 | `██········` 17% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |

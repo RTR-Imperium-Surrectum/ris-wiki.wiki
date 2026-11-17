@@ -33,7 +33,7 @@ The Achaian League, however, was unlike most other ancient states, and went as f
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 9% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |
@@ -97,10 +97,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis)
 
-A further 1 faction can raise it in the provinces below.
+Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (6)</summary>
+<summary>Exactly what a settlement must have, route by route (7)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
@@ -110,6 +110,7 @@ A further 1 faction can raise it in the provinces below.
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) |
+| Every faction except [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea), [Megalopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-megalopolis) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

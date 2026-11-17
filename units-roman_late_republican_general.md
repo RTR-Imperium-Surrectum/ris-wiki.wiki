@@ -6,7 +6,7 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
-**Reforms:** Older units become this one with [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms)
+**Reforms:** Unlocked by [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) · Older units become this one with [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms)
 
 ## Description
 
@@ -21,11 +21,11 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 27 | `████████··` 83% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
@@ -93,8 +93,8 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 | For | Building | Also requires |
 |---|---|---|
-| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Late Republican Reforms](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-late_republican_reforms) |
 
 </details>
 

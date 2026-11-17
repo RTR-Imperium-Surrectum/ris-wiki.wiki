@@ -23,7 +23,7 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

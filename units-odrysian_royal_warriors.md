@@ -22,7 +22,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | Defence | 41 | `████████··` 77% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |

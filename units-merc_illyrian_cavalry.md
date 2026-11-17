@@ -24,15 +24,15 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 18 | `███████···` 67% |
+| Charge bonus | 18 | `███████···` 66% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 520 dn | `██········` 23% |
+| Upkeep per turn | 520 dn | `██········` 22% |
 
 </div>
 

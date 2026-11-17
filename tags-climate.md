@@ -9,7 +9,7 @@ dry climates than wet ones.
 | Climate | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
 | [Alpine](#alpine) | 19 | — | 21 | 25 | — |
-| [Arid](#arid) | 133 | — | 6 | 4 | — |
+| [Arid](#arid) | 133 | — | 6 | 5 | — |
 | [Cold semi arid](#cold-semi-arid) | 98 | — | — | — | — |
 | [Continental](#continental) | 257 | 5 | 5 | 10 | — |
 | [Dry sub tropical](#dry-sub-tropical) | 64 | — | — | — | — |
@@ -46,7 +46,7 @@ On **19** regions.
 On **133** regions.
 
 - **Blocks:** 6 building levels: [Large Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Land Clearance (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Runoff Water Collection (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming)
-- **Numeric effects where it is present:** trade income +2 (Large Camel Herd (Rural)); trade income +3 (Camels Supply (Rural))
+- **Numeric effects where it is present:** trade income +1 (Region Information Scroll); trade income +2 (Large Camel Herd (Rural)); trade income +3 (Camels Supply (Rural))
 - **Numeric effects it withholds** (granted only where it is absent): trade income +1 (Large Camel Herd (Rural)); trade income +2 (Camels Supply (Rural))
 
 <details>

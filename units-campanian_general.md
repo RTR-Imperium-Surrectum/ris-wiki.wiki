@@ -19,8 +19,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 27 | `█████████·` 85% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 27 | `████████··` 83% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 20 | `█████·····` 47% |
@@ -28,7 +28,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,660 dn | `██████████` 95% |
+| Recruitment cost | 4,660 dn | `█████████·` 94% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 

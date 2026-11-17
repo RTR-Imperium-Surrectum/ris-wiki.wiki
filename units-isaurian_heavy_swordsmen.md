@@ -17,7 +17,7 @@ Isaurians were real-life version of Asterix.
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 15 | `██████····` 60% |
-| Defence | 38 | `███████···` 68% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 24 | `███████···` 69% |
 |   · shield | 4 | `█████·····` 48% |
@@ -80,6 +80,25 @@ Isaurians were real-life version of Asterix.
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+No faction has this on its core roster: it can be raised only in the provinces below.
+
+Any faction holding one of the provinces below can field it.
+
+<details>
+<summary>Exactly what a settlement must have, route by route (1)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| Every faction | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Isaurian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#isaurian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</details>
+
+### Areas of recruitment
+
+![Where Isaurian Heavy Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5312131d22f7.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Isaurian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#isaurian) | 3 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

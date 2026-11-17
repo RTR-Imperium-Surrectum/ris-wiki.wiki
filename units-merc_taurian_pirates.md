@@ -35,9 +35,9 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 10 | `███·······` 31% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 27 | `████████··` 84% |
+|   · defence skill | 27 | `█████████·` 85% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

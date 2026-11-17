@@ -39,7 +39,7 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 1,060 dn | `█·········` 5% |
-| Upkeep per turn | 390 dn | `█·········` 14% |
+| Upkeep per turn | 390 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
 
 </div>

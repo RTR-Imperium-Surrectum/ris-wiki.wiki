@@ -20,15 +20,15 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 26 | `████████··` 82% |
-| Defence | 43 | `████████··` 84% |
-|   · armour | 14 | `████████··` 82% |
+| Charge bonus | 25 | `████████··` 79% |
+| Defence | 44 | `█████████·` 86% |
+|   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,800 dn | `██████████` 96% |
+| Recruitment cost | 4,830 dn | `██████████` 97% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 17 |
-| Charge bonus | 26 | 26 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | pilum_imperial | — |
@@ -51,8 +51,8 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 14 | — |
+| Total | 44 | — |
+| Armour | 15 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
 
@@ -63,7 +63,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +7 · chariot +7 · camel +7 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

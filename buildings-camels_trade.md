@@ -111,6 +111,8 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 - +2 population growth
 - (Faction) Enables recruitment of factional camel units across all your regions
+- (Faction) Enables races on low tier racing & athletics buildings, additional bonuses require horses
+- (Faction) Arid regions gain +10% trade
 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>

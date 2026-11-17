@@ -21,17 +21,17 @@ The light spearmen were especially useful, since their light equipment and great
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 11 | `███·······` 34% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 9 | `███·······` 28% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,620 dn | `███·······` 25% |
-| Upkeep per turn | 590 dn | `████······` 37% |
+| Recruitment cost | 1,630 dn | `███·······` 25% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -40,7 +40,7 @@ The light spearmen were especially useful, since their light equipment and great
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

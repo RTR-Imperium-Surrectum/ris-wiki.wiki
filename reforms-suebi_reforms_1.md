@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Rise of the Warbands](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_germanic.png)
+![Rise of the Warbands](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/suebi_reform_1.png)
 
 </div>
 

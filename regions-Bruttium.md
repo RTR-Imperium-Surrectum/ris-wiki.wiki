@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Consentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Consentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Copper ×2, Timber ×2, Honey, Grapes
 

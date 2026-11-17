@@ -62,7 +62,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 9 | 9 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

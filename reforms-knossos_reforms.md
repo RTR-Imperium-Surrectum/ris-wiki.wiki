@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Knossian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![Knossian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/knossos_reform.png)
 
 </div>
 

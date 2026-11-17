@@ -34,11 +34,11 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,810 dn | `████······` 38% |
+| Recruitment cost | 1,810 dn | `████······` 37% |
 | Upkeep per turn | 660 dn | `██████····` 55% |
 | Turns to recruit | 3 |  |
 

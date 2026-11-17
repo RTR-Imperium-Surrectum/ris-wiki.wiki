@@ -19,15 +19,15 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 22 | `███████···` 74% |
-| Defence | 31 | `████······` 44% |
-|   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 17 | `███·······` 33% |
-|   · shield | 5 | `██████····` 57% |
+| Defence | 32 | `█████·····` 49% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 17 | `███·······` 34% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,000 dn | `█████·····` 50% |
-| Upkeep per turn | 770 dn | `████████··` 75% |
+| Recruitment cost | 2,080 dn | `█████·····` 52% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -49,8 +49,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 9 | — |
+| Total | 32 | — |
+| Armour | 10 | — |
 | Defence skill | 17 | — |
 | Shield | 5 | — |
 
@@ -61,7 +61,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +7 · chariot +7 · camel +7 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -6 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

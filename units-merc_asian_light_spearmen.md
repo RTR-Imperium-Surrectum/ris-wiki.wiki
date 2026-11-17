@@ -21,14 +21,14 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `█·········` 12% |
-| Defence | 26 | `███·······` 31% |
+| Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 3 | `████······` 37% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 6 | `█████████·` 89% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 540 dn | `███·······` 25% |
+| Upkeep per turn | 550 dn | `███·······` 28% |
 
 </div>
 
@@ -46,10 +46,10 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
+| Total | 28 | — |
 | Armour | 1 | — |
-| Defence skill | 22 | — |
-| Shield | 3 | — |
+| Defence skill | 21 | — |
+| Shield | 6 | — |
 
 ### Condition and terrain
 
@@ -67,7 +67,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | -2 |
-| Collision mass per man (1.0 is normal) | 0.83 |
+| Collision mass per man (1.0 is normal) | 0.84 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

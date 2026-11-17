@@ -21,7 +21,7 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 | Charge bonus | 2 | `█·········` 9% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |

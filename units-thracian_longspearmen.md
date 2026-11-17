@@ -29,7 +29,7 @@ Archaeological findings show different types of spear tips. Several large spearh
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 3 | `████······` 37% |

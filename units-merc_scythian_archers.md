@@ -23,7 +23,7 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 | Charge bonus | 3 | `█·········` 12% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

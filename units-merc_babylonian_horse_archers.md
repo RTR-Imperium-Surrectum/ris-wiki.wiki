@@ -19,16 +19,16 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 32 | `█████████·` 93% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 34 | `██████████` 96% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 19 | `██████████` 98% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,610 dn | `██████████` 99% |
+| Upkeep per turn | 1,620 dn | `██████████` 99% |
 
 </div>
 
@@ -37,7 +37,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 32 | 32 |
+| Charge bonus | 34 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -58,8 +58,8 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | half cataphract horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

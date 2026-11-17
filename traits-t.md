@@ -2,8 +2,27 @@
 
 [← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**78** traits whose display name begins with **T**.
+**79** traits whose display name begins with **T**.
 [A](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f) · [G](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g) · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o) · [P](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p) · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s) · **T** · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-z)
+
+### Takes Proper Precautions During Sieges
+
+Appears on every character, agents included · at most **30** characters may hold it.
+
+**Effects:** +90 Siege Engineering
+
+> This man takes great care during sieges, making sure that his troops are properly feed and the siege equipment is well protected against attacks from the defenders.
+
+<details>
+<summary>How it is gained: at the start of the character's turn</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| at the start of the character's turn | +1 | 10% | does not belong to Free Peoples · outside his own faction's lands · is a general · does not have [Takes Proper Precautions During Sieges](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#takes-proper-precautions-during-sieges) |
+
+</details>
+
+---
 
 ### Tamias
 
@@ -2107,9 +2126,9 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Trustworthy** | 1 | +10 Bribe Resistance, +1 Law |
-| **Honest** | 3 | +20 Bribe Resistance, +2 Law, +1 Loyalty |
-| **Upright** · epithet _the Honest_ | 12 | +30 Bribe Resistance, +3 Law, +2 Loyalty |
+| **Trustworthy** | 1 | +10 Bribe Resistance, +1 Law, +1 Loyalty |
+| **Honest** | 3 | +20 Bribe Resistance, +2 Law, +2 Loyalty |
+| **Upright** · epithet _the Honest_ | 12 | +30 Bribe Resistance, +3 Law, +3 Loyalty |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -2170,6 +2189,7 @@ Retinue whose arrival is tied to this trait: [Marcus Porcius Cato Censorius](/RT
 | at the start of the character's turn | +1 | 10% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
 | at the start of the character's turn | +3 | 5% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
 | at the start of the character's turn | +3 | 5% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) at level 2 or higher · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 15% | his father has [Flexible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#flexible) |
 | on coming of age | +1 | 30% | his father has [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) |

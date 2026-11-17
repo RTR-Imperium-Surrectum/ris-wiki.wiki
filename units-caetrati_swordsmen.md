@@ -21,13 +21,13 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 | Charge bonus | 19 | `███████···` 68% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,590 dn | `██········` 23% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Recruitment cost | 1,590 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 </div>

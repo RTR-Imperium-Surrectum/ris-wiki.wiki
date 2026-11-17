@@ -17,17 +17,17 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 34 | `██████████` 96% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 36 | `██████████` 97% |
 | Defence | 42 | `████████··` 83% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,920 dn | `████████··` 83% |
-| Upkeep per turn | 1,180 dn | `██████████` 96% |
+| Recruitment cost | 3,000 dn | `█████████·` 85% |
+| Upkeep per turn | 1,210 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 11 |
-| Charge bonus | 34 | 26 |
+| Charge bonus | 36 | 28 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
 
@@ -55,8 +55,8 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Mount | half cataphract horse |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

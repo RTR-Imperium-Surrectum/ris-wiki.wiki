@@ -23,12 +23,12 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 22 | `██████····` 60% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 22 | `██████····` 61% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 520 dn | `██········` 23% |
+| Upkeep per turn | 520 dn | `██········` 22% |
 
 </div>
 

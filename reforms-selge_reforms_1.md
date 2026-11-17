@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/selge_reform_1.png)
 
 </div>
 

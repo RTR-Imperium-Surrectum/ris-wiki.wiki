@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Pontic Hellenistic Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+![Pontic Hellenistic Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pontus_reform_2.png)
 
 </div>
 

@@ -19,16 +19,16 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 38 | `██████████` 98% |
-| Defence | 41 | `████████··` 77% |
-|   · armour | 18 | `██████████` 97% |
-|   · defence skill | 23 | `███████···` 65% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 38 | `███████···` 69% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,370 dn | `██████████` 98% |
+| Recruitment cost | 4,940 dn | `██████████` 97% |
 | Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
@@ -41,7 +41,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 38 | 28 |
+| Charge bonus | 34 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -49,8 +49,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 41 | — |
-| Armour | 18 | — |
+| Total | 38 | — |
+| Armour | 15 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
 
@@ -61,7 +61,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Hit points | 1 |
 | Mount | hetairoi horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -71,7 +71,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

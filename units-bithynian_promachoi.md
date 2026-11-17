@@ -31,11 +31,11 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 10 | `███·······` 31% |
-| Defence | 29 | `████······` 39% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

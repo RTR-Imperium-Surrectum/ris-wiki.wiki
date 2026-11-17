@@ -29,8 +29,8 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 32 | `█████████·` 93% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 32 | `█████████·` 92% |
 | Defence | 34 | `██████····` 56% |
 |   · armour | 13 | `████████··` 77% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -38,7 +38,7 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,710 dn | `██████████` 96% |
+| Recruitment cost | 4,710 dn | `██████████` 95% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 

@@ -21,7 +21,7 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 7 | `███·······` 26% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |

@@ -31,7 +31,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 7 | `███·······` 26% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 2 | `█·········` 13% |
@@ -41,7 +41,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,410 dn | `█·········` 13% |
-| Upkeep per turn | 520 dn | `██········` 23% |
+| Upkeep per turn | 520 dn | `██········` 22% |
 | Turns to recruit | 3 |  |
 
 </div>

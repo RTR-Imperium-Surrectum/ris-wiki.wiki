@@ -33,13 +33,13 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,590 dn | `██········` 23% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Recruitment cost | 1,590 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -96,14 +96,14 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 
 ## Who can recruit it
 
-A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 8 factions, each able to raise it anywhere they hold the right building:
 
-[Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) · [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
+[Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) · [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) · [Lysiad Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lysiad) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
 Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (11)</summary>
+<summary>Exactly what a settlement must have, route by route (16)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
@@ -118,13 +118,21 @@ Any faction holding one of the provinces below can field it.
 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Knossian Treaty](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Knossian Treaty](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Aetolian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-aetolia) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Knossian Treaty](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aetolia_reforms_2) |
+| [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Karian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) |
+| Every faction except [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Second wave of military innovations have arrived!](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-aor_reforms_2) · [Karian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 
 ### Areas of recruitment
 
+![Where Neocretan Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0babf1b11b57.webp)
+
 | Zone | Provinces |
 |---|---:|
+| [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) | 6 |
 | [Ptolemaic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-other#ptolemaic) | 0 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

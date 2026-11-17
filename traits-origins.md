@@ -2,7 +2,7 @@
 
 [← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**622** birthplace stamps: "From" a city for family members, "Native of" a city for
+**630** birthplace stamps: "From" a city for family members, "Native of" a city for
 agents. Most carry no stat effects at all (they exist so a character's biography names
 a home), and the handful that do are border-city stamps with a loyalty edge.
 
@@ -531,6 +531,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Babylon** | no stat effects |
 | **Native of Baria** | no stat effects |
 | **Native of Bouthoe** | no stat effects |
+| **Native of Bovianum** | no stat effects |
 | **Native of Brundisium** | no stat effects |
 | **Native of Byllis** | no stat effects |
 | **Native of Byzantium** | no stat effects |
@@ -542,6 +543,8 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Chersonesos** | no stat effects |
 | **Native of Cibalae** | no stat effects |
 | **Native of Cirta** | no stat effects |
+| **Native of Compsa** | no stat effects |
+| **Native of Corfinium** | no stat effects |
 | **Native of Corinth** | no stat effects |
 | **Native of Cornacum** | no stat effects |
 | **Native of Damastion** | no stat effects |
@@ -575,6 +578,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Lychnidos** | no stat effects |
 | **Native of Malaca** | no stat effects |
 | **Native of Maleventum** | no stat effects |
+| **Native of Marruvium** | no stat effects |
 | **Native of Massalia** | no stat effects |
 | **Native of Mastia** | no stat effects |
 | **Native of Megalopolis** | no stat effects |
@@ -585,6 +589,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Miletus** | no stat effects |
 | **Native of Naissos** | no stat effects |
 | **Native of Narensopolis** | no stat effects |
+| **Native of Neapolis** | no stat effects |
 | **Native of Nestos** | no stat effects |
 | **Native of Nikaia** | no stat effects |
 | **Native of Nikomedia** | no stat effects |
@@ -604,6 +609,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Rider** | no stat effects |
 | **Native of Rome** | no stat effects |
 | **Native of Sardis** | no stat effects |
+| **Native of Sarsina** | no stat effects |
 | **Native of Scardona** | no stat effects |
 | **Native of Segesta** | no stat effects |
 | **Native of Segestica** | no stat effects |
@@ -621,6 +627,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Syracuse** | no stat effects |
 | **Native of Tarentum** | no stat effects |
 | **Native of Tauromenion** | no stat effects |
+| **Native of Teate** | no stat effects |
 | **Native of Thebes** | no stat effects |
 | **Native of Thessalonike** | no stat effects |
 | **Native of Thounataiopolis** | no stat effects |
@@ -629,6 +636,7 @@ a home), and the handful that do are border-city stamps with a loyalty edge.
 | **Native of Tunes** | no stat effects |
 | **Native of Tylis** | no stat effects |
 | **Native of Tyre** | no stat effects |
+| **Native of Uria** | no stat effects |
 | **Native of Urso** | no stat effects |
 | **Native of Utica** | no stat effects |
 | **Native of Volsinii** | no stat effects |

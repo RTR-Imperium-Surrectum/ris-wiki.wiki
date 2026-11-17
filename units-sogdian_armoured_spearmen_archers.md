@@ -19,9 +19,9 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 29 | `████······` 39% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

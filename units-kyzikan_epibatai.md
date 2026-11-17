@@ -8,7 +8,7 @@
 
 ## Description
 
-These men serve on board the ships of the Kyzikan navy. Kyzikos is a wealthy city state located on an island off the coast of western Bithynia, which possesses a great harbour and several depots for warships. Its famed fleet has allowed it to retain its autonomy for centuries. But not only the sailors make a navy strong, so do the soldiers on board the trieres, who fight in naval battles, protect trade ships against pirates, take part in landing operations, and can be deployed on land to strengthen the citizen army of Kyzikos. The Epibatai carry large aspis shields and wear both linen cuirasses (linothorakes) and metal helmets of various types: crested Attic helmets, pilos helmets without cheek guards, or Chalcidian helmets. They are thus well protected and their straight, short xiphos swords give them an advantage in the crowded melee on ships. Javelins complete their equipment and can be launched at the crew of enemy ships from afar. A flexible unit both on the deck of a triere and on land, these Epibatai are Kyzikos' best defense.
+These men serve on board the ships of the Kyzikan navy. Kyzikos is a wealthy city state located on an island off the coast of western Bithynia, which possesses a great harbour and several depots for warships. Its famed fleet has allowed it to retain its autonomy for centuries. But not only the sailors make a navy strong, so do the soldiers on board the trieres, who fight in naval battles, protect trade ships against pirates, take part in landing operations, and can be deployed on land to strengthen the citizen army of Kyzikos. The Epibatai carry large aspis shields and wear both linen cuirasses (linothorakes) and metal helmets of various types: crested Attic helmets, pilos helmets without cheek guards, or Chalcidian helmets. They are thus well protected and their straight, short xiphos swords give them an advantage in the crowded melee on ships. Javelins complete their equipment and can be launched at the crew of enemy ships from afar. A flexible unit both on the deck of a triere and on land, these Epibatai are Kyzikos' best defence.
 
 ### Historical background
 
@@ -31,17 +31,17 @@ Superior organisation, superior defences, and superior experience in naval siege
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 13 | `████······` 41% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,940 dn | `█████·····` 47% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 </div>

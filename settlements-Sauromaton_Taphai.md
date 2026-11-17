@@ -42,7 +42,7 @@ _Nothing can be raised here at the campaign start._
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sarmatian_horse_archers.png" alt="" width="41" height="56"> | [**Sarmatian Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sarmatian_horse_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,770 | 680 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,430 | 500 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,500 | 520 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,540 | 540 |
 
 </div>
 

@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_cataphracts_info.png" alt="Albanian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_cataphracts.png" alt="Albanian Cataphracts unit card" width="164" height="224" align="right">
+
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
@@ -15,17 +17,17 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 26 | `████████··` 82% |
-| Defence | 31 | `████······` 44% |
-|   · armour | 15 | `█████████·` 89% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 31 | `█████████·` 90% |
+| Defence | 33 | `█████·····` 52% |
+|   · armour | 17 | `██████████` 97% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,760 dn | `████████··` 78% |
-| Upkeep per turn | 1,110 dn | `█████████·` 94% |
+| Recruitment cost | 2,970 dn | `████████··` 83% |
+| Upkeep per turn | 1,200 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +39,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 16 |
-| Charge bonus | 26 | 22 |
+| Charge bonus | 31 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +47,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 15 | — |
+| Total | 33 | — |
+| Armour | 17 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -55,7 +57,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
+| Mount | half cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
@@ -67,7 +69,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 3 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

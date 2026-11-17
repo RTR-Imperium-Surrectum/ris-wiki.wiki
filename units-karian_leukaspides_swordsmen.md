@@ -37,17 +37,17 @@ Our Leukaspides are conceptualised as the elite troops of the cities of (Chrysao
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 17 | `███████···` 65% |
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,410 dn | `███████···` 66% |
-| Upkeep per turn | 880 dn | `████████··` 84% |
+| Recruitment cost | 2,420 dn | `███████···` 67% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -56,7 +56,7 @@ Our Leukaspides are conceptualised as the elite troops of the cities of (Chrysao
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | — |
+| Attack | 13 | — |
 | Charge bonus | 17 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
@@ -102,14 +102,25 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria)
 
+Any faction holding one of the provinces below can field it.
+
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
 | [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+| Every faction except [Chrysaorian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-chrysaoria) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Karian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
+
+### Areas of recruitment
+
+![Where Karian Leukaspides Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0babf1b11b57.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) | 6 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

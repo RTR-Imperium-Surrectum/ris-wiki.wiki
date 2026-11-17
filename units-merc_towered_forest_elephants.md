@@ -86,23 +86,6 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 ## Where to hire it
 
-**No mercenary pool on the campaign map offers this unit**, so it cannot be hired. It can only be recruited from a building, as below.
-
-## Who can recruit it
-
-A core roster unit for 2 factions, each able to raise it anywhere they hold the right building:
-
-[Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
-
-<details>
-<summary>Exactly what a settlement must have, route by route (3)</summary>
-
-| For | Building | Also requires |
-|---|---|---|
-| [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
-
-</details>
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

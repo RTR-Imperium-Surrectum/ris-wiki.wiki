@@ -54,7 +54,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Apamene can raise these 9 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Apamene can raise these 10 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Greek area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek)** (8 units)
 
@@ -73,12 +73,13 @@ Whoever holds Apamene can raise these 9 units here. A faction with one of them o
 
 </div>
 
-**[Syrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#syrian)** (1 unit)
+**[Syrian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#syrian)** (2 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/indian_elephants.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-indian_elephants) | [Indian War Elephants](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-indian_elephants) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/syrian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syrian_archers) | [Syrian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-syrian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>

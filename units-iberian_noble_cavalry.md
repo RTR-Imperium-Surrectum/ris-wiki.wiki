@@ -17,17 +17,17 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 35 | `██████████` 97% |
-| Defence | 31 | `████······` 44% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 37 | `██████████` 97% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 16 | `██████████` 95% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,270 dn | `█████████·` 89% |
-| Upkeep per turn | 1,320 dn | `██████████` 98% |
+| Recruitment cost | 3,300 dn | `█████████·` 89% |
+| Upkeep per turn | 1,330 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 10 |
-| Charge bonus | 35 | 35 |
+| Charge bonus | 37 | 37 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -58,9 +58,9 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
+| Mount | half cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -70,7 +70,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 3 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

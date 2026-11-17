@@ -29,7 +29,7 @@ Taking all of this together, the RIS historians had more than enough sources to 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 8 | `███·······` 27% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 6 | `████······` 38% |
@@ -38,7 +38,7 @@ Taking all of this together, the RIS historians had more than enough sources to 
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 430 dn | `██········` 15% |
+| Upkeep per turn | 440 dn | `██········` 16% |
 
 </div>
 
@@ -46,7 +46,7 @@ Taking all of this together, the RIS historians had more than enough sources to 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 3 |
+| Attack | 9 | 2 |
 | Charge bonus | 8 | 8 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |

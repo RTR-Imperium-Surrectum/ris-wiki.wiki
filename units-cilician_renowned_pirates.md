@@ -35,17 +35,17 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 2,150 dn | `██████····` 56% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,150 dn | `██████····` 55% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

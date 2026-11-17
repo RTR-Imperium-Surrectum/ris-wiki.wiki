@@ -19,12 +19,12 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 3 | `█·········` 12% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 17 | `███·······` 33% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 17 | `███·······` 34% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |

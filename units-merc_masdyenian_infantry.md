@@ -29,11 +29,11 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 14 | `█████·····` 51% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 27 | `████████··` 84% |
+|   · defence skill | 27 | `█████████·` 85% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
@@ -46,7 +46,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 11 |
+| Attack | 13 | 11 |
 | Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

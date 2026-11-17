@@ -14,16 +14,16 @@
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 17 | `███████···` 65% |
-| Defence | 14 | `█·········` 6% |
+| Charge bonus | 21 | `███████···` 71% |
+| Defence | 12 | `█·········` 4% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,440 dn | `█·········` 14% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Recruitment cost | 1,460 dn | `█·········` 14% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -33,7 +33,7 @@
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 17 | 17 |
+| Charge bonus | 21 | 21 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -45,9 +45,9 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 14 | — |
+| Total | 12 | — |
 | Armour | 1 | — |
-| Defence skill | 13 | — |
+| Defence skill | 11 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -56,7 +56,8 @@
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

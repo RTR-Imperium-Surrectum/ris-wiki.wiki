@@ -10,7 +10,7 @@
 
 ## Description
 
-Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defense indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
+Far and wide across the Greek and Roman worlds, the Illyrians are a byword for piracy, raids, and butchery. Their bloody legacy resounds across the ravaged coasts of Epirus, Italia, and Achaea; their skill as warriors acknowledged the world over. Yet, bravery and bloodlust are poor defence indeed against the lethal sting of an iron-tipped arrow or the stab of a Roman gladius. Therefore, Illyrian Heavy Infantry have made their entrance. Wearing bronze corselets, the distinctive Illyrian helm and bearing a large rectangular shield, these men are well-protected indeed. Yet their prowess at killing is in no way impeded by this armor; they remain free to use their lethal javelins and sharpened blades. Given half a chance, these men will rip apart all who stand in the way of their booty and loot.
 
 ## Stats
 
@@ -21,14 +21,14 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 19 | `███████···` 68% |
-| Defence | 47 | `█████████·` 93% |
+| Defence | 46 | `█████████·` 91% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 32 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 860 dn | `████████··` 83% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 
 </div>
 
@@ -49,9 +49,9 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 47 | — |
+| Total | 46 | — |
 | Armour | 10 | — |
-| Defence skill | 32 | — |
+| Defence skill | 31 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

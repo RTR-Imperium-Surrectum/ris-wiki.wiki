@@ -95,10 +95,10 @@ This form of government is only available in specific regions per factions, othe
 
 </details>
 
-**Recruitment:** unlocks 737 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 743 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 737 units</summary>
+<summary>Show the 743 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -211,6 +211,7 @@ This form of government is only available in specific regions per factions, othe
 - Bosporan Archers
 - Bosporan Cataphracts
 - Bosporan Epilektoi Cavalry
+- Bosporan General
 - Bosporan Heavy Spearmen
 - Bosporan Heavy Swordsmen
 - Bosporan Hoplites
@@ -276,6 +277,7 @@ This form of government is only available in specific regions per factions, othe
 - Chattian Freemen
 - Chaucian Fardimen
 - Chersonesian Hoplites
+- Chian Epibatai Archers
 - Chian Horophylakes
 - Cilician Brigands
 - Cilician Cavalry
@@ -330,6 +332,7 @@ This form of government is only available in specific regions per factions, othe
 - First Cohort
 - Flying Warband (Angons and Spears)
 - Foreign Thureophoroi
+- Forest Elephants
 - Freedmen Phalangites
 - Freemen
 - Freemen Cavalry
@@ -424,6 +427,10 @@ This form of government is only available in specific regions per factions, othe
 - Issaian Heavy Infantry
 - Issaian Hoplites
 - Istrian Archers
+- Italic Cohort
+- Italic Equites
+- Italic General's Bodyguard
+- Italic Skirmishers
 - Italiote Epibatai
 - Italiote Hoplites
 - Kabylian Lancers
@@ -485,6 +492,7 @@ This form of government is only available in specific regions per factions, othe
 - Legio V 1st Cohort
 - Legio V Alaudae
 - Legio V Alaudae 1st Cohort
+- Legio Vernacula
 - Legio VI Ferrata
 - Legio VI Ferrata 1st Cohort
 - Legio VII Paterna Macedonica
@@ -553,16 +561,13 @@ This form of government is only available in specific regions per factions, othe
 - Median Spearmen
 - Median Spearmen-Archers
 - Megalopolitan Chalkaspides
-- Mercenary Galatians
 - Mercenary Indian War Elephants
-- Mercenary Paphlagonian Skirmisher Cavalry
 - Mercenary Thracian Sica Cavalry
-- Mercenary Towered Forest Elephants
 - Mercenary Trallian Infantry
 - Mesembrian Hoplites
 - Messapian General's Bodyguard
 - Messapian Heavy Cavalry
-- Messapian Hoplite
+- Messapian Hoplites
 - Messapian Javelinmen
 - Messapian Lancer Cavalry
 - Messapian Light Cavalry
@@ -833,6 +838,7 @@ This form of government is only available in specific regions per factions, othe
 - Umbrian Swordsmen
 - Velites
 - Venedic Infantry
+- Venedic Warlord
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)

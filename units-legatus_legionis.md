@@ -19,12 +19,12 @@ After the Marian reforms created a professional system, legions were commanded b
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 29 | `█████████·` 89% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 29 | `█████████·` 88% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 16 | `██████████` 95% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |

@@ -24,12 +24,12 @@ The Triarii were the oldest and most experienced soldiers, who along with the Ve
 | Defence | 53 | `██████████` 99% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 34 | `██████████` 98% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,130 dn | `██████····` 55% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
 
 </div>

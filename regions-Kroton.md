@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Croton](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Croton)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Croton](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Croton)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 70%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Fish, Grapes
 

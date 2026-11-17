@@ -8,7 +8,7 @@
 
 ## Description
 
-These men come from the heart of the mountains around Armenia. They are armed with a Scythian axe. They are effective in ambushes and are decent at holding their own against other infantry, but it is best not to rely on them for every situation, as they are not professional troops. Their defense leaves a lot to be desired due to the small shield, but on offense they can cause a lot of damage.
+These men come from the heart of the mountains around Armenia. They are armed with a Scythian axe. They are effective in ambushes and are decent at holding their own against other infantry, but it is best not to rely on them for every situation, as they are not professional troops. Their defence leaves a lot to be desired due to the small shield, but on offense they can cause a lot of damage.
 
 ## Stats
 
@@ -17,17 +17,17 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 4 | `█·········` 0% |
+| Attack | 3 | `█·········` 0% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 20 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 4 | `█████·····` 48% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 1,490 dn | `██········` 16% |
-| Upkeep per turn | 540 dn | `███·······` 25% |
+| Recruitment cost | 1,520 dn | `██········` 17% |
+| Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +36,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 4 | — |
+| Attack | 3 | — |
 | Charge bonus | 11 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
@@ -46,10 +46,10 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 20 | — |
+| Total | 19 | — |
 | Armour | 1 | — |
 | Defence skill | 15 | — |
-| Shield | 4 | — |
+| Shield | 3 | — |
 
 ### Condition and terrain
 
@@ -67,7 +67,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / — |
 | Extra fatigue in hot climates | -2 |
-| Collision mass per man (1.0 is normal) | 0.89 |
+| Collision mass per man (1.0 is normal) | 0.86 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

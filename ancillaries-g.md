@@ -1039,9 +1039,9 @@ Acquisition is tied to the trait: [Educated in Carthage](/RTR-Imperium-Surrectum
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Large Grain Imports (Food trade) or better · the settlement has something above Trade Port |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Large Grain Imports (Grain trade) or better · the settlement has something above Trade Port |
 | ending a turn in a settlement | 1% | does not belong to Free Peoples · is a general · over 90% of his movement left · in a region with Grain · the settlement has something above Trade Port (plus hidden conditions) |
-| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Large Grain Imports (Food trade) or better · 10% chance |
+| ending a turn in a settlement | 2% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Large Grain Imports (Grain trade) or better · 10% chance |
 | on coming of age | 5% | has [Educated in Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#educated-in-carthage) at level 1 |
 
 </details>
@@ -1063,7 +1063,7 @@ Acquisition is tied to traits: [Flexible](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) · over 90% of his movement left · the settlement has Large Grain Imports (Food trade) or better · the settlement has something above Trade Port |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) · over 90% of his movement left · the settlement has Large Grain Imports (Grain trade) or better · the settlement has something above Trade Port |
 | ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Flexible](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#flexible) · over 90% of his movement left · the settlement has something above Trade Port |
 
 </details>

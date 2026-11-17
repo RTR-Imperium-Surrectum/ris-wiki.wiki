@@ -17,11 +17,11 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 16 | `██████████` 95% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

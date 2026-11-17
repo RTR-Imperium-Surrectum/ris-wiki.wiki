@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Makoua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Makoua)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+**Its settlement is [Makoua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Makoua)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Cotton, Dyes
 

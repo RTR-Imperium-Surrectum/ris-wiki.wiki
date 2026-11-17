@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Picenum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,900 · **Buildings:** 11
 
@@ -43,10 +43,10 @@ _Nothing can be raised here at the campaign start._
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_general.png" alt="" width="41" height="56"> | [**Picentine General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,660 | 70 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_heavy_cavalry.png" alt="" width="41" height="56"> | [**Picentine Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,420 | 980 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_heavy_cavalry.png" alt="" width="41" height="56"> | [**Picentine Heavy Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_heavy_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,400 | 970 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_heavy_spearmen.png" alt="" width="41" height="56"> | [**Picentine Heavy Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_heavy_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,550 | 570 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_light_cavalry.png" alt="" width="41" height="56"> | [**Picentine Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,460 | 590 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_light_spearmen.png" alt="" width="41" height="56"> | [**Picentine Light Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_light_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,390 | 510 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_light_spearmen.png" alt="" width="41" height="56"> | [**Picentine Light Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_light_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,400 | 510 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_skirmishers.png" alt="" width="41" height="56"> | [**Picentine Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 740 | 270 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/picentine_swordsmen.png" alt="" width="41" height="56"> | [**Picentine Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-picentine_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,470 | 540 |
 

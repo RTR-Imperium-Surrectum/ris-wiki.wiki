@@ -39,7 +39,7 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,580 dn | `██········` 22% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 </div>

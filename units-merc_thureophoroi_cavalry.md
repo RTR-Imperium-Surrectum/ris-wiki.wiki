@@ -20,15 +20,15 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 
 </div>
 

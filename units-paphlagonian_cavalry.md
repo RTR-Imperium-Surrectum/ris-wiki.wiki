@@ -31,17 +31,17 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 25 | `████████··` 80% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 25 | `████████··` 79% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,760 dn | `███·······` 34% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
 
 </div>

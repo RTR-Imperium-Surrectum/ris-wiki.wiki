@@ -2,7 +2,7 @@
 
 [← all traits](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-**182** traits whose display name begins with **P**.
+**181** traits whose display name begins with **P**.
 [A](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a) · [B](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b) · [C](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c) · [D](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d) · [E](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e) · [F](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f) · [G](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g) · [H](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h) · [I](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i) · [J](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j) · [K](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-k) · [L](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l) · [M](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m) · [N](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n) · [O](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o) · **P** · [Q](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-q) · [R](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r) · [S](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s) · [T](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t) · [U](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u) · [V](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-v) · [W](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w) · [Y](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-y) · [Z](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-z)
 
 ### Paeonian Culture
@@ -1833,19 +1833,31 @@ Appears on family members (generals, governors, leaders) · **5** levels · pull
 |---|---|---:|---|
 | when offered for marriage | +1 | 5% | has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher (plus hidden conditions) |
 | when offered for marriage | +2 | 5% | has [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher (plus hidden conditions) |
+| when offered for marriage | +1 | 20% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | when offered for adoption | +1 | 10% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| when offered for adoption | +1 | 20% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | when offered for adoption as a man of the hour | +1 | 10% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
-| on coming of age | +1 | 50% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +1 | 20% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| on coming of age | +1 | 80% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | on coming of age | +1 | 35% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | on coming of age | +1 | 30% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
-| on coming of age | +1 | 80% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 2 or higher |
+| on coming of age | +1 | 100% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 2 or higher |
 | on coming of age | +1 | 35% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 2 or higher |
 | on coming of age | +1 | 30% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 2 or higher |
-| on coming of age | +1 | 80% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 3 or higher |
+| on coming of age | +1 | 100% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 3 or higher |
 | on coming of age | +2 | 35% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 3 or higher |
 | on coming of age | +2 | 30% | his father has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 3 or higher |
-| on coming of age | +1 | 3% | hidden conditions only |
-| on coming of age | +2 | 3% | hidden conditions only |
+| on coming of age | +1 | 5% | hidden conditions only |
+| on coming of age | +2 | 5% | hidden conditions only |
 | on coming of age | +1 | 40% | has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | on coming of age | +1 | 50% | has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 2 or higher |
 | on coming of age | +1 | 50% | has [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) at level 3 or higher |
@@ -2619,9 +2631,9 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | when a building completes in the governed city | +1 | 100% | the building completed is Small Colony · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +2 | 100% | the building completed is Large Colony · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +1 | 20% | the building completed is Large Colony · belongs to Rome or Roman Rebels |
-| when a building completes in the governed city | +1 | 60% | the building completed is Small Granary (Food trade) or a higher level · belongs to Rome or Roman Rebels |
-| when a building completes in the governed city | +1 | 60% | the building completed is Grain Imports (Food trade) · belongs to Rome or Roman Rebels |
-| when a building completes in the governed city | +2 | 60% | the building completed is Huge Grain Import Network (Food trade) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 60% | the building completed is Small Granary (Grain trade) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 60% | the building completed is Grain Imports (Grain trade) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 60% | the building completed is Huge Grain Import Network (Grain trade) · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +1 | 50% | the building completed is Arena (Leisure) · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +1 | 100% | the building completed is Amphitheatre (Leisure) · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +1 | 30% | the building completed is Amphitheatre (Leisure) · belongs to Rome or Roman Rebels |
@@ -2648,14 +2660,13 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | ending a turn in a settlement | +1 | 10% | the city's mood is above Content · belongs to Rome or Roman Rebels · while the event "The Gracchan Reforms" is active |
 | ending a turn in a settlement | +1 | 20% | taxes set to Low · belongs to Rome or Roman Rebels · while the event "The Gracchan Reforms" is active |
 | ending a turn in a settlement | +1 | 10% | taxes below High · belongs to Rome or Roman Rebels · has less than level 4 of [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · has [Agitator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agitator) at level 2 or higher · while the event "The Gracchan Reforms" is active |
-| ending a turn in a settlement | +1 | 10% | taxes below High · belongs to Rome or Roman Rebels · has less than level 4 of [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · has [Agitator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#agitator) at level 2 or higher · while the event "The Gracchan Reforms" is active |
 | at the end of the character's turn | +1 | 70% | his father has [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · belongs to Rome or Roman Rebels · does not have [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · does not have [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) |
 | at the end of the character's turn | +2 | 15% | his father has [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) at level 3 or higher · belongs to Rome or Roman Rebels · does not have [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · does not have [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) |
 | at the end of the character's turn | +1 | 5% | the faction leader has [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) at level 2 or higher · belongs to Rome or Roman Rebels · has less than level 3 of [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) · has less than level 4 of [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · while the event "The Gracchan Reforms" is active |
 | at the end of the character's turn | +1 | 10% | has [Grain Patron](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grain-patron) · belongs to Rome or Roman Rebels · has less than level 4 of [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) · while the event "The Gracchan Reforms" is active |
 | at the end of the character's turn | +1 | 5% | Command above 3 · distance to the capital above 70 · belongs to Rome or Roman Rebels · has less than level 3 of [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) · has [Army Connections](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#army-connections) · while the event "The Gracchan Reforms" is active |
 | at the end of the character's turn | +1 | 5% | Command above 3 · distance to the capital above 70 · belongs to Rome or Roman Rebels · has less than level 3 of [Optimate Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#optimate-sympathiser) · has [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) at level 4 or higher · while the event "The Gracchan Reforms" is active (plus hidden conditions) |
-| when a building completes in the governed city | +1 | 50% | the building completed is Grain Export Port (Food trade) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 50% | the building completed is Grain Export Port (Grain trade) · belongs to Rome or Roman Rebels |
 | when a building completes in the governed city | +1 | 40% | the building completed is Colosseum (Leisure) · belongs to Rome or Roman Rebels · has [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) at level 3 or higher · while the event "The Gracchan Reforms" is active |
 
 </details>
@@ -3159,7 +3170,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 14 of the cultures.
 
-**Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
+**Effects:** +1 Combat vs Carthage, +1 Management, -1 Loyalty
 
 > This man has spent his youth as hostage of an important Carthaginian general stationed in the provinces of Ispanya. During this time, he has learned about the Carthaginian culture, their ways, and military tactics. This makes him particularly useful when facing Carthaginian armies or when governing cities.
 
@@ -3190,7 +3201,7 @@ Appears on family members (generals, governors, leaders) · at most **10** chara
 
 Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 14 of the cultures.
 
-**Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
+**Effects:** +1 Combat vs Carthage, +1 Management, -1 Loyalty
 
 > This man has spent his youth as hostage of an important Carthaginian general stationed in the provinces of Libya. During this time, he has learned about the Carthaginian culture, their ways, and military tactics. This makes him particularly useful when facing Carthaginian armies or when governing cities.
 
@@ -3221,7 +3232,7 @@ Appears on family members (generals, governors, leaders) · at most **5** charac
 
 Appears on family members (generals, governors, leaders) · at most **8** characters may hold it · never on 12 of the cultures.
 
-**Effects:** +1 Combat vs Rome, +1 Management, -1 Influence
+**Effects:** +1 Combat vs Rome, +1 Management, -1 Loyalty
 
 > This man has spent his youth as a political hostage of Rome. During this time, he has learned about the Roman culture, their ways, and military tactics. This makes him particularly useful when facing Roman armies.
 
@@ -3493,7 +3504,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Forme
 
 Appears on family members (generals, governors, leaders).
 
-**Effects:** +10 Trading
+**Effects:** +10 Trading, -1 Loyalty
 
 > This man favours collaboration with Carthage when designing his community's local strategies. According to him, allowing the use of local ports by Carthage and accepting and maintaining Carthaginian garrisons in times of turmoil is beneficial to the stability, security, and progress of Gades.
 
@@ -4437,25 +4448,6 @@ Appears on family members (generals, governors, leaders) · pulls against [Procu
 
 ---
 
-### Professional Besieger
-
-Appears on every character, agents included.
-
-**Effects:** +90 Siege Engineering
-
-> This general is a great besieger, he destroys walls and assaults cities with the same ease that his children play at soldiers.
-
-<details>
-<summary>How it is gained: at the start of the character's turn</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · outside his own faction's lands · is a general · does not have [Professional Besieger](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#professional-besieger) |
-
-</details>
-
----
-
 ### Promised Lands
 
 Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
@@ -5150,13 +5142,13 @@ Appears on family members (generals, governors, leaders).
 
 ---
 
-### Protector of Sanctuaries
+### Protector of Temples
 
 Appears on family members (generals, governors, leaders).
 
-**Effects:** +1 Local Popularity, +1 Influence, -10 Looting
+**Effects:** +1 Local Popularity, +1 Influence, -15 Looting
 
-> This man has shown a deep respect for the sacred grounds and temples of conquered lands. Refusing to violate holy sanctuaries or enrich himself with its plunder, he ensures that the priesthoods and the offerings kept in the temples remain untouched.
+> By refusing to violate the holy sanctuaries and enrich himself with its plunder, he ensured that the priesthoods and the offerings kept in the temples remained untouched showning a deep respect for the sacred grounds and temples of the conquered city.
 
 _Granted by events, at birth or by inheritance._
 
@@ -5571,10 +5563,11 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 Retinue whose arrival is tied to this trait: [Corrupt Lawyer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Erasistratus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#erasistratus), [Pet Lion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-lion), [Zurvanist Priest](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zurvanist-priest).
 
 <details>
-<summary>How it is gained: ending a turn in a settlement, on coming of age, when the governed city riots, when the governed city rebels</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement, on coming of age, when the governed city riots</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | has [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) at level 2 or higher · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 5% | hidden conditions only |

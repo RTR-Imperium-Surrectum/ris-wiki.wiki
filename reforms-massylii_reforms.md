@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Numidian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_libyan.png)
+![Numidian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/numidian_reform.png)
 
 </div>
 

@@ -28,7 +28,7 @@ These mercenaries are spearmen, though their lack of armour and training means t
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 
 </div>
 

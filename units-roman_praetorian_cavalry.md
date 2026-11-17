@@ -19,12 +19,12 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 29 | `█████████·` 89% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 29 | `█████████·` 88% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 16 | `██████████` 95% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |

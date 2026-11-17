@@ -32,10 +32,10 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 26 | `████████··` 82% |
-| Defence | 35 | `██████····` 58% |
+| Charge bonus | 26 | `████████··` 81% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

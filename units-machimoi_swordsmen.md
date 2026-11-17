@@ -29,7 +29,7 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 12 | `████······` 37% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 13 | `████████··` 77% |
@@ -39,7 +39,7 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,760 dn | `███·······` 34% |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 </div>

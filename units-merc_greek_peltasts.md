@@ -23,12 +23,12 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | Charge bonus | 2 | `█·········` 9% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 390 dn | `█·········` 14% |
+| Upkeep per turn | 390 dn | `█·········` 13% |
 
 </div>
 

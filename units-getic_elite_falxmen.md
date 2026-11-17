@@ -19,15 +19,15 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 45 | `█████████·` 88% |
+| Defence | 43 | `████████··` 84% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,560 dn | `███████···` 73% |
-| Upkeep per turn | 890 dn | `█████████·` 85% |
+| Recruitment cost | 2,630 dn | `███████···` 74% |
+| Upkeep per turn | 920 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -49,9 +49,9 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 45 | — |
+| Total | 43 | — |
 | Armour | 11 | — |
-| Defence skill | 29 | — |
+| Defence skill | 27 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

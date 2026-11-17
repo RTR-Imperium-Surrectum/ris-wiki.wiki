@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Lokroi Epizephyrioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lokroi_Epizephyrioi)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+The settlement of the region of **[Lokroi Epizephyrioi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lokroi_Epizephyrioi)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,100 · **Buildings:** 8
 

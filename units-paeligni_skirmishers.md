@@ -27,7 +27,7 @@ Despite their extensive military contributions, the Paeligni remained politicall
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 4 | `███·······` 33% |
@@ -37,7 +37,7 @@ Despite their extensive military contributions, the Paeligni remained politicall
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,110 dn | `█·········` 6% |
-| Upkeep per turn | 410 dn | `██········` 15% |
+| Upkeep per turn | 410 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -19,17 +19,17 @@ Massalia finds itself in a difficult position. Being the only major Greek polis 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,470 dn | `███████···` 69% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Upkeep per turn | 600 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
 
 </div>

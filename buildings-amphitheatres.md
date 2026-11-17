@@ -50,7 +50,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (happiness), only when you play [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii)
+- +2 public order (happiness), only when you play [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii)
 
 </details>
 

@@ -19,7 +19,7 @@ Spearmen recruited from the home provinces of the Carthaginian Empire have alway
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 12 | `████······` 37% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 15 | `█████████·` 89% |
@@ -28,7 +28,7 @@ Spearmen recruited from the home provinces of the Carthaginian Empire have alway
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,570 dn | `███████···` 73% |
+| Recruitment cost | 2,570 dn | `███████···` 72% |
 | Upkeep per turn | 940 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
 

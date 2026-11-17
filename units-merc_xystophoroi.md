@@ -20,10 +20,10 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 28 | `█████████·` 88% |
-| Defence | 31 | `████······` 44% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

@@ -19,7 +19,7 @@ Strategy
 
 By choosing this policy, you will hand this settlement back to its own people at the end of this turn, withdrawing your garrison from it.
 
-If the people who held this town when the campaign began have since been destroyed, they rise again here under a new leader and become your protectorate, bound to you by gratitude and tribute. If they are not, the town simply goes its own way.
+If the people who held this town when the campaign began have since been destroyed, they rise again here under a new leader and become your protectorate, bound to you by gratitude and tribute. If they still stand, the town simply rejoins them. If it was yours from the start, it goes its own way.
 
 | | |
 |---|---|

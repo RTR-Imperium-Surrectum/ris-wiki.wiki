@@ -25,9 +25,9 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 26 | `███·······` 31% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |

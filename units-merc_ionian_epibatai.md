@@ -36,7 +36,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |

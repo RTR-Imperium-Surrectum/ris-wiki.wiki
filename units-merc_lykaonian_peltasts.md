@@ -26,7 +26,7 @@ All who live fear them.
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,550 dn | `██········` 20% |
+| Recruitment cost | 1,550 dn | `██········` 19% |
 | Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 

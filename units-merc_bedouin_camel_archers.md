@@ -19,12 +19,12 @@
 | Charge bonus | 8 | `███·······` 27% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 
 </div>
 

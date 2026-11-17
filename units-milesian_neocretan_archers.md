@@ -35,13 +35,13 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,590 dn | `██········` 23% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Recruitment cost | 1,590 dn | `██········` 22% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 3 |  |
 
 </div>

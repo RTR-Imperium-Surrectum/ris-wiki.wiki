@@ -113,10 +113,10 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Leves can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
+![Where Leves can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8a7115cba24f.webp)
 
 | Zone | Provinces |
 |---|---:|
-| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 3 |
+| [Latin](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#latin) | 2 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

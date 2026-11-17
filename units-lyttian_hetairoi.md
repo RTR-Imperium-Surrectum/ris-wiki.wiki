@@ -40,11 +40,11 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 29 | `█████████·` 89% |
-| Defence | 39 | `███████···` 70% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |

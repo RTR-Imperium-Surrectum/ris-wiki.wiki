@@ -46,7 +46,7 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_2.png" alt="" width="64"> | [**Fruit Dryer (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry) | [Agroforestry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-agroforestry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fur_market.png" alt="" width="64"> | [**Fur Market (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters) | [Hunters](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hunters) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="64"> | [**Governor's Palace**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="64"> | [**Grain Export Silos (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="64"> | [**Grain Export Silos (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
 |  | [**Harbour Improvement**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-harbour) | [Harbour Improvement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-harbour) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_2.png" alt="" width="64"> | [**Hemp Plantation and Ropemaker (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hemp_cultivation) | [Hemp Production](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hemp_cultivation) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="64"> | [**Herb gatherer (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) | [Medicinal Herbs & Perfumes](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-perfumes_industry) |
@@ -59,7 +59,7 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__shrine.png" alt="" width="64"> | [**Kogaionon**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Large Camel Herd (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) | [Camel Herd](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) |
 |  | [**Large Colony**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) | [Colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-|  | [**Large Grain Imports (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
+|  | [**Large Grain Imports (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="64"> | [**Local Market**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_2.png" alt="" width="64"> | [**Marble Quarry (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production) | [Marble Extraction](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marble_production) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.png" alt="" width="64"> | [**Mead Brewer (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
@@ -115,7 +115,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (0)
 
-_No unit first becomes raisable at this size. 793 units are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. 807 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 

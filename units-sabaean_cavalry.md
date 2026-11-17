@@ -13,11 +13,11 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 8 | `█·········` 9% |
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 23 | `███████···` 65% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
@@ -30,17 +30,17 @@
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 10 against 9.
+> Its **secondary** attack is the stronger one: 10 against 8.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 10 |
+| Attack | 8 | 10 |
 | Charge bonus | 15 | 15 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | — |
 
 ### Defence

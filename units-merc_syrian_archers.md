@@ -23,7 +23,7 @@ These excellent archers come originally from Syria which has been famous for its
 | Charge bonus | 5 | `██········` 22% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

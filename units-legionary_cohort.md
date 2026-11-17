@@ -19,7 +19,7 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 14 | `████████··` 82% |
@@ -28,8 +28,8 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,710 dn | `███·······` 32% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 1,710 dn | `███·······` 31% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 3 |  |
 
 </div>

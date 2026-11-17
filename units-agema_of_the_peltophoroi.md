@@ -29,14 +29,14 @@ Those who proved especially able in the fight with the Sarissa were elected into
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 30 | `████······` 42% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,200 dn | `██████····` 57% |
+| Recruitment cost | 2,200 dn | `██████····` 56% |
 | Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 

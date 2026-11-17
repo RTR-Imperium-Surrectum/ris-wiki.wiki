@@ -21,10 +21,10 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 14 | `█████·····` 51% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 5 | `████······` 35% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |

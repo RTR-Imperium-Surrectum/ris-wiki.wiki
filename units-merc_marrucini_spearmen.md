@@ -33,14 +33,14 @@ With the end of the Social War, the Marrucini were increasingly romanized, with 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 13 | `████······` 41% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 
 </div>
 

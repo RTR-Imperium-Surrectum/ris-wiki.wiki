@@ -30,13 +30,13 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 | Defence | 36 | `██████····` 62% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,990 dn | `█████·····` 49% |
 | Upkeep per turn | 730 dn | `███████···` 70% |
-| Turns to recruit | 3 |  |
+| Turns to recruit | 2 |  |
 
 </div>
 

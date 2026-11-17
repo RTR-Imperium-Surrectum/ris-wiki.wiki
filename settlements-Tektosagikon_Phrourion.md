@@ -42,22 +42,22 @@ The settlement of the region of **[Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/
 
 </div>
 
-**15 more units once the building is up**, greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
-<summary>15 units this settlement raises once you build for them</summary>
+<summary>14 units this settlement raises once you build for them</summary>
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,830 | 700 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/treverian_noble_cavalry.png" alt="" width="41" height="56"> | [**Celtic Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-treverian_noble_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,840 | 700 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56"> | [**Celtic Dismounted General**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arvernian_champions) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 6,940 | 330 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/gallic_ambacti.png" alt="" width="41" height="56"> | [**Celtic Heavy Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-gallic_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,240 | 780 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_ambacti.png" alt="" width="41" height="56"> | [**Galatian Ambacti**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,530 | 880 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_archers.png" alt="" width="41" height="56"> | [**Galatian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,090 | 380 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/trocmian_charioteers.png" alt="" width="41" height="56"> | [**Galatian Chariots**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-trocmian_charioteers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,410 | 880 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_general.png" alt="" width="41" height="56"> | [**Galatian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,660 | 70 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_general.png" alt="" width="41" height="56"> | [**Galatian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_general) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,720 | 70 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_infantry.png" alt="" width="41" height="56"> | [**Galatian Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,280 | 790 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/tolistoboii_naked_fanatics.png" alt="" width="41" height="56"> | [**Galatian Naked Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-tolistoboii_naked_fanatics) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,900 | 660 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_noble_cavalry.png" alt="" width="41" height="56"> | [**Galatian Noble Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_noble_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,960 | 1,130 |
@@ -65,7 +65,6 @@ The settlement of the region of **[Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_slingers.png" alt="" width="41" height="56"> | [**Galatian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 940 | 330 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,540 | 530 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,490 | 520 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_tectosagian_ambacti.png" alt="" width="41" height="56"> | [**Mercenary Galatians**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_tectosagian_ambacti) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 3,420 | 790 |
 
 </div>
 

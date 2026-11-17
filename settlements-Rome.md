@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) · **Manpower:** 12,500 · **Buildings:** 15
 

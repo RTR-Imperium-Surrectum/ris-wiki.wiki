@@ -21,13 +21,13 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Charge bonus | 43 | `██████████` 99% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,110 dn | `█████·····` 54% |
-| Upkeep per turn | 770 dn | `████████··` 75% |
+| Upkeep per turn | 770 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
 
 </div>

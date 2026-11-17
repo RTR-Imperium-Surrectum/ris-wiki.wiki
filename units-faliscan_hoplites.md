@@ -33,8 +33,8 @@ While their independence ended and from then on, they remained subjects to Rome,
 | Charge bonus | 16 | `██████····` 63% |
 | Defence | 45 | `█████████·` 88% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 30 | `█████████·` 94% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

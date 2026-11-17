@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Sirtibis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirtibis)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+The settlement of the region of **[Sirtibis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sirtibis)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 3
 

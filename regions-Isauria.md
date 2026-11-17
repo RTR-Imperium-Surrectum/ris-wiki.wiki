@@ -48,7 +48,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Isauria can raise these 5 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Isauria can raise these 6 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Phrygian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian)** (4 units)
 
@@ -63,12 +63,13 @@ Whoever holds Isauria can raise these 5 units here. A faction with one of them o
 
 </div>
 
-**[Isaurian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#isaurian)** (1 unit)
+**[Isaurian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#isaurian)** (2 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
+|  | [Isaurian Heavy Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-isaurian_heavy_swordsmen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/isaurian_marauders.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-isaurian_marauders) | [Isaurian Marauders](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-isaurian_marauders) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>

@@ -38,11 +38,11 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 | Defence | 45 | `█████████·` 88% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 
 </div>
 

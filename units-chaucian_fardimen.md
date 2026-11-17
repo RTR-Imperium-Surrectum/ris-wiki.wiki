@@ -22,11 +22,11 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,630 dn | `███·······` 26% |
+| Recruitment cost | 1,630 dn | `███·······` 25% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Roman Rebels 2 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roman_Rebels_2_Region)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+The settlement of the region of **[Roman Rebels 2 Region](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roman_Rebels_2_Region)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 400 · **Buildings:** 2
 

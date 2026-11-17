@@ -24,7 +24,7 @@ The Achaian Thorakitai are a flexible, heavier version of the Thureophoroi, made
 | Defence | 43 | `████████··` 84% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

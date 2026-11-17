@@ -107,10 +107,10 @@ The advantages are the unlocking the full economic potential of the region and r
 
 </details>
 
-**Recruitment:** unlocks 737 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 743 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 737 units</summary>
+<summary>Show the 743 units</summary>
 
 - Achaian Epilektoi
 - Achaian Epilektoi Phalangites
@@ -223,6 +223,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Bosporan Archers
 - Bosporan Cataphracts
 - Bosporan Epilektoi Cavalry
+- Bosporan General
 - Bosporan Heavy Spearmen
 - Bosporan Heavy Swordsmen
 - Bosporan Hoplites
@@ -287,6 +288,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Chattian Freemen
 - Chaucian Fardimen
 - Chersonesian Hoplites
+- Chian Epibatai Archers
 - Chian Horophylakes
 - Cilician Brigands
 - Cilician Cavalry
@@ -341,6 +343,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - First Cohort
 - Flying Warband (Angons and Spears)
 - Foreign Thureophoroi
+- Forest Elephants
 - Freedmen Phalangites
 - Freemen
 - Freemen Cavalry
@@ -435,6 +438,10 @@ The advantages are the unlocking the full economic potential of the region and r
 - Issaian Heavy Infantry
 - Issaian Hoplites
 - Istrian Archers
+- Italic Cohort
+- Italic Equites
+- Italic General's Bodyguard
+- Italic Skirmishers
 - Italiote Epibatai
 - Italiote Hoplites
 - Kabylian Lancers
@@ -496,6 +503,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Legio V 1st Cohort
 - Legio V Alaudae
 - Legio V Alaudae 1st Cohort
+- Legio Vernacula
 - Legio VI Ferrata
 - Legio VI Ferrata 1st Cohort
 - Legio VII Paterna Macedonica
@@ -564,16 +572,13 @@ The advantages are the unlocking the full economic potential of the region and r
 - Median Spearmen
 - Median Spearmen-Archers
 - Megalopolitan Chalkaspides
-- Mercenary Galatians
 - Mercenary Indian War Elephants
-- Mercenary Paphlagonian Skirmisher Cavalry
 - Mercenary Thracian Sica Cavalry
-- Mercenary Towered Forest Elephants
 - Mercenary Trallian Infantry
 - Mesembrian Hoplites
 - Messapian General's Bodyguard
 - Messapian Heavy Cavalry
-- Messapian Hoplite
+- Messapian Hoplites
 - Messapian Javelinmen
 - Messapian Lancer Cavalry
 - Messapian Light Cavalry
@@ -845,6 +850,7 @@ The advantages are the unlocking the full economic potential of the region and r
 - Umbrian Swordsmen
 - Velites
 - Venedic Infantry
+- Venedic Warlord
 - Volcaean Axemen
 - Warband (Angons and Swords)
 - Warband (Frameae)

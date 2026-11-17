@@ -34,12 +34,12 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 | Defence | 41 | `████████··` 77% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,850 dn | `████······` 42% |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Recruitment cost | 1,850 dn | `████······` 41% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 
 </div>

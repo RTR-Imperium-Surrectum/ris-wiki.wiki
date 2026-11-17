@@ -31,15 +31,15 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 30 | `████······` 42% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 18 | `████······` 38% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 17 | `███·······` 34% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,670 dn | `███·······` 29% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Recruitment cost | 1,710 dn | `███·······` 31% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -61,9 +61,9 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 30 | — |
+| Total | 29 | — |
 | Armour | 7 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

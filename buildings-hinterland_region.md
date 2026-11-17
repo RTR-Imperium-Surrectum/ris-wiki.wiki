@@ -28,7 +28,7 @@ However, access to pure AOR units varies according to administrative structure: 
 **What it does**
 
 <details>
-<summary>Show 260 effects that apply only in some circumstances</summary>
+<summary>Show 261 effects that apply only in some circumstances</summary>
 
 - -5 taxable income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
 - -5 trade income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
@@ -98,7 +98,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - -11 public order (happiness), only when your empire has 16 to 29 settlements, [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
 - -13 public order (happiness), only when your empire has 16 to 29 settlements and [Imperial Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 - +30 taxable income, only when your empire has 30 to 50 settlements and this settlement is your capital
-- -20 taxable income, only when your empire has 30 to 50 settlements and this settlement is not your capital
+- -20 taxable income, only when your empire has 30 to 50 settlements, a government building is built or being built here and this settlement is not your capital
 - -4 trade income, only when your empire has 30 to 50 settlements and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 - -3 trade income, only when your empire has 30 to 50 settlements, [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 - -2 trade income, only when your empire has 30 to 50 settlements, [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here and [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
@@ -143,7 +143,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - -3 trade income, only when your empire has 201 to 400 settlements, [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here and [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 - -1 trade income, only when your empire has 201 to 400 settlements and [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
 - +6 public order (law), only when your empire has 201 to 400 settlements and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +5 public order (law), only when your empire has 201 to 400 settlements and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +5 public order (law), only when your empire has 201 to 400 settlements and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 - -7 public order (happiness), only when your empire has 201 to 400 settlements and [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
 - -8 public order (happiness), only when your empire has 201 to 400 settlements, [Governor's Villa](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
 - -10 public order (happiness), only when your empire has 201 to 400 settlements, [Governor's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
@@ -215,6 +215,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - +2 population health, only when this settlement is your capital and [Honey and Wax Exports (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) is built somewhere in your empire
 - +2 trade income, only when this settlement is your capital and [Jewellery Exports (Industry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-jewelry) is built somewhere in your empire
 - +2 trade income, only when this settlement is your capital and [Spices Exports (Urban)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-spices_trading) is built somewhere in your empire
+- +1 trade income, only when the region's climate is [Arid](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#arid) and [Camels Supply (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
 - -2 population growth, only when the region's terrain is [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
 - -2 public order (happiness), only when the region's terrain is [Wetlands](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#wetlands)
 - -1 public order (law), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley), [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest) or [Karst terrain](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#karst-terrain)
@@ -352,10 +353,10 @@ However, access to pure AOR units varies according to administrative structure: 
 
 </details>
 
-**Recruitment:** unlocks 456 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 472 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 456 units</summary>
+<summary>Show the 472 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -395,6 +396,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Arab Warriors
 - Arabian Archers
 - Arcadian Peltasts
+- Argive Epilektoi
 - Armenian Cavalry
 - Armenian Hoplites
 - Armenian Horse Archers
@@ -407,6 +409,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Asian Light Spearmen
 - Asian Skirmishers
 - Asian Slingers
+- Aspendian Slingers
 - Athamanian Peltasts
 - Athenian Epibatai
 - Athenian Hoplites
@@ -469,6 +472,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Chattian Freemen
 - Chaucian Fardimen
 - Chersonesian Hoplites
+- Chian Epibatai Archers
 - Chian Horophylakes
 - Cilician Brigands
 - Cilician Cavalry
@@ -500,6 +504,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Egyptian Slingers
 - Elian Hoplites
 - Emporionite Hoplites
+- Equites (Early)
 - Etennian Hoplites
 - Etruscan Elite Swordsmen
 - Etruscan Heavy Cavalry
@@ -512,6 +517,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Etruscan Thureophoroi
 - Euzonoi
 - Faliscan Hoplites
+- Forest Elephants
 - Freemen
 - Freemen Cavalry
 - Frentani Cavalry
@@ -538,6 +544,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Greek Slingers
 - Greek Thorakitai
 - Harian Night Fighters
+- Hastati (Early)
 - Herakleiote Epibatai
 - Herakleiote Hoplites
 - Herakleiote Horophylakes
@@ -568,6 +575,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Indo-Greek Hoplites
 - Insubrian Infantry
 - Ionian Epibatai
+- Isaurian Heavy Swordsmen
 - Isaurian Marauders
 - Issaian Epibatai
 - Issaian Heavy Infantry
@@ -579,9 +587,12 @@ However, access to pure AOR units varies according to administrative structure: 
 - Kabylian Lancers
 - Karian Heavy Infantry
 - Karian Hoplites
+- Karian Leukaspides Swordsmen
 - Karian Light Infantry
 - Karian Thureophoroi
+- Kaunian Hoplites
 - Kian Archers
+- Kibyrate Xystophoroi
 - Kietaian Hillmen
 - Knossian Agelai
 - Knossian Archers
@@ -618,6 +629,9 @@ However, access to pure AOR units varies according to administrative structure: 
 - Lycian Marines
 - Lydian Akontistai
 - Lydian Hippakontistai
+- Lykaonian Peltasts
+- Lykaonian Swordsmen
+- Lykaonian Warriors
 - Lyttian Archers
 - Lyttian Hetairoi
 - Macedonian Hoplites
@@ -640,10 +654,11 @@ However, access to pure AOR units varies according to administrative structure: 
 - Median Horse Archers
 - Median Light Cavalry
 - Median Spearmen
+- Megalopolitan Chalkaspides
 - Mercenary Balearic Slingers
 - Mesembrian Hoplites
 - Messapian Heavy Cavalry
-- Messapian Hoplite
+- Messapian Hoplites
 - Messapian Javelinmen
 - Messapian Lancer Cavalry
 - Messapian Light Cavalry
@@ -723,6 +738,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Prienian Epilektoi
 - Prienian Hippotrophoi
 - Prienian Hoplites
+- Principes (Early)
 - Prodromoi
 - Ptolemaic Machairophoroi
 - Rhodian Epibatai
@@ -800,6 +816,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Thynoi Clubmen
 - Tomian Epilektoi
 - Towered Forest Elephants
+- Triarii (Early)
 - Tylisian Heavy Spearmen
 - Umbrian Heavy Cavalry
 - Umbrian Heavy Spearmen

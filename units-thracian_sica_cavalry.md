@@ -27,15 +27,15 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
 | Charge bonus | 19 | `███████···` 68% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,740 dn | `███·······` 34% |
-| Upkeep per turn | 700 dn | `███████···` 66% |
+| Recruitment cost | 1,850 dn | `████······` 41% |
+| Upkeep per turn | 740 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -57,9 +57,9 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
+| Total | 26 | — |
 | Armour | 7 | — |
-| Defence skill | 16 | — |
+| Defence skill | 15 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain

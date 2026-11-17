@@ -23,7 +23,7 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 | Charge bonus | 3 | `█·········` 12% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

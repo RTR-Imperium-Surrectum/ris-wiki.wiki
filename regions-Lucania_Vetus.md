@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Potentia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Potentia)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Sheep ×2, Wild Animals ×2, Sulphur, Timber
 

@@ -17,16 +17,16 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 34 | `██████████` 96% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 22 | `██████████` 99% |
+|   · armour | 22 | `██████████` 100% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,230 dn | `█████████·` 89% |
+| Recruitment cost | 3,230 dn | `█████████·` 88% |
 | Upkeep per turn | 1,240 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
@@ -57,9 +57,9 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | horse cataphract |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -31,8 +31,8 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 24 | `████████··` 78% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 24 | `████████··` 77% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 14 | `██········` 17% |
@@ -40,8 +40,8 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,740 dn | `███·······` 34% |
-| Upkeep per turn | 700 dn | `███████···` 66% |
+| Recruitment cost | 1,750 dn | `███·······` 34% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -50,13 +50,13 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 8 |
+| Attack | 11 | 8 |
 | Charge bonus | 24 | 24 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | — |
 
 ### Defence

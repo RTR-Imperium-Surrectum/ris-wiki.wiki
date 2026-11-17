@@ -27,17 +27,17 @@ Without shields, these riders would have relied on their armour for protection. 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 28 | `█████████·` 88% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
-| Training | Highly trained | |
-| Recruitment cost | 4,450 dn | `█████████·` 94% |
-| Upkeep per turn | 60 dn | `█·········` 0% |
+| Training | Trained | |
+| Recruitment cost | 4,770 dn | `██████████` 96% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -46,8 +46,8 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 28 | 27 |
+| Attack | 13 | 13 |
+| Charge bonus | 32 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -55,9 +55,9 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
+| Total | 34 | — |
 | Armour | 13 | — |
-| Defence skill | 22 | — |
+| Defence skill | 21 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -66,7 +66,8 @@ Without shields, these riders would have relied on their armour for protection. 
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -88,6 +89,18 @@ Without shields, these riders would have relied on their armour for protection. 
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Bosporans](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bosporan) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

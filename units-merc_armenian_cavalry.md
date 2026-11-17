@@ -20,15 +20,15 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 24 | `████████··` 78% |
-| Defence | 25 | `███·······` 28% |
+| Charge bonus | 24 | `████████··` 77% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 760 dn | `███████···` 73% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 
 </div>
 
@@ -36,7 +36,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 11 | 9 |
 | Charge bonus | 24 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |

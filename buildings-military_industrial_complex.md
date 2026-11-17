@@ -143,11 +143,9 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 **The height of Rome’s military power, producing elite troops and war machines to uphold the Republic’s honour and might.**
 
-Behold, the pinnacle of Roman might, where the iron of Rome is forged into legions, and her ambitions into reality.
+Behold, the pinnacle of Roman might, where everything needed for the arming and training of our legions is produced
 
-The Barracks and Foundry Complex stands as the zenith of Roman military engineering and organization. This towering fortress of war is where the finest warriors are readied and outfitted with advanced arms, from devastating siege engines to armor that gleams like Roman pride. It is a place of thunderous industry, where the Republic’s commitment to dominion is forged in metal and flesh. Here, Rome’s most elite forces gather, embodying her unrelenting will to bring all nations under her banner.
-
-This complex is not just a building; it is a declaration of Rome’s unstoppable march toward greatness.
+The Barracks and Foundry Complex is the last stage of Roman military engineering and organization. This fortress is where the finest warriors are readied and outfitted with advanced arms, from siege engines to armour and weapons. It is a place where the industry is organized to mass produce the weapons of war, where the Republic’s commitment to dominion is forged in iron and bronze. Here, Rome’s most elite forces are trained and put into their will the promise to bring all nations under our banner.
 
 Strategy
 

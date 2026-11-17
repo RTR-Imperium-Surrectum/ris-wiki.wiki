@@ -17,17 +17,17 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 37 | `██████████` 98% |
-| Defence | 43 | `████████··` 84% |
-|   · armour | 20 | `██████████` 99% |
-|   · defence skill | 23 | `███████···` 65% |
+| Attack | 14 | `███████···` 68% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 40 | `████████··` 75% |
+|   · armour | 17 | `██████████` 97% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,100 dn | `██████████` 97% |
-| Upkeep per turn | 80 dn | `█·········` 4% |
+| Recruitment cost | 4,690 dn | `██████████` 95% |
+| Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 15 |
-| Charge bonus | 37 | 33 |
+| Charge bonus | 33 | 30 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 20 | — |
+| Total | 40 | — |
+| Armour | 17 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
 
@@ -59,7 +59,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -69,7 +69,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 5 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

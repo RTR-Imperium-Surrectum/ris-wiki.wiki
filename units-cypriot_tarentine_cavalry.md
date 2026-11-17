@@ -30,15 +30,15 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 21 | `███████···` 72% |
-| Defence | 20 | `██········` 18% |
+| Charge bonus | 21 | `███████···` 71% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 12 | `█·········` 9% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,710 dn | `███·······` 32% |
+| Recruitment cost | 1,710 dn | `███·······` 31% |
 | Upkeep per turn | 690 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 

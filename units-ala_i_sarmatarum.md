@@ -17,9 +17,9 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 21 | `██████████` 99% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
@@ -57,9 +57,9 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | horse cataphract |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

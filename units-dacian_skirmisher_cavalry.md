@@ -18,16 +18,16 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,580 dn | `██········` 22% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

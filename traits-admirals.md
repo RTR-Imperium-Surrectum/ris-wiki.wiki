@@ -57,10 +57,18 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Italic, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Italic, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · plus a condition listed under Technical |
+| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · plus a condition listed under Technical |
 | at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
 | when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
+
+<details>
+<summary>Technical</summary>
+
+- after a battle: `I_BattlePlayerArmyNumberOfMatchingUnits all < 19 · I_BattleEnemyArmyPercentageOfClassAndCategory heavy ship > 50.0`
+- after a battle: `I_BattlePlayerArmyNumberOfMatchingUnits all < 19 · I_BattleEnemyArmyPercentageOfClassAndCategory heavy ship > 50.0`
+
+</details>
 
 </details>
 
@@ -79,10 +87,18 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Italic, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
-| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Italic, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 100% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · plus a condition listed under Technical |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · plus a condition listed under Technical |
 | at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · is an admiral · has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
 | when selected | loses 1 | 100% | has [Captured Enemy Ships](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
+
+<details>
+<summary>Technical</summary>
+
+- after a battle: `I_BattlePlayerArmyNumberOfMatchingUnits all < 19 · I_BattleEnemyArmyPercentageOfClassAndCategory heavy ship > 50.0`
+- after a battle: `I_BattlePlayerArmyNumberOfMatchingUnits all < 19 · I_BattleEnemyArmyPercentageOfClassAndCategory heavy ship > 50.0`
+
+</details>
 
 </details>
 

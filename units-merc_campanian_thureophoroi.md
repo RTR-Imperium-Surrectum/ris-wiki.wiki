@@ -20,7 +20,7 @@
 | Defence | 36 | `██████····` 62% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |

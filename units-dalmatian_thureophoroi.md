@@ -34,7 +34,7 @@ The Dalmatian Thureophoroi have some clear evidence leading to their inclusion a
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 37 | `██████████` 99% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |

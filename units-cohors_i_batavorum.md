@@ -17,17 +17,17 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 11 | `███·······` 34% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 51 | `██████████` 97% |
 |   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,860 dn | `████······` 42% |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Recruitment cost | 1,870 dn | `████······` 42% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -36,7 +36,7 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | 10 |
+| Attack | 12 | 10 |
 | Charge bonus | 15 | 15 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

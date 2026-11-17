@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_spearmen_info.png" alt="Mercenary Pisidian Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_spearmen.png" alt="Mercenary Pisidian Spearmen unit card" width="164" height="224" align="right">
+
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
@@ -17,17 +19,17 @@ These spearmen are very Pisidian.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 3 | `█·········` 12% |
-| Defence | 29 | `████······` 39% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 23 | `███████···` 65% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
 | Recruitment cost | 2,310 dn | `██████····` 61% |
-| Upkeep per turn | 560 dn | `███·······` 30% |
+| Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -36,7 +38,7 @@ These spearmen are very Pisidian.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 5 |
+| Attack | 9 | 5 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

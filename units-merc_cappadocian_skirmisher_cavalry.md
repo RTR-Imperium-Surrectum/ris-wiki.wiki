@@ -33,7 +33,7 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | Charge bonus | 19 | `███████···` 68% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Impetuous (may charge without orders) | |

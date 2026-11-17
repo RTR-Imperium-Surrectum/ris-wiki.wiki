@@ -98,10 +98,10 @@ The advantages are the balance between low cost and income, and access to both s
 
 </details>
 
-**Recruitment:** unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 426 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 422 units</summary>
+<summary>Show the 426 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -207,6 +207,7 @@ The advantages are the balance between low cost and income, and access to both s
 - Chattian Freemen
 - Chaucian Fardimen
 - Chersonesian Hoplites
+- Chian Epibatai Archers
 - Chian Horophylakes
 - Cilician Brigands
 - Cilician Cavalry
@@ -240,6 +241,7 @@ The advantages are the balance between low cost and income, and access to both s
 - Euzonoi
 - First Cohort
 - Foreign Thureophoroi
+- Forest Elephants
 - Freedmen Phalangites
 - Freemen
 - Freemen Cavalry
@@ -304,6 +306,9 @@ The advantages are the balance between low cost and income, and access to both s
 - Issaian Epibatai
 - Issaian Hoplites
 - Istrian Archers
+- Italic Cohort
+- Italic Equites
+- Italic Skirmishers
 - Italiote Epibatai
 - Italiote Hoplites
 - Kabylian Lancers
@@ -329,6 +334,7 @@ The advantages are the balance between low cost and income, and access to both s
 - Kyzikan Hoplites
 - Labeataean Light Infantry
 - Labeataean Thureophoroi
+- Legio Vernacula
 - Legionary Cohort
 - Leukaspides
 - Leves
@@ -365,8 +371,6 @@ The advantages are the balance between low cost and income, and access to both s
 - Median Light Cavalry
 - Median Spearmen
 - Megalopolitan Chalkaspides
-- Mercenary Paphlagonian Skirmisher Cavalry
-- Mercenary Towered Forest Elephants
 - Messapian Javelinmen
 - Messapian Light Cavalry
 - Messapian Light Spearmen

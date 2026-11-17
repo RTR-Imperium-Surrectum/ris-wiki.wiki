@@ -26,7 +26,7 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,030 dn | `█·········` 5% |
+| Recruitment cost | 1,030 dn | `█·········` 4% |
 | Upkeep per turn | 360 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
 

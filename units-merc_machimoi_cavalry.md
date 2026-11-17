@@ -30,10 +30,10 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 17 | `███████···` 65% |
-| Defence | 22 | `██········` 23% |
+| Charge bonus | 22 | `███████···` 74% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 11 | `█·········` 6% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Normal | |
@@ -47,7 +47,7 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 7 |
-| Charge bonus | 17 | 17 |
+| Charge bonus | 22 | 22 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -59,9 +59,9 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 22 | — |
+| Total | 20 | — |
 | Armour | 9 | — |
-| Defence skill | 13 | — |
+| Defence skill | 11 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -70,7 +70,8 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

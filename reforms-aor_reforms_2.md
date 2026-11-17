@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Second wave of military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Second wave of military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aor_reform_2.png)
 
 </div>
 
@@ -20,7 +20,7 @@ The game checks this at the end of every round.
 
 ## What it unlocks
 
-**29 units can be recruited once it fires:**
+**30 units can be recruited once it fires:**
 
 | Unit | Who can raise it |
 |---|---|

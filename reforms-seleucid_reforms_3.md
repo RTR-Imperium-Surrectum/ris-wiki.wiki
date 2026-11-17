@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Daphne Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+![The Daphne Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/seleucid_reform_3.png)
 
 </div>
 

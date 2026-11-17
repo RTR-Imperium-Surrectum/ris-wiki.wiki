@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Xanthippos Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+![Xanthippos Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/carthage_reform_1.png)
 
 </div>
 

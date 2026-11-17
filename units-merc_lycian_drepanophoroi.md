@@ -33,14 +33,14 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 7 | `█·········` 6% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 24 | `███·······` 26% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 17 | `███·······` 34% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 570 dn | `███·······` 32% |
+| Upkeep per turn | 590 dn | `████······` 37% |
 
 </div>
 
@@ -58,9 +58,9 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 25 | — |
+| Total | 24 | — |
 | Armour | 2 | — |
-| Defence skill | 18 | — |
+| Defence skill | 17 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

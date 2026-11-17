@@ -24,7 +24,7 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 | Defence | 43 | `████████··` 84% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

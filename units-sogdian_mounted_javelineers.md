@@ -19,7 +19,7 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 20 | `███████···` 69% |
-| Defence | 20 | `██········` 18% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |

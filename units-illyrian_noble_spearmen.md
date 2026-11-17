@@ -27,17 +27,17 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 18 | `███████···` 67% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 18 | `███████···` 66% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 38 | `██████████` 99% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,430 dn | `███████···` 67% |
-| Upkeep per turn | 890 dn | `█████████·` 85% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>

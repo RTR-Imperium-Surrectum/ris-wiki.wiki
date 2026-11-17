@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks2_reform.png)
+![Greek Reforms: Thorakitai](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/thorakitai_reform.png)
 
 </div>
 

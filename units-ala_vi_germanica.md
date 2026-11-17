@@ -17,17 +17,17 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 27 | `█████████·` 85% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 27 | `████████··` 83% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 13 | `█·········` 13% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,210 dn | `█████████·` 88% |
-| Upkeep per turn | 1,290 dn | `██████████` 97% |
+| Recruitment cost | 3,220 dn | `█████████·` 88% |
+| Upkeep per turn | 1,300 dn | `██████████` 97% |
 | Turns to recruit | 16 |  |
 
 </div>
@@ -36,13 +36,13 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 9 |
+| Attack | 11 | 9 |
 | Charge bonus | 27 | 27 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | — |
 
 ### Defence

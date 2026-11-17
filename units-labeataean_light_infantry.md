@@ -27,7 +27,7 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 3 | `█·········` 12% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
@@ -46,7 +46,7 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 3 |
+| Attack | 9 | 3 |
 | Charge bonus | 3 | 3 |
 | Type | thrown · blade | melee · simple |
 | Damage | piercing | piercing |

@@ -18,16 +18,16 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 30 | `█████████·` 91% |
-| Defence | 20 | `██········` 18% |
+| Charge bonus | 30 | `█████████·` 89% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 0 | `█·········` 0% |
 |   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,920 dn | `█████·····` 46% |
-| Upkeep per turn | 670 dn | `██████····` 58% |
+| Recruitment cost | 1,950 dn | `█████·····` 47% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 
 </div>

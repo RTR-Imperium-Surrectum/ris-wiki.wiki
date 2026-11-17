@@ -27,7 +27,7 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,410 dn | `███████···` 66% |
-| Upkeep per turn | 880 dn | `████████··` 84% |
+| Upkeep per turn | 880 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
 
 </div>

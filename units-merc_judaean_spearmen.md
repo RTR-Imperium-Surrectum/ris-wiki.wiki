@@ -21,10 +21,10 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 10 | `███·······` 31% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |

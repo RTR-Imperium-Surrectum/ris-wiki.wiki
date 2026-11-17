@@ -46,13 +46,13 @@ These numbers are the same for every culture.
 |  | [**Foundry (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) | [Weaponsmiths](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) |
 |  | [**Garum Factory (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish) | [Fish Salting Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-salted_fish) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="64"> | [**Glassware Workshop (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) | [Glass Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) |
-|  | [**Grain Export Port (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
+|  | [**Grain Export Port (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
 |  | [**Great Droveways (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [Open Field Pasturing (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 |  | [**Great Transhumance Roads (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highways.png" alt="" width="64"> | [**Highways**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
 |  | [**Hippodrome (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) | [Racing & Athletics](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-racing_stadium) |
 |  | [**Honey and Wax Exports (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
-|  | [**Huge Grain Import Network (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
+|  | [**Huge Grain Import Network (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__imperial_palace.png" alt="" width="64"> | [**Imperial Palace**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 |  | [**Imperial Treasury**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) | [Capital Treasury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) |
 |  | [**Incense Caravan (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-incense_trader) | [Incense Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-incense_trader) |
@@ -81,7 +81,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (1)
 
-**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **797** units are raisable at this size.
+**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **810** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|

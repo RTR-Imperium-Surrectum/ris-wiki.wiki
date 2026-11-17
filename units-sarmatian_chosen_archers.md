@@ -17,16 +17,16 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,850 dn | `████······` 42% |
+| Recruitment cost | 1,850 dn | `████······` 41% |
 | Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
 

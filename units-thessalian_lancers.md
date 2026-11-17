@@ -23,16 +23,16 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 31 | `█████████·` 90% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,510 dn | `███████···` 71% |
+| Recruitment cost | 2,510 dn | `███████···` 70% |
 | Upkeep per turn | 1,010 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
 

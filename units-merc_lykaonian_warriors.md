@@ -19,15 +19,15 @@ All who live fear them.
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 33 | `█████·····` 52% |
+| Defence | 32 | `█████·····` 49% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,580 dn | `███████···` 73% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 2,660 dn | `████████··` 75% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -49,9 +49,9 @@ All who live fear them.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
+| Total | 32 | — |
 | Armour | 10 | — |
-| Defence skill | 19 | — |
+| Defence skill | 18 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain

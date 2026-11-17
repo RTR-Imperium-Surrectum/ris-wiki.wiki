@@ -19,10 +19,10 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 13 | `████······` 41% |
-| Defence | 38 | `███████···` 68% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

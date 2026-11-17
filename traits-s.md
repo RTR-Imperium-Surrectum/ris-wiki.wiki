@@ -44,7 +44,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on enslaving a captured city | +1 | 100% | in Delphoi · does not have [Sacrilege at Delphoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#sacrilege-at-delphoi) · does not have [Protector of Sanctuaries](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#protector-of-sanctuaries) · not of Gallic culture |
+| on enslaving a captured city | +1 | 100% | in Delphoi · does not have [Sacrilege at Delphoi](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#sacrilege-at-delphoi) · does not have [Protector of Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#protector-of-temples) · not of Gallic culture |
 
 </details>
 
@@ -739,7 +739,7 @@ Appears on family members (generals, governors, leaders).
 
 Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced), [General of the Army](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#general-of-the-army) · at most **4** characters may hold it · never on 17 of the cultures.
 
-**Effects:** +1 Command, +1 Influence, +10 Bribe Resistance, +2 Personal Security, +5 Training Units
+**Effects:** +1 Command, +1 Influence, +10 Bribe Resistance, +2 Personal Security, +5 Training Units, +1 Loyalty
 
 > This man has been elected as a General of Carthage by the Citizens' Assembly and will serve as the second-in-command until he is dismissed due to peace or his own incompetence. Although he's capable of commanding his own army, he is under the orders of the main General of his acting area or province.
 
@@ -2238,7 +2238,7 @@ Retinue whose arrival is tied to this trait: [Brewer](/RTR-Imperium-Surrectum/ri
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Odeon (Leisure) or better |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Tavern (Leisure) or better |
 | ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Tavern (Leisure) or better |
-| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 5% chance |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · has less than level 3 of [Race Goer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#race-goer) · has less than level 2 of [Reserved](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#socially-awkward) · of Italic culture · the settlement has Racing Course (Leisure) or better (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | over 90% of his movement left · has less than level 3 of [Bored by Dramas](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#bored-by-dramas) · the settlement has Odeon (Leisure) or better · of Greek, Western Hellenistic or Eastern Hellenistic culture (plus hidden conditions) |
 | on coming of age | +1 | 30% | his father has [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) · his father has at most level 2 of [Social Drinker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#social-drinker) |
@@ -2733,7 +2733,7 @@ Appears on family members (generals, governors, leaders) · **8** levels. Once i
 | ending a turn in a settlement | +1 | 80% | does not belong to Free Peoples · is a general · has [Understanding of Logistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-logistics) at level 2 or higher · has less than level 6 of [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) · not under siege |
 | ending a turn in a settlement | +1 | 25% | does not belong to Free Peoples · is a general · has [Understanding of Logistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-logistics) at level 2 or higher · has less than level 6 of [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) · not under siege |
 | ending a turn in a settlement | loses 1 | 80% | does not belong to Free Peoples · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · under siege · has less than level 2 of [Understanding of Logistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-logistics) · has less than level 2 of [Resourceful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#resourceful) · has less than level 5 of [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#green) |
-| ending a turn in a settlement | loses 1 | 50% | does not belong to Free Peoples · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · under siege · the settlement has nothing above Small Granary (Food trade) · has [Under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
+| ending a turn in a settlement | loses 1 | 50% | does not belong to Free Peoples · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · under siege · the settlement has nothing above Small Granary (Grain trade) · has [Under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 | ending a turn in a settlement | loses 1 | 40% | does not belong to Free Peoples · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · under siege · has [Poor Planner](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#poor-planner) at level 2 or higher · has [Under Siege](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 | at the end of the character's turn | loses 1 | 100% | does not belong to Free Peoples · has [Fresh Foraging](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fresh-foraging) at level 3 · in enemy lands · not at sea · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · has less than level 2 of [Understanding of Logistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-logistics) · not of Scythian culture · not of Caucasian culture |
 | at the end of the character's turn | loses 1 | 15% | does not belong to Free Peoples · has [Fresh Foraging](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fresh-foraging) at level 3 · in enemy lands · not at sea · has [Starving to Death](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#starving-to-death) at level 2 or higher · has less than level 2 of [Understanding of Logistics](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#understanding-of-logistics) |
@@ -2886,23 +2886,13 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 Retinue whose arrival is tied to this trait: [Overbearing Mother](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#overbearing-mother).
 
-<details>
-<summary>How it is gained: on coming of age, when the governed city riots, when the governed city rebels, at the end of the character's turn</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| on coming of age | +1 | 2% | of Italic culture |
-| when the governed city riots | +1 | 10% | of Italic culture |
-| when the governed city rebels | +1 | 10% | of Italic culture |
-| at the end of the character's turn | +1 | 1% | does not belong to Free Peoples · has [Strict](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#strict) |
-
-</details>
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Strict Governor
 
-Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Considerate Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#considerate-governor), [Happy Supervisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#happy-supervisor), [Lenient Supervisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-supervisor), [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · never on 1 of the cultures. Once it reaches **Strict Governor** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Considerate Governor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#considerate-governor), [Happy Supervisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#happy-supervisor), [Lenient Supervisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lenient-supervisor), [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler). Once it reaches **Strict Governor** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2922,23 +2912,20 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-<details>
-<summary>Cultures that never receive it (1)</summary>
-
-[Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)
-
-</details>
-
 Retinue whose arrival is tied to this trait: [Carnifex](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lictor), [Nosy Mother](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nosy-mother), [Overseer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#overseer).
 
 <details>
-<summary>How it is gained: on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when the governed city riots, when the governed city rebels</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | has [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) at level 2 or higher · 10% chance (plus hidden conditions) |
 | on coming of age | +1 | 2% | hidden conditions only |
 | on coming of age | +1 | 2% | hidden conditions only |
+| on coming of age | +1 | 2% | of Italic culture |
 | on coming of age | +1 | 4% | of Caucasian culture |
+| when the governed city riots | +1 | 10% | of Italic culture |
+| when the governed city rebels | +1 | 10% | of Italic culture |
 | when the governed city riots | +1 | 5% | not of Italic culture |
 | when the governed city rebels | +1 | 5% | not of Italic culture |
 | ending a turn in a settlement | +1 | 1% | in his own faction's lands · 11% chance · public order from law 4 or less |

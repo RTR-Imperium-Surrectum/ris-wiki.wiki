@@ -39,7 +39,7 @@ Drink! Drink! Drink! Life is short! The tavern fire is warm! There are heroic st
 **What it does**
 
 - +1 public order (happiness)
-- taxable income -10 to -5, depending on how many settlements your empire holds
+- taxable income -7 to -3, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
@@ -92,7 +92,7 @@ A noble warlord should always be generous to his men and reward their loyal serv
 **What it does**
 
 - +2 public order (happiness)
-- taxable income -15 to -10, depending on how many settlements your empire holds
+- taxable income -9 to -5, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>

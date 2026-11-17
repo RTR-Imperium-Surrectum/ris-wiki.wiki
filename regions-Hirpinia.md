@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Compsa)**, held at the campaign start by [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Flax, Iron, Stone
 

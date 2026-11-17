@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum)**, held at the campaign start by [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Asculum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Asculum)**, held at the campaign start by [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Olives ×3, Fruits ×2, Grapes ×2
 

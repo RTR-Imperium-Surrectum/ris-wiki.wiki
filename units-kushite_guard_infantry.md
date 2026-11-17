@@ -13,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 11 | `███·······` 34% |
-| Charge bonus | 21 | `███████···` 72% |
-| Defence | 38 | `███████···` 68% |
+| Attack | 10 | `██········` 20% |
+| Charge bonus | 21 | `███████···` 71% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 28 | `█████████·` 86% |
+|   · defence skill | 28 | `█████████·` 87% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,130 dn | `██████····` 55% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Recruitment cost | 2,200 dn | `██████····` 56% |
+| Upkeep per turn | 810 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -32,7 +32,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 11 | — |
+| Attack | 10 | — |
 | Charge bonus | 21 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |

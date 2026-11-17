@@ -4,7 +4,7 @@
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Small Granary (Food trade) → Grain Export Silos (Food trade) → Huge Granary (Food trade) → Grain Export Port (Food trade)**
+**Small Granary (Grain trade) → Grain Export Silos (Grain trade) → Huge Granary (Grain trade) → Grain Export Port (Grain trade)**
 
 
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Food trade) | 1,500 | 2 | town | Grain Export Silos (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Food trade) | 3,000 | 4 | large town | Huge Granary (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Food trade) | 4,500 | 6 | city | Grain Export Port (Food trade) | Grain Imports (Food trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Food trade) | 6,000 | 8 | large city | — | Grain Imports (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Grain trade) | 1,500 | 2 | town | Grain Export Silos (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Grain trade) | 3,000 | 4 | large town | Huge Granary (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Grain trade) | 4,500 | 6 | city | Grain Export Port (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Grain trade) | 6,000 | 8 | large city | — | Grain Imports (Grain trade) |
 
 Costs in denarii, build time in turns.
 
-## Small Granary (Food trade)
+## Small Granary (Grain trade)
 
-![Small Granary (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary.png)
+![Small Granary (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary.png)
 
 **Roman life cannot flourish without access to its staple. Let it stand as a reminder: without grain, Rome would be but a collection of ruins.**
 
@@ -34,7 +34,7 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 | Cost | 1,500 denarii |
 | Build time | 2 turns |
 | Minimum settlement | town |
-| Upgrades to | Grain Export Silos (Food trade) |
+| Upgrades to | Grain Export Silos (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -47,11 +47,11 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 
 - +1 public order (happiness)
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Grain Export Silos (Food trade)
+## Grain Export Silos (Grain trade)
 
-![Grain Export Silos (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_1.png)
+![Grain Export Silos (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_1.png)
 
 **Large grain silos ensure the masses might be fed, at least for now.**
 
@@ -74,7 +74,7 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 | Cost | 3,000 denarii |
 | Build time | 4 turns |
 | Minimum settlement | large town |
-| Upgrades to | Huge Granary (Food trade) |
+| Upgrades to | Huge Granary (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -89,13 +89,13 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 - -1 population growth
 - Adds 1 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Huge Granary (Food trade)
+## Huge Granary (Grain trade)
 
-![Huge Granary (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_2.png)
+![Huge Granary (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__granary_2.png)
 
-**Behind every empire and hungry army there is a well-stocked granary.**
+**Behind every empire and hungry army there is a well-stocked horreum.**
 
 Behind every great empire lies a well-stocked horreum... and a very relieved logistics officer.
 
@@ -112,7 +112,7 @@ That such a mundane thing as grain might cause such passion and create such powe
 | Cost | 4,500 denarii |
 | Build time | 6 turns |
 | Minimum settlement | city |
-| Upgrades to | Grain Export Port (Food trade) |
+| Upgrades to | Grain Export Port (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -128,11 +128,11 @@ That such a mundane thing as grain might cause such passion and create such powe
 - -2 population growth
 - Adds 2 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Grain Export Port (Food trade)
+## Grain Export Port (Grain trade)
 
-![Grain Export Port (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__grain_supply.png)
+![Grain Export Port (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__grain_supply.png)
 
 **This region is exporting enormous amounts of grain, enough for a massive city or for several smaller ones.**
 
@@ -160,7 +160,7 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 - -3 population growth
 - Adds 3 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Traits and retinue
 
@@ -168,7 +168,7 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Food trade) or above | +1 | 60% |
-| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Food trade) | +1 | 50% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Grain trade) or above | +1 | 60% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Grain trade) | +1 | 50% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -29,7 +29,7 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 14 | `█████·····` 51% |
-| Defence | 29 | `████······` 39% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 25 | `████████··` 75% |
 |   · shield | 3 | `████······` 37% |

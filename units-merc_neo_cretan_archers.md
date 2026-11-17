@@ -33,13 +33,13 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,390 dn | `███████···` 65% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Recruitment cost | 2,390 dn | `██████····` 64% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 3 |  |
 
 </div>

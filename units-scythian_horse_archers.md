@@ -18,7 +18,7 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 21 | `███████···` 72% |
+| Charge bonus | 21 | `███████···` 71% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |

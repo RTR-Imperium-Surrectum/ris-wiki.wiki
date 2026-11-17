@@ -34,12 +34,12 @@ Professional warriors are always better than volunteers, not only because they c
 | Defence | 50 | `██████████` 95% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,120 dn | `██████····` 55% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
 
 </div>

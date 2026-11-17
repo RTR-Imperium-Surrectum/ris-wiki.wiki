@@ -44,7 +44,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Defence | 46 | `█████████·` 91% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 29 | `█████████·` 91% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |

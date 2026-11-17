@@ -29,9 +29,9 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 35 | `██████····` 58% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

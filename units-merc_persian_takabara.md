@@ -19,7 +19,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 11 | `███·······` 34% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 3 | `██········` 21% |
@@ -28,7 +28,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 560 dn | `███·······` 30% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 
 </div>
 
@@ -36,7 +36,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 4 |
+| Attack | 9 | 3 |
 | Charge bonus | 11 | 11 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

@@ -92,7 +92,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Epirote](#epirote) | Epirus | 7 |
 | [Eraviscian](#eraviscian) | Eravisci | 4 |
 | [Frisian](#frisian) | Frisii | 1 |
-| [Gaditanian](#gaditanian) | — | 1 |
+| [Gaditanian](#gaditanian) | Gades | 1 |
 | [Galatian](#galatian) | Galatians | 4 |
 | [Gallaecian](#gallaecian) | Gallaeci | 3 |
 | [Gallic venetic](#gallic-venetic) | Veneti (Gauls) | 1 |
@@ -183,7 +183,7 @@ A homeland is the land a faction comes from. Every homeland does the same thing:
 | [Quadian](#quadian) | Quadi | 1 |
 | [Rhodian](#rhodian) | Rhodes | 2 |
 | [Rhoxolanian](#rhoxolanian) | Rhoxolani | 1 |
-| [Roman](#roman) | — | 1 |
+| [Roman](#roman) | Rome, Roman Rebels, Roman Rebels, The Roman Senate | 1 |
 | [Royal sarmatian](#royal-sarmatian) | Royal Sarmatians | 2 |
 | [Royal scythian](#royal-scythian) | Royal Scythians | 4 |
 | [Sabaean](#sabaean) | Saba | 3 |
@@ -649,6 +649,7 @@ Region: [Frisia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frisia)
 
 ## Gaditanian
 
+The homeland of **Gades**.
 Region: [Agadir](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agadir)
 
 ## Galatian
@@ -1103,6 +1104,7 @@ Region: [Rhoxolania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Rhoxolania)
 
 ## Roman
 
+The homeland of **Rome, Roman Rebels, Roman Rebels, The Roman Senate**.
 Region: [Roma](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Roma)
 
 ## Royal sarmatian

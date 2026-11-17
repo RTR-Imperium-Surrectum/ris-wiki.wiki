@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Meroe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meroe)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
+**Its settlement is [Meroe](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Meroe)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
 **People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Iron ×4, Cotton ×2, Dates ×2, Copper, Gold, Grain, Pottery
 

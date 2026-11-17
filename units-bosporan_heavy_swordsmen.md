@@ -46,7 +46,7 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,750 dn | `████████··` 78% |
+| Recruitment cost | 2,750 dn | `████████··` 77% |
 | Upkeep per turn | 1,010 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
 

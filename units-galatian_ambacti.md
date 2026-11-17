@@ -18,16 +18,16 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 30 | `█████████·` 91% |
+| Charge bonus | 30 | `█████████·` 89% |
 | Defence | 46 | `█████████·` 91% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,530 dn | `███████···` 72% |
-| Upkeep per turn | 880 dn | `████████··` 84% |
+| Recruitment cost | 2,530 dn | `███████···` 71% |
+| Upkeep per turn | 880 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
 </div>

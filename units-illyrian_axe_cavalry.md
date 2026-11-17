@@ -26,7 +26,7 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
@@ -34,8 +34,8 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,480 dn | `██········` 16% |
-| Upkeep per turn | 600 dn | `████······` 40% |
+| Recruitment cost | 1,560 dn | `██········` 21% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -44,7 +44,7 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 6 |
+| Attack | 10 | 5 |
 | Charge bonus | 23 | 23 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

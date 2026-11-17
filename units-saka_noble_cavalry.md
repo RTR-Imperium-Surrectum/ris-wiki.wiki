@@ -17,10 +17,10 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 34 | `██████████` 96% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 22 | `██████████` 99% |
+|   · armour | 22 | `██████████` 100% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
@@ -57,9 +57,9 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | horse cataphract |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

@@ -18,15 +18,15 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 25 | `████████··` 80% |
+| Charge bonus | 24 | `████████··` 77% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 4,820 dn | `██████████` 96% |
+| Recruitment cost | 4,770 dn | `██████████` 96% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
@@ -37,7 +37,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 17 |
-| Charge bonus | 25 | 25 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -61,7 +61,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +9 · chariot +9 · camel +9 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

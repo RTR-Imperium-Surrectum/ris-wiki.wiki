@@ -18,16 +18,16 @@ Doom is here.
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 28 | `█████████·` 88% |
-| Defence | 31 | `████······` 44% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,890 dn | `████████··` 82% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Recruitment cost | 2,890 dn | `████████··` 81% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>

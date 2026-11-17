@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_brigands_info.png" alt="Mercenary Pisidian Brigands info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_brigands.png" alt="Mercenary Pisidian Brigands unit card" width="164" height="224" align="right">
+
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** light · **Category:** infantry · **Men per unit:** 60
@@ -17,9 +19,9 @@ The protagonists of history.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 20 | `██········` 18% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
@@ -36,7 +38,7 @@ The protagonists of history.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 6 |
+| Attack | 9 | 6 |
 | Charge bonus | 4 | 4 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |

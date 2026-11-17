@@ -18,11 +18,11 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 20 | `██████████` 98% |
-| Charge bonus | 25 | `████████··` 80% |
+| Charge bonus | 25 | `████████··` 79% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |

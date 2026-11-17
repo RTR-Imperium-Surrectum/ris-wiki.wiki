@@ -34,16 +34,16 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,590 dn | `██········` 23% |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Recruitment cost | 1,590 dn | `██········` 22% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
 
 </div>

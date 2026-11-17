@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sena Gallica](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sena_Gallica)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Sena Gallica](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sena_Gallica)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 75%, [Celtic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-celtic) 25% · **Trade goods:** Livestock ×2, Grain, Pottery, Sulphur
 

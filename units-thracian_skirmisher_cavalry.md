@@ -33,7 +33,7 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

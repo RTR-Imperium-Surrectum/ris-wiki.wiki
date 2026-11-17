@@ -31,10 +31,10 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 19 | `████······` 43% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |

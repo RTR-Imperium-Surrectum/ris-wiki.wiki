@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_epilektoi_cavalry_info.png" alt="Bosporan Epilektoi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_epilektoi_cavalry.png" alt="Bosporan Epilektoi Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -26,18 +26,18 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `██········` 23% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 28 | `█████████·` 88% |
-| Defence | 35 | `██████····` 58% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 34 | `██████····` 56% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 22 | `██████····` 60% |
+|   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
-| Training | Highly trained | |
-| Recruitment cost | 2,920 dn | `████████··` 83% |
-| Upkeep per turn | 1,120 dn | `█████████·` 94% |
+| Training | Trained | |
+| Recruitment cost | 2,940 dn | `████████··` 83% |
+| Upkeep per turn | 1,180 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -46,8 +46,8 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 14 | 14 |
-| Charge bonus | 28 | 27 |
+| Attack | 13 | 13 |
+| Charge bonus | 32 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -55,9 +55,9 @@ Without shields, these riders would have relied on their armour for protection. 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
+| Total | 34 | — |
 | Armour | 13 | — |
-| Defence skill | 22 | — |
+| Defence skill | 21 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -66,7 +66,8 @@ Without shields, these riders would have relied on their armour for protection. 
 |---|---|
 | Hit points | 1 |
 | Mount | heavy horse |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

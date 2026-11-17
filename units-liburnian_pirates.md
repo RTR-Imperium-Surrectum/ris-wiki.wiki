@@ -39,7 +39,7 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,680 dn | `███·······` 30% |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
 </div>

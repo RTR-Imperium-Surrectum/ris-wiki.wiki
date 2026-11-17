@@ -37,8 +37,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 8 | `█·········` 9% |
-| Charge bonus | 22 | `███████···` 74% |
+| Attack | 9 | `█·········` 12% |
+| Charge bonus | 26 | `████████··` 81% |
 | Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 16 | `███·······` 28% |
@@ -46,8 +46,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | Morale | 10 | `███·······` 29% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 1,550 dn | `██········` 20% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 1,600 dn | `██········` 23% |
+| Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -56,8 +56,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 8 |
-| Charge bonus | 22 | 17 |
+| Attack | 9 | 8 |
+| Charge bonus | 26 | 17 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
 
@@ -76,7 +76,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 |---|---|
 | Hit points | 1 |
 | Mount | light horse |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / 0 / -8 / 0 |
 | Charge distance | 40 |
 | Formations | Square |
 

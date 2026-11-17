@@ -28,10 +28,10 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 25 | `████████··` 80% |
-| Defence | 26 | `███·······` 31% |
+| Charge bonus | 25 | `████████··` 79% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

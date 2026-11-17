@@ -26,7 +26,7 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,460 dn | `██········` 15% |
+| Recruitment cost | 1,460 dn | `█·········` 14% |
 | Upkeep per turn | 540 dn | `███·······` 25% |
 | Turns to recruit | 3 |  |
 

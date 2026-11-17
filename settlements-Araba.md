@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Aborepi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aborepi)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+The settlement of the region of **[Aborepi](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aborepi)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 4
 

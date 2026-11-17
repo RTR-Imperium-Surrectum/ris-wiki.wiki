@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Chonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chonia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+The settlement of the region of **[Chonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chonia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,200 · **Buildings:** 10
 
@@ -41,11 +41,11 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_axemen.png" alt="" width="41" height="56"> | [**Oscan Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,660 | 610 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_axemen.png" alt="" width="41" height="56"> | [**Oscan Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,720 | 630 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_cavalry.png" alt="" width="41" height="56"> | [**Oscan Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,960 | 790 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_heavy_skirmisher.png" alt="" width="41" height="56"> | [**Oscan Heavy Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,090 | 400 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_heavy_skirmisher.png" alt="" width="41" height="56"> | [**Oscan Heavy Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,110 | 410 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_javelinmen.png" alt="" width="41" height="56"> | [**Oscan Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 750 | 270 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,440 | 580 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,460 | 590 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_thureophoroi.png" alt="" width="41" height="56"> | [**Oscan Thureophoroi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_thureophoroi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,530 | 560 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/oscan_spearmen_southern.png" alt="" width="41" height="56"> | [**Southern Oscan Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-oscan_spearmen_southern) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,400 | 510 |
 

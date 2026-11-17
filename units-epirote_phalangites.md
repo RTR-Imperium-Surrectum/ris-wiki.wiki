@@ -35,7 +35,7 @@ Equipment-wise, the Epirote phalangites in RIS are outfitted with bronze helmets
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,840 dn | `████······` 40% |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 2 |  |
 
 </div>

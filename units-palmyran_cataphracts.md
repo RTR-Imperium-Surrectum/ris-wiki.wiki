@@ -17,29 +17,29 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 24 | `████████··` 78% |
-| Defence | 31 | `████······` 44% |
-|   · armour | 14 | `████████··` 82% |
-|   · defence skill | 17 | `███·······` 33% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 34 | `██████····` 56% |
+|   · armour | 18 | `██████████` 98% |
+|   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,590 dn | `███████···` 73% |
-| Upkeep per turn | 1,040 dn | `█████████·` 92% |
+| Recruitment cost | 2,960 dn | `████████··` 83% |
+| Upkeep per turn | 1,190 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 14 against 12.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 14 |
-| Charge bonus | 24 | 17 |
+| Attack | 13 | 14 |
+| Charge bonus | 34 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,9 +47,9 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 31 | — |
-| Armour | 14 | — |
-| Defence skill | 17 | — |
+| Total | 34 | — |
+| Armour | 18 | — |
+| Defence skill | 16 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -57,8 +57,9 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -8 / -1 |
+| Mount | cataphract horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -68,7 +69,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 3 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 

@@ -21,14 +21,14 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 9 | `███·······` 28% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 
 </div>
 

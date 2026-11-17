@@ -24,11 +24,11 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,080 dn | `█████·····` 53% |
+| Recruitment cost | 2,080 dn | `█████·····` 52% |
 | Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
 

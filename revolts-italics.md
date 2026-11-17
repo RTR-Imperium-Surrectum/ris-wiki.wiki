@@ -2,13 +2,13 @@
 
 **Breaks away:** [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) from Whoever holds the eight towns at the time; at the campaign start these are [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), the [Picentes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-picentes), the [Samnites](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-samnites) and the [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians)
 
-Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics). It can only happen from turn 120 (241 BC), once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place and the Roman factions have built enough [colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) and the other Roman factions from the moment they appear.
+Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics). It can only happen from turn 240 (211 BC), once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place and the Roman factions have built enough [colonies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) and the other Roman factions from the moment they appear.
 
 _It can happen in any campaign, whoever the player is, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place for [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) or one of the Roman factions that split from it._
 
 ## What sets it off
 
-- From turn 120 (241 BC) onwards, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place for [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), either of the two Roman rebel factions or the Roman Senate, the game counts the [colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) buildings (of either level) in every settlement held by these four factions anywhere on the map; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
+- From turn 240 (211 BC) onwards, once the [Gracchan reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-gracchi_reform) has taken place for [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), either of the two Roman rebel factions or the Roman Senate, the game counts the [colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) buildings (of either level) in every settlement held by these four factions anywhere on the map; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
 
 ## What happens
 

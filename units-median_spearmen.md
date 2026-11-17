@@ -17,7 +17,7 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 9 | `███·······` 28% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 8 | `█████·····` 47% |
@@ -27,7 +27,7 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,670 dn | `███·······` 29% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

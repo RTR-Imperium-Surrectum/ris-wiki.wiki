@@ -17,17 +17,17 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 24 | `████████··` 78% |
-| Defence | 34 | `██████····` 56% |
-|   · armour | 16 | `██████████` 95% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 35 | `██████····` 59% |
+|   · armour | 17 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,880 dn | `████████··` 82% |
-| Upkeep per turn | 1,100 dn | `█████████·` 93% |
+| Recruitment cost | 3,060 dn | `█████████·` 86% |
+| Upkeep per turn | 1,170 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 13 |
-| Charge bonus | 24 | 23 |
+| Charge bonus | 28 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +45,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 34 | — |
-| Armour | 16 | — |
+| Total | 35 | — |
+| Armour | 17 | — |
 | Defence skill | 14 | — |
 | Shield | 4 | — |
 
@@ -55,8 +55,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Mount | cataphract horse |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -91,7 +91,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|---|
 | [Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
-| Every faction except [Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| Every faction except [Royal Scythians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-royal_scythians) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Scythian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) · Any Government except Homeland ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · not [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

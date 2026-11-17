@@ -123,7 +123,7 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule).
 
-**Effects:** +5 Tax Collection, +1 Influence
+**Effects:** +1 Influence, +1 Loyalty
 
 > The Hannonid faction now dominates the Carthaginian senate and as one of the members of this political group, this man career profits greatly from that reality, enjoying a good amount of stability and opportunities for his career development that his rivals won't certainly have.
 
@@ -420,7 +420,7 @@ Retinue whose arrival is tied to this trait: [Kleitomachos](/RTR-Imperium-Surrec
 
 Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#saved-by-allies), [Cleared by the Council](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cleared-by-the-council), [Summoned to Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#summoned-to-carthage) · never on 17 of the cultures.
 
-**Effects:** -1 Influence
+**Effects:** -1 Influence, -1 Loyalty
 
 > Saved from facing a harsher punishment, this man was still heavily fined for his military failures. Though some in the Council asked for his death, he’s free to continue his career, after emptying his coin purse, of course.
 
@@ -1378,7 +1378,8 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | is a general · a field battle · won the battle · did not fight Free Peoples · does not have [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) · does not have [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) · 10% chance · in his own faction's lands (plus hidden conditions) |
+| after a battle | +1 | 100% | is a general · a field battle · won the battle · did not fight Free Peoples · does not have [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) · does not have [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) · 15% chance · in his own faction's lands |
+| after a battle | +1 | 100% | is a general · a field battle · won the battle · did not fight Free Peoples · either has [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) at level 1 or has [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) at level 1 · 10% chance · in his own faction's lands |
 | when selected | loses 1 | 100% | has [Hostages Ransomed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hostages-ransomed) |
 
 </details>

@@ -21,7 +21,7 @@ Legio V was one of the original twenty-eight legions raised by Octavian. There a
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 50 | `██████████` 95% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 28 | `█████████·` 86% |
+|   · defence skill | 28 | `█████████·` 87% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

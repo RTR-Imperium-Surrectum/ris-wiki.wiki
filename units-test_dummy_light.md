@@ -15,7 +15,7 @@ Immobile unit used as target practice for tests
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 10 | `███·······` 31% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 3 | `██········` 21% |

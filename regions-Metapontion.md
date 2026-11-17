@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Metapontum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Metapontum)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Metapontum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Metapontum)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 80%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 20% · **Trade goods:** Grain ×2, Olives ×2
 

@@ -47,13 +47,13 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 | Charge bonus | 10 | `███·······` 31% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,440 dn | `█·········` 14% |
-| Upkeep per turn | 530 dn | `██········` 24% |
+| Recruitment cost | 1,460 dn | `█·········` 14% |
+| Upkeep per turn | 530 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -62,7 +62,7 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 10 | 10 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |

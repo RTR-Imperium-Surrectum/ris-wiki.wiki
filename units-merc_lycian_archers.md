@@ -37,7 +37,7 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 20 | `██········` 18% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |

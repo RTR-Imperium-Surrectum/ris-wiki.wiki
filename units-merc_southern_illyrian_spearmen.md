@@ -31,14 +31,14 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 12 | `████······` 37% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 
 </div>
 

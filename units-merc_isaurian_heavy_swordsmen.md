@@ -19,14 +19,14 @@ Isaurians were real-life version of Asterix.
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 15 | `██████····` 60% |
-| Defence | 38 | `███████···` 68% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 24 | `███████···` 69% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,270 dn | `█████████·` 89% |
+| Recruitment cost | 3,270 dn | `█████████·` 88% |
 | Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 

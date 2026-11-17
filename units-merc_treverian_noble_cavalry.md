@@ -19,12 +19,12 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 24 | `████████··` 78% |
-| Defence | 31 | `████······` 44% |
+| Attack | 11 | `███·······` 34% |
+| Charge bonus | 24 | `████████··` 77% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 6 | `████······` 38% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
@@ -36,13 +36,13 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 10 |
+| Attack | 11 | 10 |
 | Charge bonus | 24 | 24 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | — |
 
 ### Defence

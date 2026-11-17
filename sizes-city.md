@@ -53,10 +53,10 @@ These numbers are the same for every culture.
 |  | [**Feasting Hall (Leisure)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns) | [Taverns](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-taverns) |
 |  | [**Fine Horses Exports (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer) | [Horse Trainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-horse_trainer) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="64"> | [**Forum**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
-|  | [**Grain Import Network (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
+|  | [**Grain Import Network (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-grain_imports) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__great_treasury.png" alt="" width="64"> | [**Great Treasury**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) | [Capital Treasury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-capital_treasury) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__hospital_3.png" alt="" width="64"> | [**Healing Sanctuary (Healing)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) | [Healing](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hospitals) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="64"> | [**Huge Granary (Food trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="64"> | [**Huge Granary (Grain trade)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) | [Granary](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-food_storage) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_2.png" alt="" width="64"> | [**Incense Trader (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-incense_trader) | [Incense Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-incense_trader) |
 |  | [**Inland Trade centre**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) | [River Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-river_port) |
 |  | [**Iron Exports (Special exports)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-iron_industry) | [Iron Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-iron_industry) |
@@ -107,15 +107,14 @@ These numbers are the same for every culture.
 
 </details>
 
-### Units first raisable here (3)
+### Units first raisable here (2)
 
-**3** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **796** units are raisable at this size.
+**2** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **809** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-ballistas) | [**Armourer (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lithoboloi) | [**Armourer (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-smith) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
 
 ## At the campaign start
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii)**, held at the campaign start by [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volsinii)**, held at the campaign start by [Volsinii](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-volsinii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Dyes ×2, Flax ×2, Grapes ×2, Slave Trade
 

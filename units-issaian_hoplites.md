@@ -33,12 +33,12 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 12 | `████······` 37% |
 | Defence | 34 | `██████····` 56% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |

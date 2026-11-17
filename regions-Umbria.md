@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Iguvium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iguvium)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Iguvium](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Iguvium)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Livestock ×2, Sheep ×2, Timber ×2
 

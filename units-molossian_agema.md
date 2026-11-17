@@ -17,9 +17,9 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
@@ -27,7 +27,7 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,810 dn | `████████··` 79% |
-| Upkeep per turn | 1,130 dn | `██████████` 95% |
+| Upkeep per turn | 1,130 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>

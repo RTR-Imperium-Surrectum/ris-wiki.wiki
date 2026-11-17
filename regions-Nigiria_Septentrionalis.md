@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis)**, held at the campaign start by [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
+**Its settlement is [Nigira Metropolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nigira_Metropolis)**, held at the campaign start by [Nigirians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-nigirians) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
 **People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Fish ×2, Slave Trade ×2, Glass, Grain, Livestock
 

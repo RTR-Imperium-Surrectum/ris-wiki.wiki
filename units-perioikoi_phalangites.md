@@ -21,7 +21,7 @@ Even the Perioikoi from the towns of Lakonia were eventually trained to fight in
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 9% |
-| Defence | 27 | `███·······` 34% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 3 | `████······` 37% |

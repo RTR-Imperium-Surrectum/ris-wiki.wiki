@@ -34,7 +34,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Defence | 43 | `████████··` 84% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

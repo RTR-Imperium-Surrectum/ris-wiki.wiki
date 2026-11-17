@@ -21,13 +21,13 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 | Charge bonus | 20 | `███████···` 69% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,850 dn | `████······` 42% |
-| Upkeep per turn | 710 dn | `███████···` 68% |
+| Recruitment cost | 1,850 dn | `████······` 41% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
 
 </div>

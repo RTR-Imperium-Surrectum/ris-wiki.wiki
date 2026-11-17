@@ -10,7 +10,7 @@
 
 ## Description
 
-From its roots crossing the waters from Tyre, Carthage has had a rich naval tradition and it is no surprise that many of its troops were integrated into defense for its ships at sea. Renowned across the Mediterranean during the times leading up to the Punic Wars and beyond, Carthaginians were master seafolk and could conduct warfare just as well whether planted on a wavering deck or the ground.
+From its roots crossing the waters from Tyre, Carthage has had a rich naval tradition and it is no surprise that many of its troops were integrated into defence for its ships at sea. Renowned across the Mediterranean during the times leading up to the Punic Wars and beyond, Carthaginians were master seafolk and could conduct warfare just as well whether planted on a wavering deck or the ground.
 
 ## Stats
 
@@ -19,7 +19,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `█████·····` 54% |

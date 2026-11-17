@@ -19,9 +19,9 @@ Like all general's guards, this unit is best committed to the fight at the point
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 29 | `█████████·` 89% |
-| Defence | 38 | `███████···` 68% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Defence | 38 | `███████···` 69% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 20 | `█████·····` 47% |
 |   · shield | 4 | `█████·····` 48% |
@@ -82,6 +82,18 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Italics](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-italics) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

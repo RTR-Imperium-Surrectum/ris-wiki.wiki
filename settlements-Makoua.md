@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Notia Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Euonymitaia)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+The settlement of the region of **[Notia Euonymitaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Euonymitaia)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,000 · **Buildings:** 7
 

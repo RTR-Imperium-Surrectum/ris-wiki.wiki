@@ -17,11 +17,11 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 24 | `████████··` 78% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 24 | `████████··` 77% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

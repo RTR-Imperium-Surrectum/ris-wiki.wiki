@@ -36,15 +36,15 @@ Those depictions, as well as the evidence offered by Polybios, tell us that the 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,870 dn | `████······` 43% |
+| Recruitment cost | 1,870 dn | `████······` 42% |
 | Upkeep per turn | 750 dn | `███████···` 72% |
 | Turns to recruit | 3 |  |
 

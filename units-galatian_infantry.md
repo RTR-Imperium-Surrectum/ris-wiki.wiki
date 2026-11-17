@@ -17,17 +17,17 @@ These men are experienced warriors who have proven their bravery and steadfastne
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 20 | `███████···` 69% |
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 13 | `████████··` 77% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,280 dn | `██████····` 60% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,280 dn | `██████····` 59% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

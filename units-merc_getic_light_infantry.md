@@ -24,7 +24,7 @@ A Getic warband is composed of soldiers and comati (peasants) that are capable o
 | Defence | 34 | `██████····` 56% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |

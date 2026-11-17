@@ -17,11 +17,11 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 27 | `█████████·` 85% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 27 | `████████··` 83% |
 | Defence | 15 | `█·········` 8% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |

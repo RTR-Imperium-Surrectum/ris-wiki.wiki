@@ -21,7 +21,7 @@ Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. I
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 50 | `██████████` 95% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 28 | `█████████·` 86% |
+|   · defence skill | 28 | `█████████·` 87% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |

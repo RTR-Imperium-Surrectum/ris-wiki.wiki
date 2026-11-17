@@ -34,7 +34,7 @@ No detailed description of the equipment of Elian Hoplites survives, but one can
 | Defence | 49 | `█████████·` 94% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 33 | `██████████` 97% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

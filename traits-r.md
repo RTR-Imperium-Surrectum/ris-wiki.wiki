@@ -200,15 +200,15 @@ Appears on family members (generals, governors, leaders) · **9** levels · pull
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Rebellious** | 1 | -5 Bribe Resistance, -2 Law |
-| **Seditious** | 2 | -3 Bribe Resistance, -1 Law |
-| **Venal** | 3 | -2 Bribe Resistance |
-| **Unreliable** | 4 | -1 Bribe Resistance |
-| **Undecided** | 5 | no stat effects |
-| **Reliable** | 6 | +5 Bribe Resistance |
-| **Ever-Faithful** | 7 | +10 Bribe Resistance |
-| **Devoted** | 8 | +15 Bribe Resistance, +1 Law |
-| **Zealous** | 9 | +2 Law, +20 Bribe Resistance |
+| **Rebellious** | 1 | -5 Bribe Resistance, -2 Law, -4 Loyalty |
+| **Seditious** | 2 | -3 Bribe Resistance, -1 Law, -3 Loyalty |
+| **Venal** | 3 | -2 Bribe Resistance, -2 Loyalty |
+| **Unreliable** | 4 | -1 Bribe Resistance, -1 Loyalty |
+| **Undecided** | 5 | +1 Loyalty |
+| **Reliable** | 6 | +5 Bribe Resistance, +2 Loyalty |
+| **Ever-Faithful** | 7 | +10 Bribe Resistance, +3 Loyalty |
+| **Devoted** | 8 | +15 Bribe Resistance, +1 Law, +4 Loyalty |
+| **Zealous** | 9 | +2 Law, +20 Bribe Resistance, +5 Loyalty |
 
 <details>
 <summary>What the game says at each level</summary>

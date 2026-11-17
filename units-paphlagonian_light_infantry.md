@@ -27,7 +27,7 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 3 | `█·········` 12% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 2 | `█·········` 13% |

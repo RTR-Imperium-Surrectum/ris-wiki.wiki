@@ -6,6 +6,18 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
+## Description
+
+‘‘Ombrica lies along the eastern boundary of Tyrrhenia, and commencing from the Apennines, or rather beyond those mountains, [extends] as far as the Adriatic. For commencing from Ravenna, the Ombrici inhabit the neighbouring country together with the cities of Sarsina, Ariminum, Sena, and Marinum” – Strabo (Geography 5.2.10)
+
+Levied from the rural hill cantons and mountainous Apennine pastures across the upper Tiber river valley, these Umbrian Skirmishers provide fast missile support for the tribal levies. These men are raised from the pastoralist communities of the mountain slopes and are accustomed to hunting, sheepherding, and tracking across the forested terrain from youth. Due to their poverty, they enter combat free of body armour or shields, fighting in short woollen tunics fastened with simple leather belts. Many of them wear soft felt pilos caps, while others fight bare-headed, keeping clear vision and hearing in the field. In combat, these men act as light skirmishing units operating ahead of the battle line, carrying bundles of light throwing javelins alongside a side dagger or utility knife for personal defence. Their main goal is to rapidly attack the enemy battle lines with javelins before retreating unharmed behind the ranks of their own advancing infantry.
+
+### Historical background
+
+The Umbrians (Ombrikoi or Umbri) were considered by both Greek and Roman historians to be among the oldest populations of the Italian peninsula. Traditional stories preserved through the work of Pliny record them as ‘gens antiquissima Italiae’, that is to say, the most ancient people of Italy (Plin. HN 3.112; Roller, 'Strabo and Italian Ethnic Groups', in: Farney and Bradley (eds.), The Peoples of Ancient Italy (2017), p. 30; Manconi, 'The Umbri', in: ibid., pp. 603–605). Archaeological surveys show that protohistoric Umbria initially encompassed a vast territory stretching from the Adriatic coast across the Apennines to the Tiber, extending north into the Po valley. There, early Umbrian communities rivalled the Etruscans before the arrival of the Gauls, as Strabo relates: “Disputes arose between the Tyrrheni and Ombrici concerning the right of possessing these places, and both nations founded many colonies; those, however, of the Ombrici were most numerous, as they were nearest to the spot” (Strab. 5.1.10, 5.2.10; Hdt. 1.94, 4.49.2; Liv. 5.35.2; Manconi (2017), pp. 604–605).
+
+In terms of social and territorial organization, the Umbrian highlands functioned through a decentralized pagus-vicus settlement network (Fest. 247L; Manconi (2017), pp. 609–610). While fertile alluvial valleys saw early nucleated centres, the high slopes were organized around fortified hilltop refuges known as castellieri (such as Colfiorito and Monte Orve), consisting of dry-stone walls and ditches positioned to observe and command strategic mountain routes and transhumance paths (Manconi (2017), pp. 609–610). The pastoral and hunting economy of these settlements were certainly able to provide large reserves of skirmishers, who depended upon their capacity to thrown missiles and move quickly across the terrain to hunt and survive (Manconi (2017), pp. 614, 630; Burns, The Cultural and Military Significance (2005), pp. 174-180). Javelins were one of the most common weapons in Italic warfare and skirmishing with thrown weapons formed the core element of native warfare across the Central and Southern Apennines and the Apulian plains (Burns, (2005), pp. 173–185).
+
 ## Stats
 
 <div class="nodeal">

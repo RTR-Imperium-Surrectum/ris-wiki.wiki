@@ -50,7 +50,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Arkadia can raise these 9 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Arkadia can raise these 10 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Greek area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek)** (8 units)
 
@@ -76,6 +76,16 @@ Whoever holds Arkadia can raise these 9 units here. A faction with one of them o
 | | Unit | Requires |
 |---|---|---|
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/arcadian_peltast.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arcadian_peltast) | [Arcadian Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-arcadian_peltast) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Megalopolitan area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#megalopolitan)** (1 unit)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/megalopolitan_chalkaspides.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Megalopolitan Chalkaspides](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

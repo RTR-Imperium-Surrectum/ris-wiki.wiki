@@ -40,7 +40,7 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 
 </div>
 

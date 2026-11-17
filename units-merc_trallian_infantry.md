@@ -31,15 +31,15 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 31 | `████······` 44% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 3,220 dn | `█████████·` 88% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 3,280 dn | `█████████·` 89% |
+| Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 
 </div>

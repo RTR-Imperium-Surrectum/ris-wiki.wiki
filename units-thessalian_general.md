@@ -23,9 +23,9 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |

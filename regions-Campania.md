@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Capua)**, held at the campaign start by [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Capua)**, held at the campaign start by [Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-capua) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Grapes ×4, Fruits ×3, Horses ×3, Perfumes & Medicinal Herbs ×3, Pottery ×3, Dyes ×2, Grain ×2
 

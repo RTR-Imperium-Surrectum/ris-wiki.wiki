@@ -74,7 +74,7 @@ So, as Rome’s armies march ever onward, its need for organized medical care gr
 
 **What it does**
 
-- taxable income -5 to -1, depending on how many settlements your empire holds
+- taxable income -6 to -2, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
@@ -110,7 +110,7 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 
 **What it does**
 
-- taxable income -6 to -2, depending on how many settlements your empire holds
+- taxable income -8 to -4, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>

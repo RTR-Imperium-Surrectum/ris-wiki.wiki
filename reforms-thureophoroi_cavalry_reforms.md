@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Greek Reforms: Thureophoroi Cavalry](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks3_reform.png)
+![Greek Reforms: Thureophoroi Cavalry](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/greeks2_reform.png)
 
 </div>
 

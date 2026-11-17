@@ -17,16 +17,16 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 38 | `███████···` 68% |
-|   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 23 | `███████···` 65% |
+| Attack | 14 | `███████···` 68% |
+| Charge bonus | 34 | `██████████` 96% |
+| Defence | 37 | `███████···` 66% |
+|   · armour | 14 | `████████··` 82% |
+|   · defence skill | 23 | `███████···` 66% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,990 dn | `████████··` 84% |
+| Recruitment cost | 3,010 dn | `█████████·` 85% |
 | Upkeep per turn | 1,210 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 15 |
-| Charge bonus | 33 | 29 |
+| Charge bonus | 34 | 30 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 15 | — |
+| Total | 37 | — |
+| Armour | 14 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
 
@@ -57,7 +57,7 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
+| Mount | heavy lancer horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |

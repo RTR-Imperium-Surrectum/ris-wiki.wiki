@@ -33,12 +33,12 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 17 | `███████···` 65% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 38 | `██████████` 99% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Highly trained | |

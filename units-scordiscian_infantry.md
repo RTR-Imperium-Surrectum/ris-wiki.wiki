@@ -18,17 +18,17 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 21 | `███████···` 72% |
-| Defence | 30 | `████······` 42% |
+| Charge bonus | 21 | `███████···` 71% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 6 | `████······` 38% |
-|   · defence skill | 19 | `████······` 43% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 19 | `████······` 44% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,600 dn | `██········` 24% |
+| Recruitment cost | 1,600 dn | `██········` 23% |
 | Upkeep per turn | 560 dn | `███·······` 30% |
-| Turns to recruit | 3 |  |
+| Turns to recruit | 2 |  |
 
 </div>
 

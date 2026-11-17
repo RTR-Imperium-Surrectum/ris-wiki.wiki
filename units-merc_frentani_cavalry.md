@@ -30,10 +30,10 @@ Despite their long military service as allies of Rome, like other Italic allies,
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 26 | `████████··` 82% |
+| Charge bonus | 26 | `████████··` 81% |
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

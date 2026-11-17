@@ -33,16 +33,16 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 7 | `█·········` 6% |
 | Charge bonus | 20 | `███████···` 69% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 18 | `████······` 38% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 18 | `████······` 39% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 
 </div>
 
@@ -50,7 +50,7 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | — |
+| Attack | 7 | — |
 | Charge bonus | 20 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |

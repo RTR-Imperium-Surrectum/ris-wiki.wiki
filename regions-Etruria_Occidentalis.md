@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Volaterrae](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volaterrae)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Volaterrae](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Volaterrae)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Iron ×3, Lead ×2, Pottery ×2, Stone ×2, Grain, Tin
 

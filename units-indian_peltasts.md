@@ -13,17 +13,17 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 10 | `███·······` 31% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 900 dn | `█·········` 3% |
-| Upkeep per turn | 330 dn | `█·········` 9% |
+| Recruitment cost | 930 dn | `█·········` 3% |
+| Upkeep per turn | 340 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -32,13 +32,13 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 5 |
+| Attack | 11 | 4 |
 | Charge bonus | 10 | 10 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence

@@ -20,15 +20,15 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 25 | `████████··` 80% |
-| Defence | 37 | `███████···` 65% |
-|   · armour | 9 | `█████·····` 50% |
-|   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 57% |
+| Charge bonus | 24 | `████████··` 77% |
+| Defence | 38 | `███████···` 69% |
+|   · armour | 10 | `█████·····` 54% |
+|   · defence skill | 23 | `███████···` 66% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,280 dn | `██████····` 60% |
+| Recruitment cost | 2,280 dn | `██████····` 59% |
 | Upkeep per turn | 870 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 13 |
-| Charge bonus | 25 | 25 |
+| Charge bonus | 24 | 24 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -51,8 +51,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 9 | — |
+| Total | 38 | — |
+| Armour | 10 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
 
@@ -63,7 +63,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -7 / -1 |
+| Ground: scrub / sand / forest / snow | 0 / -1 / -6 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

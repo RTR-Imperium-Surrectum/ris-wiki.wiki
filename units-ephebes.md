@@ -19,9 +19,9 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 8 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |

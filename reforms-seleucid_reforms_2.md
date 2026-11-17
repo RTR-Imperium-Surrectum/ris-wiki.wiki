@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military Innovations from the East](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_e_hellenistic.png)
+![Military Innovations from the East](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/seleucid_reform_2.png)
 
 </div>
 

@@ -29,7 +29,7 @@ It is well known that Ptolemy IV recruited Egyptians into his phalanx to increas
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,840 dn | `████······` 40% |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 
 </div>

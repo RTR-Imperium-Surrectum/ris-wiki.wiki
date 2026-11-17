@@ -26,7 +26,7 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,600 dn | `██········` 24% |
+| Recruitment cost | 1,600 dn | `██········` 23% |
 | Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 

@@ -35,19 +35,18 @@ The settlement of the region of **[Phanagoreion](/RTR-Imperium-Surrectum/ris-wik
 
 _Nothing can be raised here at the campaign start._
 
-**7 more units once the building is up**, greyed out, with what each needs.
+**6 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_hoplites.png" alt="" width="41" height="56"> | [**Bosporan Hoplites**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-bosporan_hoplites) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,710 | 630 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Mercenary Paphlagonian Skirmisher Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_paphlagonian_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,640 | 710 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scytho_bosporan_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,570 | 550 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scytho_bosporan_horse_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 2,630 | 1,010 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/scytho_bosporan_infantry.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-scytho_bosporan_infantry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,630 | 570 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/taurian_archers.png" alt="" width="41" height="56"> | [**Taurian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,290 | 450 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 830 | 290 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 850 | 290 |
 
 </div>
 

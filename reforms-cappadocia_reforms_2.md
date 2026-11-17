@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Cappadocian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+![Cappadocian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cappadocia_reform_2.png)
 
 </div>
 

@@ -27,15 +27,15 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 22 | `███████···` 74% |
-| Defence | 20 | `██········` 18% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,560 dn | `██········` 21% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
 
 </div>

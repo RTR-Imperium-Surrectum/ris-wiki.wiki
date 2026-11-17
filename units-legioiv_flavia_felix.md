@@ -21,7 +21,7 @@ Legio IIII Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, 
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 50 | `██████████` 95% |
 |   · armour | 15 | `█████████·` 89% |
-|   · defence skill | 28 | `█████████·` 86% |
+|   · defence skill | 28 | `█████████·` 87% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |

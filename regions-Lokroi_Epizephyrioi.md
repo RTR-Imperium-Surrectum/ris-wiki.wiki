@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Epizephyrian Locri](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Epizephyrian_Locri)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Epizephyrian Locri](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Epizephyrian_Locri)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Dorian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-dorian) 70%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Pottery ×2, Timber ×2, Wild Animals
 

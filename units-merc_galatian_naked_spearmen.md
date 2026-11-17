@@ -20,11 +20,11 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 31 | `█████████·` 92% |
+| Charge bonus | 31 | `█████████·` 90% |
 | Defence | 28 | `████······` 37% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 21 | `█████·····` 54% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |

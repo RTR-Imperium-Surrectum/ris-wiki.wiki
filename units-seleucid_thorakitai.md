@@ -34,11 +34,11 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Defence | 43 | `████████··` 84% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,040 dn | `█████·····` 52% |
+| Recruitment cost | 2,040 dn | `█████·····` 51% |
 | Upkeep per turn | 750 dn | `███████···` 72% |
 | Turns to recruit | 3 |  |
 

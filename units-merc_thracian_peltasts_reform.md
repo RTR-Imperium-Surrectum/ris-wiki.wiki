@@ -31,7 +31,7 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |

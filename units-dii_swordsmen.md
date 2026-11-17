@@ -25,15 +25,15 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 17 | `███████···` 65% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 24 | `███████···` 69% |
+|   · defence skill | 22 | `██████····` 61% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Recruitment cost | 2,260 dn | `██████····` 59% |
-| Upkeep per turn | 830 dn | `████████··` 81% |
+| Recruitment cost | 2,310 dn | `██████····` 61% |
+| Upkeep per turn | 850 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -55,9 +55,9 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 39 | — |
+| Total | 37 | — |
 | Armour | 12 | — |
-| Defence skill | 24 | — |
+| Defence skill | 22 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain

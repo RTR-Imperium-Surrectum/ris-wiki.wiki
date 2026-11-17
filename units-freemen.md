@@ -22,12 +22,12 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | Defence | 33 | `█████·····` 52% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,680 dn | `███·······` 30% |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
 
 </div>

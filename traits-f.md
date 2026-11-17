@@ -142,7 +142,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 Appears on family members (generals, governors, leaders) · at most **3** characters may hold it · never on 14 of the cultures.
 
-**Effects:** -1 Combat vs Carthage, -1 Influence
+**Effects:** -1 Combat vs Carthage, -1 Loyalty
 
 > Part of this man's family has defected to the Carthaginian side and now fights for them. This makes him unwilling to bear arms against the Carthaginians, with fear that he might meet his cousins. His divided loyalties also leads to others doubting his true allegiance.
 
@@ -406,7 +406,7 @@ Retinue whose arrival is tied to this trait: [Fanatic](/RTR-Imperium-Surrectum/r
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** +1 Influence
+**Effects:** +1 Influence, +1 Loyalty
 
 > A neutral but independent faction, outside the scope of the usual main parties, dominates the politics at the Carthaginian senate and as one of the members of this political group, this man career profits from that reality, enjoying a good amount of stability and opportunities for his career development that his rivals won't certainly have.
 
@@ -793,6 +793,7 @@ Retinue whose arrival is tied to this trait: [Aristarchus of Samoodrysians](/RTR
 | when offered for marriage | +1 | 2% | always |
 | when offered for adoption | +1 | 2% | always |
 | when offered for adoption as a man of the hour | +1 | 2% | always |
+| at the end of the character's turn | +1 | 1% | has [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) at level 2 or higher · 10% chance (plus hidden conditions) |
 | on coming of age | +1 | 20% | his father has [Subject of Rumours](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#subject-of-rumours) |
 | on coming of age | +1 | 20% | his father has [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) |
 | on coming of age | +1 | 5% | always |

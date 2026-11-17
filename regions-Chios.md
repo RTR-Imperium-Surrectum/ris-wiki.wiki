@@ -52,7 +52,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Chios can raise these 9 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Chios can raise these 10 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Greek area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek)** (7 units)
 
@@ -70,12 +70,13 @@ Whoever holds Chios can raise these 9 units here. A faction with one of them on 
 
 </div>
 
-**[Chian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chian)** (1 unit)
+**[Chian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#chian)** (2 units)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
+|  | [Chian Epibatai Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-chian_epibatai_archers) | [Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/chian_horophylakes.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-chian_horophylakes) | [Chian Horophylakes](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-chian_horophylakes) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>

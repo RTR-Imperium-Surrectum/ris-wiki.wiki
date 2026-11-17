@@ -17,34 +17,32 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 7 | `█·········` 6% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 9 | `███·······` 28% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,540 dn | `██········` 19% |
-| Upkeep per turn | 540 dn | `███·······` 25% |
+| Upkeep per turn | 530 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 9 against 7.
-
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 9 |
+| Attack | 9 | 9 |
 | Charge bonus | 9 | 9 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 5 | — |
+| Range | 50 | — |
+| Ammunition | 4 | — |
 | Properties | Used just before charging into combat · thrown | — |
 
 ### Defence

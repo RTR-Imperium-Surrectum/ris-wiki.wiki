@@ -29,7 +29,7 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 | Charge bonus | 2 | `█·········` 9% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |

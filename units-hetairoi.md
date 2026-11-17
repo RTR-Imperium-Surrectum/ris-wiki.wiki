@@ -17,9 +17,9 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 35 | `██████····` 58% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |

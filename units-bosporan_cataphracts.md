@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_cataphracts_info.png" alt="Bosporan Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/bosporan_cataphracts.png" alt="Bosporan Cataphracts unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Military Innovations from the Frontiers](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-bosporan_reforms_2)
 
@@ -32,30 +32,30 @@ While most of the horses on the illustrations have very little or no body armour
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 33 | `██████████` 95% |
-| Defence | 35 | `██████····` 58% |
+| Men per unit | 30 | `█·········` 8% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 32 | `█████████·` 92% |
+| Defence | 35 | `██████····` 59% |
 |   · armour | 21 | `██████████` 99% |
 |   · defence skill | 14 | `██········` 17% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
-| Training | Highly trained | |
-| Recruitment cost | 3,150 dn | `█████████·` 88% |
-| Upkeep per turn | 1,210 dn | `██████████` 96% |
+| Training | Trained | |
+| Recruitment cost | 3,070 dn | `█████████·` 86% |
+| Upkeep per turn | 1,240 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 14 against 13.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 14 |
-| Charge bonus | 33 | 22 |
+| Attack | 12 | 13 |
+| Charge bonus | 32 | 21 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -73,9 +73,9 @@ While most of the horses on the illustrations have very little or no body armour
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | horse cataphract |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

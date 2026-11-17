@@ -23,12 +23,12 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 530 dn | `██········` 24% |
+| Upkeep per turn | 530 dn | `██········` 23% |
 
 </div>
 

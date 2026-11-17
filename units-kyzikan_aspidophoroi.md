@@ -34,11 +34,11 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |

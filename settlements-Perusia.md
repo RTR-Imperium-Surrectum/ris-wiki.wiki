@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Etruria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Etruria_Orientalis)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+The settlement of the region of **[Etruria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Etruria_Orientalis)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 2
 

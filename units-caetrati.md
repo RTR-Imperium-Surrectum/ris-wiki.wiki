@@ -17,7 +17,7 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 8 | `█·········` 9% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 1 | `█·········` 0% |
@@ -36,7 +36,7 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 6 |
+| Attack | 9 | 6 |
 | Charge bonus | 6 | 6 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |

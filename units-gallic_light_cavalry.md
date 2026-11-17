@@ -18,7 +18,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 24 | `████████··` 78% |
+| Charge bonus | 24 | `████████··` 77% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 16 | `███·······` 28% |

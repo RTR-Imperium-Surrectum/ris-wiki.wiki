@@ -19,15 +19,15 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Men per unit | 12 | `█·········` 6% |
 | Attack | 15 | `███████···` 74% |
 | Charge bonus | 43 | `██████████` 99% |
-| Defence | 25 | `███·······` 28% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 7,230 dn | `██████████` 100% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

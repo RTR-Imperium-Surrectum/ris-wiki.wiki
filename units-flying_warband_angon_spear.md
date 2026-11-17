@@ -24,12 +24,12 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,270 dn | `██████····` 60% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,270 dn | `██████····` 59% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>

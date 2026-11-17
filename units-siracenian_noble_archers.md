@@ -17,9 +17,9 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 29 | `█████████·` 89% |
-| Defence | 30 | `████······` 42% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 29 | `█████████·` 88% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 14 | `████████··` 82% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
@@ -27,7 +27,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 3,080 dn | `█████████·` 87% |
-| Upkeep per turn | 1,180 dn | `██████████` 96% |
+| Upkeep per turn | 1,180 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 </div>

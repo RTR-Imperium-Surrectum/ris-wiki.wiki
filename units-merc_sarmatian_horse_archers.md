@@ -23,12 +23,12 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Upkeep per turn | 680 dn | `██████····` 62% |
+| Upkeep per turn | 680 dn | `██████····` 61% |
 
 </div>
 

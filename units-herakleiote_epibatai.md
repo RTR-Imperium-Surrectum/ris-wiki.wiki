@@ -39,17 +39,17 @@ The historical overview has illustrated how significant the epibatai were in saf
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 10 | `███·······` 31% |
-| Defence | 39 | `███████···` 70% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,130 dn | `██████····` 55% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 
 </div>

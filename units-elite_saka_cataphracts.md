@@ -17,16 +17,16 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 14 | `███████···` 67% |
-| Charge bonus | 37 | `██████████` 98% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 19 | `██████████` 98% |
+| Attack | 14 | `███████···` 68% |
+| Charge bonus | 42 | `██████████` 99% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 20 | `██████████` 99% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,250 dn | `██████████` 98% |
+| Recruitment cost | 5,710 dn | `██████████` 99% |
 | Upkeep per turn | 80 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 15 |
-| Charge bonus | 37 | 33 |
+| Charge bonus | 42 | 37 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -47,8 +47,8 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 40 | — |
-| Armour | 19 | — |
+| Total | 41 | — |
+| Armour | 20 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 
@@ -57,9 +57,9 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | armoured horse |
+| Mount | cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -5 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

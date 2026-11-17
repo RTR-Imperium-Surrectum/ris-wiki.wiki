@@ -52,7 +52,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 830 dn | `█·········` 2% |
+| Recruitment cost | 850 dn | `█·········` 2% |
 | Upkeep per turn | 290 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
 
@@ -62,7 +62,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 9 | 9 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |

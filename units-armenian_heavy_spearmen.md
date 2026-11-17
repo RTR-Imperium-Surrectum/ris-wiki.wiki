@@ -27,7 +27,7 @@ Armenian heavy spearmen are effective in most situations, and if deployed correc
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,440 dn | `███████···` 67% |
-| Upkeep per turn | 890 dn | `█████████·` 85% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>

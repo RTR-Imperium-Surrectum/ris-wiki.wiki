@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Syracusan Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/syracuse_reform.png)
+![Syracusan Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/syracuse_reform_2.png)
 
 </div>
 

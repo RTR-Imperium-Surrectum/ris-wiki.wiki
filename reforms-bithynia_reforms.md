@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Bithynian Reforms I](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_thracian.png)
+![Bithynian Reforms I](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bithynian_reform_1.png)
 
 </div>
 

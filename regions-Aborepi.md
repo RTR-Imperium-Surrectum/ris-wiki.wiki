@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Araba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Araba)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+**Its settlement is [Araba](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Araba)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **People:** [Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Cotton ×2, Papyrus, Spices
 

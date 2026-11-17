@@ -21,17 +21,17 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 13 | `██████····` 59% |
+| Attack | 12 | `█████·····` 47% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 46 | `█████████·` 91% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,460 dn | `███████···` 68% |
-| Upkeep per turn | 860 dn | `████████··` 83% |
+| Recruitment cost | 2,550 dn | `███████···` 72% |
+| Upkeep per turn | 890 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -40,7 +40,7 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | — |
+| Attack | 12 | — |
 | Charge bonus | 36 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |

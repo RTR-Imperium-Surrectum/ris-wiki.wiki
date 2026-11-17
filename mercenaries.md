@@ -13,11 +13,11 @@
 | [Aiolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aiolis) | 2 | 4 |
 | [Aitolia Akarnania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-aitolia_akarnania) | 5 | 7 |
 | [Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-albania) | 2 | 1 |
-| [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) | 1 | 13 |
+| [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) | 1 | 14 |
 | [Amaseia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-amaseia_merc_center) | 1 | 12 |
 | [Ambrakia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ambrakia_merc_center) | 1 | 9 |
 | [Ankyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ankyra_merc_center) | 1 | 4 |
-| [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) | 1 | 6 |
+| [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) | 1 | 7 |
 | [Arabia Eudaimon](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-arabia_eudaimon) | 15 | 1 |
 | [Argolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-argolis) | 1 | 3 |
 | [Arkadia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-arkadia) | 8 | 4 |
@@ -59,10 +59,10 @@
 | [Elis](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-elis_merc_center) | 1 | 2 |
 | [Epeiros](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-epeiros) | 9 | 5 |
 | [Ethiopia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-ethiopia) | 20 | 1 |
-| [Etruria Umbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-etruria_umbria) | 11 | 8 |
+| [Etruria Umbria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-etruria_umbria) | 11 | 7 |
 | [Euboia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-euboia) | 3 | 8 |
 | [Euxine Coast](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-euxine_coast) | 14 | 3 |
-| [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia) | 5 | 7 |
+| [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia) | 5 | 8 |
 | [Gerrha](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gerrha) | 13 | 2 |
 | [Gortyn](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gortyn_merc_center) | 1 | 4 |
 | [Gothic](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-gothic) | 10 | 3 |
@@ -113,7 +113,7 @@
 | [Palestine](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-palestine) | 10 | 1 |
 | [Pamphylia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pamphylia) | 3 | 7 |
 | [Pannonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pannonia) | 8 | 8 |
-| [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) | 1 | 9 |
+| [Pantikapaion](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) | 1 | 10 |
 | [Paphlagonia Interior](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_interior) | 3 | 4 |
 | [Paphlagonia Main](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-paphlagonia_main) | 5 | 6 |
 | [Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-pella_merc_center) | 1 | 14 |

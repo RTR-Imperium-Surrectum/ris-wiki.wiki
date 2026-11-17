@@ -22,11 +22,11 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 | Defence | 34 | `██████····` 56% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,650 dn | `███·······` 27% |
+| Recruitment cost | 1,650 dn | `███·······` 26% |
 | Upkeep per turn | 570 dn | `███·······` 32% |
 | Turns to recruit | 2 |  |
 

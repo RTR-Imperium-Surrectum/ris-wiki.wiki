@@ -37,13 +37,13 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 | Charge bonus | 14 | `█████·····` 51% |
 | Defence | 46 | `█████████·` 91% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 30 | `█████████·` 94% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,350 dn | `██████····` 63% |
-| Upkeep per turn | 860 dn | `████████··` 83% |
+| Upkeep per turn | 860 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 
 </div>

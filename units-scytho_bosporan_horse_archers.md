@@ -29,9 +29,9 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 26 | `███·······` 31% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 27 | `████████··` 83% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |

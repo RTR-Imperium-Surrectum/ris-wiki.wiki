@@ -30,16 +30,16 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 26 | `████████··` 82% |
+| Charge bonus | 32 | `█████████·` 92% |
 | Defence | 33 | `█████·····` 52% |
-|   · armour | 14 | `████████··` 82% |
-|   · defence skill | 19 | `████······` 43% |
+|   · armour | 15 | `█████████·` 89% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,940 dn | `█████·····` 47% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Recruitment cost | 2,040 dn | `█████·····` 51% |
+| Upkeep per turn | 820 dn | `████████··` 80% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 11 |
-| Charge bonus | 26 | 21 |
+| Charge bonus | 32 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -60,8 +60,8 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | Primary | Secondary |
 |---|---|---|
 | Total | 33 | — |
-| Armour | 14 | — |
-| Defence skill | 19 | — |
+| Armour | 15 | — |
+| Defence skill | 18 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -69,7 +69,8 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
+| Mount | half cataphract horse |
+| Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

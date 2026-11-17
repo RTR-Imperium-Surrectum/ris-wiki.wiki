@@ -31,13 +31,13 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,510 dn | `███████···` 71% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Recruitment cost | 2,510 dn | `███████···` 70% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 | Turns to recruit | 3 |  |
 
 </div>

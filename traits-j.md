@@ -140,10 +140,11 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria).
 
 <details>
-<summary>How it is gained: ending a turn in a settlement, on coming of age, when a brother is adopted, on enslaving a captured city</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement, on coming of age, when a brother is adopted</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | has [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) at level 2 or higher · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 10% | always |
 | when a brother is adopted | +1 | 2% | always |

@@ -33,12 +33,12 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | Charge bonus | 6 | `███·······` 25% |
 | Defence | 21 | `██········` 21% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 580 dn | `████······` 35% |
+| Upkeep per turn | 580 dn | `███·······` 34% |
 
 </div>
 

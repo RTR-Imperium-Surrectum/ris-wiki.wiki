@@ -4,7 +4,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry · **Men per unit:** 40
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -18,16 +18,16 @@ All who live fear them.
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 13 | `████······` 41% |
-| Defence | 35 | `██████····` 58% |
-|   · armour | 10 | `█████·····` 54% |
+| Charge bonus | 14 | `█████·····` 51% |
+| Defence | 37 | `███████···` 66% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,820 dn | `████████··` 80% |
-| Upkeep per turn | 690 dn | `██████····` 64% |
+| Recruitment cost | 2,910 dn | `████████··` 82% |
+| Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
 
 </div>
@@ -37,7 +37,7 @@ All who live fear them.
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 16 | 11 |
-| Charge bonus | 13 | 13 |
+| Charge bonus | 14 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
@@ -49,8 +49,8 @@ All who live fear them.
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 10 | — |
+| Total | 37 | — |
+| Armour | 12 | — |
 | Defence skill | 21 | — |
 | Shield | 4 | — |
 
@@ -69,8 +69,8 @@ All who live fear them.
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.08 |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.26 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

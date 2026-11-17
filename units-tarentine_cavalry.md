@@ -29,7 +29,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,940 dn | `█████·····` 47% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Pedeme](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedeme)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Ethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
+The settlement of the region of **[Pedeme](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pedeme)**, held at the campaign start by [Kush](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-kush) ([Aethiopian](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,100 · **Buildings:** 7
 
@@ -38,8 +38,8 @@ _Nothing can be raised here at the campaign start._
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,580 | 580 |
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 820 | 300 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_axemen.png" alt="" width="41" height="56"> | [**Kushite Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,640 | 600 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_javelinmen.png" alt="" width="41" height="56"> | [**Kushite Javelinmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_javelinmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 840 | 310 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,330 | 540 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,490 | 540 |
 

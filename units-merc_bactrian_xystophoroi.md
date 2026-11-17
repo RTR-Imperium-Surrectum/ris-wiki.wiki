@@ -28,10 +28,10 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 29 | `█████████·` 89% |
+| Charge bonus | 29 | `█████████·` 88% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 13 | `████████··` 77% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |

@@ -35,13 +35,14 @@ The settlement of the region of **[Venedia](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 _Nothing can be raised here at the campaign start._
 
-**1 more unit once the building is up**, greyed out, with what each needs.
+**2 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,530 | 530 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_warlord.png" alt="" width="41" height="56"> | [**Venedic Warlord**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_warlord) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 6,150 | 290 |
 
 </div>
 

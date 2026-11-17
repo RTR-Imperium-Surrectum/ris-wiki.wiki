@@ -35,16 +35,16 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 5 | `██········` 22% |
 | Defence | 13 | `█·········` 5% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,890 dn | `█████·····` 45% |
+| Recruitment cost | 1,890 dn | `████······` 44% |
 | Upkeep per turn | 690 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 

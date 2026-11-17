@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military Innovations from the Frontiers](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_w_hellenistic.png)
+![Military Innovations from the Frontiers](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_2.png)
 
 </div>
 

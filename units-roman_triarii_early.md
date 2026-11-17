@@ -32,11 +32,11 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 18 | `███████···` 67% |
+| Charge bonus | 18 | `███████···` 66% |
 | Defence | 46 | `█████████·` 91% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 31 | `██████████` 95% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
@@ -97,14 +97,25 @@ A core roster unit for 4 factions, each able to raise it anywhere they hold the 
 
 [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable)
 
+Any faction holding one of the provinces below can field it.
+
 <details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
+<summary>Exactly what a settlement must have, route by route (3)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
 | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · not [Polybian Reform](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-polybian_reforms) |
+| Every faction except [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Roman area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#roman) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
+
+### Areas of recruitment
+
+![Where Triarii (Early) can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-de5429d6f4fa.webp)
+
+| Zone | Provinces |
+|---|---:|
+| [Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#roman) | 1 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

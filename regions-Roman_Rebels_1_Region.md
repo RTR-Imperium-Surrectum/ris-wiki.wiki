@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Roman Rebels 1 Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Roman Rebels 1 Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100%
 

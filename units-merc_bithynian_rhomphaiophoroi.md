@@ -26,17 +26,17 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 23 | `████████··` 76% |
-| Defence | 26 | `███·······` 31% |
+| Charge bonus | 23 | `████████··` 75% |
+| Defence | 25 | `███·······` 29% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 17 | `███·······` 33% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,500 dn | `███████···` 71% |
-| Upkeep per turn | 610 dn | `████······` 43% |
-| Turns to recruit | 3 |  |
+| Recruitment cost | 2,600 dn | `███████···` 73% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
+| Turns to recruit | 2 |  |
 
 </div>
 
@@ -57,9 +57,9 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
+| Total | 25 | — |
 | Armour | 4 | — |
-| Defence skill | 17 | — |
+| Defence skill | 16 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain

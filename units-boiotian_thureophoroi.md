@@ -21,8 +21,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 | Charge bonus | 9 | `███·······` 28% |
 | Defence | 42 | `████████··` 83% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 27 | `████████··` 84% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 27 | `█████████·` 85% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |

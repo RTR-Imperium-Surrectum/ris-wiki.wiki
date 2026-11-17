@@ -19,16 +19,16 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 34 | `██████████` 96% |
-| Defence | 30 | `████······` 42% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 36 | `██████████` 97% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 17 | `██████████` 97% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,360 dn | `██████████` 98% |
+| Upkeep per turn | 1,370 dn | `██████████` 98% |
 
 </div>
 
@@ -37,7 +37,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 10 |
-| Charge bonus | 34 | 34 |
+| Charge bonus | 36 | 36 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -58,9 +58,9 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
+| Mount | half cataphract horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
-| Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 

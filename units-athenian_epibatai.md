@@ -22,13 +22,13 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 | Defence | 34 | `██████····` 56% |
 |   · armour | 9 | `█████·····` 50% |
 |   · defence skill | 20 | `█████·····` 47% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,740 dn | `███·······` 34% |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
-| Turns to recruit | 3 |  |
+| Recruitment cost | 1,740 dn | `███·······` 33% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
+| Turns to recruit | 2 |  |
 
 </div>
 

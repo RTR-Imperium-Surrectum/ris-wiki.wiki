@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Grumentum](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Grumentum)**, held at the campaign start by [Lucanians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lucanians) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Grapes ×2, Gemstones, Pitch, Bitumen & Tars, Pottery
 

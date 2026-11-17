@@ -28,7 +28,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Upkeep per turn | 780 dn | `████████··` 75% |
 
 </div>
 

@@ -20,16 +20,16 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 26 | `████████··` 82% |
-| Defence | 42 | `████████··` 83% |
-|   · armour | 13 | `████████··` 77% |
+| Charge bonus | 25 | `████████··` 79% |
+| Defence | 43 | `████████··` 84% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,900 dn | `████████··` 82% |
-| Upkeep per turn | 1,110 dn | `█████████·` 94% |
+| Recruitment cost | 2,920 dn | `████████··` 82% |
+| Upkeep per turn | 1,120 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -39,7 +39,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 17 | 17 |
-| Charge bonus | 26 | 26 |
+| Charge bonus | 25 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | pilum_imperial | — |
@@ -51,8 +51,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 42 | — |
-| Armour | 13 | — |
+| Total | 43 | — |
+| Armour | 14 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
 
@@ -63,7 +63,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Hit points | 1 |
 | Mount | generals horse |
 | Modifier against mounts | horse +5 · chariot +5 · camel +5 |
-| Ground: scrub / sand / forest / snow | 0 / -2 / -5 / -2 |
+| Ground: scrub / sand / forest / snow | 0 / -2 / -4 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 

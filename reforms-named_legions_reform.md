@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Named Legions are now available](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![Named Legions are now available](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/named_legions_reform.png)
 
 </div>
 
@@ -22,7 +22,7 @@ Comes after: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-i
 
 ## What it unlocks
 
-**42 units can be recruited once it fires:**
+**43 units can be recruited once it fires:**
 
 | Unit | Who can raise it |
 |---|---|
@@ -45,6 +45,7 @@ Comes after: [The Italic Revolt](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-i
 | [Legio V 1st Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_early_first) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legio V Alaudae](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_alaudae_early) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legio V Alaudae 1st Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_alaudae_early_first) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
+| [Legio Vernacula](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-vernacular_cohort) | [Free Peoples](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legio VI Ferrata](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_vi_ferrata_early) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legio VI Ferrata 1st Cohort](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_vi_ferrata_early_first) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |
 | [Legio VII Paterna Macedonica](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early) | [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) |

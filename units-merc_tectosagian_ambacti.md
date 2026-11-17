@@ -16,17 +16,15 @@
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
-| Charge bonus | 28 | `█████████·` 88% |
+| Charge bonus | 28 | `█████████·` 86% |
 | Defence | 43 | `████████··` 84% |
 |   · armour | 13 | `████████··` 77% |
 |   · defence skill | 25 | `████████··` 75% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 3,420 dn | `█████████·` 89% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
-| Turns to recruit | 4 |  |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 
 </div>
 
@@ -80,34 +78,22 @@
 
 ## Where to hire it
 
-**No mercenary pool on the campaign map offers this unit**, so it cannot be hired. It can only be recruited from a building, as below.
+Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
+offered by **3 pools** covering **7 regions**, at **5,480–6,151 dn** to hire and **3–4 experience**.
 
-## Who can recruit it
+**Mercenary pools:** [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Antioch](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Galatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/mercenaries-galatia)
 
-A core roster unit for one faction, which can raise it anywhere it holds the right building:
+![Where Mercenary Galatians can be hired](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f61f5ab7e200.webp)
 
-[Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians)
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
-A further 5 factions can raise it in the provinces below.
+Some pools additionally restrict it to [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable).
 
 <details>
-<summary>Exactly what a settlement must have, route by route (4)</summary>
+<summary>The 7 regions where this unit appears in a mercenary pool</summary>
 
-| For | Building | Also requires |
-|---|---|---|
-| [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Galatian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Galatian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) |
-| [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-| [Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+[Anatolike Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Gynaikopolites Nomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Nea Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nea_Tektosagia) · [Syria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Syria) · [Tektosagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trokmia)
 
 </details>
-
-### Areas of recruitment
-
-![Where Mercenary Galatians can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
-
-| Zone | Provinces |
-|---|---:|
-| [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

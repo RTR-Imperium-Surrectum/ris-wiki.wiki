@@ -35,13 +35,13 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 42 | `████████··` 83% |
 |   · armour | 7 | `████······` 42% |
-|   · defence skill | 30 | `█████████·` 93% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 30 | `█████████·` 94% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,150 dn | `██████····` 56% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,150 dn | `██████····` 55% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>

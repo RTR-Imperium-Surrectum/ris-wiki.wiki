@@ -40,7 +40,7 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 390 dn | `█·········` 14% |
+| Upkeep per turn | 390 dn | `█·········` 13% |
 
 </div>
 

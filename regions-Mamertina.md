@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana)**, held at the campaign start by [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Messana](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Messana)**, held at the campaign start by [Mamertines](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mamertines) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Ionian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-ionian) 70%, [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Grapes ×3, Timber ×2
 

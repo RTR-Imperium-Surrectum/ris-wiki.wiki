@@ -243,7 +243,7 @@ Retinue whose arrival is tied to this trait: [Comedian](/RTR-Imperium-Surrectum/
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Arena (Leisure) or better |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Odeon (Leisure) or better |
 | ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Tavern (Leisure) or better |
-| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | does not belong to Free Peoples · over 90% of his movement left · does not have [Firm Personal Morality](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#firm-personal-morality) · has less than level 2 of [Determined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#determined) · has less than level 2 of [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) · 5% chance |
 | on coming of age | +1 | 1% | always |
 | on coming of age | +1 | 4% | of Greek culture |
 | when a brother is adopted | +1 | 1% | always |
@@ -493,8 +493,8 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 1 · the settlement has Small School (Civic) |
 | ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Silk Trader (Urban) or better · the settlement has Small School (Civic) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Mines (Industry) or better |
-| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Huge Grain Import Network (Food trade) |
-| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Large Grain Imports (Food trade) |
+| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Huge Grain Import Network (Grain trade) |
+| ending a turn in a settlement | +1 | 5% | does not belong to Free Peoples · has [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 2 · the settlement has Large Grain Imports (Grain trade) |
 
 </details>
 

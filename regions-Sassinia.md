@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina)**, held at the campaign start by [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
+**Its settlement is [Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Sarsina)**, held at the campaign start by [Sarsinates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sarsinates) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Timber ×2, Perfumes & Medicinal Herbs
 

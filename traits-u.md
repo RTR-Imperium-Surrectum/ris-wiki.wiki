@@ -538,11 +538,22 @@ Appears on family members (generals, governors, leaders) · pulls against [Effec
 
 ### Unforgiving
 
-Appears on family members (generals, governors, leaders).
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor).
 
-**Effects:** +1 Law, -1 Influence, +1 Combat vs Free Peoples
+| Level | At points | Effects |
+|---|---:|---|
+| **Unforgiving** | 1 | +1 Law, +1 Combat vs Free Peoples |
+| **Merciless to Captured Enemies** · epithet _the Merciless_ | 2 | +2 Law, -1 Influence, +2 Combat vs Free Peoples |
 
-> This general shows no leniency to captives or defeated foes. To him, enemy soldiers who yield have surrendered their right to live. Leniency only invites future insurrection, and captives should be put to the sword without hesitation.
+<details>
+<summary>What the game says at each level</summary>
+
+**Unforgiving**: This general shows no leniency to captives or defeated foes. To him, enemy soldiers who yield have surrendered their right to live. Leniency only invites future insurrection, and captives should be put to the sword without hesitation.
+
+**Merciless to Captured Enemies**: Where this general marches, crows follow. He leaves no survivors to hold grudges against him or rally future rebellions, ruling through sheer terror. His peers find his brutality distasteful, yet none dare incite unrest under his watch.
+
+
+</details>
 
 _Granted by events, at birth or by inheritance._
 

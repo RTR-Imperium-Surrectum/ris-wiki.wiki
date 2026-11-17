@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Petelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Petelia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Petelia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Petelia)**, held at the campaign start by [Bruttians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bruttians) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Timber ×2, Livestock, Olives
 

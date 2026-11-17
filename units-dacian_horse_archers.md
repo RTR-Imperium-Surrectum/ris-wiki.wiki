@@ -18,16 +18,16 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 19 | `██········` 17% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 15 | `██········` 23% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,000 dn | `█████·····` 50% |
-| Upkeep per turn | 770 dn | `████████··` 75% |
+| Upkeep per turn | 770 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
 
 </div>

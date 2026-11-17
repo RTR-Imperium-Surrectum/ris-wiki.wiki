@@ -19,7 +19,7 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 2 | `█·········` 9% |
 | Defence | 11 | `█·········` 2% |
 |   · armour | 1 | `█·········` 0% |

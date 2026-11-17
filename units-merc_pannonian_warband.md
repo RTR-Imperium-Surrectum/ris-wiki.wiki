@@ -31,16 +31,16 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 12 | `█████·····` 49% |
+| Attack | 11 | `███·······` 34% |
 | Charge bonus | 5 | `██········` 22% |
-| Defence | 18 | `██········` 15% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 380 dn | `█·········` 12% |
+| Upkeep per turn | 390 dn | `█·········` 13% |
 
 </div>
 
@@ -48,22 +48,22 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 4 |
+| Attack | 11 | 4 |
 | Charge bonus | 5 | 5 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
 | Projectile | javelin | — |
-| Range | 50 | — |
-| Ammunition | 6 | — |
+| Range | 60 | — |
+| Ammunition | 7 | — |
 | Properties | Thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
+| Total | 17 | — |
 | Armour | 1 | — |
-| Defence skill | 13 | — |
+| Defence skill | 12 | — |
 | Shield | 4 | — |
 
 ### Condition and terrain

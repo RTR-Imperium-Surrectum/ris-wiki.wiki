@@ -37,14 +37,14 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 11 | `███·······` 34% |
-| Defence | 29 | `████······` 39% |
+| Defence | 27 | `████······` 35% |
 |   · armour | 10 | `█████·····` 54% |
-|   · defence skill | 19 | `████······` 43% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 
 </div>
 
@@ -65,9 +65,9 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
+| Total | 27 | — |
 | Armour | 10 | — |
-| Defence skill | 19 | — |
+| Defence skill | 17 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain

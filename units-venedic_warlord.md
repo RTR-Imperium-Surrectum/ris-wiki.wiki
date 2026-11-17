@@ -18,11 +18,11 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 23 | `████████··` 76% |
+| Charge bonus | 23 | `████████··` 75% |
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 36 | `██████████` 99% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
@@ -79,6 +79,18 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 
 ## Who can recruit it
 
-This unit cannot be recruited from any building.
+A core roster unit for one faction, which can raise it anywhere it holds the right building:
+
+[Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae)
+
+<details>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
+
+| For | Building | Also requires |
+|---|---|---|
+| [Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [Venedae](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-venedae) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

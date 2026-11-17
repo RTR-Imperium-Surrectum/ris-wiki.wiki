@@ -31,13 +31,13 @@ Kestrosphendones appear on the copper coins of the Thessalian League around this
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 13 | `█·········` 13% |
+|   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 26% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,570 dn | `██········` 22% |
-| Upkeep per turn | 630 dn | `█████·····` 48% |
+| Recruitment cost | 1,570 dn | `██········` 21% |
+| Upkeep per turn | 630 dn | `█████·····` 46% |
 | Turns to recruit | 3 |  |
 
 </div>

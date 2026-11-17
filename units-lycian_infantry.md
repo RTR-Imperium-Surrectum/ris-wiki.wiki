@@ -34,12 +34,12 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 | Defence | 36 | `██████····` 62% |
 |   · armour | 7 | `████······` 42% |
 |   · defence skill | 24 | `███████···` 69% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,670 dn | `███·······` 29% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -20,15 +20,15 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `███·······` 34% |
-| Charge bonus | 25 | `████████··` 80% |
+| Charge bonus | 25 | `████████··` 79% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,830 dn | `████████··` 81% |
+| Recruitment cost | 2,830 dn | `████████··` 80% |
 | Upkeep per turn | 1,140 dn | `██████████` 95% |
 | Turns to recruit | 3 |  |
 

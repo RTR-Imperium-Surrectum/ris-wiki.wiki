@@ -40,8 +40,8 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,440 dn | `█·········` 14% |
-| Upkeep per turn | 500 dn | `██········` 20% |
+| Recruitment cost | 1,470 dn | `██········` 15% |
+| Upkeep per turn | 510 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -50,7 +50,7 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 10 | 4 |
+| Attack | 10 | 3 |
 | Charge bonus | 9 | 9 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |

@@ -31,14 +31,14 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 15 | `█·········` 8% |
+| Defence | 13 | `█·········` 5% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 10 | `█·········` 5% |
+|   · defence skill | 8 | `█·········` 2% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 380 dn | `█·········` 12% |
+| Upkeep per turn | 390 dn | `█·········` 13% |
 
 </div>
 
@@ -59,9 +59,9 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 15 | — |
+| Total | 13 | — |
 | Armour | 2 | — |
-| Defence skill | 10 | — |
+| Defence skill | 8 | — |
 | Shield | 3 | — |
 
 ### Condition and terrain

@@ -21,7 +21,7 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 9 | `█·········` 13% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 8 | `█·········` 0% |
 |   · armour | 1 | `█·········` 0% |

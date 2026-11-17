@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_cavalry_info.png" alt="Mercenary Pisidian Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_cavalry.png" alt="Mercenary Pisidian Cavalry unit card" width="164" height="224" align="right">
+
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
@@ -18,16 +20,16 @@ Pisidian Cavalry.
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 28 | `█████████·` 88% |
+| Charge bonus | 28 | `█████████·` 86% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 14 | `████████··` 82% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,920 dn | `████████··` 83% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,920 dn | `████████··` 82% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>

@@ -26,7 +26,7 @@ Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin le
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,820 dn | `████████··` 80% |
+| Recruitment cost | 2,820 dn | `████████··` 79% |
 | Upkeep per turn | 1,030 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
 

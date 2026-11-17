@@ -21,7 +21,7 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | Charge bonus | 4 | `██········` 17% |
 | Defence | 14 | `█·········` 6% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 12 | `█·········` 9% |
+|   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |

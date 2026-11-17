@@ -36,15 +36,15 @@ Until this period, Gortynian cavalry fought in the form seen here. Being situate
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `███████···` 74% |
-| Charge bonus | 24 | `████████··` 78% |
-| Defence | 31 | `████······` 44% |
+| Charge bonus | 24 | `████████··` 77% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 11 | `██████····` 64% |
-|   · defence skill | 15 | `██········` 23% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,740 dn | `███·······` 34% |
+| Recruitment cost | 1,740 dn | `███·······` 33% |
 | Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
 

@@ -25,16 +25,16 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 87% |
-| Attack | 7 | `█·········` 6% |
+| Attack | 9 | `█·········` 12% |
 | Charge bonus | 7 | `███·······` 26% |
 | Defence | 22 | `██········` 23% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 17 | `███·······` 33% |
+|   · defence skill | 17 | `███·······` 34% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,520 dn | `██········` 18% |
+| Recruitment cost | 1,520 dn | `██········` 17% |
 | Upkeep per turn | 560 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
 
@@ -44,13 +44,13 @@ Though it is only a relatively short passage in the source, it shows how dangero
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 7 | 5 |
+| Attack | 9 | 5 |
 | Charge bonus | 7 | 7 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | blunt |
 | Projectile | javelin | — |
-| Range | 60 | — |
-| Ammunition | 5 | — |
+| Range | 50 | — |
+| Ammunition | 4 | — |
 | Properties | Used just before charging into combat · thrown | — |
 
 ### Defence

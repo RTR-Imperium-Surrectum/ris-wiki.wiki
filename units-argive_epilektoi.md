@@ -38,8 +38,8 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,150 dn | `██████····` 56% |
-| Upkeep per turn | 790 dn | `████████··` 77% |
+| Recruitment cost | 2,150 dn | `██████····` 55% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -95,10 +95,10 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos)
 
-A further 1 faction can raise it in the provinces below.
+Any faction holding one of the provinces below can field it.
 
 <details>
-<summary>Exactly what a settlement must have, route by route (4)</summary>
+<summary>Exactly what a settlement must have, route by route (5)</summary>
 
 | For | Building | Also requires |
 |---|---|---|
@@ -106,6 +106,7 @@ A further 1 faction can raise it in the provinces below.
 | [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Argive area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#argive) · [Tier 2 Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [The Decree of Aratos](/RTR-Imperium-Surrectum/ris-wiki/wiki/reforms-achaea_reforms_1) · [Argive area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#argive) |
+| Every faction except [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea), [Argos](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-argos) (area-of-recruitment unit) | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Argive area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#argive) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

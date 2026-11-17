@@ -27,10 +27,10 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 32 | `█████████·` 93% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `█████████·` 89% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 33 | `█████████·` 94% |
+| Defence | 35 | `██████····` 59% |
+|   · armour | 14 | `████████··` 82% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 91% |
@@ -49,7 +49,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 13 | 14 |
-| Charge bonus | 32 | 23 |
+| Charge bonus | 33 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -57,8 +57,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 15 | — |
+| Total | 35 | — |
+| Armour | 14 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 

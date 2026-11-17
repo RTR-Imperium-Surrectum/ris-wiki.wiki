@@ -35,15 +35,15 @@ AThe guard unit of such a busy king would have been very important, probably sav
 | Men per unit | 40 | `███·······` 30% |
 | Attack | 17 | `█████████·` 87% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 30 | `████······` 42% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 12 | `███████···` 70% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,120 dn | `██████····` 55% |
-| Upkeep per turn | 780 dn | `████████··` 76% |
+| Recruitment cost | 2,160 dn | `██████····` 56% |
+| Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 
 </div>

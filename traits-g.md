@@ -205,7 +205,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-d#disgraced) · at most **3** characters may hold it · never on 17 of the cultures.
 
-**Effects:** +1 Command, +2 Influence, +10 Bribe Resistance, +4 Personal Security, +10 Training Units
+**Effects:** +1 Command, +2 Influence, +10 Bribe Resistance, +4 Personal Security, +10 Training Units, +1 Loyalty
 
 > This man has been elected as one of the main Generals of Carthage by the army and then confirmed by the Citizens' Assembly. He will serve as General until until he is dismissed due to peace or his own incompetence. While holding this office he has a lot of autonomy in his decisions allowing for swift and decisive action.
 
@@ -257,7 +257,7 @@ Appears on family members (generals, governors, leaders).
 
 Appears on family members (generals, governors, leaders).
 
-**Effects:** +1 Troop Morale, +1 Command
+**Effects:** +1 Troop Morale
 
 > This general has made a very generous donative to the officers who distributed the money among the troops. Now the army is happy with the state of affairs and hopefully won't complain for a long time!
 
@@ -444,7 +444,7 @@ _Granted by events, at birth or by inheritance._
 
 Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Opposes Gisqon Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Magonnid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-h#hannonid-favour).
 
-**Effects:** -1 Unrest, +1 Influence
+**Effects:** +1 Loyalty, +1 Influence
 
 > What could be defined as the underdog of the political power in Carthage, has managed to assert its power and influence among the Carthaginian senate and this man, as one of the key members of this political group, profits immensely from this reality, enjoying a great amount of stability and opportunities for his career development that his rivals will not have.
 
@@ -641,13 +641,25 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 </details>
 
 <details>
-<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for adoption | +1 | 5% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| when offered for marriage | +1 | 25% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for marriage | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +1 | 15% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| when offered for adoption | +1 | 25% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
 | when offered for adoption as a man of the hour | +1 | 10% | has less than level 5 of [Rebellious](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
-| on coming of age | +1 | 50% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
+| when offered for adoption as a man of the hour | +1 | 25% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +2 | 10% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +3 | 5% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| when offered for adoption as a man of the hour | +4 | 3% | does not have [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) · does not have [Plain](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#plain) |
+| on coming of age | +1 | 100% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
 | on coming of age | +1 | 25% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
 | on coming of age | +1 | 100% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
 | on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |
@@ -656,8 +668,8 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
 | on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
 | on coming of age | +1 | 45% | his father has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 3 or higher |
-| on coming of age | +1 | 10% | hidden conditions only |
-| on coming of age | +2 | 5% | hidden conditions only |
+| on coming of age | +1 | 15% | hidden conditions only |
+| on coming of age | +2 | 10% | hidden conditions only |
 | on coming of age | +1 | 1% | hidden conditions only |
 | on coming of age | +1 | 60% | has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) |
 | on coming of age | +1 | 60% | has [Good Looking](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#good-looking) at level 2 or higher |

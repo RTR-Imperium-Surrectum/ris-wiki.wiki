@@ -4,7 +4,7 @@
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Grain Imports (Food trade) → Large Grain Imports (Food trade) → Grain Import Network (Food trade) → Huge Grain Import Network (Food trade)**
+**Grain Imports (Grain trade) → Large Grain Imports (Grain trade) → Grain Import Network (Grain trade) → Huge Grain Import Network (Grain trade)**
 
 
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 7,500 | 1 | city | Huge Grain Import Network (Food trade) | Small Granary (Food trade) |
-|  | Huge Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Grain trade) | 2,500 | 1 | town | Large Grain Imports (Grain trade) | Small Granary (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Grain trade) | 5,000 | 1 | large town | Grain Import Network (Grain trade) | Small Granary (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Grain trade) | 7,500 | 1 | city | Huge Grain Import Network (Grain trade) | Small Granary (Grain trade) |
+|  | Huge Grain Import Network (Grain trade) | 10,000 | 1 | large city | — | Small Granary (Grain trade) |
 
 Costs in denarii, build time in turns.
 
-## Grain Imports (Food trade)
+## Grain Imports (Grain trade)
 
-![Grain Imports (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain.png)
+![Grain Imports (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain.png)
 
 **Grain imports boost population growth, though the extra mouths don’t do trade any favors.**
 
@@ -38,7 +38,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 | Cost | 2,500 denarii |
 | Build time | 1 turn |
 | Minimum settlement | town |
-| Upgrades to | Large Grain Imports (Food trade) |
+| Upgrades to | Large Grain Imports (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -56,11 +56,11 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 - -1 trade income
 - Consumes 1 grain surplus point from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Large Grain Imports (Food trade)
+## Large Grain Imports (Grain trade)
 
-![Large Grain Imports (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_1.png)
+![Large Grain Imports (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_1.png)
 
 **An expanded grain network increases population growth further, but at the expense of trade income.**
 
@@ -77,7 +77,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 | Cost | 5,000 denarii |
 | Build time | 1 turn |
 | Minimum settlement | large town |
-| Upgrades to | Grain Import Network (Food trade) |
+| Upgrades to | Grain Import Network (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -95,11 +95,11 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 - -2 trade income
 - Consumes 2 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Grain Import Network (Food trade)
+## Grain Import Network (Grain trade)
 
-![Grain Import Network (Food trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_2.png)
+![Grain Import Network (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain_2.png)
 
 **Vast grain imports increase the population growth, but trade suffers as food imports dominate resources.**
 
@@ -114,7 +114,7 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 | Cost | 7,500 denarii |
 | Build time | 1 turn |
 | Minimum settlement | city |
-| Upgrades to | Huge Grain Import Network (Food trade) |
+| Upgrades to | Huge Grain Import Network (Grain trade) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -132,9 +132,9 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 - -3 trade income
 - Consumes 3 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
-## Huge Grain Import Network (Food trade)
+## Huge Grain Import Network (Grain trade)
 
 **Grain imports increase growth and happiness at the cost of considerable lost income.**
 
@@ -162,7 +162,7 @@ As Rome grows the great numbers of the urban poor threaten to become a tool that
 - -4 trade income
 - Consumes 4 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Grain trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Traits and retinue
 
@@ -170,17 +170,17 @@ As Rome grows the great numbers of the urban poor threaten to become a tool that
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Large Grain Imports (Food trade) | +1 | 5% |
-| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Huge Grain Import Network (Food trade) | +1 | 5% |
-| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Imports (Food trade) | +1 | 60% |
-| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Grain Import Network (Food trade) | +2 | 60% |
+| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Large Grain Imports (Grain trade) | +1 | 5% |
+| [Negotiatores - Local Lender](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Huge Grain Import Network (Grain trade) | +1 | 5% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Imports (Grain trade) | +1 | 60% |
+| [Popularis Sympathiser](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Grain Import Network (Grain trade) | +2 | 60% |
 
 ### Retinue
 
 | Member | Building |Chance |
 |---|---|---:|
-| [Grain Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-merchant) | Large Grain Imports (Food trade) or above | 1–2% |
-| [Grain Speculator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-speculator) | Large Grain Imports (Food trade) or above | 1% |
-| [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Large Grain Imports (Food trade) or above | 1% |
+| [Grain Merchant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-merchant) | Large Grain Imports (Grain trade) or above | 1–2% |
+| [Grain Speculator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grain-speculator) | Large Grain Imports (Grain trade) or above | 1% |
+| [Ptolemaic Farming Advisor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Large Grain Imports (Grain trade) or above | 1% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

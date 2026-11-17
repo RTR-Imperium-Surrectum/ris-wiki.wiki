@@ -29,13 +29,13 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 45 | `█████████·` 88% |
 |   · armour | 12 | `███████···` 70% |
-|   · defence skill | 28 | `█████████·` 86% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 28 | `█████████·` 87% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 2,340 dn | `██████····` 63% |
-| Upkeep per turn | 860 dn | `████████··` 83% |
+| Upkeep per turn | 860 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 
 </div>

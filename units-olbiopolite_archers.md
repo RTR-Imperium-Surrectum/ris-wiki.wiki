@@ -32,12 +32,12 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | Defence | 22 | `██········` 23% |
 |   · armour | 3 | `██········` 21% |
 |   · defence skill | 14 | `██········` 17% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,660 dn | `███·······` 28% |
-| Upkeep per turn | 610 dn | `████······` 43% |
+| Upkeep per turn | 610 dn | `████······` 42% |
 | Turns to recruit | 3 |  |
 
 </div>

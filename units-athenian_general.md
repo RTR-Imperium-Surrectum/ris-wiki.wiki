@@ -17,8 +17,8 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 13 | `██████····` 59% |
-| Charge bonus | 32 | `█████████·` 93% |
+| Attack | 13 | `██████····` 58% |
+| Charge bonus | 32 | `█████████·` 92% |
 | Defence | 34 | `██████····` 56% |
 |   · armour | 13 | `████████··` 77% |
 |   · defence skill | 21 | `█████·····` 54% |
@@ -26,7 +26,7 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | Morale | 16 | `██████████` 98% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,690 dn | `██████████` 96% |
+| Recruitment cost | 4,690 dn | `██████████` 95% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 

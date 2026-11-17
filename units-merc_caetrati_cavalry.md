@@ -20,10 +20,10 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 25 | `████████··` 80% |
+| Charge bonus | 25 | `████████··` 79% |
 | Defence | 24 | `███·······` 26% |
 |   · armour | 5 | `████······` 35% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Normal | |

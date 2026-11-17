@@ -10,7 +10,7 @@
 
 ## Description
 
-Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs for offense, and boar talismans for defense. Despite their humble armaments, the Aestii must have fielded a formidable force: For the priceless amber, glaesum, washing up on Aestii shores, was coveted by all, and yet, the Aestii remained independent.
+Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs for offense, and boar talismans for defence. Despite their humble armaments, the Aestii must have fielded a formidable force: For the priceless amber, glaesum, washing up on Aestii shores, was coveted by all, and yet, the Aestii remained independent.
 
 ## Stats
 
@@ -21,14 +21,14 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 | Men per unit | 60 | `█████████·` 87% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 17% |
-| Defence | 31 | `████······` 44% |
+| Defence | 31 | `█████·····` 45% |
 |   · armour | 3 | `██········` 21% |
-|   · defence skill | 23 | `███████···` 65% |
-|   · shield | 5 | `██████····` 57% |
+|   · defence skill | 23 | `███████···` 66% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 7 | `█·········` 10% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Upkeep per turn | 530 dn | `██········` 24% |
+| Upkeep per turn | 530 dn | `██········` 23% |
 
 </div>
 

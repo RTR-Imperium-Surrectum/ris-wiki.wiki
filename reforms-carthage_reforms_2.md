@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Barcid Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_carthaginian.png)
+![Barcid Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/carthage_reform_2.png)
 
 </div>
 

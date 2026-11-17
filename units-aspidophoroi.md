@@ -34,11 +34,11 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 16 | `████████··` 80% |
-| Charge bonus | 24 | `████████··` 78% |
+| Charge bonus | 24 | `████████··` 77% |
 | Defence | 32 | `█████·····` 49% |
 |   · armour | 11 | `██████····` 64% |
 |   · defence skill | 16 | `███·······` 28% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |

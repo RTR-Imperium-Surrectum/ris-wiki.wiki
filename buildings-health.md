@@ -113,7 +113,7 @@ Public baths are often among the most magnificent of public buildings, and inclu
 
 **What it does**
 
-- taxable income -8 to -4, depending on how many settlements your empire holds
+- taxable income -9 to -5, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
@@ -153,7 +153,7 @@ The aqueduct supplies fresh, clean water to the city throughout the year. Apart 
 
 **What it does**
 
-- taxable income -10 to -6, depending on how many settlements your empire holds
+- taxable income -11 to -7, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
@@ -192,7 +192,7 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 
 **What it does**
 
-- taxable income -8 to -4, depending on how many settlements your empire holds
+- taxable income -11 to -7, depending on how many settlements your empire holds
 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>

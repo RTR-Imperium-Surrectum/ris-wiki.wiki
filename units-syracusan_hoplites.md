@@ -23,17 +23,17 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 30% |
-| Attack | 14 | `███████···` 67% |
+| Attack | 14 | `███████···` 68% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 10 | `█████·····` 54% |
 |   · defence skill | 26 | `████████··` 79% |
-|   · shield | 5 | `██████····` 57% |
+|   · shield | 5 | `██████····` 56% |
 | Morale | 10 | `███·······` 29% |
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 1,680 dn | `███·······` 30% |
-| Upkeep per turn | 620 dn | `█████·····` 46% |
+| Upkeep per turn | 620 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
 
 </div>

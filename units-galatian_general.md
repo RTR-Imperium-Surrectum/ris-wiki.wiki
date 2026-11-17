@@ -17,8 +17,8 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
-| Attack | 12 | `█████·····` 49% |
-| Charge bonus | 30 | `█████████·` 91% |
+| Attack | 12 | `█████·····` 47% |
+| Charge bonus | 31 | `█████████·` 90% |
 | Defence | 44 | `█████████·` 86% |
 |   · armour | 15 | `█████████·` 89% |
 |   · defence skill | 25 | `████████··` 75% |
@@ -26,7 +26,7 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,660 dn | `██████████` 95% |
+| Recruitment cost | 4,720 dn | `██████████` 96% |
 | Upkeep per turn | 70 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
@@ -39,7 +39,7 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 15 |
-| Charge bonus | 30 | 23 |
+| Charge bonus | 31 | 24 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 

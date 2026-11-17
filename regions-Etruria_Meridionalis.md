@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Cosa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cosa)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Roman](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
+**Its settlement is [Cosa](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Cosa)**, held at the campaign start by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) ([Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Fish ×3, Iron ×2, Grapes ×2, Olives, Silver
 

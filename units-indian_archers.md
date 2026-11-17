@@ -22,8 +22,8 @@
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,010 dn | `█·········` 4% |
-| Upkeep per turn | 370 dn | `█·········` 12% |
+| Recruitment cost | 1,020 dn | `█·········` 4% |
+| Upkeep per turn | 380 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -32,7 +32,7 @@
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 8 | 3 |
+| Attack | 8 | 2 |
 | Charge bonus | 8 | 8 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | slashing |

@@ -587,6 +587,7 @@ Retinue whose arrival is tied to this trait: [Honest Man](/RTR-Imperium-Surrectu
 | when offered for adoption | +1 | 20% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | when offered for adoption as a man of the hour | +1 | 15% | does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | at the start of the character's turn | +1 | 25% | does not belong to Free Peoples · does not have [Selfish/Pessimistic](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Merciful Victor](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-m#merciful-victor) at level 2 or higher · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 10% | his father has [Trustworthy](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-t#trustworthy) |
 | on coming of age | +1 | 10% | always |
@@ -1379,6 +1380,14 @@ Appears on every character, agents included.
 |---|---|---:|---|
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Rome |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Capua](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Capua |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Bovianum](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Bovianum |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Compsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Compsa |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Neapolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Neapolis |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Sarsina](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Sarsina |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Teate](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Teate |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Corfinium](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Corfinium |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Marruvium](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Corfinium |
+| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Uria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Uria |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Maleventum](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Maleventum |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Pella](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Pella |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Thessalonike](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Thessalonike |
@@ -1429,15 +1438,7 @@ Appears on every character, agents included.
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Brundisium](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Brundisium |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Apua](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Apua |
 | ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Susa](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Susa |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Thebes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Thebes |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Byzantium](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Byzantium |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Alexandria |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Memphis |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Miletus](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Miletos |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Tylis |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Seuthopolis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Seuthopolis |
-| ending a turn in a settlement | +1 | 100% | does not belong to Free Peoples · has [Native of Sardis](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-origins#the-traits) · does not have [Informer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#informer) · is not a diplomat · in Sardis |
-| _…and 13 more ways_ | | | |
+| _…and 21 more ways_ | | | |
 
 </details>
 
@@ -1512,10 +1513,11 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 Retinue whose arrival is tied to this trait: [Enslaved Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#enslaved-noble), [Man-Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#man-hunter), [Overseer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#overseer), [Torturer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#torturer).
 
 <details>
-<summary>How it is gained: ending a turn in a settlement, on coming of age, when a brother is adopted, when the governed city riots</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement, on coming of age, when a brother is adopted</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the end of the character's turn | +1 | 1% | has [Unforgiving](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-u#unforgiving) at level 2 or higher · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 2% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 50% | his father has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 | on coming of age | +1 | 5% | hidden conditions only |
