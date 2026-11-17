@@ -10,7 +10,7 @@ Every settlement you control needs a **government building**, which determines 
 
 A government must be in place before you can build, recruit, or earn money from a settment, so it’s the first decision you make for every settlement you take. Remember to also destroy treasuries when capturing capital cities. 
 
-#### Government types
+## Government types
 
 | Government                                                                                     | Strengths                                                                                                | Weaknesses                                                                               | Recruitment                        |
 | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -20,7 +20,7 @@ A government must be in place before you can build, recruit, or earn money from 
 | [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency)           | Quick control: low cost and higher happiness                                                             | Lower tax/ trade income, and cultural conversion                                         | Mostly AoR units                   |
 | **Abandon Settlement**                                                                         | Settlement control passes to another faction or rebels, depending on starting ownership.                 | You give up direct control of the region, regions can be taken over by hostile factions. | None                               |
 
-#### Strategic considerations
+## Strategic considerations
 
 **Specialise your settlements.** Developing a settlement takes considerable investment, so decide early whether each one should be an **economic centre** or a **recruitment hub**, and choose its government to match.
 
