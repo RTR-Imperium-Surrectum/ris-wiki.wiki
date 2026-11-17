@@ -20,7 +20,7 @@ This military unit had an important role in the province of Dacia. The ala II Pa
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 27 | `████████··` 83% |
 | Defence | 33 | `█████·····` 52% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |

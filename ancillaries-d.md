@@ -46,7 +46,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a building completes in the governed city | 40% | not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 322 on · before turn 724 · has [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty) at level 2 or higher |
+| when a building completes in the governed city | 40% | not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 161 on · before turn 362 · has [Lover of Beauty](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lover-of-beauty) at level 2 or higher |
 
 </details>
 
@@ -142,7 +142,7 @@ Acquisition is tied to the trait: [War Chief](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | does not belong to Free Peoples · is a general · over 90% of his movement left · of Dacian culture · from turn 762 on · before turn 948 · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · is a general · over 90% of his movement left · of Dacian culture · from turn 381 on · before turn 474 · has [War Chief](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
 
 </details>
 
@@ -170,7 +170,7 @@ Acquisition is tied to the trait: [Despises Carthaginians](/RTR-Imperium-Surrect
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 402 on · before turn 604 · does not have [Despises Carthaginians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 201 on · before turn 302 · does not have [Despises Carthaginians](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
 
 </details>
 
@@ -246,7 +246,7 @@ Acquisition is tied to the trait: [Fluent Speaker](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Seleucid Empire · is a general · from turn 4 on · before turn 64 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) · Influence above 4 |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · belongs to Seleucid Empire · is a general · from turn 2 on · before turn 32 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) · Influence above 4 |
 
 </details>
 
@@ -274,7 +274,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is the faction leader · does not have [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · from turn 126 on · before turn 268 |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Antigonid Kingdom · is the faction leader · does not have [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) · from turn 63 on · before turn 134 |
 
 </details>
 
@@ -333,7 +333,7 @@ _Granted by events._
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 762 on · before turn 924 · Influence above 6 |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 381 on · before turn 462 · Influence above 6 |
 
 </details>
 
@@ -354,8 +354,8 @@ Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 282 on · before turn 524 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 141 on · before turn 262 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 141 on · before turn 262 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
 
 </details>
 
@@ -374,7 +374,7 @@ Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Greek, Western Hellenistic or Eastern Hellenistic culture · is a general · from turn 4 on · before turn 404 (plus hidden conditions) |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Greek, Western Hellenistic or Eastern Hellenistic culture · is a general · from turn 2 on · before turn 202 (plus hidden conditions) |
 
 </details>
 
@@ -423,8 +423,8 @@ Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 402 on · before turn 604 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 201 on · before turn 302 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 201 on · before turn 302 · has [Restrained](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#restrained) |
 
 </details>
 
@@ -445,8 +445,8 @@ Acquisition is tied to the trait: [Fluent Speaker](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 522 on · before turn 764 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 261 on · before turn 382 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 261 on · before turn 382 · has [Fluent Speaker](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fluent-speaker) |
 
 </details>
 
@@ -467,7 +467,7 @@ Acquisition is tied to the trait: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 802 on · before turn 1004 · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 401 on · before turn 502 · has [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#grower) |
 
 </details>
 
@@ -516,7 +516,7 @@ Acquisition is tied to the trait: [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · does not belong to Semnones · does not belong to Getae · does not belong to Arevaci · does not belong to Siraces · the settlement has Pro-Consul's Palace · from turn 842 on · before turn 1004 · has [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) at level 2 or higher |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · does not belong to Semnones · does not belong to Getae · does not belong to Arevaci · does not belong to Siraces · the settlement has Pro-Consul's Palace · from turn 421 on · before turn 502 · has [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-l#lone-wolf) at level 2 or higher |
 
 </details>
 
@@ -763,7 +763,7 @@ Acquisition is tied to the trait: [Social Drinker](/RTR-Imperium-Surrectum/ris-w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on hiring mercenaries | 20% | in barbarian lands · does not belong to Getae · does not belong to Siraces · is a general · from turn 322 on · before turn 424 |
+| on hiring mercenaries | 20% | in barbarian lands · does not belong to Getae · does not belong to Siraces · is a general · from turn 161 on · before turn 212 |
 
 </details>
 

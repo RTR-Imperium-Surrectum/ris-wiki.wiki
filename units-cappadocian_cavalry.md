@@ -30,16 +30,16 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `██········` 20% |
-| Charge bonus | 32 | `█████████·` 92% |
-| Defence | 33 | `█████·····` 52% |
-|   · armour | 15 | `█████████·` 89% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 12 | `███████···` 70% |
 |   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,040 dn | `█████·····` 51% |
-| Upkeep per turn | 820 dn | `████████··` 80% |
+| Recruitment cost | 1,910 dn | `█████·····` 45% |
+| Upkeep per turn | 770 dn | `███████···` 74% |
 | Turns to recruit | 2 |  |
 
 </div>
@@ -51,7 +51,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 10 | 11 |
-| Charge bonus | 32 | 22 |
+| Charge bonus | 28 | 19 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -59,8 +59,8 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 15 | — |
+| Total | 30 | — |
+| Armour | 12 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
 
@@ -69,7 +69,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half cataphract horse |
+| Mount | heavy lancer horse |
 | Modifier against mounts | horse -3 · chariot -3 · camel -3 |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
 | Charge distance | 40 |
@@ -81,14 +81,14 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Good stamina
+**In battle:** Very good stamina
 
 
 ## Who can recruit it

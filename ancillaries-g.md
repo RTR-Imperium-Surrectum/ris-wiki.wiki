@@ -25,12 +25,12 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 202 on · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · belongs to Rome · is a general |
-| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 202 on · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · belongs to Rome · is a general |
-| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 202 on · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · belongs to Rome · is a general |
-| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 202 on · in Capua · the settlement has Imperial Palace · Capua is held by Rome · belongs to Rome · is a general |
-| ending a turn in a settlement | 100% | does not belong to Free Peoples · from turn 202 on · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · belongs to Rome · is a general |
-| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 202 on · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 101 on · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 101 on · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 101 on · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 101 on · in Capua · the settlement has Imperial Palace · Capua is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 100% | does not belong to Free Peoples · from turn 101 on · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · belongs to Rome · is a general |
+| ending a turn in a settlement | 10% | does not belong to Free Peoples · from turn 101 on · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · belongs to Rome · is a general |
 
 </details>
 
@@ -197,7 +197,7 @@ Acquisition is tied to the trait: [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 40% | won the battle · fought a faction of Italic culture · belongs to Ptolemaic Empire · is a general · from turn 802 on · before turn 1004 · has [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#watchful) |
+| after a battle | 40% | won the battle · fought a faction of Italic culture · belongs to Ptolemaic Empire · is a general · from turn 401 on · before turn 502 · has [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#watchful) |
 
 </details>
 
@@ -304,7 +304,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 802 on · before turn 1004 · has [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 401 on · before turn 502 · has [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) |
 
 </details>
 
@@ -570,8 +570,8 @@ Acquisition is tied to the trait: [Despises Greeks](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 130 on · before turn 308 · does not have [Despises Greeks](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 130 on · before turn 308 · does not have [Despises Greeks](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 65 on · before turn 154 · does not have [Despises Greeks](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 65 on · before turn 154 · does not have [Despises Greeks](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
 
 </details>
 
@@ -1139,7 +1139,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on hiring mercenaries | 5% | belongs to Carthage · before turn 164 |
+| on hiring mercenaries | 5% | belongs to Carthage · before turn 82 |
 
 </details>
 

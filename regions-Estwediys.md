@@ -44,13 +44,13 @@ What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
-| Recruitment zones | [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian), Aspendian |
+| Recruitment zones | [Pamphylian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian), [Aspendian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#aspendian) |
 
 </details>
 
 ## Units raised here
 
-Whoever holds Estwediys can raise these 3 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Estwediys can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Pamphylian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#pamphylian)** (3 units)
 
@@ -61,6 +61,16 @@ Whoever holds Estwediys can raise these 3 units here. A faction with one of them
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pamphylian_heavy_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_heavy_javelinmen) | [Pamphylian Heavy Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_heavy_javelinmen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pamphylian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_hoplites) | [Pamphylian Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_hoplites) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 | [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/pamphylian_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_slingers) | [Pamphylian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-pamphylian_slingers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Aspendian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#aspendian)** (1 unit)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+|  | [Aspendian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-aspendian_slingers) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

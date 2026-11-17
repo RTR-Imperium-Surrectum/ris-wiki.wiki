@@ -27,8 +27,8 @@ Acquisition is tied to the trait: [Patrician](/RTR-Imperium-Surrectum/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Italic culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Italic culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Italic culture · is a general · from turn 433 on · before turn 454 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · the settlement has Academy (Civic) or better · of Italic culture · is a general · from turn 433 on · before turn 454 · has [Patrician](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
 
 </details>
 
@@ -417,8 +417,8 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 882 on · before turn 1008 · belongs to Rome or Roman Rebels |
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 922 on · before turn 1048 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 441 on · before turn 504 · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 461 on · before turn 524 · has [Benevolent Ruler](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -477,7 +477,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · from turn 1702 on · over 90% of his movement left · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · from turn 851 on · over 90% of his movement left · belongs to Rome or Roman Rebels |
 
 </details>
 

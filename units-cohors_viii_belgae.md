@@ -46,7 +46,7 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 | Attack | 12 | `█████·····` 47% |
 | Charge bonus | 15 | `██████····` 60% |
 | Defence | 51 | `██████████` 97% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 56% |
 | Morale | 13 | `███████···` 70% |

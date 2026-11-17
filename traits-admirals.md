@@ -477,7 +477,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Massalia · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 2 |
 
 </details>
 
@@ -832,7 +832,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Carthage · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 2 |
 
 </details>
 
@@ -921,7 +921,7 @@ Appears on admirals.
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when the admiral is appointed | +1 | 100% | is an admiral · belongs to Rhodes · the settlement has Shipwright or better · the settlement has Homeland |
-| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 4 or 5 |
+| at the start of the character's turn | +1 | 100% | does not belong to Free Peoples · is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 2 |
 
 </details>
 

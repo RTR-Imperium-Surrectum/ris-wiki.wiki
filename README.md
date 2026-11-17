@@ -8,7 +8,7 @@ RIS 0.7 marks a major new release, reflecting over two years of research and har
 
 - A completely overhauled [map](https://rtr-imperium-surrectum.github.io/ris-wiki/world-map.html) with 1,307 [settlements](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions).
 - 226 playable [factions](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions), many of which [remastered](/RTR-Imperium-Surrectum/ris-wiki/wiki/remastered) for v0.7.
-- 1,237 new [units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units), many of which remastered for v0.7.
+- 1,236 new [units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units), many of which remastered for v0.7.
 - 22 unique [cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions), for more diverse governance and recruitment.
 - Revamped and expanded [building chains](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings), creating more unique and strategic settlements.
 
@@ -49,7 +49,7 @@ Pointers for first time players:
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](https://rtr-imperium-surrectum.github.io/ris-wiki/units-sortable.html): all 1,237 units, sortable by any stat
+- [Unit roster](https://rtr-imperium-surrectum.github.io/ris-wiki/units-sortable.html): all 1,236 units, sortable by any stat
 - [Regions](https://rtr-imperium-surrectum.github.io/ris-wiki/regions-sortable.html): all 1,307, sortable and searchable
 - [Factions](https://rtr-imperium-surrectum.github.io/ris-wiki/factions-sortable.html): sortable by what each starts with
 
@@ -78,7 +78,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen_info.png" alt="" width="34"> | 1,237 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen_info.png" alt="" width="34"> | 1,236 | Stats, cards, who can recruit each one and what they need to build first |
 | [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="26"> | 81 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team

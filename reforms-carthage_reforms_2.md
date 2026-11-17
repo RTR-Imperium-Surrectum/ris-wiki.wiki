@@ -17,7 +17,7 @@
 It fires when **any one** of these holds:
 
 - the conditions below are met
-- the faction is [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) (not [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage)) and it is turn 122 (240 BC) or later
+- the faction is [Gades](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-gades) (not [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage)) and it is turn 61 (255 BC) or later
 
 At least 2 settlements that lie in Italy (41 regions) are held by [Carthage](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-carthage) (counted at the end of its turn).
 

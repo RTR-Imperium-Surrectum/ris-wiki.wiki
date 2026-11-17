@@ -38,7 +38,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,980 dn | `████████··` 83% |
+| Recruitment cost | 2,980 dn | `████████··` 84% |
 | Upkeep per turn | 800 dn | `████████··` 78% |
 | Turns to recruit | 3 |  |
 

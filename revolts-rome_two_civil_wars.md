@@ -16,7 +16,7 @@ _Any campaign, whether a human or the AI runs [Rome](/RTR-Imperium-Surrectum/ris
 
 ### First civil war
 
-- It is turn 244 (210 BC) or later and [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) holds more than 150 settlements at the start of its turn.
+- It is turn 122 (240 BC) or later and [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii) holds more than 150 settlements at the start of its turn.
 - The Italic revolt has happened and the Italic faction has been destroyed for 2 turns.
 - Rome holds 5 or more regions in each of at least 5 Roman provinces; holding the city of Rome counts as one of them.
 - With an AI-run Rome, the provinces rise at the end of Rome's turn. With a human Rome, a Roman family general must be out in the field at the end of a Roman turn, and the provinces rise when the 'A Divided Republic' message is answered at the start of the next Roman turn with a family general in the field.

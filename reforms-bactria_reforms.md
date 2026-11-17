@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when at least 20 settlements are held by [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) and it is turn 50 (258 BC) or later.
+It fires when at least 20 settlements are held by [Bactria](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bactria) and it is turn 25 (264 BC) or later.
 
 The game checks this at the end of every round.
 

@@ -399,7 +399,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/RTR-Imperium-Surre
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 4 on · before turn 24 · has [Philosophically Inclined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#philosophically-inclined) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 2 on · before turn 12 · has [Philosophically Inclined](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-p#philosophically-inclined) |
 
 </details>
 
@@ -453,7 +453,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/RTR-Imperium-Surre
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 60% | does not belong to Free Peoples · is a general · is the faction leader · belongs to Ptolemaic Empire · from turn 82 on · before turn 204 |
+| ending a turn in a settlement | 60% | does not belong to Free Peoples · is a general · is the faction leader · belongs to Ptolemaic Empire · from turn 41 on · before turn 102 |
 
 </details>
 
@@ -511,7 +511,7 @@ Acquisition is tied to traits: [Confident Attacker](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 124 · Influence above 3 |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 2 on · before turn 62 · Influence above 3 |
 
 </details>
 

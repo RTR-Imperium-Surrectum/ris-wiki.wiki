@@ -18,16 +18,16 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 14 | `███████···` 68% |
-| Charge bonus | 32 | `█████████·` 92% |
-| Defence | 40 | `████████··` 75% |
-|   · armour | 14 | `████████··` 82% |
+| Charge bonus | 28 | `█████████·` 86% |
+| Defence | 37 | `███████···` 66% |
+|   · armour | 11 | `██████····` 64% |
 |   · defence skill | 23 | `███████···` 66% |
 |   · shield | 3 | `████······` 37% |
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,530 dn | `█████████·` 94% |
-| Upkeep per turn | 70 dn | `█·········` 1% |
+| Recruitment cost | 4,180 dn | `█████████·` 93% |
+| Upkeep per turn | 60 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
 
 </div>
@@ -37,7 +37,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 14 | 14 |
-| Charge bonus | 32 | 29 |
+| Charge bonus | 28 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -45,8 +45,8 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 40 | — |
-| Armour | 14 | — |
+| Total | 37 | — |
+| Armour | 11 | — |
 | Defence skill | 23 | — |
 | Shield | 3 | — |
 
@@ -55,7 +55,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half cataphract horse |
+| Mount | heavy lancer horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square |

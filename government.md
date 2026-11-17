@@ -14,13 +14,14 @@ A government must be in place before you can build, recruit, or earn money from 
 
 <div class="nodeal fullwidth">
 
-| Government | Strengths | Weaknesses | Recruitment |
-| --- | --- | --- | --- |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd#homeland) | Best economy and recruitment of any government | Can only be built in a faction’s designated home regions | Full factional and AoR roster |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc#direct-rule) | Full development: strong income and law bonuses, full building availability, higher cultural conversion. | High cost; unrest rises as the settlement grows | All factional units, few AoR units |
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb#indirect-rule) | A balance between Direct Rule and Dependency | Balanced | A mix of factional and AoR units |
-| [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency) | Quick control: low cost and higher happiness | Lower tax/trade income, and cultural conversion | Mostly AoR units |
-| **Abandon Settlement** | Settlement control passes to another faction or rebels, depending on starting ownership. | You give up direct control of the region, regions can be taken over by hostile factions. | None |
+| | Government | Strengths | Weaknesses | Recruitment |
+| --- | --- | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov4.png" alt="" width="48"> | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd#homeland) | Best economy and recruitment of any government | Can only be built in a faction’s designated home regions | Full factional and AoR roster |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov3.png" alt="" width="48"> | [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc#direct-rule) | Full development: strong income and law bonuses, full building availability, higher cultural conversion. | High cost; unrest rises as the settlement grows | All factional units, few AoR units |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov2.png" alt="" width="48"> | [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb#indirect-rule) | A balance between Direct Rule and Dependency | Balanced | A mix of factional and AoR units |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__gov1.png" alt="" width="48"> | [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency) | Quick control: low cost and higher happiness | Lower tax/trade income, and cultural conversion | Mostly AoR units |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__liberation.png" alt="" width="48"> | [Liberate Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-liberation#liberate-settlement) | The town goes back to its own people as friends. If the faction that held it when the campaign began has been destroyed, it rises again there as your protectorate, bound to you by gratitude and tribute. | You withdraw your garrison and give up the town at the end of the turn. If its first owner still stands, the town simply rejoins them. | None |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__abandon.png" alt="" width="48"> | [Abandon Settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-abandon#abandon-settlement) | Settlement control passes to another faction or rebels, depending on starting ownership. | You give up direct control of the region, regions can be taken over by hostile factions. | None |
 
 </div>
 

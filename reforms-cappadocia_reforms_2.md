@@ -12,7 +12,7 @@
 
 ## How to get it
 
-It fires when it is turn 50 (258 BC) or later and at least 5 settlements have been captured by [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia).
+It fires when it is turn 25 (264 BC) or later and at least 5 settlements have been captured by [Cappadocia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cappadocia).
 
 The game checks this at the end of every round.
 

@@ -25,7 +25,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | does not belong to Free Peoples · over 90% of his movement left · in Caralis · belongs to Carthage · is a general · from turn 202 on · before turn 324 |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · over 90% of his movement left · in Caralis · belongs to Carthage · is a general · from turn 101 on · before turn 162 |
 
 </details>
 
@@ -70,7 +70,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when the admiral is appointed | 40% | the settlement has Shipwright or better · belongs to Carthage · from turn 4 on · before turn 164 |
+| when the admiral is appointed | 40% | the settlement has Shipwright or better · belongs to Carthage · from turn 2 on · before turn 82 |
 
 </details>
 
@@ -146,8 +146,8 @@ Acquisition is tied to traits: [Egyptian Culture](/RTR-Imperium-Surrectum/ris-wi
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Egyptian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire · is a general · from turn 4 on · before turn 124 |
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Ptolemaic Empire · is a general · from turn 4 on · before turn 124 · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Egyptian Culture](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire · is a general · from turn 2 on · before turn 62 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Ptolemaic Empire · is a general · from turn 2 on · before turn 62 · has [Rational Concerns](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-concerns) |
 
 </details>
 
@@ -237,7 +237,7 @@ _Granted by events._
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Carthage · under 20% of his movement left · is a general · from turn 402 on · before turn 804 |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · belongs to Carthage · under 20% of his movement left · is a general · from turn 201 on · before turn 402 |
 
 </details>
 
@@ -531,7 +531,7 @@ _Granted by events._
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better · belongs to Carthage · is a general · from turn 82 on · before turn 204 (plus hidden conditions) |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · over 90% of his movement left · the settlement has Small School (Civic) or better · belongs to Carthage · is a general · from turn 41 on · before turn 102 (plus hidden conditions) |
 
 </details>
 
@@ -552,8 +552,8 @@ Acquisition is tied to the trait: [Gourmet of Life](/RTR-Imperium-Surrectum/ris-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · the settlement has Odeon (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 124 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · the settlement has Odeon (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 124 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · the settlement has Odeon (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 2 on · before turn 62 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · the settlement has Odeon (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 2 on · before turn 62 · has [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-g#gourmet-of-life) |
 
 </details>
 
@@ -612,7 +612,7 @@ Acquisition is tied to the trait: [Superior Builder](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 202 on · before turn 404 · has [Superior Builder](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#superior-builder) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 101 on · before turn 202 · has [Superior Builder](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-s#superior-builder) |
 
 </details>
 
@@ -640,8 +640,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · on any turn · before turn 124 |
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 42 on · before turn 164 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · on any turn · before turn 62 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 21 on · before turn 82 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -924,8 +924,8 @@ Acquisition is tied to traits: [Interested in Military Arts](/RTR-Imperium-Surre
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Hieronymos of Kardia - Historiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hieronymos-of-kardia-historiai) · is a general · from turn 84 on · before turn 1844 · Command 2 or more · 10% chance |
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Hieronymos of Kardia - Historiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hieronymos-of-kardia-historiai) · from turn 84 on · before turn 1844 · Command 2 or more · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Interested in Military Arts](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Hieronymos of Kardia - Historiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hieronymos-of-kardia-historiai) · is a general · from turn 42 on · before turn 922 · Command 2 or more · 10% chance |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · has [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-c#cultured) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Hieronymos of Kardia - Historiai](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hieronymos-of-kardia-historiai) · from turn 42 on · before turn 922 · Command 2 or more · 10% chance |
 
 </details>
 
@@ -953,8 +953,8 @@ Acquisition is tied to the trait: [Open-handed](/RTR-Imperium-Surrectum/ris-wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · on any turn · before turn 68 |
-| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 108 · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) |
+| ending a turn in a settlement | 80% | does not belong to Free Peoples · is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · on any turn · before turn 34 |
+| at the end of the character's turn | 20% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 54 · has [Open-handed](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-o#open-handed) |
 
 </details>
 
@@ -1038,9 +1038,9 @@ Acquisition is tied to traits: [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · is a general · from turn 762 on · before turn 1044 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
-| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · does not belong to Antigonid Kingdom · is a general · from turn 762 on · before turn 1044 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · is a general · from turn 82 on · before turn 204 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · is a general · from turn 381 on · before turn 522 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
+| at the end of the character's turn | 3% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · does not belong to Antigonid Kingdom · is a general · from turn 381 on · before turn 522 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · has [Judaean Roots](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-j#judaean-roots) · is a general · from turn 41 on · before turn 102 · has [Welcoming To Foreigners](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
 
 </details>
 
@@ -1068,7 +1068,7 @@ Acquisition is tied to the trait: [Apprentice Trader](/RTR-Imperium-Surrectum/ri
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | does not belong to Free Peoples · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher · over 90% of his movement left · the settlement has Large Forum or better · the settlement has Trade Port or better · from turn 722 on · before turn 924 |
+| ending a turn in a settlement | 40% | does not belong to Free Peoples · has [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher · over 90% of his movement left · the settlement has Large Forum or better · the settlement has Trade Port or better · from turn 361 on · before turn 462 |
 
 </details>
 
@@ -1089,7 +1089,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 442 on · before turn 644 · has [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 221 on · before turn 322 · has [Rational Beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-r#rational-beliefs) |
 
 </details>
 
@@ -1108,8 +1108,8 @@ Acquisition is tied to the trait: [Rational Beliefs](/RTR-Imperium-Surrectum/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Carthage · Influence above 4 · from turn 364 on · before turn 642 |
-| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Syracuse · Influence above 4 · from turn 364 on · before turn 642 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Carthage · Influence above 4 · from turn 182 on · before turn 321 |
+| ending a turn in a settlement | 1% | does not belong to Free Peoples · belongs to Carthage · in Syracuse · Influence above 4 · from turn 182 on · before turn 321 |
 
 </details>
 
@@ -1252,7 +1252,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 124 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| at the end of the character's turn | 40% | does not belong to Free Peoples · ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 2 on · before turn 62 · has [Fond of Ribald Rhymes](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 

@@ -20,7 +20,7 @@ Legio III Gallica was a Roman legion levied by Julius Caesar around 49 BC, for h
 | Attack | 19 | `█████████·` 92% |
 | Charge bonus | 13 | `████······` 41% |
 | Defence | 46 | `█████████·` 91% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 24 | `███████···` 69% |
 |   · shield | 7 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |

@@ -22,7 +22,7 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | Attack | 11 | `███·······` 34% |
 | Charge bonus | 31 | `█████████·` 90% |
 | Defence | 34 | `██████····` 56% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 19 | `████······` 44% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |

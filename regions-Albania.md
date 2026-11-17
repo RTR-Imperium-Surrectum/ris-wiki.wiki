@@ -83,7 +83,7 @@ Whoever holds Albania can raise these 6 units here. A faction with one of them o
 
 | | Unit | Requires |
 |---|---|---|
-|  | [Albanian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_cataphracts) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/iberian_cataphracts.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_cataphracts) | [Albanian Cataphracts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-iberian_cataphracts) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

@@ -31,7 +31,7 @@ The settlement of the region of **[Arsa](/RTR-Imperium-Surrectum/ris-wiki/wiki/r
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__academy.png" alt="" width="64"> | [Academies](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) | [**Small School (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__market.png" alt="" width="64"> | [Jeweller Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-jewelry) | [**Artisan Jeweller (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-jewelry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="64"> | [Glass Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) | [**Large Glass Reworking Shop (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-glass_production) |
-|  | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Mead Brewer (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Mead Brewer (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

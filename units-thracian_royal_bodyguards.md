@@ -20,7 +20,7 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | Attack | 12 | `█████·····` 47% |
 | Charge bonus | 26 | `████████··` 81% |
 | Defence | 37 | `███████···` 66% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 17 | `███·······` 34% |
 |   · shield | 5 | `██████····` 56% |
 | Morale | 15 | `█████████·` 91% |

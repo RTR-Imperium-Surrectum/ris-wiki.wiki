@@ -25,7 +25,7 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on hiring mercenaries | 40% | not in barbarian lands · belongs to Carthage · is a general · from turn 4 on · before turn 164 |
+| on hiring mercenaries | 40% | not in barbarian lands · belongs to Carthage · is a general · from turn 2 on · before turn 82 |
 
 </details>
 

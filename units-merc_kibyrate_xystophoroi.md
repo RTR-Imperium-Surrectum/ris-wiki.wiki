@@ -26,7 +26,7 @@ Doom is here.
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,890 dn | `████████··` 81% |
+| Recruitment cost | 2,890 dn | `████████··` 82% |
 | Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
 

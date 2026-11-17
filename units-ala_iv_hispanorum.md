@@ -20,7 +20,7 @@ Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman
 | Attack | 10 | `██········` 20% |
 | Charge bonus | 27 | `████████··` 83% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 56% |
 | Morale | 11 | `████······` 39% |

@@ -8,16 +8,16 @@
 
 **Breaks away:** [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia) from The [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), or whoever holds the Lycian cities at the time
 
-The six Lycian cities of [Patara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patara), [Xanthos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Xanthos), [Tlos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tlos), [Limyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Limyra), [Myra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Myra) and [Telmessos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Telmessos) break away from whoever holds them, at the campaign start the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), and form the [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia). It can come early when one of the cities rebels under Rhodian or foreign rule, and otherwise happens at the end of the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid)'s turn in turn 102 (245 BC).
+The six Lycian cities of [Patara](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Patara), [Xanthos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Xanthos), [Tlos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Tlos), [Limyra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Limyra), [Myra](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Myra) and [Telmessos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Telmessos) break away from whoever holds them, at the campaign start the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), and form the [Lycian League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-lycia). It can come early when one of the cities rebels under Rhodian or foreign rule, and otherwise happens at the end of the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid)'s turn in turn 51 (258 BC).
 
 _Any campaign, whoever holds the Lycian cities, human or AI._
 
 ## What sets it off
 
 - If one of the six Lycian cities rebels, and [Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-rhodes) has held 3 or more of the six at the end of more than 10 Seleucid turns in total (not necessarily in a row), the whole of Lycia revolts.
-- From turn 72 (253 BC), if one of the six cities rebels while 4 or more of the six were held, at the end of the last Seleucid turn, by factions other than the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) and Rhodes (rebels included), the whole of Lycia revolts.
-- If it has not yet happened, the revolt fires at the end of the Seleucid Empire's turn in turn 102 (245 BC), or at the end of its first turn after that, whoever holds the cities.
-- From turn 152 (233 BC), if the revolt has still not happened (which means the Seleucid Empire has had no turn since turn 102 (245 BC)), any one of the six cities rebelling sets it off.
+- From turn 36 (262 BC), if one of the six cities rebels while 4 or more of the six were held, at the end of the last Seleucid turn, by factions other than the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) and Rhodes (rebels included), the whole of Lycia revolts.
+- If it has not yet happened, the revolt fires at the end of the Seleucid Empire's turn in turn 51 (258 BC), or at the end of its first turn after that, whoever holds the cities.
+- From turn 76 (252 BC), if the revolt has still not happened (which means the Seleucid Empire has had no turn since turn 51 (258 BC)), any one of the six cities rebelling sets it off.
 
 ## What happens
 

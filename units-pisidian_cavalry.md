@@ -26,7 +26,7 @@ Pisidian Cavalry.
 | Morale | 11 | `████······` 39% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,950 dn | `█████·····` 47% |
+| Recruitment cost | 1,950 dn | `█████·····` 48% |
 | Upkeep per turn | 790 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
 

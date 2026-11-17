@@ -14,7 +14,7 @@
 
 ## How to get it
 
-**Switched off in this version of the mod.** Its trigger waits for turn 4,002, long after the campaign ends in AD 14, so it never fires.
+**Switched off in this version of the mod.** Its trigger waits for turn 2,001, long after the campaign ends in AD 14, so it never fires.
 
 ## What it unlocks
 

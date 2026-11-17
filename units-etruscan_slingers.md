@@ -8,7 +8,7 @@
 
 ## Description
 
-"When the others refused their offer and chose the death befitting men of noble birth, the Tyrrhenians renewed the struggle, attacking them in relays [...] standing in a body and hurling javelins and stones at them from a distance; and the multitude of missiles was like a snow-storm." – Dionysius of Halicarnassus (Roman Antiquities 9.21.3)
+"When the others refused their offer and chose the death befitting men of noble birth, the Tyrrhenians renewed the struggle, attacking them in relays [...] standing in a body and hurling javelins and stones at them from a distance; and the multitude of missiles was like a snow-storm." – Dionysios of Halikarnassos (Roman Antiquities 9.21.3)
 
 Levied from the lowest property class of the Etruscan city-states, these slingers serve as long-range skirmishers in the local garrisons and armies raised to protect Etruria or defend its allies. Lacking the financial means to purchase body armour or shields, these men go into battle wearing simple, short tunics. In central Italy, the sling has a dual identity: it is mainly an everyday tool used for hunting birds and small game, but in case of necessity, it can also be used for war. Armed with simple slings, alongside a small sidearm dagger for hand-to-hand combat, these men unleash volleys of river stones or lead bullets, one after the other, causing moderate damage to the enemy lines, especially against unarmoured units. While sufficiently capable to be of some use on the battlefield, their lack of military skill shows that these men are slingers out of economic necessity or duty rather than specialisation, and their complete lack of armour leaves them defenceless if caught in close-quarters melee.
 

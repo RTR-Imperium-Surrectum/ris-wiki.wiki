@@ -40,7 +40,7 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 | Morale | 12 | `██████····` 57% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,040 dn | `█████·····` 51% |
+| Recruitment cost | 2,040 dn | `█████·····` 52% |
 | Upkeep per turn | 820 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
 

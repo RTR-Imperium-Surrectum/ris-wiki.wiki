@@ -20,7 +20,7 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Attack | 12 | `█████·····` 47% |
 | Charge bonus | 31 | `█████████·` 90% |
 | Defence | 44 | `█████████·` 86% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 25 | `████████··` 75% |
 |   · shield | 4 | `█████·····` 48% |
 | Morale | 15 | `█████████·` 91% |

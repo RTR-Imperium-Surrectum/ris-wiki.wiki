@@ -8,7 +8,7 @@
 
 ## Description
 
-"When the others refused their offer and chose the death befitting men of noble birth, the Tyrrhenians renewed the struggle, attacking them in relays [...] standing in a body and hurling javelins and stones at them from a distance; and the multitude of missiles was like a snow-storm." – Dionysius of Halicarnassus (Roman Antiquities 9.21.3)
+"When the others refused their offer and chose the death befitting men of noble birth, the Tyrrhenians renewed the struggle, attacking them in relays [...] standing in a body and hurling javelins and stones at them from a distance; and the multitude of missiles was like a snow-storm." – Dionysios of Halikarnassos (Roman Antiquities 9.21.3)
 
 Levied from the lower census classes of the Etruscan city-states, these Etruscan Javelinmen serve as effective light skirmishers. Their main tasks are to shield friendly formations, pelting enemy units from a safe distance, or to conduct ambushes. Not being burdened by heavy armour, these soldiers wear simple short tunics, sometimes held up by a stomach belt or girdle (called ‘cinctus’), which can also hold spare javelins. While some are able to afford varieties of the Montefortino-type helmet (a simple bowl-like type), most do not wear anything on their heads. For defence, Etruscan Javelinmen carry a small parma type round shield, allowing them to remain fast and agile. They enter battle armed with a bundle of javelins (pila or darts) and carry a sidearm knife as last resort when the battle reaches them. Positioned outside the main line of battle, these men excel at harassing advancing infantry and guarding army flanks, though their lack of body armour and low morale means that they will rout quickly when caught in melee or when charged by enemy cavalry.
 

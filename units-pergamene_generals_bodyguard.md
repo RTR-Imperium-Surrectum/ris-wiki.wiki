@@ -24,7 +24,7 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 | Attack | 13 | `██████····` 58% |
 | Charge bonus | 33 | `█████████·` 94% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `█████████·` 89% |
+|   · armour | 15 | `█████████·` 90% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 98% |
