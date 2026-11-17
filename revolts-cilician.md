@@ -8,14 +8,14 @@
 
 **Breaks away:** [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) from whoever holds [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) and [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) (at the start, the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic))
 
-The Cilician coast rises and [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) and [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) become the [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians). Both cities start the campaign in the hands of the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic). The revolt can break out early when one of the two rebels on its own, and it happens by itself at the start of turn 51 (258 BC) at the latest.
+The Cilician coast rises and [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) and [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) become the [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians). Both cities start the campaign in the hands of the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic). The revolt can break out early when one of the two rebels on its own, and it happens by itself at the start of turn 100 (246 BC) at the latest.
 
 _It can happen in any campaign, whether the two cities are held by a human or by the AI._
 
 ## What sets it off
 
 - [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) or [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) rebels on its own: the revolt then breaks out on a 25% chance, or for certain if Nagidos or Korakesion is held by the rebels at that moment.
-- If it has not happened before, the revolt breaks out automatically at the start of turn 51 (258 BC).
+- If it has not happened before, the revolt breaks out automatically at the start of turn 100 (246 BC).
 
 ## What happens
 
@@ -34,7 +34,7 @@ _It can happen in any campaign, whether the two cities are held by a human or by
 
 ## Playing as the rebels
 
-At the start of the turn after the revolt breaks out, the message '[Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) Ravage Trade Routes!' offers the human player the chance to take over the [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cilician_pirates). The offer is made if you play the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) or the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), or if you still held [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) or [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) when your turn ended in the turn the revolt broke out. When the revolt comes automatically at the start of turn 51 (258 BC), the cities are already gone by then, so only a Seleucid or Ptolemaic player is offered the rebels. If you accept, you switch to playing the Cilician Pirates and a government building is placed in every settlement they hold. If they hold no settlement at that moment, the switch is tried once more at the start of the next turn. Declining changes nothing, and no offer is made to anyone else.
+At the start of the turn after the revolt breaks out, the message '[Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-cilicians) Ravage Trade Routes!' offers the human player the chance to take over the [Cilician Pirates](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-cilician_pirates). The offer is made if you play the [Seleucid Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-seleucid) or the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic), or if you still held [Nagidos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Nagidos) or [Korakesion](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Korakesion) when your turn ended in the turn the revolt broke out. When the revolt comes automatically at the start of turn 100 (246 BC), the cities are already gone by then, so only a Seleucid or Ptolemaic player is offered the rebels. If you accept, you switch to playing the Cilician Pirates and a government building is placed in every settlement they hold. If they hold no settlement at that moment, the switch is tried once more at the start of the next turn. Declining changes nothing, and no offer is made to anyone else.
 
 <details>
 <summary>The in-game message: Cilician Pirates Ravage Trade Routes!</summary>

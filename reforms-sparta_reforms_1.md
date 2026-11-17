@@ -14,7 +14,7 @@
 
 ## How to get it
 
-It fires when it is turn 24 (265 BC) or later and at least 1 battle has been fought by [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
+It fires when it is turn 48 (259 BC) or later and at least 1 battle has been fought by [Sparta](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-sparta), against [Antigonid Kingdom](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-antigonid).
 
 The game checks this at the end of every round.
 

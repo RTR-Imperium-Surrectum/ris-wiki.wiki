@@ -30,7 +30,7 @@
 
 ## How to get it
 
-It fires when at least 15 settlements are held by [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) and it is turn 33 (262 BC) or later.
+It fires when at least 15 settlements are held by [Achaean League](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-achaea) and it is turn 64 (255 BC) or later.
 
 The game checks this at the end of every round.
 

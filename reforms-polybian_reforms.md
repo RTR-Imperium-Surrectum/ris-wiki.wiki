@@ -16,7 +16,7 @@
 
 **If the AI plays [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable):** it fires when **any one** of these holds:
 
-- it is turn 36 (262 BC) or later
+- it is turn 72 (253 BC) or later
 - fewer than 15 settlements are held by [Rome](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) between them
 
 The game checks this at the end of every round.
