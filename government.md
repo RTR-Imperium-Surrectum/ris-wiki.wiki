@@ -2,35 +2,37 @@
 
 [← wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README) · [all buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings)
 
-Every settlement you control needs a **government building**, which determines how the region is ruled. The government affects what buildings can be built and how the settlement develop across three areas:
+Every settlement you control needs a **government building**, which determines how the region is ruled. The government affects what buildings can be built and how the settlement develops across three areas:
 
 - **Economy**: tax and trade income
 - **Public order**: law, unrest, cultural conversion
-- **Recruitment**: which units you can be trained
+- **Recruitment**: which units can be trained
 
-A government must be in place before you can build, recruit, or earn money from a settment, so it’s the first decision you make for every settlement you take. Remember to also destroy treasuries when capturing capital cities. 
+A government must be in place before you can build, recruit, or earn money from a settlement, so it’s the first decision you make for every settlement you take. Remember to also destroy treasuries when capturing capital cities.
 
 ## Government types
 
-| Government                                                                                     | Strengths                                                                                                | Weaknesses                                                                               | Recruitment                        |
-| ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------- |
-| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd#homeland)           | Best economy and recruitment of any government                                                           | Can only be built in a faction’s designated home regions                                 | Full factional and AoR roster      |
-| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc#direct-rule)     | Full development: strong income and law bonuses, full building availability, higher cultural conversion. | high cost; unrest rises as the settlement grows                                          | All factional units, few AoR units |
-| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb#indirect-rule) | A balance between Direct Rule and Dependency                                                             | Balanced                                                                                 | A mix of factional and AoR units   |
-| [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency)           | Quick control: low cost and higher happiness                                                             | Lower tax/ trade income, and cultural conversion                                         | Mostly AoR units                   |
-| **Abandon Settlement**                                                                         | Settlement control passes to another faction or rebels, depending on starting ownership.                 | You give up direct control of the region, regions can be taken over by hostile factions. | None                               |
+<div class="nodeal fullwidth">
+
+| Government | Strengths | Weaknesses | Recruitment |
+| --- | --- | --- | --- |
+| [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd#homeland) | Best economy and recruitment of any government | Can only be built in a faction’s designated home regions | Full factional and AoR roster |
+| [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc#direct-rule) | Full development: strong income and law bonuses, full building availability, higher cultural conversion. | High cost; unrest rises as the settlement grows | All factional units, few AoR units |
+| [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb#indirect-rule) | A balance between Direct Rule and Dependency | Balanced | A mix of factional and AoR units |
+| [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta#dependency) | Quick control: low cost and higher happiness | Lower tax/trade income, and cultural conversion | Mostly AoR units |
+| **Abandon Settlement** | Settlement control passes to another faction or rebels, depending on starting ownership. | You give up direct control of the region, regions can be taken over by hostile factions. | None |
+
+</div>
 
 ## Strategic considerations
 
-**Specialise your settlements.** Developing a settlement takes considerable investment, so decide early whether each one should be an **economic centre** or a **recruitment hub**, and choose its government to match.
+**Specialise your settlements.** Developing a settlement takes considerable investment, so decide early whether each one should be an **economic centre** or a **recruitment hub**, and choose its government to match.
 
-**Match the government to the settlement.** A large, wealthy city may earn the most under Direct Rule, but only if you can keep its unrest under control. A distant or unstable province may be easier to hold as a Dependency.
+**Match the government to the settlement.** A large, wealthy city may earn the most under Direct Rule, but only if you can keep its unrest under control. A distant or unstable province may be easier to hold as a Dependency.
 
-**Review your governments regularly.** You can demolish a government and build a new one in a single turn. As your settlements grow and your empire expands, a government that suited a settlement early on may stop being the best choice.
+**Review your governments regularly.** You can demolish a government and build a new one in a single turn. As your settlements grow and your empire expands, a government that suited a settlement early on may stop being the best choice.
 
-**Starting governments are historical, not optimal.** Each settlement’s starting government is based on historical research. It may not suit your play style or your plans, so feel free to change it.
-
-
+**Starting governments are historical, not optimal.** Each settlement’s starting government is based on historical research. It may not suit your play style or your plans, so feel free to change it.
 
 ## Treasury
 
