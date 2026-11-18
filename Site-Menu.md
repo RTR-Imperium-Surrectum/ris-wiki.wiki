@@ -21,3 +21,9 @@ Save, and the menu on every page updates within a minute or two.
 ## Community
 
 - [RIS Team](RIS-Team)
+
+## RR Turbo
+
+- [What RR Turbo does](RR-Turbo)
+- [RR Turbo in RIS](RR-Turbo-in-RIS)
+- [Download RR Turbo](https://github.com/Tarnholm/Turbo/releases/latest)
