@@ -16,7 +16,7 @@ This page gives an overview of economic management and key strategic considerati
 
 **Know your settlements.** The region information scroll shows the factors shaping each settlement, and the building browser shows which building chains are available.
 
-**Specialise.** Choose [[governments](https://github.com/RTR-Imperium-Surrectum/ris-wiki/wiki/economy/_edit)]() and building chains that play to each settlement's strengths, as high-tier development of building chains takes considerable investment and trade-offs. 
+**Specialise.** Choose [governments](https://rtr-imperium-surrectum.github.io/ris-wiki/government.html) and building chains that play to each settlement's strengths, as high-tier development of building chains takes considerable investment and trade-offs. 
 
 **Develop your capital.** Capitals are economically powerful in RIS 0.7, thanks to the **Homeland** government and the **treasury** building chain, which boosts trade, law and tax.
 
