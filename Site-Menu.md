@@ -26,4 +26,3 @@ Save, and the menu on every page updates within a minute or two.
 
 - [What RR Turbo does](RR-Turbo)
 - [RR Turbo in RIS](RR-Turbo-in-RIS)
-- [Download RR Turbo](https://github.com/Tarnholm/Turbo)
