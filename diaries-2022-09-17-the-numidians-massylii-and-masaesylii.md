@@ -2,7 +2,7 @@
 
 _2022-09-17 · Maurits_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761663336624128-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello everyone!
 
@@ -12,7 +12,7 @@ Before anything else, there was the desert, home to only those most daring and h
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761793913688206-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020761834111910038-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **Massyli**
 
@@ -30,7 +30,7 @@ In 270 BC, you lead the tribal nation of the Massylii. You have good relations w
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763082189971567-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020763148313182358-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **Masaesyli**
 
@@ -58,12 +58,12 @@ To the East we also find our brethren and dearest rivals, the Massyli. Some say 
 
 Times are changing. Our wise try and consult the ancestors, pondering the mysteries of Tifinagh, secrets not even you or me or any of our brave warriors can understand. All we need to know is the dull beat of the hoof on the sand. Sharpen your spears! Summon the courage of old, let us be the likes of Änti himself! For in the desert, only he can rule who wrestles and wins…
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020764068157587557-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 That's all we have prepared for this Dev Diary, but stay tuned - more is to come very shortly!
 
 In the meantime, let us know in the a channel which of the Numidias you will play first! Will you opt for Masinissa, or Syphax? Do *you* have what it takes to become the ruler of the desert? :gldgmtk:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020764173900202136-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

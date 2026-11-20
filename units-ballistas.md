@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas_info.png" alt="Ballistas info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.png" alt="Ballistas unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas_info.webp" alt="Ballistas info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ballistas.webp" alt="Ballistas unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** siege · **Men per unit:** 12
 

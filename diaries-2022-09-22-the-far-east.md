@@ -2,7 +2,7 @@
 
 _2022-09-22 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022485501434933270-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello, everyone!
 
@@ -12,7 +12,7 @@ Today, however, I will be returning to a region that has gone through many chang
 
 What you see right now when you play RIS is this:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022485812178329680-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/945043221912911872-map.webp)
 
 But we have gone further in detail than any Total War game or mod has gone before and created an amazing and visually stunning rendition of the regions of Bactria and Sogdiana. 
 
@@ -32,7 +32,7 @@ From the mountains above Baktra Basileion (Ai Khanoum), the river shapes the val
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022486358213808179-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022486520055205889-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 But, as much as the kingdom was a melting pot of different cultures and religions, where Greek gods were worshipped in the same temples as local Bactrian, or Zoroastrian Iranian, there is evidence that the people were segregated to some extent (see Holt, *Thundering Zeus – the making of Hellenistic Bactria*, 45-46). 
 
@@ -127,7 +127,7 @@ We also have the Early (1) and Late (2) General units for the Bactrians (note th
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022491449842995231-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022491686825369610-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022491750415208448-unknown.webp)
 
@@ -145,12 +145,12 @@ We also have the Early (1) and Late (2) General units for the Bactrians (note th
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022492162920808509-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022492208995250196-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 I hope you have enjoyed this little preview. As always, let us know what you think in the a channel channel, and don’t forget to tune in to the Terminator’s live chat with the RIS historians later today!
 
 Until next time…
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1022492735141331027-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

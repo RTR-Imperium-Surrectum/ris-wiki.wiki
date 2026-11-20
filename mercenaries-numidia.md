@@ -10,9 +10,9 @@ Mercenary pool: **3 units** for hire in **19 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_archers) | [Mercenary Numidian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_archers) | 3,515 | 0 | 1 | 2 | 0.2817–0.5635 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_javelinmen) | [Mercenary Numidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_javelinmen) | 3,377 | 2 | 1 | 2 | 0.2932–0.5865 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_cavalry) | [Mercenary Numidian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_cavalry) | 3,745 | 1 | 1 | 2 | 0.2644–0.5289 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_archers) | [Mercenary Numidian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_archers) | 3,515 | 0 | 1 | 2 | 0.2817–0.5635 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_javelinmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_javelinmen) | [Mercenary Numidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_javelinmen) | 3,377 | 2 | 1 | 2 | 0.2932–0.5865 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_numidian_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_cavalry) | [Mercenary Numidian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_numidian_cavalry) | 3,745 | 1 | 1 | 2 | 0.2644–0.5289 | Any faction |
 
 ## Regions (19)
 

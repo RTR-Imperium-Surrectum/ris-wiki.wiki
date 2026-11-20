@@ -10,7 +10,7 @@ Mercenary pool: **1 unit** for hire in **9 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_sardinian_archers) | [Mercenary Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_sardinian_archers) | 3,148 | 2 | 2 | 2 | 0.2517–0.5033 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_sardinian_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_sardinian_archers) | [Mercenary Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_sardinian_archers) | 3,148 | 2 | 2 | 2 | 0.2517–0.5033 | Any faction |
 
 ## Regions (9)
 

@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ionian_epibatai_info.png" alt="Ionian Epibatai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ionian_epibatai.png" alt="Ionian Epibatai unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ionian_epibatai_info.webp" alt="Ionian Epibatai info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ionian_epibatai.webp" alt="Ionian Epibatai unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 

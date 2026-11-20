@@ -20,10 +20,10 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.png" alt="" width="48"> | [**Grain**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/iron.png" alt="" width="48"> | [**Iron**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/lead.png" alt="" width="48"> | [**Lead**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="48"> | [**Olives**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/grain.webp" alt="" width="48"> | [**Grain**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-grain) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/iron.webp" alt="" width="48"> | [**Iron**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-iron) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/lead.webp" alt="" width="48"> | [**Lead**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/olive_oil.webp" alt="" width="48"> | [**Olives**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-olive_oil) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -31,7 +31,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/phoenician.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% |
 | Fertility | [**7** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
@@ -59,7 +59,7 @@ Whoever holds Qart-Khadasht biShardana can raise this unit here. A faction with 
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

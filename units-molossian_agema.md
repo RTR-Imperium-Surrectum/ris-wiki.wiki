@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/molossian_agema_info.png" alt="Molossian Agema info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/molossian_agema.png" alt="Molossian Agema unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/molossian_agema_info.webp" alt="Molossian Agema info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/molossian_agema.webp" alt="Molossian Agema unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 

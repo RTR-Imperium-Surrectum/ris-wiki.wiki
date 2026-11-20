@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_light_infantry_info.png" alt="Karian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_light_infantry.png" alt="Karian Light Infantry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_light_infantry_info.webp" alt="Karian Light Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/karian_light_infantry.webp" alt="Karian Light Infantry unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 

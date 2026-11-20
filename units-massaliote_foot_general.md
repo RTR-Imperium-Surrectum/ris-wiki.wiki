@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/massaliote_foot_general_info.png" alt="Massaliote General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/massaliote_foot_general.png" alt="Massaliote General's Bodyguard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/massaliote_foot_general_info.webp" alt="Massaliote General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/massaliote_foot_general.webp" alt="Massaliote General's Bodyguard unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Cappadocian Cataphract Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cappadocia_reform_3.png)
+![Cappadocian Cataphract Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cappadocia_reform_3.webp)
 
 </div>
 

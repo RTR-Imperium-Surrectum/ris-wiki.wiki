@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The War of the Allies](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![The War of the Allies](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.webp)
 
 </div>
 

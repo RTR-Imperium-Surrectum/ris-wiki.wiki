@@ -4,17 +4,17 @@
 
 Mercenary pool: **5 units** for hire in **12 regions**.
 
-![Regions of the Paionia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-51a02f4e02bb.webp)
+![Regions of the Paionia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-51a02f4e02bb.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_spearmen) | [Mercenary Dardanian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_spearmen) | 3,312 | 0 | 1 | 2 | 0.1794–0.3588 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_autariatai_swordsmen) | [Mercenary Autariatai Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_autariatai_swordsmen) | 3,202 | 0 | 1 | 2 | 0.0825–0.1649 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_agrianian_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_agrianian_infantry) | [Mercenary Agrianian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_agrianian_infantry) | 3,176 | 2 | 2 | 2 | 0.2079–0.4157 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_light_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_light_cavalry) | [Mercenary Dardanian Light Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_light_cavalry) | 3,483 | 1 | 0 | 1 | 0.1422–0.2843 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paionian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_paionian_cavalry) | [Mercenary Paionian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_paionian_cavalry) | 4,281 | 2 | 1 | 2 | 0.1542–0.3084 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_spearmen) | [Mercenary Dardanian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_spearmen) | 3,312 | 0 | 1 | 2 | 0.1794–0.3588 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_autariatai_swordsmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_autariatai_swordsmen) | [Mercenary Autariatai Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_autariatai_swordsmen) | 3,202 | 0 | 1 | 2 | 0.0825–0.1649 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_agrianian_infantry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_agrianian_infantry) | [Mercenary Agrianian Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_agrianian_infantry) | 3,176 | 2 | 2 | 2 | 0.2079–0.4157 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dardanian_light_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_light_cavalry) | [Mercenary Dardanian Light Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dardanian_light_cavalry) | 3,483 | 1 | 0 | 1 | 0.1422–0.2843 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_paionian_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_paionian_cavalry) | [Mercenary Paionian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_paionian_cavalry) | 4,281 | 2 | 1 | 2 | 0.1542–0.3084 | Any faction |
 
 ## Regions (12)
 

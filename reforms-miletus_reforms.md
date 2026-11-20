@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Milesian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/miletus_reform.png)
+![Milesian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/miletus_reform.webp)
 
 </div>
 

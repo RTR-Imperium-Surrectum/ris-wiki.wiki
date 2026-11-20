@@ -4,15 +4,15 @@
 
 Mercenary pool: **3 units** for hire in **18 regions**.
 
-![Regions of the Inguaeones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-7c976cedf68d.webp)
+![Regions of the Inguaeones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7c976cedf68d.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 0 | 1 | 0.1054–0.2108 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chaucian_fardimen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_chaucian_fardimen) | [Mercenary Chaucian Fardimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_chaucian_fardimen) | 3,402 | 0 | 1 | 2 | 0.1261–0.2523 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 0 | 1 | 0.0733–0.1467 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 0 | 1 | 0.1054–0.2108 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_chaucian_fardimen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_chaucian_fardimen) | [Mercenary Chaucian Fardimen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_chaucian_fardimen) | 3,402 | 0 | 1 | 2 | 0.1261–0.2523 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 0 | 1 | 0.0733–0.1467 | Any faction |
 
 ## Regions (18)
 

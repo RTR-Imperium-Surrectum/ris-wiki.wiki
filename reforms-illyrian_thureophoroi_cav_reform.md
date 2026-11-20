@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Illyrian Thureophoroi Cavalry Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/illyrian_thureophoroi_cav_reform.png)
+![Illyrian Thureophoroi Cavalry Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/illyrian_thureophoroi_cav_reform.webp)
 
 </div>
 

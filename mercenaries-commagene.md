@@ -10,7 +10,7 @@ Mercenary pool: **1 unit** for hire in **2 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_armenian_horse_archers) | [Mercenary Armenian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_armenian_horse_archers) | 4,316 | 1 | 1 | 3 | 0.1912–0.3824 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_armenian_horse_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_armenian_horse_archers) | [Mercenary Armenian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_armenian_horse_archers) | 4,316 | 1 | 1 | 3 | 0.1912–0.3824 | Any faction |
 
 ## Regions (2)
 

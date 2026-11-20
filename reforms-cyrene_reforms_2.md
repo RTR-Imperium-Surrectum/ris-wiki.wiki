@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Kyrenean Reforms II](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cyrene_reform_2.png)
+![Kyrenean Reforms II](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cyrene_reform_2.webp)
 
 </div>
 

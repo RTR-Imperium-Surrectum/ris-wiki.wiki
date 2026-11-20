@@ -26,6 +26,6 @@ _No trade goods are placed inside this region._
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/armenian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-armenian) 100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

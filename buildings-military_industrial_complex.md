@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_1.png" alt="" width="56"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_2.png" alt="" width="56"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_3.png" alt="" width="56"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_4.png" alt="" width="56"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_1.webp" alt="" width="56"> | [Training Grounds](#training-grounds) | 3,000 | 4 | town | Basic Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_2.webp" alt="" width="56"> | [Basic Armoury](#basic-armoury) | 6,000 | 6 | large town | Barracks and Armoury | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_3.webp" alt="" width="56"> | [Barracks and Armoury](#barracks-and-armoury) | 10,000 | 7 | city | Barracks and Foundry Complex | Local Garrisons |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mic_4.webp" alt="" width="56"> | [Barracks and Foundry Complex](#barracks-and-foundry-complex) | 13,000 | 10 | large city | — | Local Garrisons |
 
 Costs in denarii, build time in turns.
 

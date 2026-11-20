@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lycian_drepanophoroi_info.png" alt="Lycian Drepanophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lycian_drepanophoroi.png" alt="Lycian Drepanophoroi unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lycian_drepanophoroi_info.webp" alt="Lycian Drepanophoroi info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/lycian_drepanophoroi.webp" alt="Lycian Drepanophoroi unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 

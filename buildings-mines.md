@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mines.png" alt="" width="56"> | Mines (Industry) | 5,000 | 4 | large town | Deep Mining Complex (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mines_1.png" alt="" width="56"> | Deep Mining Complex (Industry) | 12,000 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mines.webp" alt="" width="56"> | Mines (Industry) | 5,000 | 4 | large town | Deep Mining Complex (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mines_1.webp" alt="" width="56"> | Deep Mining Complex (Industry) | 12,000 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 

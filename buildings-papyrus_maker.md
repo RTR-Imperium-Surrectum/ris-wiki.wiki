@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_1.png" alt="" width="56"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_2.png" alt="" width="56"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_3.png" alt="" width="56"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_supply.png" alt="" width="56"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_1.webp" alt="" width="56"> | Small Papyrus Plantation (Rural) | 1,500 | 2 | town | Papyrus Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_2.webp" alt="" width="56"> | Papyrus Maker (Rural) | 2,500 | 3 | large town | Papyrus Press (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_3.webp" alt="" width="56"> | Papyrus Press (Rural) | 4,000 | 5 | city | Papyrus Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__papyrus_supply.webp" alt="" width="56"> | Papyrus Supply (Rural) | 15,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 

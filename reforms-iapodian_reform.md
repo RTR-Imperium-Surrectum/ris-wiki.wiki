@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Iapodian Swordsmen Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/iapodes_swordsmen_reform.png)
+![Iapodian Swordsmen Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/iapodes_swordsmen_reform.webp)
 
 </div>
 

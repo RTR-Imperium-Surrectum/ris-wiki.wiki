@@ -2,7 +2,7 @@
 
 _2022-12-08 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311781072906-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello! Today the DD will be a two part DD, focusing on historic rivals who in our timeframe played much lesser roles in the politics of the era. 300 years ago, these two factions were amongst the most powerful and prestigious in the world as it was known. Now, in 270 BC, one struggles to even exist as a state and the other is having issues keeping up with the times. We present to you, Athens and Sparta!
 
@@ -64,7 +64,7 @@ Hello! Today the DD will be a two part DD, focusing on historic rivals who in ou
 
 That's it for Athens, historically they were under the Antigonid yoke for years but in their brief times of independence these were the troops that they would have been able to field
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311781072906-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **SPARTA**
 
@@ -123,6 +123,6 @@ That's it for Athens, historically they were under the Antigonid yoke for years 
 That's it for Sparta! Their pride never dwindled but their society, population and tactics did, and even though they had a late renaissance period where they came close to re-capturing their former glory, the Achaians, Antigonids and later on, the Romans proved to be too much for them.
 We hope you have enjoyed this Dev Diary, please ask questions in a channel !
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311781072906-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

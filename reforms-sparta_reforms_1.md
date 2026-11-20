@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Kleomenean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/sparta_reform_1.png)
+![The Kleomenean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/sparta_reform_1.webp)
 
 </div>
 

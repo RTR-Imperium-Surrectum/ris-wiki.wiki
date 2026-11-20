@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Grain trade) | 2,500 | 1 | town | Large Grain Imports (Grain trade) | Small Granary (Grain trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Grain trade) | 5,000 | 1 | large town | Grain Import Network (Grain trade) | Small Granary (Grain trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Grain trade) | 7,500 | 1 | city | Huge Grain Import Network (Grain trade) | Small Granary (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain.webp" alt="" width="56"> | Grain Imports (Grain trade) | 2,500 | 1 | town | Large Grain Imports (Grain trade) | Small Granary (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_1.webp" alt="" width="56"> | Large Grain Imports (Grain trade) | 5,000 | 1 | large town | Grain Import Network (Grain trade) | Small Granary (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_2.webp" alt="" width="56"> | Grain Import Network (Grain trade) | 7,500 | 1 | city | Huge Grain Import Network (Grain trade) | Small Granary (Grain trade) |
 |  | Huge Grain Import Network (Grain trade) | 10,000 | 1 | large city | — | Small Granary (Grain trade) |
 
 Costs in denarii, build time in turns.

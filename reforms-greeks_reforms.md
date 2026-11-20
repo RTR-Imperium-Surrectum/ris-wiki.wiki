@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Pan-Hellenic Military Innovations](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![Pan-Hellenic Military Innovations](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.webp)
 
 </div>
 

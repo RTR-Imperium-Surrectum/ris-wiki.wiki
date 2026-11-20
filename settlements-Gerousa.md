@@ -20,11 +20,11 @@ The settlement of the region of **[Maiotis](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/w_hellenistic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__drainage_canals.png" alt="" width="64"> | [Marshland Reclamation Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) | [**Marsh Drainage Channels (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.webp" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.webp" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__trader.webp" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_3.webp" alt="" width="64"> | [Marshland Reclamation Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) | [**Marsh Drainage Channels (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-marsh_reclamation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__port.webp" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
 
 ## What can be recruited here
 

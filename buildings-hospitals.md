@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_1.png" alt="" width="56"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_2.png" alt="" width="56"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_3.png" alt="" width="56"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_1.webp" alt="" width="56"> | Local Healer (Healing) | 2,000 | 2 | town | Physician's Clinics (Healing) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_2.webp" alt="" width="56"> | Physician's Clinics (Healing) | 4,000 | 4 | large town | Healing Sanctuary (Healing) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hospital_3.webp" alt="" width="56"> | Healing Sanctuary (Healing) | 6,800 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

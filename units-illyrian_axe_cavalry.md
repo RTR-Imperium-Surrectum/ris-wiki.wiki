@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_axe_cavalry_info.png" alt="Illyrian Axe Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="Illyrian Axe Cavalry unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_axe_cavalry_info.webp" alt="Illyrian Axe Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_axe_cavalry.webp" alt="Illyrian Axe Cavalry unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 

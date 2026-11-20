@@ -20,9 +20,9 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/dyes.png" alt="" width="48"> | [**Dyes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.png" alt="" width="48"> | [**Horses**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | 2 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/lead.png" alt="" width="48"> | [**Lead**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/dyes.webp" alt="" width="48"> | [**Dyes**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-dyes) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/horses.webp" alt="" width="48"> | [**Horses**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-horses) | 2 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/lead.webp" alt="" width="48"> | [**Lead**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-lead) | 2 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -30,7 +30,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 100% |
 | Fertility | [**5** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
@@ -60,7 +60,7 @@ Whoever holds Iliensia can raise this unit here. A faction with one of them on i
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

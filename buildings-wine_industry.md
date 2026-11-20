@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_1.png" alt="" width="56"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_2.png" alt="" width="56"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_3.png" alt="" width="56"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_supply.png" alt="" width="56"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_1.webp" alt="" width="56"> | Grape Orchards (Rural) | 1,200 | 2 | town | Vineyard (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_2.webp" alt="" width="56"> | Vineyard (Rural) | 2,400 | 3 | large town | Winery (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_3.webp" alt="" width="56"> | Winery (Rural) | 3,600 | 5 | city | Wine Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wine_supply.webp" alt="" width="56"> | Wine Exports (Rural) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

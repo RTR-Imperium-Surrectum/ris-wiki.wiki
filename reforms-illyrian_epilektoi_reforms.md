@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Illyrian Epilektoi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/illyrian_kingdom_reform.png)
+![Illyrian Epilektoi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/illyrian_kingdom_reform.webp)
 
 </div>
 

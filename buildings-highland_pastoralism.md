@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slope_herding.png" alt="" width="56"> | Slope Pasturing (Husbandry) | 800 | 2 | town | Highland Pasturing (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highland_pasturing.png" alt="" width="56"> | Highland Pasturing (Husbandry) | 1,600 | 3 | large town | Transhumance (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__transhumance.png" alt="" width="56"> | Transhumance (Husbandry) | 3,200 | 4 | city | Great Transhumance Roads (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_droveways.png" alt="" width="56"> | Great Transhumance Roads (Husbandry) | 4,800 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slope_herding.webp" alt="" width="56"> | Slope Pasturing (Husbandry) | 800 | 2 | town | Highland Pasturing (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highland_pasturing.webp" alt="" width="56"> | Highland Pasturing (Husbandry) | 1,600 | 3 | large town | Transhumance (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__transhumance.webp" alt="" width="56"> | Transhumance (Husbandry) | 3,200 | 4 | city | Great Transhumance Roads (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_droveways.webp" alt="" width="56"> | Great Transhumance Roads (Husbandry) | 4,800 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

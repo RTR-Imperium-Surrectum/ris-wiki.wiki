@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thessalian_peltast_info.png" alt="Thessalian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thessalian_peltast.png" alt="Thessalian Peltasts unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thessalian_peltast_info.webp" alt="Thessalian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thessalian_peltast.webp" alt="Thessalian Peltasts unit card" width="164" height="224" align="right">
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 

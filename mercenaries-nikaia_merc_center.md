@@ -10,8 +10,8 @@ Mercenary pool: **2 units** for hire in **1 region**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_galatian_swordsmen) | [Mercenary Galatian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_galatian_swordsmen) | 2,899 | 1 | 1 | 2 | 0.2277–0.4555 | Only [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dacian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dacian_horse_archers) | [Mercenary Dacian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dacian_horse_archers) | 6,056 | 3 | 1 | 1 | 0.109–0.218 | Only [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_galatian_swordsmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_galatian_swordsmen) | [Mercenary Galatian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_galatian_swordsmen) | 2,899 | 1 | 1 | 2 | 0.2277–0.4555 | Only [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dacian_horse_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dacian_horse_archers) | [Mercenary Dacian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dacian_horse_archers) | 6,056 | 3 | 1 | 1 | 0.109–0.218 | Only [Bithynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-bithynia) |
 
 ## Regions (1)
 

@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Toolmakers' Workshop (Industry) | 2,600 | 3 | large town | Metalwork Artisans (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Metalwork Artisans (Industry) | 5,200 | 4 | city | Metalworking District (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Metalworking District (Industry) | 7,800 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | Toolmakers' Workshop (Industry) | 2,600 | 3 | large town | Metalwork Artisans (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Metalwork Artisans (Industry) | 5,200 | 4 | city | Metalworking District (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Metalworking District (Industry) | 7,800 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

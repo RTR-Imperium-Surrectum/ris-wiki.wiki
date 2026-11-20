@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_agema_of_the_kleruchoi_info.png" alt="Ptolemaic Klerouchoi Agema info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_agema_of_the_kleruchoi.png" alt="Ptolemaic Klerouchoi Agema unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_agema_of_the_kleruchoi_info.webp" alt="Ptolemaic Klerouchoi Agema info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/ptolemaic_agema_of_the_kleruchoi.webp" alt="Ptolemaic Klerouchoi Agema unit card" width="164" height="224" align="right">
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 

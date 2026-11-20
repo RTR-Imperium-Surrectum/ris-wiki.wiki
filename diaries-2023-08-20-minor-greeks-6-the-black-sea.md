@@ -2,7 +2,7 @@
 
 _2023-08-20 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142674804617515109-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Welcome back to another RIS dev diary. Today, we will pick up where we left off last time: With the Milesian colonies on the **BLACK SEA**. On the western coast of the sea, Odessos (now Varna, Bulgaria) and Apollonia Pontike (now Sozopol, Bulgaria) were set up as Milesian bases around 600 BC. They would later join together with the foundations of other factions we have already previewed: Mesambria or Mesembria (Nesebar, Bulgaria) was a Byzantine apoikia (possibly with the participation of either Megara or Chalkedon) and Kallatis (Mangalia, Romania) was a colony of Herakleia Pontike. In the third century BC, the emporion Tomis also became a Polis, and together they formed the so called **PONTIC PENTAPOLIS**.
 
@@ -29,7 +29,7 @@ Statue of Ovid in front of the National History Museum in Constanța (Romania), 
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675679197007892-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675749946535976-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142675679197007892-image.webp)
 
 Tomian Epilektoi
 
@@ -113,6 +113,6 @@ Chersonesian Hoplites
 
 This concludes our dev diary to start your Sunday, be on the look out for the new Greek AoR Pt.2 Video from Red Zed today, as well as our final DD on the new Greeks!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142680125800972349-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

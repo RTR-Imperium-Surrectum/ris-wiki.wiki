@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Cavalry Decree](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/rhodos_reform_2.png)
+![The Cavalry Decree](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/rhodos_reform_2.webp)
 
 </div>
 

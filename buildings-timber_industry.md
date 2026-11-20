@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.png" alt="" width="56"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__lumber_camp.png" alt="" width="56"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sawmill.png" alt="" width="56"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.webp" alt="" width="56"> | Lumber Camp (Rural) | 700 | 2 | town | Sawmill (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__lumber_camp.webp" alt="" width="56"> | Sawmill (Rural) | 2,100 | 3 | large town | Timber Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sawmill.webp" alt="" width="56"> | Timber Exports (Rural) | 8,400 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 

@@ -20,9 +20,9 @@ The settlement of the region of **[Helisia](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.png" alt="" width="64"> | [Forest Pastoralism (adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism) | [**Mast Pasturing (Adaptive husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/germanic__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.webp" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="64"> | [Forest Pastoralism (adaptive husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism) | [**Mast Pasturing (Adaptive husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-forest_pastoralism) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.webp" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 
 ## What can be recruited here
 

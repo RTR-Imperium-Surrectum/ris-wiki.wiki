@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Mesopotamian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/mesopotamian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> Mesopotamian
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 

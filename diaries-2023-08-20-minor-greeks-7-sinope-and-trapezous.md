@@ -52,6 +52,6 @@ Bronze Statue of Hermes, Trapezous, 2nd century BC
 
 This concludes our Minor Greek Dev Diary Series, and to round out the previews, be on the look out for the last Greek Unit preview coming out today by Red Zed at 4PM BST! Thank you all so much for following and supporting us, we are extremely excited to present you with 060 and we hope you have enjoyed learning about the Greek World the past few days! Next week, we will give you a taste of what we will be showcasing with our brand new Thracians & Anatolians!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142824346239373352-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

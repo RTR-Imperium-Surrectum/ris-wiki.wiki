@@ -2,7 +2,7 @@
 
 _2026-10-02 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1555608034955239465-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italic Developer Diary. Today, we present the Samnites, one of the most famous Italic peoples. They are best known for the three wars they fought against Rome: the First Samnite War (343–341 BC), the Second Samnite War (326–304 BC), and the Third Samnite War (298–290 BC). They later renewed their resistance by joining the Tarentines and Pyrrhos of Epeiros in the war against Rome (281–272 BC), and some Samnites joined Hannibal Barca after the Battle of Cannae in 216 BC and remained on his side until 201 BC, when their territory was confiscated by the Roman state. Finally, they took part in the Social War (91–89 BC). Because no lasting peace was concluded with them, they subsequently joined Marius the Younger (110 BC – 82 BC) against Sulla (138–78 BC) in the Civil War (83-82 BC) and were slaughtered for doing so. You can see why they make such a compelling faction. Since the surviving narratives were written mainly from a Roman perspective, the Samnites are usually portrayed as opponents of Roman rule, either positively as noble adversaries or negatively as uncivilised tribes. This image is reinforced by the depiction of them as mountain peoples with a poor subsistence and pastoral economy that could barely support an overpopulated countryside. The Samnites are therefore framed as hardy warriors who raided the valleys of Italy and inevitably clashed with Rome. This interpretation was partly adopted by E. T. Salmon in Samnium and the Samnites (1967), the first major modern study devoted specifically to this Italic people. His analysis of their history, economy, and culture was unmatched at the time and remains fundamental to later scholarship, but it also reinforced several tropes that conflict with details in the ancient sources. Research since Salmon has substantially revised and expanded many of his conclusions.
 
@@ -85,6 +85,6 @@ And finally, some action screenshots:
 
 This concludes our Developer Diary for today! Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1555609760320069675-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

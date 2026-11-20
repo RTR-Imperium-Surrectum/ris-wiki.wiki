@@ -26,6 +26,6 @@ _No trade goods are placed inside this region._
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/italic.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-italic) 100% |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

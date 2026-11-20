@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Mobilization of the Machimoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_1.png)
+![Mobilization of the Machimoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_1.webp)
 
 </div>
 

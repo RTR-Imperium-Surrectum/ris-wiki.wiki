@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sulphur_1.png" alt="" width="56"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sulphur_1.webp" alt="" width="56"> | Sulphur Mine (Industry) | 1,200 | 2 | large town | Extensive Sulphur Mine (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Extensive Sulphur Mine (Industry) | 3,000 | 3 | city | Sulphur Fumigant Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Sulphur Fumigant Exports (Industry) | 13,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Athenian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/athens_reform_2.png)
+![Athenian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/athens_reform_2.webp)
 
 </div>
 

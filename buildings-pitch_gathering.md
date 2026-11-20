@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | Tar Gatherer (Industry) | 1,000 | 2 | town | Pitch Rendering Kilns (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Pitch Rendering Kilns (Industry) | 2,000 | 4 | large town | Pitch Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Pitch Exports (Industry) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

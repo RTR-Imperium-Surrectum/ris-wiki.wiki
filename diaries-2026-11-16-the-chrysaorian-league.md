@@ -2,7 +2,7 @@
 
 _2026-11-16 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571878272696844320-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Mausolos of Mylasa our lead historian, I am simply posting it. All screens are taken by the wonderful @Vas & @Lollygagging
 
@@ -45,7 +45,7 @@ The Chrysaorian League revolts itself into the game, but you can just click them
 
 The Light Infantry is the first unique unit for the Chrysaorians - even though it is, in true Carian fashion, widely available as a mercenary unit for other Hellenistic factions. The light armour and devastating labrys double axes - the symbol of Zeus Labraundos, the Zeus of Mylasa and the other main god of Caria besides Chrysaor - make them a light and swift assault unit.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571879509001769091-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245823395106999-image.webp)
 
 Our Carian faction also uses a lot of Greek units which you know already. Due to the intense relations between Carians and Greeks since the earliest times, many Carians would have been virtually indistinguishable from Greeks. We spoke about Herodotus' account of Carian and Ionian mercenaries in Egypt above, and it is pretty clear that for the Egyptians there was no difference between Ionian Greeks and Carians. Homer calls the Carians barbarophonoi ("sounding like barbarians"), but that was probably because, in his time, they were the only non-Greeks to even speak Greek - as was already pointed out by various Greek authors (Thuc. 1.3.3; Strab. 14.2.28C661-662).
 
@@ -92,6 +92,6 @@ The Alabandine Aspidophoroi, finally, are the unique Carian cavalry unit. In 170
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1571878475449630752) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571881222169427978-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

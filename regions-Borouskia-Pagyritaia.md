@@ -20,7 +20,7 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pitch.png" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/pitch.webp" alt="" width="48"> | [**Pitch, Bitumen & Tars**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-pitch) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -28,7 +28,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/baltic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) 95%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) 5% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/baltic.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Baltic](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-baltic) 95%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/scythian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-scythian) 5% |
 | Fertility | [**5** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Forest](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#forest) |
 | Climate | [Continental](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#continental) |
@@ -56,7 +56,7 @@ Whoever holds Borouskia-Pagyritaia can raise this unit here. A faction with one 
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Venedic Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/venedic_woodsmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Venedic Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-venedic_woodsmen) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

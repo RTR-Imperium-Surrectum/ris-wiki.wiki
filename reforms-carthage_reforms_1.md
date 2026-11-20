@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Xanthippos Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/carthage_reform_1.png)
+![Xanthippos Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/carthage_reform_1.webp)
 
 </div>
 

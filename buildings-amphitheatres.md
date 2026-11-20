@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_amphitheatre.png" alt="" width="56"> | Wooden Arena (Leisure) | 3,000 | 4 | large town | Arena (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_amphitheatre.png" alt="" width="56"> | Arena (Leisure) | 6,000 | 6 | city | Amphitheatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__urban_amphitheatre.png" alt="" width="56"> | Amphitheatre (Leisure) | 12,000 | 8 | large city | Colosseum (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_amphitheatre.png" alt="" width="56"> | Colosseum (Leisure) | 18,000 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_amphitheatre.webp" alt="" width="56"> | Wooden Arena (Leisure) | 3,000 | 4 | large town | Arena (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_amphitheatre.webp" alt="" width="56"> | Arena (Leisure) | 6,000 | 6 | city | Amphitheatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__urban_amphitheatre.webp" alt="" width="56"> | Amphitheatre (Leisure) | 12,000 | 8 | large city | Colosseum (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_amphitheatre.webp" alt="" width="56"> | Colosseum (Leisure) | 18,000 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

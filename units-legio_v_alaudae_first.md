@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_v_alaudae_first_info.png" alt="V Alaudae 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_v_alaudae_first.png" alt="V Alaudae 1st unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_v_alaudae_first_info.webp" alt="V Alaudae 1st info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_v_alaudae_first.webp" alt="V Alaudae 1st unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 60
 

@@ -7,7 +7,7 @@
 
 ### Kallimachos - Epigrammata
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Appolonius of Rhodes - Argonautika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#appolonius-of-rhodes-argonautika).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Appolonius of Rhodes - Argonautika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#appolonius-of-rhodes-argonautika).
 
 **Effects:** +1 Influence
 
@@ -29,7 +29,7 @@ Acquisition is tied to traits: [Fond of Linguistics](/RTR-Imperium-Surrectum/ris
 
 ### Karian Honey Merchant
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/explorer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/explorer.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence, +1 Negotiation
 
@@ -51,7 +51,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Kleitomachos
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mercenary_spartiate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Wrestler](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wrestler), [Hetaira](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hetaira).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mercenary_spartiate.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Wrestler](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wrestler), [Hetaira](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#hetaira).
 
 **Effects:** +1 Influence, +1 Personal Security
 
@@ -72,7 +72,7 @@ Acquisition is tied to the trait: [Healthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Ktistes
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Phaedimus of Bisanthe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phaedimus-of-bisanthe), [Bard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bard), [Zoltes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zoltes) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Phaedimus of Bisanthe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phaedimus-of-bisanthe), [Bard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bard), [Zoltes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zoltes) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +1 Combat vs Dacian, +1 Combat vs Thracian, -2 Fertility
 

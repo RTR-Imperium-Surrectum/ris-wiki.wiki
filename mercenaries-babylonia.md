@@ -4,13 +4,13 @@
 
 Mercenary pool: **1 unit** for hire in **10 regions**.
 
-![Regions of the Babylonia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-2e4774e60b07.webp)
+![Regions of the Babylonia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2e4774e60b07.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_babylonian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_babylonian_horse_archers) | [Mercenary Babylonian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_babylonian_horse_archers) | 6,916 | 3 | 1 | 1 | 0.0477–0.0955 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_babylonian_horse_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_babylonian_horse_archers) | [Mercenary Babylonian Horse Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_babylonian_horse_archers) | 6,916 | 3 | 1 | 1 | 0.0477–0.0955 | Any faction |
 
 ## Regions (10)
 

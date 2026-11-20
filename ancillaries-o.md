@@ -7,7 +7,7 @@
 
 ### Obligation Slave
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Enslaved Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#enslaved-noble), [Grudge Holding Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grudge-holding-slave), [Sex Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sex-slave) · never for 1 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Enslaved Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#enslaved-noble), [Grudge Holding Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#grudge-holding-slave), [Sex Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sex-slave) · never for 1 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -35,7 +35,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 ### Observer of the Romans
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans).
 
 **Effects:** +1 Combat vs Italic, +1 Line of Sight
 
@@ -57,7 +57,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 ### Observer of the Romans (Observer Romans)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
 
 **Effects:** +1 Combat vs Italic, +1 Line of Sight
 
@@ -78,7 +78,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 ### Observer of the Romans (Observer RomansB)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans), [Observer of the Romans](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
 
 **Effects:** +1 Combat vs Italic, +1 Line of Sight
 
@@ -97,7 +97,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 ### Oikonomos
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Bibliophylax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bibliophylax), [Chaldean](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chaldean), [Dioiketes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dioiketes) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Bibliophylax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bibliophylax), [Chaldean](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chaldean), [Dioiketes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dioiketes) · never for 14 of the cultures.
 
 **Effects:** +1 Management, +1 Influence, +10 Trading
 
@@ -116,7 +116,7 @@ _Granted by events._
 
 ### Old Battle Companion
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drinking-companion), [Long Separated Friend](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#long-separated-friend), [Trusted Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#trusted-drinking-companion) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#drinking-companion), [Long Separated Friend](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#long-separated-friend), [Trusted Drinking Companion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#trusted-drinking-companion) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +1 Personal Security, +1 Bodyguard Valour
 
@@ -144,7 +144,7 @@ Acquisition is tied to traits: [Proudly Scarred](/RTR-Imperium-Surrectum/ris-wik
 
 ### Old Seadog
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Seamaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#seamaster).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Seamaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#seamaster).
 
 **Effects:** +1 Command, +3 Movement Points
 
@@ -167,7 +167,7 @@ Acquisition is tied to the trait: [Junior Admiral](/RTR-Imperium-Surrectum/ris-w
 
 ### Olive Grower
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Farming
 
@@ -189,7 +189,7 @@ Acquisition is tied to traits: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki/tr
 
 ### Oracle
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 6 of the cultures.
 
 **Effects:** +1 Influence, +1 Management
 
@@ -223,7 +223,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Orator
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/equestrian.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/equestrian.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
 
 **Effects:** +1 Influence, +1 Troop Morale
 
@@ -255,7 +255,7 @@ Acquisition is tied to traits: [Political General](/RTR-Imperium-Surrectum/ris-w
 
 ### Over-Protective Nanny
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 8 of the cultures.
 
 **Effects:** -1 Influence, +1 Management
 
@@ -284,7 +284,7 @@ Acquisition is tied to the trait: [Scant Trust](/RTR-Imperium-Surrectum/ris-wiki
 
 ### Overbearing Mother
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mad_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Terrible Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#terrible-poet), [Nosy Mother](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nosy-mother) · never for 15 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mad_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Terrible Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#terrible-poet), [Nosy Mother](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#nosy-mother) · never for 15 of the cultures.
 
 **Effects:** -1 Influence, +1 Management
 
@@ -312,7 +312,7 @@ Acquisition is tied to the trait: [Strict](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Overseer
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/muscular_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/muscular_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** -1 Influence, +1 Farming
 

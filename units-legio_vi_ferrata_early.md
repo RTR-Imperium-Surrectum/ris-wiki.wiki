@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_vi_ferrata_early_info.png" alt="Legio VI Ferrata info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_vi_ferrata_early.png" alt="Legio VI Ferrata unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_vi_ferrata_early_info.webp" alt="Legio VI Ferrata info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_vi_ferrata_early.webp" alt="Legio VI Ferrata unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 

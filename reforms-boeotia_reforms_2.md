@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Boiotian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/boeotia_reform_2.png)
+![Boiotian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/boeotia_reform_2.webp)
 
 </div>
 

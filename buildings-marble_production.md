@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_1.png" alt="" width="56"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_2.png" alt="" width="56"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_supply.png" alt="" width="56"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_1.webp" alt="" width="56"> | Marble Pit (Industry) | 2,400 | 3 | town | Marble Quarry (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__marble_2.webp" alt="" width="56"> | Marble Quarry (Industry) | 4,800 | 5 | large town | Marble Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_supply.webp" alt="" width="56"> | Marble Exports (Industry) | 14,400 | 12 | city | — |
 
 Costs in denarii, build time in turns.
 

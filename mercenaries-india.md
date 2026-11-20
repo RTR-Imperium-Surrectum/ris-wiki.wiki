@@ -4,13 +4,13 @@
 
 Mercenary pool: **1 unit** for hire in **26 regions**.
 
-![Regions of the India mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-8859960983ef.webp)
+![Regions of the India mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8859960983ef.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dravidian_warriors.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dravidian_warriors) | [Dravidian Mercenaries](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dravidian_warriors) | 4,210 | 2 | 1 | 1 | 0.1176–0.2352 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_dravidian_warriors.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dravidian_warriors) | [Dravidian Mercenaries](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_dravidian_warriors) | 4,210 | 2 | 1 | 1 | 0.1176–0.2352 | Any faction |
 
 ## Regions (26)
 

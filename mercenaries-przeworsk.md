@@ -4,15 +4,15 @@
 
 Mercenary pool: **3 units** for hire in **14 regions**.
 
-![Regions of the Przeworsk mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-ec35ce19971e.webp)
+![Regions of the Przeworsk mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ec35ce19971e.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 0 | 1 | 0.1246–0.2491 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_harian_night_fighters.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_harian_night_fighters) | [Mercenary Harian Night Fighters](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_harian_night_fighters) | 3,418 | 0 | 1 | 2 | 0.1256–0.2511 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 0 | 1 | 0.0867–0.1733 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 0 | 1 | 0.1246–0.2491 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_harian_night_fighters.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_harian_night_fighters) | [Mercenary Harian Night Fighters](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_harian_night_fighters) | 3,418 | 0 | 1 | 2 | 0.1256–0.2511 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 0 | 1 | 0.0867–0.1733 | Any faction |
 
 ## Regions (14)
 

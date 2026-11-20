@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_1.png" alt="" width="56"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_2.png" alt="" width="56"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_3.png" alt="" width="56"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_supply.png" alt="" width="56"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_1.webp" alt="" width="56"> | Tannery (Urban) | 800 | 2 | large town | Leatherworker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_2.webp" alt="" width="56"> | Leatherworker (Urban) | 2,000 | 3 | city | Parchment Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_3.webp" alt="" width="56"> | Parchment Maker (Urban) | 7,500 | 6 | large city | Parchment Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hides_supply.webp" alt="" width="56"> | Parchment Exports (Urban) | 12,500 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

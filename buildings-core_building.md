@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.png" alt="" width="56"> | Governor's House | 1,600 | 2 | any | Governor's Villa |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="56"> | Governor's Villa | 3,200 | 4 | town | Governor's Palace |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="56"> | Governor's Palace | 6,400 | 6 | large town | Pro-Consul's Palace |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="56"> | Pro-Consul's Palace | 12,800 | 8 | city | Imperial Palace |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__imperial_palace.png" alt="" width="56"> | [Imperial Palace](#imperial-palace) | 19,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_house.webp" alt="" width="56"> | Governor's House | 1,600 | 2 | any | Governor's Villa |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_villa.webp" alt="" width="56"> | Governor's Villa | 3,200 | 4 | town | Governor's Palace |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__governors_palace.webp" alt="" width="56"> | Governor's Palace | 6,400 | 6 | large town | Pro-Consul's Palace |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__proconsuls_palace.webp" alt="" width="56"> | Pro-Consul's Palace | 12,800 | 8 | city | Imperial Palace |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__imperial_palace.webp" alt="" width="56"> | [Imperial Palace](#imperial-palace) | 19,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 

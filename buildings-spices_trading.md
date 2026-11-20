@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_1.png" alt="" width="56"> | Spice Stall (Urban) | 2,000 | 2 | large town | Aromas Market (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_2.png" alt="" width="56"> | Aromas Market (Urban) | 5,000 | 5 | city | Spices Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_supply.png" alt="" width="56"> | Spices Exports (Urban) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_1.webp" alt="" width="56"> | Spice Stall (Urban) | 2,000 | 2 | large town | Aromas Market (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_2.webp" alt="" width="56"> | Aromas Market (Urban) | 5,000 | 5 | city | Spices Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__spices_supply.webp" alt="" width="56"> | Spices Exports (Urban) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

@@ -2,7 +2,7 @@
 
 _2025-12-15 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450130401988444211-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our second Developer Diary about Italy. Today we present to you the faction of Picenum.
 Picenum lies in the territory of the modern Marche and northern Abruzzo area, wedged between the Apennine mountain range in the west and the Adriatic Sea in the east. Rivers flowing from the foothills of the mountains into the sea made Picenum into a particularly fertile region, especially for the cultivation of fruits like apples, pears, grapes and olives. These rivers also connected the Etruscan and Umbrian inland with the trade networks of the Greeks, Liburnians and Illyrians on the Adriatic Sea, and from an early time, Picenum enjoyed the benefits of inhabiting this entry point into Italy. Archaeology has revealed Phoenician pendants of glass or ivory, Greek pottery, Etruscan bronze vessels, amber and many more items of trade. In turn, the Picentes probably exported local produce of agriculture and pastoralism, like olives, oil, grain, animals, milk, wool or leather.
@@ -131,6 +131,6 @@ Last but not least, here are some amazing new action shots of the new units!
 
 This concludes our Picenum Dev Diary. Feel free to discuss it in out a channel as always and see you for the next one!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1450135617827504232-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

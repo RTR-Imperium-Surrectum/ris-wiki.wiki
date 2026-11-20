@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hunters.png" alt="" width="56"> | Hunting Grounds (Rural) | 800 | 2 | town | Fur Market (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fur_market.png" alt="" width="56"> | Fur Market (Rural) | 3,500 | 3 | large town | Wild Animals Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wild_animals_supply.png" alt="" width="56"> | Wild Animals Supply (Rural) | 10,000 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hunters.webp" alt="" width="56"> | Hunting Grounds (Rural) | 800 | 2 | town | Fur Market (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fur_market.webp" alt="" width="56"> | Fur Market (Rural) | 3,500 | 3 | large town | Wild Animals Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wild_animals_supply.webp" alt="" width="56"> | Wild Animals Supply (Rural) | 10,000 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 

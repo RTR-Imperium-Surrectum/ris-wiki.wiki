@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Integration of the Mysians](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_1.png)
+![Integration of the Mysians](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_1.webp)
 
 </div>
 

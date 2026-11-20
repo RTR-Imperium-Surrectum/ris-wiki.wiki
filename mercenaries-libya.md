@@ -10,7 +10,7 @@ Mercenary pool: **1 unit** for hire in **35 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_libyan_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | [Mercenary Libyan Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | 2,746 | 0 | 2 | 3 | 0.6011–1.2021 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_libyan_skirmishers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | [Mercenary Libyan Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | 2,746 | 0 | 2 | 3 | 0.6011–1.2021 | Any faction |
 
 ## Regions (35)
 

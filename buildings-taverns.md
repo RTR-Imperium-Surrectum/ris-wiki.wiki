@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__tavern.png" alt="" width="56"> | Tavern (Leisure) | 3,000 | 3 | large town | Feasting Hall (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__bardic_circle.png" alt="" width="56"> | Feasting Hall (Leisure) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__tavern.webp" alt="" width="56"> | Tavern (Leisure) | 3,000 | 3 | large town | Feasting Hall (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__bardic_circle.webp" alt="" width="56"> | Feasting Hall (Leisure) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

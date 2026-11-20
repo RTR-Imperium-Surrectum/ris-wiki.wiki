@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> Paeonian
+# <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/paeonian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> Paeonian
 
 [← all beliefs](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions) · [all cultures](/RTR-Imperium-Surrectum/ris-wiki/wiki/cultures) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
@@ -88,6 +88,6 @@ _**Nothing.** No building and no unit depends on a belief. Nor does any belief c
 
 ## Its group
 
-The **Thracian** group holds **4** beliefs. The others are <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian).
+The **Thracian** group holds **4** beliefs. The others are <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/bithynian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-bithynian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/thracian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-thracian), <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/triballian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-triballian).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

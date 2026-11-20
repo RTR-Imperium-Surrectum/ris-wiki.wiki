@@ -2,7 +2,7 @@
 
 _2023-09-09 · Tarnholm_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150078389433139220-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Today we will show you part 2 of our native Anatolian factions!
 
@@ -24,11 +24,11 @@ Cleopatra Gate, Tarsos, built by king Tarkondimotos I with support of Marc Anton
 
 Defence tower from the temple state of Olba, Hellenistic period
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079601243074651-800px-olba-turm.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569711163590049822-image.webp)
 
 The temple of Zeus Olbios, central sanctuary of Olba
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150079652224831609-uzuncaburczeus.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569711385439633518-image.webp)
 
 Cilicia is a revolt tag and thus doesn't start with any cities.
 
@@ -53,21 +53,21 @@ Morzios also gained the territory around Krateia west of Gangra either through t
 
 Rock grave in the mountains of Gangra, Paphlagonia
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082215317880842-paflagonya-boyabat.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569356427691298897-image.webp)
 
 View of Çankırı, modern Gangra
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082259567779910-cankiri-iha-1901631.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569356246404825151-image.webp)
 
 Obverse of a coin of a Paphlagonian king Pylaimenes, late 2nd century BC
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082308024582164-s-l1600.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569355991479492683-image.webp)
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082385526915194-paphlagonia.webp)
 
 Paphlagonian Javelinmen:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082479001194596-20230831173031-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569356846395953263-image.webp)
 
 Paphlagonian Cavalry:
 
@@ -79,7 +79,7 @@ Mariandynian Javelinmen:
 
 Masdyenian Infantry:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082757096116244-20230831173919-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569358305887789129-image.webp)
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082983471104131-20230831195722-1.webp)
 
@@ -150,7 +150,7 @@ Isaurian Marauders:
 
 This concludes our previews of the native Anatolian factions. Discussions can be had in a channel as always. 🙂
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150087212952719400-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 https://www.youtube.com/watch?v=CGUGImVSJao
 

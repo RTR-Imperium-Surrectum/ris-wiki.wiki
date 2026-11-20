@@ -186,6 +186,6 @@ We are midway through our DD's this week, and this also just in time to remind y
 
 The interview will be tomorrow at 4PM BST, and the Greek Unit showcase at the same time on Sunday. Stay tuned for the next announcements!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142134849717674116-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

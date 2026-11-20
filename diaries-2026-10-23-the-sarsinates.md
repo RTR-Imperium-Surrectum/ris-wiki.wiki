@@ -2,7 +2,7 @@
 
 _2026-10-23 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1563176673351049236-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italian Developer Diary. Today, we present to you the Sarsinates. They are an obscure Umbrian community that got conquered in the early 260s BC, one of the last campaigns conducted in Italy by the Romans before the First Punic War. Information on them -as on the Umbrians as a whole - is quite sparse. 
 So, what do we know? 
@@ -160,6 +160,6 @@ Sabellians:
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1563176706381062220) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1563180404486184992-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

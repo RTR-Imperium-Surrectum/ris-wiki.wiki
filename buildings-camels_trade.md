@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_1.png" alt="" width="56"> | Camel Herd (Rural) | 1,000 | 2 | town | Large Camel Herd (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_2.png" alt="" width="56"> | Large Camel Herd (Rural) | 3,500 | 4 | large town | Camels Supply (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camel_supply.png" alt="" width="56"> | Camels Supply (Rural) | 7,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_1.webp" alt="" width="56"> | Camel Herd (Rural) | 1,000 | 2 | town | Large Camel Herd (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_2.webp" alt="" width="56"> | Large Camel Herd (Rural) | 3,500 | 4 | large town | Camels Supply (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_2.webp" alt="" width="56"> | Camels Supply (Rural) | 7,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

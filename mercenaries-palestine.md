@@ -4,13 +4,13 @@
 
 Mercenary pool: **1 unit** for hire in **10 regions**.
 
-![Regions of the Palestine mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-850f169b54d7.webp)
+![Regions of the Palestine mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-850f169b54d7.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_judaean_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_judaean_spearmen) | [Mercenary Judaean Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_judaean_spearmen) | 3,515 | 0 | 1 | 2 | 0.2817–0.5635 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_judaean_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_judaean_spearmen) | [Mercenary Judaean Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_judaean_spearmen) | 3,515 | 0 | 1 | 2 | 0.2817–0.5635 | Any faction |
 
 ## Regions (10)
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Bosporan Military Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_3.png)
+![Bosporan Military Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_3.webp)
 
 </div>
 

@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__cisterns.png" alt="" width="56"> | Cisterns (Sanitation) | 1,500 | 3 | town | Sewers (Sanitation) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sewers.png" alt="" width="56"> | Sewers (Sanitation) | 4,500 | 6 | large town | Public Baths (Sanitation) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__baths.png" alt="" width="56"> | Public Baths (Sanitation) | 7,500 | 9 | city | Aqueduct (Sanitation) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__aqueduct.png" alt="" width="56"> | Aqueduct (Sanitation) | 12,000 | 14 | large city | Great Bathhouse (Sanitation) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__city_plumbing.png" alt="" width="56"> | Great Bathhouse (Sanitation) | 15,000 | 16 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__cisterns.webp" alt="" width="56"> | Cisterns (Sanitation) | 1,500 | 3 | town | Sewers (Sanitation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__sewers.webp" alt="" width="56"> | Sewers (Sanitation) | 4,500 | 6 | large town | Public Baths (Sanitation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__baths.webp" alt="" width="56"> | Public Baths (Sanitation) | 7,500 | 9 | city | Aqueduct (Sanitation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__aqueduct.webp" alt="" width="56"> | Aqueduct (Sanitation) | 12,000 | 14 | large city | Great Bathhouse (Sanitation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__city_plumbing.webp" alt="" width="56"> | Great Bathhouse (Sanitation) | 15,000 | 16 | huge city | — |
 
 Costs in denarii, build time in turns.
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Amnesty & Restructuring of the Machimoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_2.png)
+![Amnesty & Restructuring of the Machimoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_2.webp)
 
 </div>
 

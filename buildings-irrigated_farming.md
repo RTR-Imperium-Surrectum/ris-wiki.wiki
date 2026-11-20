@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="56"> | Irrigation Ditches (Crops) | 1,500 | 4 | town | Basin Irrigation (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="56"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__canal_network.png" alt="" width="56"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_aquaducts.png" alt="" width="56"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_estates.png" alt="" width="56"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_ditches.webp" alt="" width="56"> | Irrigation Ditches (Crops) | 1,500 | 4 | town | Basin Irrigation (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.webp" alt="" width="56"> | Basin Irrigation (Crops) | 3,000 | 5 | large town | Canal Network (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__canal_network.webp" alt="" width="56"> | Canal Network (Crops) | 5,000 | 7 | city | Irrigation Aqueducts (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_aquaducts.webp" alt="" width="56"> | Irrigation Aqueducts (Crops) | 7,500 | 9 | large city | Irrigated Great Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_estates.webp" alt="" width="56"> | Irrigated Great Estates (Crops) | 10,000 | 11 | huge city | — |
 
 Costs in denarii, build time in turns.
 

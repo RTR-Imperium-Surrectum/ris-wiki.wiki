@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="56"> | Blacksmith (Industry) | 2,500 | 4 | large town | Armourer (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__smiths_workshop.png" alt="" width="56"> | Armourer (Industry) | 4,500 | 8 | city | Foundry (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__foundry.png" alt="" width="56"> | Foundry (Industry) | 9,000 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__blacksmith.webp" alt="" width="56"> | Blacksmith (Industry) | 2,500 | 4 | large town | Armourer (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__smiths_workshop.webp" alt="" width="56"> | Armourer (Industry) | 4,500 | 8 | city | Foundry (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__foundry.webp" alt="" width="56"> | Foundry (Industry) | 9,000 | 10 | large city | — |
 
 Costs in denarii, build time in turns.
 

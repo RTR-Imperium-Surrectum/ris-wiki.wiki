@@ -2,7 +2,7 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_infantry_guard_info.png" alt="Thracian Infantry Guard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_infantry_guard.png" alt="Thracian Infantry Guard unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_infantry_guard_info.webp" alt="Thracian Infantry Guard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/thracian_infantry_guard.webp" alt="Thracian Infantry Guard unit card" width="164" height="224" align="right">
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 

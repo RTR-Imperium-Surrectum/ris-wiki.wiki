@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | [Local Barter](#local-barter) | 1,000 | 2 | town | Local Market |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | [Local Market](#local-market) | 2,500 | 4 | large town | Forum |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | [Forum](#forum) | 4,000 | 6 | city | Large Forum |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | [Large Forum](#large-forum) | 7,000 | 8 | large city | Great Forum |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__curia.png" alt="" width="56"> | [Great Forum](#great-forum) | 12,000 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | [Local Barter](#local-barter) | 1,000 | 2 | town | Local Market |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | [Local Market](#local-market) | 2,500 | 4 | large town | Forum |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | [Forum](#forum) | 4,000 | 6 | city | Large Forum |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.webp" alt="" width="56"> | [Large Forum](#large-forum) | 7,000 | 8 | large city | Great Forum |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__curia.webp" alt="" width="56"> | [Great Forum](#great-forum) | 12,000 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

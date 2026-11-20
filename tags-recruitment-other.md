@@ -35,7 +35,7 @@ under that marker here, whoever holds them.
 
 **3** regions · **2** units
 
-![Regions carrying Legio i early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-837f24c43979.webp)
+![Regions carrying Legio i early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-837f24c43979.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -53,7 +53,7 @@ under that marker here, whoever holds them.
 
 **3** regions · **2** units
 
-![Regions carrying Legio i senatoria early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-eee0fbcebdb2.webp)
+![Regions carrying Legio i senatoria early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eee0fbcebdb2.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -71,7 +71,7 @@ under that marker here, whoever holds them.
 
 **77** regions · **2** units
 
-![Regions carrying Legio iii cyrenaica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-54aaf6d12868.webp)
+![Regions carrying Legio iii cyrenaica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-54aaf6d12868.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -89,7 +89,7 @@ under that marker here, whoever holds them.
 
 **29** regions · **2** units
 
-![Regions carrying Legio iii gallica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-176d22607449.webp)
+![Regions carrying Legio iii gallica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-176d22607449.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -107,7 +107,7 @@ under that marker here, whoever holds them.
 
 **42** regions · **2** units
 
-![Regions carrying Legio iiii macedonica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-13c2123b5560.webp)
+![Regions carrying Legio iiii macedonica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13c2123b5560.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -125,7 +125,7 @@ under that marker here, whoever holds them.
 
 **89** regions · **2** units
 
-![Regions carrying Legio iiii parthica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c3358c2be222.webp)
+![Regions carrying Legio iiii parthica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c3358c2be222.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -143,7 +143,7 @@ under that marker here, whoever holds them.
 
 **23** regions · **2** units
 
-![Regions carrying Legio ix early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7b3f5dc061c6.webp)
+![Regions carrying Legio ix early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b3f5dc061c6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -161,7 +161,7 @@ under that marker here, whoever holds them.
 
 **55** regions · **2** units
 
-![Regions carrying Legio v alaudae early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-fc64abd4aa56.webp)
+![Regions carrying Legio v alaudae early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fc64abd4aa56.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -179,7 +179,7 @@ under that marker here, whoever holds them.
 
 **3** regions · **2** units
 
-![Regions carrying Legio v early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a86b1dd77d0c.webp)
+![Regions carrying Legio v early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a86b1dd77d0c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -197,7 +197,7 @@ under that marker here, whoever holds them.
 
 **150** regions · **2** units
 
-![Regions carrying Legio vi ferrata early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-bcc3d8713161.webp)
+![Regions carrying Legio vi ferrata early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bcc3d8713161.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -215,7 +215,7 @@ under that marker here, whoever holds them.
 
 **65** regions · **2** units
 
-![Regions carrying Legio vii paterna macedonica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a6216502133e.webp)
+![Regions carrying Legio vii paterna macedonica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a6216502133e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -233,7 +233,7 @@ under that marker here, whoever holds them.
 
 **24** regions · **2** units
 
-![Regions carrying Legio viii gallica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dc43b85f118c.webp)
+![Regions carrying Legio viii gallica early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dc43b85f118c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -251,7 +251,7 @@ under that marker here, whoever holds them.
 
 **56** regions · **2** units
 
-![Regions carrying Legio x equestris early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-b475e35fa07b.webp)
+![Regions carrying Legio x equestris early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b475e35fa07b.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -269,7 +269,7 @@ under that marker here, whoever holds them.
 
 **4** regions · **2** units
 
-![Regions carrying Legio x fretensis early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-74ca9876b575.webp)
+![Regions carrying Legio x fretensis early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-74ca9876b575.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -287,7 +287,7 @@ under that marker here, whoever holds them.
 
 **24** regions · **2** units
 
-![Regions carrying Legio xi early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-65e7d7cc712f.webp)
+![Regions carrying Legio xi early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-65e7d7cc712f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -305,7 +305,7 @@ under that marker here, whoever holds them.
 
 **87** regions · **2** units
 
-![Regions carrying Legio xii antiqua paterna fulminata early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-6540dedf3b13.webp)
+![Regions carrying Legio xii antiqua paterna fulminata early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6540dedf3b13.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -323,7 +323,7 @@ under that marker here, whoever holds them.
 
 **17** regions · **2** units
 
-![Regions carrying Legio xiii gemina early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-e42521174019.webp)
+![Regions carrying Legio xiii gemina early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-e42521174019.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -341,7 +341,7 @@ under that marker here, whoever holds them.
 
 **27** regions · **2** units
 
-![Regions carrying Legio xiiii early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-99c4fb811658.webp)
+![Regions carrying Legio xiiii early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-99c4fb811658.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -359,7 +359,7 @@ under that marker here, whoever holds them.
 
 **26** regions · **2** units
 
-![Regions carrying Legio xv apollinaris early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-1c8c1e1c7dd3.webp)
+![Regions carrying Legio xv apollinaris early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1c8c1e1c7dd3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -377,7 +377,7 @@ under that marker here, whoever holds them.
 
 **7** regions · **2** units
 
-![Regions carrying Legio xv early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-81bde462691f.webp)
+![Regions carrying Legio xv early](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-81bde462691f.webp)
 
 | Unit | Raised at |
 |---|---|

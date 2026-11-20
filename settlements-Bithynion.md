@@ -20,10 +20,10 @@ The settlement of the region of **[Salone](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__slope_herding.png" alt="" width="64"> | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.png" alt="" width="64"> | [Lumber Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.webp" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__slope_herding.webp" alt="" width="64"> | [Highland Pastoralism (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) | [**Slope Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.webp" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__loggers.webp" alt="" width="64"> | [Lumber Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) | [**Lumber Camp (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) |
 
 ## What can be recruited here
 

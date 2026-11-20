@@ -2,7 +2,7 @@
 
 _2022-02-16 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943534006228623410-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "One could not find a political system and principle so favourable to equality and freedom of speech, in a word so sincerely democratic, as that of the Achaian League. Owing to this, while some of the Peloponnesians chose to join it of their own free will, it won many others by persuasion and argument." 
 – Polybios of Megalopolis
@@ -53,6 +53,6 @@ You are leading the Achaian League, a federation of city states on the Northern 
 And there you have it, another faction revealed. Let us know if you Sparta fanboys will give this one a shot as well in the a channel.
 Historically speaking, this is the time of the Achaian League, after all ...
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/943537827772252200-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

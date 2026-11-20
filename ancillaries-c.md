@@ -7,7 +7,7 @@
 
 ### Cackling Crone
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mad_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mad_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 13 of the cultures.
 
 **Effects:** +1 Influence, -1 Troop Morale
 
@@ -35,7 +35,7 @@ Acquisition is tied to the trait: [Rational Concerns](/RTR-Imperium-Surrectum/ri
 
 ### Caius Gracchus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/magistrate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 19 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/magistrate.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -64,7 +64,7 @@ Acquisition is tied to the trait: [Agitator](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Callimachus of Cyrene
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Playwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#playwright) · never for 6 of the cultures.
 
 **Effects:** +1 Management
 
@@ -91,7 +91,7 @@ Acquisition is tied to the trait: [Agitator](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Callistratus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/worker.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poet), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/worker.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Poet](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#poet), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside).
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -112,7 +112,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 ### Captured Roman Eagle
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Captured Standard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#captured-standard), [Heads Collection](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heads-collection) · never for 1 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Captured Standard](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#captured-standard), [Heads Collection](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heads-collection) · never for 1 of the cultures.
 
 **Effects:** +1 Combat vs Italic, +1 Influence
 
@@ -138,7 +138,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 ### Captured Standard
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Captured Roman Eagle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#captured-roman-eagle), [Heads Collection](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heads-collection).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Captured Roman Eagle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#captured-roman-eagle), [Heads Collection](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heads-collection).
 
 **Effects:** +1 Troop Morale
 
@@ -158,7 +158,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 ### Capuan Lanista
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Gladiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gladiator), [Lanista](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lanista).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Gladiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gladiator), [Lanista](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lanista).
 
 **Effects:** +2 Training Units, +2 Combat vs Free Peoples, -1 Unrest
 
@@ -179,7 +179,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Carneades
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/carneades.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/carneades.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
 
 **Effects:** +1 Command
 
@@ -205,7 +205,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Carnifex
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lictor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lictor) · never for 20 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lictor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lictor) · never for 20 of the cultures.
 
 **Effects:** +2 Public Security, +2 Law
 
@@ -234,7 +234,7 @@ Acquisition is tied to the trait: [Strict Governor](/RTR-Imperium-Surrectum/ris-
 
 ### Carnute
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druidic Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druidic-doctor) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Druidic Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druidic-doctor) · never for 13 of the cultures.
 
 **Effects:** +1 Command, +1 Influence
 
@@ -263,7 +263,7 @@ Acquisition is tied to the trait: [Lone Wolf](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ### Carpenter
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/worker.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Military Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#military-engineer), [Mining Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mining-engineer), [Siege Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#siege-engineer).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/worker.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Military Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#military-engineer), [Mining Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mining-engineer), [Siege Engineer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#siege-engineer).
 
 **Effects:** +10 Construction, +15 Siege Engineering
 
@@ -286,7 +286,7 @@ Acquisition is tied to the trait: [Superior Builder](/RTR-Imperium-Surrectum/ris
 
 ### Carpet Weaver
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mechanic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Galloper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#galloper), [Runner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#runner), [Gardener](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gardener) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mechanic_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Galloper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#galloper), [Runner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#runner), [Gardener](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gardener) · never for 14 of the cultures.
 
 **Effects:** +1 Influence, +5 Trading
 
@@ -315,7 +315,7 @@ Acquisition is tied to the trait: [Mildly Extravagant](/RTR-Imperium-Surrectum/r
 
 ### Carthaginian Flautist
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Phoenician Flautist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-flautist), [Phoenician Flautist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-flautist-harmonic-flautist3).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Phoenician Flautist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-flautist), [Phoenician Flautist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#phoenician-flautist-harmonic-flautist3).
 
 **Effects:** -1 Unrest
 
@@ -336,7 +336,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Carthaginian High Priest
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/priestcart.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/priestcart.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence, +1 Law
 
@@ -357,7 +357,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carthaginian High Priestess
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/highpriestess.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/highpriestess.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Law, +1 Health
 
@@ -378,7 +378,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carthaginian Noble
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/carthaginian.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Libyan Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#libyan-noble), [Syracusan Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#syracusan-noble).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/carthaginian.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Libyan Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#libyan-noble), [Syracusan Noble](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#syracusan-noble).
 
 **Effects:** +1 Influence, +1 Combat vs Phoenician
 
@@ -397,7 +397,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carthaginian Priestess
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/priestess.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/priestess.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Law
 
@@ -418,7 +418,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carthaginian Slave
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Berber Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#berber-turncoat) · never for 2 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Berber Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#berber-turncoat) · never for 2 of the cultures.
 
 **Effects:** +1 Combat vs Phoenician
 
@@ -444,7 +444,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carthalo
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sacred_band.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Master of Horse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-horse), [Numidian Prince](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#numidian-prince) · never for 17 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sacred_band.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Master of Horse](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-horse), [Numidian Prince](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#numidian-prince) · never for 17 of the cultures.
 
 **Effects:** +1 Cavalry Command, +1 Influence
 
@@ -470,7 +470,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Carus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Master Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-hunter), [Master of Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-archers) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Master Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-hunter), [Master of Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-archers) · never for 13 of the cultures.
 
 **Effects:** +2 Ambush, +1 Troop Morale
 
@@ -496,7 +496,7 @@ Acquisition is tied to traits: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Cassius Dionysius of Utica
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist), [Greek Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#greek-slave) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Agriculturalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#agriculturalist), [Greek Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#greek-slave) · never for 18 of the cultures.
 
 **Effects:** +1 Farming
 
@@ -526,7 +526,7 @@ Acquisition is tied to the trait: [Grower](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Cathbad
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid), [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid), [Druid](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#druid-druid2) · never for 13 of the cultures.
 
 **Effects:** +1 Command, +1 Management, +1 Influence, +2 Troop Morale, +2 Law
 
@@ -554,7 +554,7 @@ Acquisition is tied to the trait: [Cultured](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Cauldron
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Wagon of Nerthus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wagon-of-nerthus), [Wagon of Sunna](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wagon-of-sunna) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Wagon of Nerthus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wagon-of-nerthus), [Wagon of Sunna](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wagon-of-sunna) · never for 13 of the cultures.
 
 **Effects:** +1 Management, +1 Troop Morale
 
@@ -585,7 +585,7 @@ Acquisition is tied to the trait: [Devout](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Celibate
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Heretic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heretic), [Sinner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sinner), [Idolater](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#idolater) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/easterner_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Heretic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#heretic), [Sinner](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sinner), [Idolater](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#idolater) · never for 14 of the cultures.
 
 **Effects:** +1 Management, -2 Influence, -1 Troop Morale
 
@@ -604,7 +604,7 @@ _Granted by events._
 
 ### Celtiberian Horse
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/horse_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/horse_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Movement Points, +1 Influence
 
@@ -626,7 +626,7 @@ Acquisition is tied to traits: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/tra
 
 ### Celtic Ally
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Command
 
@@ -649,7 +649,7 @@ Acquisition is tied to the trait: [Promising Commander](/RTR-Imperium-Surrectum/
 
 ### Celtic Master Smith
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-smith), [Master Metallurgist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-metallurgist), [Iberian Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#iberian-master-smith) · never for 10 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-smith), [Master Metallurgist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-metallurgist), [Iberian Master Smith](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#iberian-master-smith) · never for 10 of the cultures.
 
 **Effects:** +1 Troop Morale, +1 Training Units
 
@@ -681,7 +681,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/RTR-Imperium-Surrec
 
 ### Celtic Noble
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/celticnoble.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/celticnoble.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Cavalry Command, +1 Combat vs Gallic
 
@@ -700,7 +700,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/RTR-Imperium-Surrec
 
 ### Censor
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2) · never for 18 of the cultures.
 
 **Effects:** +3 Loyalty, +2 Management, +1 Influence, +1 Negotiation
 
@@ -719,7 +719,7 @@ _Granted by events._
 
 ### Censor (Censor2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2) · never for 18 of the cultures.
 
 **Effects:** +3 Loyalty, +2 Management, +1 Influence, +1 Negotiation
 
@@ -738,7 +738,7 @@ _Granted by events._
 
 ### Cercidas
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/cynic_philosopher.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Corrupt Lawyer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Dubious Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/cynic_philosopher.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Corrupt Lawyer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Dubious Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 13 of the cultures.
 
 **Effects:** +1 Infantry Command, +1 Influence, +1 Law
 
@@ -757,7 +757,7 @@ _Granted by events._
 
 ### Chaldean
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oikonomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oikonomos), [Bibliophylax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bibliophylax), [Dioiketes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dioiketes) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oikonomos](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oikonomos), [Bibliophylax](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bibliophylax), [Dioiketes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dioiketes) · never for 14 of the cultures.
 
 **Effects:** +1 Farming, +1 Influence
 
@@ -786,7 +786,7 @@ Acquisition is tied to the trait: [Understands Mathematics](/RTR-Imperium-Surrec
 
 ### Chares of Lindos
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Architect](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#architect), [Sculptor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sculptor).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Architect](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#architect), [Sculptor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sculptor).
 
 **Effects:** +1 Influence, +10 Construction
 
@@ -805,7 +805,7 @@ Acquisition is tied to the trait: [Understands Mathematics](/RTR-Imperium-Surrec
 
 ### Chariot Enthusiast
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chief Eunuch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chief-eunuch), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside), [Cupbearer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cupbearer) · never for 3 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chief Eunuch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chief-eunuch), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside), [Cupbearer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#cupbearer) · never for 3 of the cultures.
 
 **Effects:** +1 Influence, +1 Personal Security
 
@@ -835,7 +835,7 @@ Acquisition is tied to the trait: [Lively](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Charmian
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Pothinus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pothinus), [Body Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#body-slave) · never for 16 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Pothinus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pothinus), [Body Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#body-slave) · never for 16 of the cultures.
 
 **Effects:** +1 Influence, +3 Personal Security, +1 Bodyguard Valour
 
@@ -854,7 +854,7 @@ _Granted by events._
 
 ### Chelidon
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Praecia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#praecia), [Tertia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tertia) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Praecia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#praecia), [Tertia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tertia) · never for 7 of the cultures.
 
 **Effects:** -1 Influence, +1 Management
 
@@ -873,7 +873,7 @@ _Granted by events._
 
 ### Chief Eunuch
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/effete_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/effete_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 8 of the cultures.
 
 **Effects:** +2 Personal Security, +1 Bodyguard Valour, +1 Law
 
@@ -901,7 +901,7 @@ Acquisition is tied to the trait: [Watchful](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Chief Lieutenant
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/chief_lieutenant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Governorship of Libya](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-libya), [Governorship of Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-iberia), [Governorship of Sicily](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-sicily).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/chief_lieutenant.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Governorship of Libya](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-libya), [Governorship of Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-iberia), [Governorship of Sicily](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#governorship-of-sicily).
 
 **Effects:** +1 Command
 
@@ -922,7 +922,7 @@ Acquisition is tied to the trait: [Accepted by the Army](/RTR-Imperium-Surrectum
 
 ### Chief of Estimated Costs
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/inspector.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/inspector.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +5 Tax Collection
 
@@ -943,7 +943,7 @@ Acquisition is tied to traits: [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ### Chief of the Scribes
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribechief.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribechief.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Management
 
@@ -964,7 +964,7 @@ Acquisition is tied to the trait: [Wealthy](/RTR-Imperium-Surrectum/ris-wiki/wik
 
 ### Chief of the Trade Agents
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/inspector.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/inspector.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +15 Trading
 
@@ -985,7 +985,7 @@ Acquisition is tied to traits: [Estate Owner](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ### Chirugeon
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/architect.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#doctor), [Herbalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/architect.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Doctor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#doctor), [Herbalist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) · never for 8 of the cultures.
 
 **Effects:** +15 Battle Surgery
 
@@ -1019,7 +1019,7 @@ Acquisition is tied to traits: [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki
 
 ### Chrysippus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian) · never for 6 of the cultures.
 
 **Effects:** +1 Management
 
@@ -1048,7 +1048,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/RTR-Imperium-Surre
 
 ### Chrysippus - Logika
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chrysippus - Peri Tykhes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chrysippus-peri-tykhes).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chrysippus - Peri Tykhes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chrysippus-peri-tykhes).
 
 **Effects:** +1 Influence
 
@@ -1069,7 +1069,7 @@ Acquisition is tied to traits: [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki
 
 ### Chrysippus - Peri Tykhes
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chrysippus - Logika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chrysippus-logika).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chrysippus - Logika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chrysippus-logika).
 
 **Effects:** +1 Influence, -1 Management
 
@@ -1090,7 +1090,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 ### Cineas
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Loyal Retainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#loyal-retainer), [Powerful Adviser](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#powerful-adviser) · never for 16 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Loyal Retainer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#loyal-retainer), [Powerful Adviser](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#powerful-adviser) · never for 16 of the cultures.
 
 **Effects:** +2 Management
 
@@ -1116,7 +1116,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 ### Civilized Emissary
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#negotiator), [Senior Envoy](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#senior-envoy) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist_old.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Negotiator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#negotiator), [Senior Envoy](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#senior-envoy) · never for 13 of the cultures.
 
 **Effects:** -1 Combat vs Greek, -1 Combat vs Italic, +15 Trading
 
@@ -1145,7 +1145,7 @@ Acquisition is tied to the trait: [War Chief](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ### Civilized Slave
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 13 of the cultures.
 
 **Effects:** +1 Management
 
@@ -1174,7 +1174,7 @@ Acquisition is tied to the trait: [Local Raider](/RTR-Imperium-Surrectum/ris-wik
 
 ### Clan Leader
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Brehon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brehon), [Barbarian Hostage](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#barbarian-hostage), [Clan Leader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#clan-leader-clan-leader2) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Brehon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brehon), [Barbarian Hostage](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#barbarian-hostage), [Clan Leader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#clan-leader-clan-leader2) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +2 Training Units
 
@@ -1193,7 +1193,7 @@ _Granted by events._
 
 ### Clan Leader (Clan Leader2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Brehon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brehon), [Barbarian Hostage](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#barbarian-hostage), [Clan Leader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#clan-leader) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Brehon](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#brehon), [Barbarian Hostage](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#barbarian-hostage), [Clan Leader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#clan-leader) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +2 Training Units
 
@@ -1212,7 +1212,7 @@ _Granted by events._
 
 ### Cleanthes of Assos
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/cleanthes.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Mystic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mystic).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/cleanthes.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Mystic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mystic).
 
 **Effects:** +1 Influence, +1 Law
 
@@ -1234,7 +1234,7 @@ Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/
 
 ### Clearchus of Soli
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Natural Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#natural-philosopher), [Spymaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#spymaster) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Natural Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#natural-philosopher), [Spymaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#spymaster) · never for 13 of the cultures.
 
 **Effects:** +1 Combat vs Caucasian
 
@@ -1260,7 +1260,7 @@ Acquisition is tied to the trait: [Restrained](/RTR-Imperium-Surrectum/ris-wiki/
 
 ### Cleitarchus - Histories
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence
 
@@ -1281,7 +1281,7 @@ Acquisition is tied to traits: [Interested in Military Arts](/RTR-Imperium-Surre
 
 ### Cleopatra
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Renowned Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#renowned-courtesan), [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mistress) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Renowned Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#renowned-courtesan), [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mistress) · never for 18 of the cultures.
 
 **Effects:** -1 Command, +2 Influence
 
@@ -1300,7 +1300,7 @@ _Granted by events._
 
 ### Clever Monkey
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/monkey_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Pet Monkey](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-monkey) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/monkey_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Pet Monkey](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pet-monkey) · never for 7 of the cultures.
 
 **Effects:** +2 Subterfuge
 
@@ -1328,7 +1328,7 @@ Acquisition is tied to the trait: [Sneaky](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Clueless Pawn
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Skilled Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#skilled-courtesan).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Skilled Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#skilled-courtesan).
 
 **Effects:** +1 Subterfuge, +1 Personal Security
 
@@ -1348,7 +1348,7 @@ Acquisition is tied to the trait: [Sneaky](/RTR-Imperium-Surrectum/ris-wiki/wiki
 
 ### Colotes of Lampsacus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Sophist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sophist).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Sophist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sophist).
 
 **Effects:** +1 Management, -5 Bribe Resistance
 
@@ -1370,7 +1370,7 @@ Acquisition is tied to the trait: [Gourmet of Life](/RTR-Imperium-Surrectum/ris-
 
 ### Comedian
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor) · never for 7 of the cultures.
 
 **Effects:** +1 Troop Morale
 
@@ -1401,7 +1401,7 @@ Acquisition is tied to traits: [Gourmet of Life](/RTR-Imperium-Surrectum/ris-wik
 
 ### Concubine
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Renowned Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#renowned-courtesan), [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mistress), [Harem](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#harem) · never for 1 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Renowned Courtesan](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#renowned-courtesan), [Mistress](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mistress), [Harem](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#harem) · never for 1 of the cultures.
 
 **Effects:** +1 Influence, -1 Fertility
 
@@ -1429,7 +1429,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/RTR-Imperium-Surrectum/ris
 
 ### Consul
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul-consul2), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2) · never for 18 of the cultures.
 
 **Effects:** +4 Loyalty, +2 Command, +2 Influence, +1 Negotiation, +1 Naval Command
 
@@ -1448,7 +1448,7 @@ _Granted by events._
 
 ### Consul (Consul2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Consul](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#consul), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor), [Censor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#censor-censor2) · never for 18 of the cultures.
 
 **Effects:** +4 Loyalty, +2 Command, +2 Influence, +1 Negotiation, +1 Naval Command
 
@@ -1467,7 +1467,7 @@ _Granted by events._
 
 ### Cook
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master of Assassins](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-assassins), [Gourmand's Chef](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gourmand-s-chef) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master of Assassins](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#master-of-assassins), [Gourmand's Chef](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gourmand-s-chef) · never for 7 of the cultures.
 
 **Effects:** +1 Personal Security
 
@@ -1494,7 +1494,7 @@ _Granted by events._
 
 ### Corrupt Judge
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-j#judge), [Honest Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#honest-man), [Dubious Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-j#judge), [Honest Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#honest-man), [Dubious Judge](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 8 of the cultures.
 
 **Effects:** +4 Training Agents, +1 Unrest, +2 Law
 
@@ -1520,7 +1520,7 @@ _Granted by events._
 
 ### Corrupt Lawyer
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lawyer) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lawyer) · never for 14 of the cultures.
 
 **Effects:** +5 Trading, -1 Law
 
@@ -1550,7 +1550,7 @@ Acquisition is tied to traits: [Flexible](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Courtesan
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Networker](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#networker) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Networker](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#networker) · never for 7 of the cultures.
 
 **Effects:** +1 Subterfuge
 
@@ -1576,7 +1576,7 @@ Acquisition is tied to traits: [Flexible](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Crates of Mallus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian), [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian), [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher).
 
 **Effects:** +1 Management, +5 Bribe Resistance
 
@@ -1597,7 +1597,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/RTR-Imperium-Surrect
 
 ### Crew Specialist
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Naval Infantry Officer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator-navigator2).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/sophist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Naval Infantry Officer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#navigator-navigator2).
 
 **Effects:** +2 Line of Sight, +1 Movement Points
 
@@ -1618,7 +1618,7 @@ Acquisition is tied to the trait: [Junior Admiral](/RTR-Imperium-Surrectum/ris-w
 
 ### Critolaus of Phaselis
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Gourmand's Chef](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gourmand-s-chef), [Wine Steward](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wine-steward) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Gourmand's Chef](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#gourmand-s-chef), [Wine Steward](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wine-steward) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +1 Law, +5 Bribe Resistance
 
@@ -1646,7 +1646,7 @@ Acquisition is tied to traits: [Stern](/RTR-Imperium-Surrectum/ris-wiki/wiki/tra
 
 ### Ctesibius
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/older_man_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
 
 **Effects:** +30 Siege Engineering, +1 Health
 
@@ -1675,7 +1675,7 @@ Acquisition is tied to the trait: [Engineer](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Culchas
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Roman Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#roman-turncoat), [Roman Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#roman-slave) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Roman Turncoat](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#roman-turncoat), [Roman Slave](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-r#roman-slave) · never for 13 of the cultures.
 
 **Effects:** -1 Combat vs Italic, +2 Training Units
 
@@ -1694,7 +1694,7 @@ _Granted by events._
 
 ### Cupbearer
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chief Eunuch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chief-eunuch), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside), [Chariot Enthusiast](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chariot-enthusiast) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/slave_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Chief Eunuch](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chief-eunuch), [Tender of the Royal Backside](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside), [Chariot Enthusiast](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#chariot-enthusiast) · never for 6 of the cultures.
 
 **Effects:** +1 Influence, -2 Personal Security
 

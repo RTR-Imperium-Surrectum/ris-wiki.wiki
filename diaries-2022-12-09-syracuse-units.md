@@ -2,7 +2,7 @@
 
 _2022-12-09 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311781072906-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello! 24 hours later and we have another DD ready for you to take in! Today's diary will focus on a Western Greek faction who had an illustrious history, fought many enemies and resisted Roman dominance through a very long alliance until they ended up losing an epic siege. We present to you... Syracuse!
 
@@ -52,6 +52,6 @@ Hello! 24 hours later and we have another DD ready for you to take in! Today's d
 
 That's it for Syracuse, they will have a hard campaign going up against Rome and Carthage, but here are their factional units that you will have at your disposal to use!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311781072906-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

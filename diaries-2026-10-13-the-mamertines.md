@@ -2,7 +2,7 @@
 
 _2026-10-13 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1559553768931201054-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italian Developer Diary. Today, we present to you the Mamertines. 
 The Mamertines are probably among the most famous mercenary groups of ancient history, not because of what they did, but rather for being the reason the First Punic War (264 – 241 BC) began in the first place. The relevance of their action is elevated by the historian Polybios of Megalopolis (ca. 200 – 120 BC), who essentially starts his work on “how Rome became the greatest power ever known to man” with an explanation of the Mamertine affairs. The Mamertines were Campanians who adopted that name after taking over the Greek city of Messene (Messina). Polybios’ narrative starts *in medias res*. The young and newly established king of Syracuse, Hiero II (ca. 306 – 215 BC), had disaffected mercenaries in the army that elected him. He sent them against the Mamertines at Messene to purge his army of that seditious section. From their own success, however, the Mamertines grew bolder and more aggressive. He thus trained his levies, met the Mamertines on the Mylaian plain and defeated them, captured their leaders and besieged Messene (Polyb. I.9). After seeing their only allies, the Campanians in Rhegion, slaughtered by the Romans, the Mamertines had no one else to turn to and sent delegations to both the Carthaginians on Sicily, and to the Romans, asking the latter for help as “kindred people” (Polyb. I.10). When the Romans crossed over under the command of consul Appius Claudius in 264 BC, the Mamertines dislodged the Carthaginians from the citadel, after they had already been led in as allies and the Mamertines allied to the Romans instead. Appius Claudius defeated the Syracusans and Carthaginians in front of the Messenian walls, and thus, the First Punic War kicked off (Polyb. I.11).
@@ -99,6 +99,6 @@ Some action shots:
 
 This concludes our Developer Diary for today! Discuss your thoughts and questions in a channel and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1559559474388402187-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 _2026-11-14 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571149335561900155-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Mausolos of Mylasa our lead historian, I am simply posting it. All screens are taken by the wonderful @Vas & @Lollygagging
 
@@ -43,7 +43,7 @@ the starting position of Selge
 
 Pisidian Javelinmen are one of the tougher javelinmen units of Anatolia. They stand out for their horned helmets, which are described by Herodotus (7.76): "Brazen helmets protected their heads; and above these they wore the ears and horns of an ox fashioned in brass. They had also crests on their helmets; and their legs were bound round with purple bands.” Pisidian javelinmen were popular mercenaries during the Hellenistic period and appear in the armies of the Ptolemies (Post, Bithynian Army (2022), p. 14), Athens (IG II² 1957, l. 17), the Galatians (TAM II supp. Tlos 10) or the Hasmoneans in Judaea (Ios. ant. Iud. 13.374).
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571154030502223962-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251132645785620-image.webp)
 
 Pisidian Thureophoroi are based on the Pisidian mercenaries in the Ptolemaic garrison in Sidon, where they are depicted with thureos shields, Sidon helmets, swords and javelins (Sekunda, Hellenistic Infantry Reform (2006), pp 68-71). They, too, are attested as mercenaries for various other states like the Boiotian League (Bru, The Pisidians between Seleukids and Ptolemies (2024), pp. 185-190), but Arrian (Anab. 1.27-28) emphasises the lack of armour of Pisidian soldiers in the early Hellenistic period.
 
@@ -51,7 +51,7 @@ Pisidian Thureophoroi are based on the Pisidian mercenaries in the Ptolemaic gar
 
 Pisidian slingers are a standard slinger unit representing the Pisidian hill people as well as those from major cities like Sagalassos or Termessos. They have no armour or shields, as is common for most slingers.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571154280960893084-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251878309134367-image.webp)
 
 Selgian slingers are an elite slinger unit only from Selge itself. On the coins of Selge, slingers make regular appearances, suggesting that this way of fighting was very popular among the martial and famously independent Selgians and therefore their slingers must have been very skilled (see coin CNG_2693 below)
 
@@ -87,6 +87,6 @@ From the Istanbul Archaeological Museum
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1571150183578865696) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571156023928950885-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

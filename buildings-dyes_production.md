@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_1.png" alt="" width="56"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_2.png" alt="" width="56"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_supply.png" alt="" width="56"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_1.webp" alt="" width="56"> | Dyes Collectors (Urban) | 1,000 | 2 | large town | Dye Works (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_2.webp" alt="" width="56"> | Dye Works (Urban) | 2,500 | 3 | city | Dye Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dyes_supply.webp" alt="" width="56"> | Dye Exports (Urban) | 8,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

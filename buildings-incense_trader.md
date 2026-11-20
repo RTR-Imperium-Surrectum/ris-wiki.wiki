@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_1.png" alt="" width="56"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_2.png" alt="" width="56"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_3.png" alt="" width="56"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_supply.png" alt="" width="56"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_1.webp" alt="" width="56"> | Incense Resin Collectors (Urban) | 2,000 | 3 | large town | Incense Trader (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_2.webp" alt="" width="56"> | Incense Trader (Urban) | 5,000 | 5 | city | Incense Caravan (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_3.webp" alt="" width="56"> | Incense Caravan (Urban) | 10,000 | 8 | large city | Incense Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_3.webp" alt="" width="56"> | Incense Exports (Urban) | 19,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 

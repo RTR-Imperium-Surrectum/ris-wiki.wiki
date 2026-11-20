@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Kabylean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cabyle_reform.png)
+![Kabylean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cabyle_reform.webp)
 
 </div>
 

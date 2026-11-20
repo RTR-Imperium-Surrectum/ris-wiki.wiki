@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Chrysaorian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/chrysaoria_play.png)
+![The Chrysaorian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/chrysaoria_play.webp)
 
 </div>
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Pentapolitan Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pentapolis_reform.png)
+![Pentapolitan Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pentapolis_reform.webp)
 
 </div>
 

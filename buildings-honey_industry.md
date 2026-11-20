@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekeepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.png" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_3.png" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.webp" alt="" width="56"> | Beekeepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.webp" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_3.webp" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_supply.webp" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

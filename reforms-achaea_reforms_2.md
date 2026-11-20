@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/achaea_reform_2.png)
+![The Great Reforms of Philopoimen](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/achaea_reform_2.webp)
 
 </div>
 

@@ -2,7 +2,7 @@
 
 _2022-02-02 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/937449942031671316-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "The Boiotians were reputed to be inferior to none of the Greek nations in the number of their men and in military valour" – Diodoros of Agyrion
 
@@ -39,6 +39,6 @@ You have a very uneasy alliance with Athens, though allied formally, you hate ea
 
 That's it for todays DD! Hope you all enjoyed and learned a bit about the Boiotian League. Until next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/937449942031671316-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

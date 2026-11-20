@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Knossian Treaty](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_2.png)
+![The Knossian Treaty](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_2.webp)
 
 </div>
 

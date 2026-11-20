@@ -2,7 +2,7 @@
 
 _2026-11-06 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1568249878549635072-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Mausolos of Mylasa   our lead historian, I am simply posting it. All screens are taken by the wonderful @Lollygagging
 
@@ -158,6 +158,6 @@ https://www.youtube.com/watch?v=iyoA-sKis-U
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1568250410123141192) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1568258345574596700-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

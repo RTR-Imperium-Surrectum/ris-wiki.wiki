@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Epirote Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/epirus_reform.png)
+![Epirote Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/epirus_reform.webp)
 
 </div>
 

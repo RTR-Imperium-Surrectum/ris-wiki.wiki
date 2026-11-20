@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="56"> | Weavery (Urban) | 1,200 | 2 | large town | Textile Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_2.png" alt="" width="56"> | Textile Factory (Urban) | 3,200 | 5 | city | Luxury Clothiers Quarter(Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Luxury Clothiers Quarter(Urban) | 6,400 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_1.webp" alt="" width="56"> | Weavery (Urban) | 1,200 | 2 | large town | Textile Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_2.webp" alt="" width="56"> | Textile Factory (Urban) | 3,200 | 5 | city | Luxury Clothiers Quarter(Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Luxury Clothiers Quarter(Urban) | 6,400 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

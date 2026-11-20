@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison.png" alt="" width="56"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_1.png" alt="" width="56"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_2.png" alt="" width="56"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison.webp" alt="" width="56"> | [Local Garrisons](#local-garrisons) | 3,200 | 2 | town | Waystations and Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_1.webp" alt="" width="56"> | [Waystations and Garrisons](#waystations-and-garrisons) | 6,400 | 5 | large town | Permanent Military Garrisons | Training Grounds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__garrison_2.webp" alt="" width="56"> | [Permanent Military Garrisons](#permanent-military-garrisons) | 12,800 | 8 | city | — | Training Grounds |
 
 Costs in denarii, build time in turns.
 

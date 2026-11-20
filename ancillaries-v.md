@@ -7,7 +7,7 @@
 
 ### Valerius Catullus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_official_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Elder Senator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#elder-senator), [Honest Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#honest-man) · never for 19 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_official_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Elder Senator](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#elder-senator), [Honest Man](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-h#honest-man) · never for 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -36,7 +36,7 @@ Acquisition is tied to the trait: [Patrician](/RTR-Imperium-Surrectum/ris-wiki/w
 
 ### Vates
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Sacred Menhir Carver](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver), [Arabian Pilgrims](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#arabian-pilgrims), [Ibex Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#ibex-hunter) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/mystic_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Sacred Menhir Carver](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver), [Arabian Pilgrims](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#arabian-pilgrims), [Ibex Hunter](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-i#ibex-hunter) · never for 13 of the cultures.
 
 **Effects:** +1 Command, +5 Battle Surgery, +5 Mining, +5 Construction
 
@@ -68,7 +68,7 @@ Acquisition is tied to traits: [Eligible For Feasting](/RTR-Imperium-Surrectum/r
 
 ### Vestal Virgin
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oracle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oracle), [Shaman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#shaman), [Pythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pythia) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Oracle](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-o#oracle), [Shaman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#shaman), [Pythia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#pythia) · never for 18 of the cultures.
 
 **Effects:** +1 Influence, +1 Public Security
 
@@ -96,7 +96,7 @@ Acquisition is tied to the trait: [Reverent](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 ### Veteran Centurion
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 20 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 20 of the cultures.
 
 **Effects:** +2 Personal Security, +1 Infantry Command
 
@@ -124,7 +124,7 @@ Acquisition is tied to the trait: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Veteran Horseman
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/nomad_turncoat_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/nomad_turncoat_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
 
 **Effects:** +1 Personal Security, +1 Cavalry Command
 
@@ -143,7 +143,7 @@ _Granted by events._
 
 ### Veteran Kybernetes
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -169,7 +169,7 @@ _Granted by events._
 
 ### Veteran Kybernetes (Kybernetes2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -195,7 +195,7 @@ _Granted by events._
 
 ### Veteran Kybernetes (Kybernetes3)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/admiral_greek.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -221,7 +221,7 @@ _Granted by events._
 
 ### Veteran Legionary
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 20 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 20 of the cultures.
 
 **Effects:** +1 Personal Security, +1 Defence
 
@@ -249,7 +249,7 @@ Acquisition is tied to the trait: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Veteran of the Phalanx
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx-phalanx-hero2).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hypaspist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx-phalanx-hero2).
 
 **Effects:** +1 Troop Morale
 
@@ -270,7 +270,7 @@ Acquisition is tied to the trait: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Veteran of the Phalanx (phalanx hero2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hypaspist.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx).
 
 **Effects:** +1 Troop Morale
 
@@ -291,7 +291,7 @@ Acquisition is tied to the trait: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Veteran Officer
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/veteran_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Veteran Centurion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-centurion), [Veteran Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-warrior), [Ex Auxillia Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#ex-auxillia-commander).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/veteran_officer.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Veteran Centurion](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-centurion), [Veteran Warrior](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-v#veteran-warrior), [Ex Auxillia Commander](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-e#ex-auxillia-commander).
 
 **Effects:** +1 Attack, +1 Bodyguard Valour
 
@@ -312,7 +312,7 @@ Acquisition is tied to traits: [Measures by Merit](/RTR-Imperium-Surrectum/ris-w
 
 ### Veteran Warrior
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_three.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 2 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/grizzled_veteran_three.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 2 of the cultures.
 
 **Effects:** +1 Personal Security, +1 Infantry Command
 
@@ -340,7 +340,7 @@ Acquisition is tied to the trait: [Green](/RTR-Imperium-Surrectum/ris-wiki/wiki/
 
 ### Veterinarian
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Animal Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#animal-trader), [Beastmaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#beastmaster), [Fisherman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fisherman) · never for 9 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Animal Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#animal-trader), [Beastmaster](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#beastmaster), [Fisherman](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fisherman) · never for 9 of the cultures.
 
 **Effects:** +1 Cavalry Command, +10 Battle Surgery, -1 Naval Command
 
@@ -368,7 +368,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/RTR-Imperium-Surr
 
 ### Vigilis
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Carnifex](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lictor) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/roman_soldier_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Carnifex](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#lictor) · never for 18 of the cultures.
 
 **Effects:** +1 Personal Security, +1 Public Security
 
@@ -397,7 +397,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/RTR-Imperium-Surr
 
 ### Virgilius
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/magistrate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/magistrate.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
 
 **Effects:** +1 Fertility, +1 Health
 
@@ -426,7 +426,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/RTR-Imperium-Surrectum/ris
 
 ### Voice of Teutatis
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 14 of the cultures.
 
 **Effects:** +1 Command, +2 Training Units
 
@@ -457,7 +457,7 @@ Acquisition is tied to traits: [Untouched By Fear](/RTR-Imperium-Surrectum/ris-w
 
 ### Volumnia Cytheris
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Tertia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tertia), [Praecia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#praecia) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/young_woman_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Tertia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tertia), [Praecia](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#praecia) · never for 7 of the cultures.
 
 **Effects:** -1 Influence, +1 Management
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Illyrian Thureophoroi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/liburni_thureophoroi_reform.png)
+![Illyrian Thureophoroi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/liburni_thureophoroi_reform.webp)
 
 </div>
 

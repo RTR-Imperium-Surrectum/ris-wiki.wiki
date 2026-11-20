@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Second wave of military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aor_reform_2.png)
+![Second wave of military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aor_reform_2.webp)
 
 </div>
 

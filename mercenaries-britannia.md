@@ -4,15 +4,15 @@
 
 Mercenary pool: **3 units** for hire in **55 regions**.
 
-![Regions of the Britannia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-bd4200d641f7.webp)
+![Regions of the Britannia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_spearmen) | [Mercenary Brittonic Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_spearmen) | 3,044 | 0 | 1 | 2 | 0.5422–1.0844 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_swordsmen) | [Mercenary Brittonic Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_swordsmen) | 2,588 | 0 | 1 | 2 | 0.6378–1.2755 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_skirmishers) | [Mercenary Brittonic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_skirmishers) | 2,827 | 0 | 1 | 2 | 0.5838–1.1677 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_spearmen) | [Mercenary Brittonic Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_spearmen) | 3,044 | 0 | 1 | 2 | 0.5422–1.0844 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_swordsmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_swordsmen) | [Mercenary Brittonic Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_swordsmen) | 2,588 | 0 | 1 | 2 | 0.6378–1.2755 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_brittonic_skirmishers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_skirmishers) | [Mercenary Brittonic Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_brittonic_skirmishers) | 2,827 | 0 | 1 | 2 | 0.5838–1.1677 | Any faction |
 
 ## Regions (55)
 

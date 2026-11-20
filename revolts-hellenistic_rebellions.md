@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Hellenistic Rebellions](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/war_declared.png)
+![The Hellenistic Rebellions](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/war_declared.webp)
 
 </div>
 

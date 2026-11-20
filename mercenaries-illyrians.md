@@ -4,16 +4,16 @@
 
 Mercenary pool: **4 units** for hire in **46 regions**.
 
-![Regions of the Illyrians mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-29ded469f458.webp)
+![Regions of the Illyrians mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-29ded469f458.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_southern_illyrian_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_spearmen) | [Mercenary Southern Illyrian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_spearmen) | 3,293 | 0 | 1 | 2 | 0.2506–0.5012 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_southern_illyrian_axemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_axemen) | [Mercenary Southern Illyrian Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_axemen) | 3,390 | 0 | 1 | 2 | 0.2434–0.4869 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_warband.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_warband) | [Mercenary Southern Illyrian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_warband) | 3,381 | 2 | 1 | 2 | 0.2441–0.4882 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_thureophoroi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_thureophoroi_cavalry) | [Mercenary Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_thureophoroi_cavalry) | 3,661 | 1 | 0 | 1 | 0.2254–0.4508 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_southern_illyrian_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_spearmen) | [Mercenary Southern Illyrian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_spearmen) | 3,293 | 0 | 1 | 2 | 0.2506–0.5012 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_southern_illyrian_axemen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_axemen) | [Mercenary Southern Illyrian Axemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_southern_illyrian_axemen) | 3,390 | 0 | 1 | 2 | 0.2434–0.4869 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_warband.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_warband) | [Mercenary Southern Illyrian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_warband) | 3,381 | 2 | 1 | 2 | 0.2441–0.4882 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_illyrian_thureophoroi_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_thureophoroi_cavalry) | [Mercenary Illyrian Thureophoroi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_illyrian_thureophoroi_cavalry) | 3,661 | 1 | 0 | 1 | 0.2254–0.4508 | Any faction |
 
 ## Regions (46)
 

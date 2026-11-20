@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_1.png" alt="" width="56"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_2.png" alt="" width="56"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_supply.png" alt="" width="56"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_1.webp" alt="" width="56"> | Saltworks (Industry) | 1,600 | 3 | town | Salt Refiner (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_2.webp" alt="" width="56"> | Salt Refiner (Industry) | 4,000 | 5 | large town | Salt Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salt_supply.webp" alt="" width="56"> | Salt Exports (Industry) | 14,400 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 

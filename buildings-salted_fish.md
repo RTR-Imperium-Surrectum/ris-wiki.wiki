@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_1.png" alt="" width="56"> | Fish Salter (Urban) | 1,800 | 2 | large town | Salted Fish Market (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_2.png" alt="" width="56"> | Salted Fish Market (Urban) | 4,200 | 4 | city | Garum Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_3.png" alt="" width="56"> | Garum Factory (Urban) | 8,400 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_1.webp" alt="" width="56"> | Fish Salter (Urban) | 1,800 | 2 | large town | Salted Fish Market (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_2.webp" alt="" width="56"> | Salted Fish Market (Urban) | 4,200 | 4 | city | Garum Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__salted_fish_3.webp" alt="" width="56"> | Garum Factory (Urban) | 8,400 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

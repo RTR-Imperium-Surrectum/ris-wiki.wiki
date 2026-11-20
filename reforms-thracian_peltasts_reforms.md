@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Thracian Peltasts Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/thracian_peltasts_reform.png)
+![Thracian Peltasts Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/thracian_peltasts_reform.webp)
 
 </div>
 

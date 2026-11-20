@@ -2,7 +2,7 @@
 
 [← all trade goods](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.png" alt="" width="28">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/copper.webp" alt="" width="28">
 
 **In game:** Copper: Mines can be constructed at the nearby settlement
 

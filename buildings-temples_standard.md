@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_temple.png" alt="" width="56"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__pantheon.png" alt="" width="56"> | [Pantheion](#pantheion) | 12,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_temple.webp" alt="" width="56"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.webp" alt="" width="56"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__pantheon.webp" alt="" width="56"> | [Pantheion](#pantheion) | 12,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 

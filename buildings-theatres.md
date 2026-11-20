@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__town_theatre.png" alt="" width="56"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__odeon.png" alt="" width="56"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__lyceum.png" alt="" width="56"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__theatre.png" alt="" width="56"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__town_theatre.webp" alt="" width="56"> | Town Theatre (Leisure) | 2,000 | 2 | large town | Odeon (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__odeon.webp" alt="" width="56"> | Odeon (Leisure) | 4,000 | 4 | city | Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__lyceum.webp" alt="" width="56"> | Theatre (Leisure) | 6,000 | 5 | large city | Great Theatre (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__theatre.webp" alt="" width="56"> | Great Theatre (Leisure) | 9,000 | 7 | huge city | — |
 
 Costs in denarii, build time in turns.
 

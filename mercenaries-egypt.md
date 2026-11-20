@@ -4,18 +4,18 @@
 
 Mercenary pool: **6 units** for hire in **26 regions**.
 
-![Regions of the Egypt mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-b16beaf883db.webp)
+![Regions of the Egypt mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b16beaf883db.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_karian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_karian_light_infantry) | [Mercenary Karian Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_karian_light_infantry) | 3,268 | 0 | 1 | 2 | 0.0808–0.1616 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_infantry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_lycian_infantry) | [Mercenary Lycian Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_lycian_infantry) | 3,244 | 0 | 0 | 1 | 0.0814–0.1628 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_libyan_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | [Mercenary Libyan Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | 2,746 | 0 | 0 | 1 | 0.0962–0.1923 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_machimoi_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_archers) | [Mercenary Machimoi Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_archers) | 4,335 | 2 | 1 | 2 | 0.1142–0.2284 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cretan_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_cretan_archers) | [Mercenary Cretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_cretan_archers) | 5,097 | 2 | 1 | 1 | 0.0518–0.1036 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_machimoi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_cavalry) | [Mercenary Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_cavalry) | 3,819 | 1 | 0 | 1 | 0.0691–0.1383 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_karian_light_infantry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_karian_light_infantry) | [Mercenary Karian Light Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_karian_light_infantry) | 3,268 | 0 | 1 | 2 | 0.0808–0.1616 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lycian_infantry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_lycian_infantry) | [Mercenary Lycian Hoplites](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_lycian_infantry) | 3,244 | 0 | 0 | 1 | 0.0814–0.1628 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_libyan_skirmishers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | [Mercenary Libyan Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_libyan_skirmishers) | 2,746 | 0 | 0 | 1 | 0.0962–0.1923 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_machimoi_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_archers) | [Mercenary Machimoi Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_archers) | 4,335 | 2 | 1 | 2 | 0.1142–0.2284 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_cretan_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_cretan_archers) | [Mercenary Cretan Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_cretan_archers) | 5,097 | 2 | 1 | 1 | 0.0518–0.1036 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_machimoi_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_cavalry) | [Mercenary Machimoi Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_machimoi_cavalry) | 3,819 | 1 | 0 | 1 | 0.0691–0.1383 | Any faction |
 
 ## Regions (26)
 

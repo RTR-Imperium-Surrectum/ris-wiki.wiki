@@ -10,8 +10,8 @@ Mercenary pool: **2 units** for hire in **8 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_spearmen) | [Mercenary Nubian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_spearmen) | 2,920 | 0 | 1 | 2 | 0.2261–0.4522 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_cavalry) | [Mercenary Nubian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_cavalry) | 4,459 | 1 | 1 | 1 | 0.0962–0.1925 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_spearmen) | [Mercenary Nubian Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_spearmen) | 2,920 | 0 | 1 | 2 | 0.2261–0.4522 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_nubian_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_cavalry) | [Mercenary Nubian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_nubian_cavalry) | 4,459 | 1 | 1 | 1 | 0.0962–0.1925 | Any faction |
 
 ## Regions (8)
 

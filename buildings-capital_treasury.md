@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.png" alt="" width="56"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_treasury.png" alt="" width="56"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_treasury.png" alt="" width="56"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__imperial_treasury.png" alt="" width="56"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__treasury.webp" alt="" width="56"> | [Small Treasury](#small-treasury) | 5,000 | 2 | town | Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_treasury.webp" alt="" width="56"> | [Treasury](#treasury) | 10,000 | 8 | large town | Great Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_treasury.webp" alt="" width="56"> | [Great Treasury](#great-treasury) | 15,000 | 12 | city | Imperial Treasury |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__imperial_treasury.webp" alt="" width="56"> | [Imperial Treasury](#imperial-treasury) | 19,000 | 14 | large city | — |
 
 Costs in denarii, build time in turns.
 

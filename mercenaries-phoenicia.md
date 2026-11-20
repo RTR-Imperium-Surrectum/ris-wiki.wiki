@@ -10,8 +10,8 @@ Mercenary pool: **2 units** for hire in **7 regions**.
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_pisidian_javelinmen) | [Mercenary Pisidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_pisidian_javelinmen) | 2,778 | 0 | 1 | 2 | 0.1782–0.3565 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perrhaibian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_perrhaibian_cavalry) | [Mercenary Perrhaibian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_perrhaibian_cavalry) | 3,968 | 1 | 1 | 1 | 0.0666–0.1331 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_pisidian_javelinmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_pisidian_javelinmen) | [Mercenary Pisidian Javelinmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_pisidian_javelinmen) | 2,778 | 0 | 1 | 2 | 0.1782–0.3565 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_perrhaibian_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_perrhaibian_cavalry) | [Mercenary Perrhaibian Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_perrhaibian_cavalry) | 3,968 | 1 | 1 | 1 | 0.0666–0.1331 | Any faction |
 
 ## Regions (7)
 

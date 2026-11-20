@@ -105,6 +105,6 @@ Ankonitan Archers:
 I hope you all liked this, the second preview of our unplayable Greek minors being added to our ever-growing list of factions. If you still have not seen your favourite yet, fret not, as more are coming, and with that, I bid you all farewell for this time. 
 Make sure to discuss these new additions in a channel.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141410598425460877-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

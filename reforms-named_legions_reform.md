@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Named Legions are now available](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/named_legions_reform.png)
+![Named Legions are now available](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/named_legions_reform.webp)
 
 </div>
 

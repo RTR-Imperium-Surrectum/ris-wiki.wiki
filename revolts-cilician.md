@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Cilician Pirate Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/cilicians_play.png)
+![The Cilician Pirate Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/cilicians_play.webp)
 
 </div>
 

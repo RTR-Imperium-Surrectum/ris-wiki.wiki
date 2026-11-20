@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.png" alt="" width="56"> | Small Granary (Grain trade) | 1,500 | 2 | town | Grain Export Silos (Grain trade) | Grain Imports (Grain trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.png" alt="" width="56"> | Grain Export Silos (Grain trade) | 3,000 | 4 | large town | Huge Granary (Grain trade) | Grain Imports (Grain trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.png" alt="" width="56"> | Huge Granary (Grain trade) | 4,500 | 6 | city | Grain Export Port (Grain trade) | Grain Imports (Grain trade) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_supply.png" alt="" width="56"> | Grain Export Port (Grain trade) | 6,000 | 8 | large city | — | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary.webp" alt="" width="56"> | Small Granary (Grain trade) | 1,500 | 2 | town | Grain Export Silos (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_1.webp" alt="" width="56"> | Grain Export Silos (Grain trade) | 3,000 | 4 | large town | Huge Granary (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__granary_2.webp" alt="" width="56"> | Huge Granary (Grain trade) | 4,500 | 6 | city | Grain Export Port (Grain trade) | Grain Imports (Grain trade) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__grain_supply.webp" alt="" width="56"> | Grain Export Port (Grain trade) | 6,000 | 8 | large city | — | Grain Imports (Grain trade) |
 
 Costs in denarii, build time in turns.
 

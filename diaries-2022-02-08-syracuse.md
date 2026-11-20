@@ -46,6 +46,6 @@ We know many of you will find Syracuse an excellent addition to our map making t
 
 This was all we had to show for this time, but rest assure more is on its way as we come ever closer to our next release.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/940582728439586897-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

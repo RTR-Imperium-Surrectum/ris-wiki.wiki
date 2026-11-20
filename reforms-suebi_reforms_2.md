@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Spoils of War](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/suebi_reform_2.png)
+![Spoils of War](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/suebi_reform_2.webp)
 
 </div>
 

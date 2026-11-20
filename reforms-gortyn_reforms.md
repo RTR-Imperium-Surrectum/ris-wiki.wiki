@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Gortynian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/gortyn_reform.png)
+![Gortynian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/gortyn_reform.webp)
 
 </div>
 

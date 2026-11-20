@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amphora_maker.png" alt="" width="56"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__pottery_factory.png" alt="" width="56"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fine_pottery_factory.png" alt="" width="56"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amphora_maker.webp" alt="" width="56"> | Pottery Kiln (Urban) | 1,500 | 2 | large town | Amphora Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__pottery_factory.webp" alt="" width="56"> | Amphora Maker (Urban) | 4,500 | 5 | city | Fine Pottery Factory (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__fine_pottery_factory.webp" alt="" width="56"> | Fine Pottery Factory (Urban) | 7,500 | 9 | large city | — |
 
 Costs in denarii, build time in turns.
 

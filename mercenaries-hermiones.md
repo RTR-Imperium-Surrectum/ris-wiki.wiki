@@ -4,15 +4,15 @@
 
 Mercenary pool: **3 units** for hire in **12 regions**.
 
-![Regions of the Hermiones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-77f62d1d7a60.webp)
+![Regions of the Hermiones mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-77f62d1d7a60.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 1 | 2 | 0.2108–0.4216 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 1 | 2 | 0.1467–0.2933 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_suebian_freemen_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_suebian_freemen_cavalry) | [Mercenary Suebian Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_suebian_freemen_cavalry) | 5,497 | 2 | 1 | 2 | 0.1321–0.2642 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | [Mercenary Freemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen) | 3,445 | 0 | 1 | 2 | 0.2108–0.4216 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_freemen_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | [Mercenary Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_freemen_cavalry) | 4,952 | 2 | 1 | 2 | 0.1467–0.2933 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_suebian_freemen_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_suebian_freemen_cavalry) | [Mercenary Suebian Freemen Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_suebian_freemen_cavalry) | 5,497 | 2 | 1 | 2 | 0.1321–0.2642 | Any faction |
 
 ## Regions (12)
 

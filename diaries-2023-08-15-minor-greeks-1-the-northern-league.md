@@ -2,7 +2,7 @@
 
 _2023-08-15 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141030735839498322-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello! Today begins a new series of DD's created by our very own historian @Mausolos of Mylasa. Over the course of this week, you will all be taken on a historical journey that showcases our new Minor Greek Factions. Not only will you be provided with the history of these nations and the historical context of the situations that they were in, but also a showcase of their units, map position and faction symbols. Today we begin with the Northern League!
 
@@ -24,7 +24,7 @@ The position of Kios, now Gemlik, on the Sea of Marmara:
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141031213818196019-gemlik-limani-gemlik-bursa-panoramio.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141031303203004446-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **BYZANTION**
 
@@ -70,6 +70,6 @@ The position of Kios, now Gemlik, on the Sea of Marmara:
 
 This concludes the first DD of our Minor Greek factions, we hope you have enjoyed it. Stay tuned the rest of this week as we continue to reveal these awesome factions, and lead up to the next RIS weekends showcase by @Red Zed!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141032443550376067-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Lycian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/lycia_play.png)
+![The Lycian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/lycia_play.webp)
 
 </div>
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Aitolian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_1.png)
+![Aitolian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aetolia_reform_1.webp)
 
 </div>
 

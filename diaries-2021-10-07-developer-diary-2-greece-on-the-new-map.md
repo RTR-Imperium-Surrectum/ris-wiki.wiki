@@ -67,7 +67,7 @@ Another famous family, the Caecillii Metelli.
 
 But of course, at this stage, our faction leader is one of the two consuls in 270BC, Gaius Genucius Clepsina.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/895774595167186975-image3.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/895774482927599646-image2.webp)
 
 And his partner in crime, Gaius Cornelius Blasio
 

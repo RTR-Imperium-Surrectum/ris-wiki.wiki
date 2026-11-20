@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_1.png" alt="" width="56"> | Small Glass Reworking Shop (Urban) | 1,000 | 2 | large town | Large Glass Reworking Shop (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_2.png" alt="" width="56"> | Large Glass Reworking Shop (Urban) | 2,500 | 4 | city | Glassware Workshop (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_3.png" alt="" width="56"> | Glassware Workshop (Urban) | 5,000 | 6 | large city | Fine Glassware Artisans (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_4.png" alt="" width="56"> | Fine Glassware Artisans (Urban) | 7,500 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_1.webp" alt="" width="56"> | Small Glass Reworking Shop (Urban) | 1,000 | 2 | large town | Large Glass Reworking Shop (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_2.webp" alt="" width="56"> | Large Glass Reworking Shop (Urban) | 2,500 | 4 | city | Glassware Workshop (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_3.webp" alt="" width="56"> | Glassware Workshop (Urban) | 5,000 | 6 | large city | Fine Glassware Artisans (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__glass_production_4.webp" alt="" width="56"> | Fine Glassware Artisans (Urban) | 7,500 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 

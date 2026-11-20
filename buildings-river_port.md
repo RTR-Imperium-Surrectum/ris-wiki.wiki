@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__river_port1.png" alt="" width="56"> | [River Ports](#river-ports) | 5,000 | 4 | large town | Inland Trade centre |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__river_port2.png" alt="" width="56"> | [Inland Trade centre](#inland-trade-centre) | 7,500 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__river_port1.webp" alt="" width="56"> | [River Ports](#river-ports) | 5,000 | 4 | large town | Inland Trade centre |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__river_port2.webp" alt="" width="56"> | [Inland Trade centre](#inland-trade-centre) | 7,500 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

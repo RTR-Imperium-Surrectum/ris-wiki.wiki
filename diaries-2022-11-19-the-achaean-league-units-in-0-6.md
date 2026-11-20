@@ -2,7 +2,7 @@
 
 _2022-11-19 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello! We have been taking some much needed R&R since 050 released, but that hasn't kept us working on RIS 060! We are in beta mode now and we have some stuff to show off in the coming weeks and months. For those interested in when we will be releasing it will be around late January, as most of us will be very busy with family during the holiday season.
 
@@ -82,6 +82,6 @@ Now, the Achaean Reform units!
 
 That does it for the Achaean League unit preview! Our beta will be out sometime soon, and we are about two months away from another release. We will have another DD out in the next few days, previewing another unit overhaul!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

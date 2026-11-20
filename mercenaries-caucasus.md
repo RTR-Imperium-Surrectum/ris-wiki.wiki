@@ -4,14 +4,14 @@
 
 Mercenary pool: **2 units** for hire in **47 regions**.
 
-![Regions of the Caucasus mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-269e3bf8b1aa.webp)
+![Regions of the Caucasus mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-269e3bf8b1aa.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caucasian_hillmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_hillmen) | [Mercenary Caucasian Hillmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_hillmen) | 2,519 | 0 | 1 | 2 | 0.2621–0.5242 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caucasian_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_slingers) | [Mercenary Caucasian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_slingers) | 3,945 | 0 | 1 | 1 | 0.1674–0.3347 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caucasian_hillmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_hillmen) | [Mercenary Caucasian Hillmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_hillmen) | 2,519 | 0 | 1 | 2 | 0.2621–0.5242 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_caucasian_slingers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_slingers) | [Mercenary Caucasian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_caucasian_slingers) | 3,945 | 0 | 1 | 1 | 0.1674–0.3347 | Any faction |
 
 ## Regions (47)
 

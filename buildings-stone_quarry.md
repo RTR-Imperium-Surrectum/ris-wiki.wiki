@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_1.png" alt="" width="56"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_2.png" alt="" width="56"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_supply.png" alt="" width="56"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_1.webp" alt="" width="56"> | Stone Quarry (Industry) | 800 | 2 | town | Stone Cutter (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_1.webp" alt="" width="56"> | Stone Cutter (Industry) | 1,600 | 4 | large town | Stone Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_supply.webp" alt="" width="56"> | Stone Exports (Industry) | 9,600 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 

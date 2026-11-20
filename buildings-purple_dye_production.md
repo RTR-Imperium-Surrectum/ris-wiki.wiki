@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Murex Snail Collectors (Industry) | 2,500 | 2 | large town | Purple Dye Works (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Purple Dye Works (Industry) | 5,000 | 4 | city | Purple Dye Factory (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Purple Dye Factory (Industry) | 7,500 | 6 | large city | Purple Dye Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | Purple Dye Exports (Industry) | 15,000 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | Murex Snail Collectors (Industry) | 2,500 | 2 | large town | Purple Dye Works (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Purple Dye Works (Industry) | 5,000 | 4 | city | Purple Dye Factory (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Purple Dye Factory (Industry) | 7,500 | 6 | large city | Purple Dye Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.webp" alt="" width="56"> | Purple Dye Exports (Industry) | 15,000 | 8 | huge city | — |
 
 Costs in denarii, build time in turns.
 

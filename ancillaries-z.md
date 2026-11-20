@@ -7,7 +7,7 @@
 
 ### Zealot
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Apocalyptic Preacher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#apocalyptic-preacher), [Fanatic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fanatic), [Aramaic Ascetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aramaic-ascetic) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Apocalyptic Preacher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#apocalyptic-preacher), [Fanatic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-f#fanatic), [Aramaic Ascetic](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#aramaic-ascetic) · never for 14 of the cultures.
 
 **Effects:** +1 Command, -1 Management, +1 Troop Morale, +1 Unrest, +1 Law
 
@@ -62,7 +62,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/RTR-Imperium-Surrectum/r
 
 ### Zeno - Ethika
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence, -5 Bribe Resistance
 
@@ -83,7 +83,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 ### Zeno - Peri Hellenikes Paideias
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence
 
@@ -104,7 +104,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 ### Zeno - Peri Pathon
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Zeno - Ethika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zeno-ethika).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Zeno - Ethika](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-z#zeno-ethika).
 
 **Effects:** +1 Influence, -1 Management
 
@@ -125,7 +125,7 @@ Acquisition is tied to traits: [Likes Sciences](/RTR-Imperium-Surrectum/ris-wiki
 
 ### Zeno of Sidon
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Natural Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#natural-philosopher).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/philosopher2.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-p#philosopher), [Natural Philosopher](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-n#natural-philosopher).
 
 **Effects:** +1 Management, +1 Influence
 
@@ -147,7 +147,7 @@ Acquisition is tied to the trait: [Gourmet of Life](/RTR-Imperium-Surrectum/ris-
 
 ### Zenodotus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian), [Wise Mentor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-mentor).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Librarian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-l#librarian), [Wise Mentor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-w#wise-mentor).
 
 **Effects:** +1 Management
 
@@ -168,7 +168,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/RTR-Imperium-Surrect
 
 ### Zenon
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Scribe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#scribe), [Accountant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#accountant) · never for 17 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scribe_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Scribe](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#scribe), [Accountant](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#accountant) · never for 17 of the cultures.
 
 **Effects:** +2 Management
 
@@ -194,7 +194,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/RTR-Imperium-Surrect
 
 ### Zoltes
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Bandit](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bandit), [Mercenary Captain](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mercenary-captain) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Bandit](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-b#bandit), [Mercenary Captain](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#mercenary-captain) · never for 13 of the cultures.
 
 **Effects:** +20 Looting, -2 Naval Command
 
@@ -220,7 +220,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/RTR-Imperium-Surrect
 
 ### Zurvanist Priest
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Magus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#magus), [Sage from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sage-from-the-east), [Magian Tutor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#magian-tutor) · never for 11 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/easterner_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Magus](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#magus), [Sage from the East](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#sage-from-the-east), [Magian Tutor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-m#magian-tutor) · never for 11 of the cultures.
 
 **Effects:** +1 Management, -1 Influence, -1 Law
 

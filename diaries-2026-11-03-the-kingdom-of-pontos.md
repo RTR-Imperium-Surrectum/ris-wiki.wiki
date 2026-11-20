@@ -2,7 +2,7 @@
 
 _2026-11-03 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1567184943434563605-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Mausolos of Mylasa  our lead historian, I am simply posting it. All screens are taken by the wonderful @Lollygagging 
 
@@ -85,7 +85,7 @@ Some action shots of Pontus fighting Bithynia!
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1567188740848226334-1567188739611041832-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1567188740848226334-1567188740428927057-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1567188740848226334-1567188739611041832-image.webp)
 
 https://www.youtube.com/watch?v=Vomr2_kE-i8
 

@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__roads.png" alt="" width="56"> | [Roads](#roads) | 2,500 | 3 | town | Paved Roads |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__paved_roads.png" alt="" width="56"> | [Paved Roads](#paved-roads) | 5,000 | 5 | city | Highways |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highways.png" alt="" width="56"> | [Highways](#highways) | 7,500 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__roads.webp" alt="" width="56"> | [Roads](#roads) | 2,500 | 3 | town | Paved Roads |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__paved_roads.webp" alt="" width="56"> | [Paved Roads](#paved-roads) | 5,000 | 5 | city | Highways |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highways.webp" alt="" width="56"> | [Highways](#highways) | 7,500 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

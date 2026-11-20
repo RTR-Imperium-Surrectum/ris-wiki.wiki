@@ -194,7 +194,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="achaian">
 <summary>Achaian · 3 regions · 6 units</summary>
 
-![Regions carrying Achaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-507ba3910681.webp)
+![Regions carrying Achaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-507ba3910681.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -219,7 +219,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="aeduian">
 <summary>Aeduian · 2 regions · 1 unit</summary>
 
-![Regions carrying Aeduian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-90e8286ba893.webp)
+![Regions carrying Aeduian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-90e8286ba893.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -239,7 +239,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="aestian">
 <summary>Aestian · 5 regions · 1 unit</summary>
 
-![Regions carrying Aestian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-11fab1e69f62.webp)
+![Regions carrying Aestian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-11fab1e69f62.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -257,7 +257,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="aitolian">
 <summary>Aitolian · 1 region · 7 units</summary>
 
-![Regions carrying Aitolian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c8ca8bc935ef.webp)
+![Regions carrying Aitolian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c8ca8bc935ef.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -283,7 +283,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="akarnanian">
 <summary>Akarnanian · 2 regions · 2 units</summary>
 
-![Regions carrying Akarnanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-f2acbfd5b49f.webp)
+![Regions carrying Akarnanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f2acbfd5b49f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -304,7 +304,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="alabandian">
 <summary>Alabandian · 1 region · 1 unit</summary>
 
-![Regions carrying Alabandian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-52a195f2aab0.webp)
+![Regions carrying Alabandian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-52a195f2aab0.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -322,7 +322,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="alanic">
 <summary>Alanic · 5 regions · 1 unit</summary>
 
-![Regions carrying Alanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-61ec6f91da00.webp)
+![Regions carrying Alanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-61ec6f91da00.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -342,7 +342,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="albanian">
 <summary>Albanian · 2 regions · 2 units</summary>
 
-![Regions carrying Albanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ccc671d2a074.webp)
+![Regions carrying Albanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ccc671d2a074.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -361,7 +361,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="allobrogian">
 <summary>Allobrogian · 2 regions · 1 unit</summary>
 
-![Regions carrying Allobrogian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8690e0d8dfb4.webp)
+![Regions carrying Allobrogian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8690e0d8dfb4.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -381,7 +381,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="ambrakiote">
 <summary>Ambrakiote · 1 region · 1 unit</summary>
 
-![Regions carrying Ambrakiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4b1113006bdb.webp)
+![Regions carrying Ambrakiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4b1113006bdb.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -399,7 +399,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="ankonitan">
 <summary>Ankonitan · 1 region · 2 units</summary>
 
-![Regions carrying Ankonitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2f6d6cccc1f1.webp)
+![Regions carrying Ankonitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2f6d6cccc1f1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -420,7 +420,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="arab">
 <summary>Arab · 73 regions · 11 units</summary>
 
-![Regions carrying Arab](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7b876aee93cf.webp)
+![Regions carrying Arab](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b876aee93cf.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -448,7 +448,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="arcadian">
 <summary>Arcadian · 5 regions · 1 unit</summary>
 
-![Regions carrying Arcadian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5a152b84354c.webp)
+![Regions carrying Arcadian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5a152b84354c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -468,7 +468,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="argive">
 <summary>Argive · 1 region · 1 unit</summary>
 
-![Regions carrying Argive](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-664f5da4bf86.webp)
+![Regions carrying Argive](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-664f5da4bf86.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -486,7 +486,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="armenian">
 <summary>Armenian · 12 regions · 5 units</summary>
 
-![Regions carrying Armenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8841caebbe54.webp)
+![Regions carrying Armenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8841caebbe54.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -510,7 +510,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="arvernian">
 <summary>Arvernian · 2 regions · 2 units</summary>
 
-![Regions carrying Arvernian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ce41f25ede31.webp)
+![Regions carrying Arvernian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ce41f25ede31.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -529,7 +529,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="asascenian">
 <summary>Asascenian · 3 regions · 1 unit</summary>
 
-![Regions carrying Asascenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ffcc517b0c35.webp)
+![Regions carrying Asascenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ffcc517b0c35.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -547,7 +547,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="asian">
 <summary>Asian · 111 regions · 6 units</summary>
 
-![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dfe0e7408f86.webp)
+![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -572,7 +572,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="aspendian">
 <summary>Aspendian · 1 region · 1 unit</summary>
 
-![Regions carrying Aspendian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-825769421bc4.webp)
+![Regions carrying Aspendian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-825769421bc4.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -590,7 +590,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="athamanian">
 <summary>Athamanian · 1 region · 1 unit</summary>
 
-![Regions carrying Athamanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a06173c33cf3.webp)
+![Regions carrying Athamanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a06173c33cf3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -610,7 +610,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="athenian">
 <summary>Athenian · 4 regions · 4 units</summary>
 
-![Regions carrying Athenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-68b0a8bbb0d9.webp)
+![Regions carrying Athenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-68b0a8bbb0d9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -633,7 +633,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="autariataian">
 <summary>Autariataian · 2 regions · 2 units</summary>
 
-![Regions carrying Autariataian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-214465a5ed5c.webp)
+![Regions carrying Autariataian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-214465a5ed5c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -654,7 +654,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="babylonian">
 <summary>Babylonian · 15 regions · 1 unit</summary>
 
-![Regions carrying Babylonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d5e5e84157fd.webp)
+![Regions carrying Babylonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d5e5e84157fd.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -674,7 +674,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="balearic">
 <summary>Balearic · 2 regions · 1 unit</summary>
 
-![Regions carrying Balearic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4a51bec5485e.webp)
+![Regions carrying Balearic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4a51bec5485e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -694,7 +694,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="bastarnian">
 <summary>Bastarnian · 2 regions · 2 units</summary>
 
-![Regions carrying Bastarnian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8f2e87313e3f.webp)
+![Regions carrying Bastarnian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8f2e87313e3f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -715,7 +715,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="belgic">
 <summary>Belgic · 27 regions · 5 units</summary>
 
-![Regions carrying Belgic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-29a6d6d9fdaf.webp)
+![Regions carrying Belgic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-29a6d6d9fdaf.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -739,7 +739,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="bessian">
 <summary>Bessian · 2 regions · 1 unit</summary>
 
-![Regions carrying Bessian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-b0478cdb20c0.webp)
+![Regions carrying Bessian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b0478cdb20c0.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -757,7 +757,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="bithynian">
 <summary>Bithynian · 3 regions · 5 units</summary>
 
-![Regions carrying Bithynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5520eba5d2ca.webp)
+![Regions carrying Bithynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5520eba5d2ca.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -781,7 +781,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="boian">
 <summary>Boian · 6 regions · 1 unit</summary>
 
-![Regions carrying Boian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-684c5b004186.webp)
+![Regions carrying Boian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-684c5b004186.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -801,7 +801,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="boiotian">
 <summary>Boiotian · 3 regions · 2 units</summary>
 
-![Regions carrying Boiotian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c38229bb4d99.webp)
+![Regions carrying Boiotian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c38229bb4d99.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -822,7 +822,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="bosporan">
 <summary>Bosporan · 5 regions · 3 units</summary>
 
-![Regions carrying Bosporan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ffae3165edda.webp)
+![Regions carrying Bosporan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ffae3165edda.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -851,7 +851,7 @@ Has no effect in the current version.
 <details id="brittonic">
 <summary>Brittonic · 55 regions · 4 units</summary>
 
-![Regions carrying Brittonic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-bd4200d641f7.webp)
+![Regions carrying Brittonic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -872,7 +872,7 @@ Has no effect in the current version.
 <details id="byzantine">
 <summary>Byzantine · 1 region · 1 unit</summary>
 
-![Regions carrying Byzantine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-47654571465c.webp)
+![Regions carrying Byzantine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-47654571465c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -892,7 +892,7 @@ Has no effect in the current version.
 <details id="caledonian">
 <summary>Caledonian · 12 regions · 1 unit</summary>
 
-![Regions carrying Caledonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7cb4a458c669.webp)
+![Regions carrying Caledonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7cb4a458c669.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -912,7 +912,7 @@ Has no effect in the current version.
 <details id="campanian">
 <summary>Campanian · 3 regions · 5 units</summary>
 
-![Regions carrying Campanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-1be288ddc640.webp)
+![Regions carrying Campanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1be288ddc640.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -936,7 +936,7 @@ Has no effect in the current version.
 <details id="cantabrian">
 <summary>Cantabrian · 2 regions · 1 unit</summary>
 
-![Regions carrying Cantabrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-364eb56bd4b9.webp)
+![Regions carrying Cantabrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-364eb56bd4b9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -956,7 +956,7 @@ Has no effect in the current version.
 <details id="cappadocian">
 <summary>Cappadocian · 19 regions · 9 units</summary>
 
-![Regions carrying Cappadocian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-f92701630fc6.webp)
+![Regions carrying Cappadocian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f92701630fc6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -984,7 +984,7 @@ Has no effect in the current version.
 <details id="caucasian">
 <summary>Caucasian · 29 regions · 2 units</summary>
 
-![Regions carrying Caucasian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a5b749890875.webp)
+![Regions carrying Caucasian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a5b749890875.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1024,7 +1024,7 @@ Has no effect in the current version.
 <details id="chattian">
 <summary>Chattian · 3 regions · 1 unit</summary>
 
-![Regions carrying Chattian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-35e36eb788cf.webp)
+![Regions carrying Chattian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-35e36eb788cf.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1044,7 +1044,7 @@ Has no effect in the current version.
 <details id="chaucian">
 <summary>Chaucian · 2 regions · 1 unit</summary>
 
-![Regions carrying Chaucian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2d717545c7d5.webp)
+![Regions carrying Chaucian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2d717545c7d5.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1064,7 +1064,7 @@ Has no effect in the current version.
 <details id="chersonesian">
 <summary>Chersonesian · 2 regions · 1 unit</summary>
 
-![Regions carrying Chersonesian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d96040c5952d.webp)
+![Regions carrying Chersonesian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d96040c5952d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1084,7 +1084,7 @@ Has no effect in the current version.
 <details id="chian">
 <summary>Chian · 1 region · 2 units</summary>
 
-![Regions carrying Chian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-22fd9b762fe8.webp)
+![Regions carrying Chian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-22fd9b762fe8.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1105,7 +1105,7 @@ Has no effect in the current version.
 <details id="cilician">
 <summary>Cilician · 10 regions · 8 units</summary>
 
-![Regions carrying Cilician](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5384c395b85f.webp)
+![Regions carrying Cilician](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5384c395b85f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1132,7 +1132,7 @@ Has no effect in the current version.
 <details id="cimbrian">
 <summary>Cimbrian · 1 region · 1 unit</summary>
 
-![Regions carrying Cimbrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d2f252ad22bb.webp)
+![Regions carrying Cimbrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d2f252ad22bb.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1150,7 +1150,7 @@ Has no effect in the current version.
 <details id="cretan">
 <summary>Cretan · 11 regions · 3 units</summary>
 
-![Regions carrying Cretan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7139938b1a9a.webp)
+![Regions carrying Cretan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1172,7 +1172,7 @@ Has no effect in the current version.
 <details id="cypriot">
 <summary>Cypriot · 5 regions · 1 unit</summary>
 
-![Regions carrying Cypriot](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2a747ff42981.webp)
+![Regions carrying Cypriot](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2a747ff42981.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1192,7 +1192,7 @@ Has no effect in the current version.
 <details id="daesitiate">
 <summary>Daesitiate · 1 region · 2 units</summary>
 
-![Regions carrying Daesitiate](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-775e65096878.webp)
+![Regions carrying Daesitiate](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-775e65096878.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1213,7 +1213,7 @@ Has no effect in the current version.
 <details id="dahae">
 <summary>Dahae · 8 regions · 2 units</summary>
 
-![Regions carrying Dahae](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-0d19b8da85d3.webp)
+![Regions carrying Dahae](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0d19b8da85d3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1234,7 +1234,7 @@ Has no effect in the current version.
 <details id="dalmatian">
 <summary>Dalmatian · 2 regions · 2 units</summary>
 
-![Regions carrying Dalmatian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-df3c1c29b959.webp)
+![Regions carrying Dalmatian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-df3c1c29b959.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1255,7 +1255,7 @@ Has no effect in the current version.
 <details id="dardanian">
 <summary>Dardanian · 3 regions · 2 units</summary>
 
-![Regions carrying Dardanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8ff621f1ace3.webp)
+![Regions carrying Dardanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8ff621f1ace3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1276,7 +1276,7 @@ Has no effect in the current version.
 <details id="dii">
 <summary>Dii · 1 region · 1 unit</summary>
 
-![Regions carrying Dii](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-70171d8cce30.webp)
+![Regions carrying Dii](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-70171d8cce30.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1294,7 +1294,7 @@ Has no effect in the current version.
 <details id="egyptian">
 <summary>Egyptian · 19 regions · 5 units</summary>
 
-![Regions carrying Egyptian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4b234a3ac119.webp)
+![Regions carrying Egyptian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4b234a3ac119.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1318,7 +1318,7 @@ Has no effect in the current version.
 <details id="elean">
 <summary>Elean · 1 region · 1 unit</summary>
 
-![Regions carrying Elean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-877d64a74689.webp)
+![Regions carrying Elean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-877d64a74689.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1338,7 +1338,7 @@ Has no effect in the current version.
 <details id="emporitan">
 <summary>Emporitan · 2 regions · 1 unit</summary>
 
-![Regions carrying Emporitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ec3990d171f8.webp)
+![Regions carrying Emporitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ec3990d171f8.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1358,7 +1358,7 @@ Has no effect in the current version.
 <details id="etennian">
 <summary>Etennian · 1 region · 1 unit</summary>
 
-![Regions carrying Etennian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d0b9a19bf436.webp)
+![Regions carrying Etennian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d0b9a19bf436.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1376,7 +1376,7 @@ Has no effect in the current version.
 <details id="ethiopian">
 <summary>Ethiopian · 34 regions · 7 units</summary>
 
-![Regions carrying Ethiopian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-14e1d4d104cf.webp)
+![Regions carrying Ethiopian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-14e1d4d104cf.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1402,7 +1402,7 @@ Has no effect in the current version.
 <details id="etruscan">
 <summary>Etruscan · 8 regions · 9 units</summary>
 
-![Regions carrying Etruscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-02fe55c9c3ce.webp)
+![Regions carrying Etruscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-02fe55c9c3ce.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1428,7 +1428,7 @@ Has no effect in the current version.
 <details id="faliscan">
 <summary>Faliscan · 1 region · 1 unit</summary>
 
-![Regions carrying Faliscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4451f4c70532.webp)
+![Regions carrying Faliscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4451f4c70532.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1448,7 +1448,7 @@ Has no effect in the current version.
 <details id="frentanian">
 <summary>Frentanian · 1 region · 1 unit</summary>
 
-![Regions carrying Frentanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-de4c5030007f.webp)
+![Regions carrying Frentanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-de4c5030007f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1468,7 +1468,7 @@ Has no effect in the current version.
 <details id="galatian">
 <summary>Galatian · 26 regions · 8 units</summary>
 
-![Regions carrying Galatian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-13d84be6c406.webp)
+![Regions carrying Galatian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1495,7 +1495,7 @@ Has no effect in the current version.
 <details id="galato-thracian">
 <summary>Galato-thracian · 6 regions · 1 unit</summary>
 
-![Regions carrying Galato-thracian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-24111f440da3.webp)
+![Regions carrying Galato-thracian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-24111f440da3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1513,7 +1513,7 @@ Has no effect in the current version.
 <details id="gallic">
 <summary>Gallic · 170 regions · 10 units</summary>
 
-![Regions carrying Gallic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-f940335756d9.webp)
+![Regions carrying Gallic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1542,7 +1542,7 @@ Has no effect in the current version.
 <details id="germanic">
 <summary>Germanic · 63 regions · 4 units</summary>
 
-![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-58cb4cc0555a.webp)
+![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1563,7 +1563,7 @@ Has no effect in the current version.
 <details id="getic">
 <summary>Getic · 31 regions · 8 units</summary>
 
-![Regions carrying Getic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c1add9938cf4.webp)
+![Regions carrying Getic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c1add9938cf4.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1588,7 +1588,7 @@ Has no effect in the current version.
 <details id="gortynian">
 <summary>Gortynian · 1 region · 4 units</summary>
 
-![Regions carrying Gortynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-fb3e14cabeb0.webp)
+![Regions carrying Gortynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fb3e14cabeb0.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1611,7 +1611,7 @@ Has no effect in the current version.
 <details id="gothonic">
 <summary>Gothonic · 2 regions · 1 unit</summary>
 
-![Regions carrying Gothonic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-52a9873ebbd2.webp)
+![Regions carrying Gothonic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-52a9873ebbd2.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1631,7 +1631,7 @@ Has no effect in the current version.
 <details id="greco-bactrian">
 <summary>Greco bactrian · 8 regions · 2 units</summary>
 
-![Regions carrying Greco bactrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-38bb000841d9.webp)
+![Regions carrying Greco bactrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-38bb000841d9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1652,7 +1652,7 @@ Has no effect in the current version.
 <details id="greek">
 <summary>Greek · 263 regions · 10 units</summary>
 
-![Regions carrying Greek](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-b0102000a3e1.webp)
+![Regions carrying Greek](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b0102000a3e1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1681,7 +1681,7 @@ Has no effect in the current version.
 <details id="harian">
 <summary>Harian · 1 region · 1 unit</summary>
 
-![Regions carrying Harian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8d4bc0bcc78f.webp)
+![Regions carrying Harian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8d4bc0bcc78f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1699,7 +1699,7 @@ Has no effect in the current version.
 <details id="herakleiote">
 <summary>Herakleiote · 1 region · 3 units</summary>
 
-![Regions carrying Herakleiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-64ba34dcc0d1.webp)
+![Regions carrying Herakleiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-64ba34dcc0d1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1721,7 +1721,7 @@ Has no effect in the current version.
 <details id="histrian">
 <summary>Histrian · 2 regions · 2 units</summary>
 
-![Regions carrying Histrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2c6ff3ac32ab.webp)
+![Regions carrying Histrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2c6ff3ac32ab.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1742,7 +1742,7 @@ Has no effect in the current version.
 <details id="hyrkanian">
 <summary>Hyrkanian · 3 regions · 2 units</summary>
 
-![Regions carrying Hyrkanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4a5f42668c39.webp)
+![Regions carrying Hyrkanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4a5f42668c39.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1763,7 +1763,7 @@ Has no effect in the current version.
 <details id="iapodian">
 <summary>Iapodian · 1 region · 2 units</summary>
 
-![Regions carrying Iapodian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-61d0430ad43f.webp)
+![Regions carrying Iapodian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-61d0430ad43f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1782,7 +1782,7 @@ Has no effect in the current version.
 <details id="iberian">
 <summary>Iberian · 106 regions · 8 units</summary>
 
-![Regions carrying Iberian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-9bc39f47ec50.webp)
+![Regions carrying Iberian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1807,7 +1807,7 @@ Has no effect in the current version.
 <details id="indian">
 <summary>Indian · 28 regions · 12 units</summary>
 
-![Regions carrying Indian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5ec4ba41d12b.webp)
+![Regions carrying Indian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5ec4ba41d12b.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1838,7 +1838,7 @@ Has no effect in the current version.
 <details id="indo-greek">
 <summary>Indo greek · 7 regions · 1 unit</summary>
 
-![Regions carrying Indo greek](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d136ce36974d.webp)
+![Regions carrying Indo greek](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d136ce36974d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1856,7 +1856,7 @@ Has no effect in the current version.
 <details id="insubrian">
 <summary>Insubrian · 2 regions · 1 unit</summary>
 
-![Regions carrying Insubrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-fa5d2ce99bac.webp)
+![Regions carrying Insubrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fa5d2ce99bac.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1874,7 +1874,7 @@ Has no effect in the current version.
 <details id="ionian">
 <summary>Ionian · 8 regions · 1 unit</summary>
 
-![Regions carrying Ionian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8a9aeff46b62.webp)
+![Regions carrying Ionian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8a9aeff46b62.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1894,7 +1894,7 @@ Has no effect in the current version.
 <details id="isaurian">
 <summary>Isaurian · 3 regions · 2 units</summary>
 
-![Regions carrying Isaurian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5312131d22f7.webp)
+![Regions carrying Isaurian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5312131d22f7.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1915,7 +1915,7 @@ Has no effect in the current version.
 <details id="issaian">
 <summary>Issaian · 4 regions · 3 units</summary>
 
-![Regions carrying Issaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2be662a230ae.webp)
+![Regions carrying Issaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2be662a230ae.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1937,7 +1937,7 @@ Has no effect in the current version.
 <details id="istrian">
 <summary>Istrian · 1 region · 1 unit</summary>
 
-![Regions carrying Istrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-20aca784cae6.webp)
+![Regions carrying Istrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-20aca784cae6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1957,7 +1957,7 @@ Has no effect in the current version.
 <details id="italiote">
 <summary>Italiote · 6 regions · 2 units</summary>
 
-![Regions carrying Italiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-680ca36e613e.webp)
+![Regions carrying Italiote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-680ca36e613e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1978,7 +1978,7 @@ Has no effect in the current version.
 <details id="judaean">
 <summary>Judaean · 9 regions · 1 unit</summary>
 
-![Regions carrying Judaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c590e12706f0.webp)
+![Regions carrying Judaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c590e12706f0.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1998,7 +1998,7 @@ Has no effect in the current version.
 <details id="kabylean">
 <summary>Kabylean · 1 region · 1 unit</summary>
 
-![Regions carrying Kabylean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d536758bd81a.webp)
+![Regions carrying Kabylean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d536758bd81a.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2018,7 +2018,7 @@ Has no effect in the current version.
 <details id="karian">
 <summary>Karian · 6 regions · 6 units</summary>
 
-![Regions carrying Karian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-0babf1b11b57.webp)
+![Regions carrying Karian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0babf1b11b57.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2041,7 +2041,7 @@ Has no effect in the current version.
 <details id="kaunian">
 <summary>Kaunian · 1 region · 1 unit</summary>
 
-![Regions carrying Kaunian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-53e11c4d72d7.webp)
+![Regions carrying Kaunian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-53e11c4d72d7.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2061,7 +2061,7 @@ Has no effect in the current version.
 <details id="kian">
 <summary>Kian · 1 region · 1 unit</summary>
 
-![Regions carrying Kian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c182ff5d54bd.webp)
+![Regions carrying Kian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c182ff5d54bd.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2081,7 +2081,7 @@ Has no effect in the current version.
 <details id="kibyrate">
 <summary>Kibyrate · 1 region · 1 unit</summary>
 
-![Regions carrying Kibyrate](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-e7f773511913.webp)
+![Regions carrying Kibyrate](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-e7f773511913.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2099,7 +2099,7 @@ Has no effect in the current version.
 <details id="knossian">
 <summary>Knossian · 1 region · 4 units</summary>
 
-![Regions carrying Knossian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-00040327e3c4.webp)
+![Regions carrying Knossian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-00040327e3c4.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2122,7 +2122,7 @@ Has no effect in the current version.
 <details id="kydonian">
 <summary>Kydonian · 1 region · 1 unit</summary>
 
-![Regions carrying Kydonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4f16d3ae8748.webp)
+![Regions carrying Kydonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4f16d3ae8748.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2142,7 +2142,7 @@ Has no effect in the current version.
 <details id="kyrenaean">
 <summary>Kyrenaean · 6 regions · 1 unit</summary>
 
-![Regions carrying Kyrenaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-c318dbd589c7.webp)
+![Regions carrying Kyrenaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c318dbd589c7.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2162,7 +2162,7 @@ Has no effect in the current version.
 <details id="kyzikan">
 <summary>Kyzikan · 1 region · 3 units</summary>
 
-![Regions carrying Kyzikan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4f0bad71a13e.webp)
+![Regions carrying Kyzikan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4f0bad71a13e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2184,7 +2184,7 @@ Has no effect in the current version.
 <details id="labeataean">
 <summary>Labeataean · 2 regions · 2 units</summary>
 
-![Regions carrying Labeataean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-246bf1c61c4e.webp)
+![Regions carrying Labeataean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-246bf1c61c4e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2205,7 +2205,7 @@ Has no effect in the current version.
 <details id="latin">
 <summary>Latin · 2 regions · 7 units</summary>
 
-![Regions carrying Latin](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8a7115cba24f.webp)
+![Regions carrying Latin](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8a7115cba24f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2229,7 +2229,7 @@ Has no effect in the current version.
 <details id="liburnian">
 <summary>Liburnian · 5 regions · 3 units</summary>
 
-![Regions carrying Liburnian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-93409f59ae9d.webp)
+![Regions carrying Liburnian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-93409f59ae9d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2251,7 +2251,7 @@ Has no effect in the current version.
 <details id="libyan">
 <summary>Libyan · 48 regions · 5 units</summary>
 
-![Regions carrying Libyan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-78f43d117588.webp)
+![Regions carrying Libyan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-78f43d117588.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2275,7 +2275,7 @@ Has no effect in the current version.
 <details id="lucanian">
 <summary>Lucanian · 3 regions · 1 unit</summary>
 
-![Regions carrying Lucanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d3a04db0f9ea.webp)
+![Regions carrying Lucanian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d3a04db0f9ea.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2293,7 +2293,7 @@ Has no effect in the current version.
 <details id="lycian">
 <summary>Lycian · 6 regions · 4 units</summary>
 
-![Regions carrying Lycian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-b37ec46329a5.webp)
+![Regions carrying Lycian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b37ec46329a5.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2316,7 +2316,7 @@ Has no effect in the current version.
 <details id="lydian">
 <summary>Lydian · 5 regions · 2 units</summary>
 
-![Regions carrying Lydian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d95a68cd4985.webp)
+![Regions carrying Lydian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d95a68cd4985.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2337,7 +2337,7 @@ Has no effect in the current version.
 <details id="lykaonian">
 <summary>Lykaonian · 2 regions · 1 unit</summary>
 
-![Regions carrying Lykaonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a6b5e4ccceb3.webp)
+![Regions carrying Lykaonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a6b5e4ccceb3.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2355,7 +2355,7 @@ Has no effect in the current version.
 <details id="lyttian">
 <summary>Lyttian · 1 region · 2 units</summary>
 
-![Regions carrying Lyttian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2f20c355badd.webp)
+![Regions carrying Lyttian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2f20c355badd.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2376,7 +2376,7 @@ Has no effect in the current version.
 <details id="macedonian">
 <summary>Macedonian · 12 regions · 1 unit</summary>
 
-![Regions carrying Macedonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-fcd7ed330646.webp)
+![Regions carrying Macedonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fcd7ed330646.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2396,7 +2396,7 @@ Has no effect in the current version.
 <details id="macian">
 <summary>Macian · 4 regions · 1 unit</summary>
 
-![Regions carrying Macian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3615d3cc343a.webp)
+![Regions carrying Macian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3615d3cc343a.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2414,7 +2414,7 @@ Has no effect in the current version.
 <details id="maeotian">
 <summary>Maeotian · 1 region · 2 units</summary>
 
-![Regions carrying Maeotian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3f32d8ecbfba.webp)
+![Regions carrying Maeotian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3f32d8ecbfba.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2433,7 +2433,7 @@ Has no effect in the current version.
 <details id="mariandynian">
 <summary>Mariandynian · 2 regions · 1 unit</summary>
 
-![Regions carrying Mariandynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-441280d55763.webp)
+![Regions carrying Mariandynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-441280d55763.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2453,7 +2453,7 @@ Has no effect in the current version.
 <details id="marrucinian">
 <summary>Marrucinian · 1 region · 2 units</summary>
 
-![Regions carrying Marrucinian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a3d1eb2ea2b5.webp)
+![Regions carrying Marrucinian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a3d1eb2ea2b5.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2472,7 +2472,7 @@ Has no effect in the current version.
 <details id="massagetan">
 <summary>Massagetan · 1 region · 1 unit</summary>
 
-![Regions carrying Massagetan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-fe4632eea0c1.webp)
+![Regions carrying Massagetan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fe4632eea0c1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2490,7 +2490,7 @@ Has no effect in the current version.
 <details id="massaliote">
 <summary>Massaliote · 3 regions · 4 units</summary>
 
-![Regions carrying Massaliote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-077ec8d092b1.webp)
+![Regions carrying Massaliote](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-077ec8d092b1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2513,7 +2513,7 @@ Has no effect in the current version.
 <details id="median">
 <summary>Median · 5 regions · 4 units</summary>
 
-![Regions carrying Median](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d5bee060f7b8.webp)
+![Regions carrying Median](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d5bee060f7b8.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2536,7 +2536,7 @@ Has no effect in the current version.
 <details id="megalopolitan">
 <summary>Megalopolitan · 1 region · 1 unit</summary>
 
-![Regions carrying Megalopolitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d61f54fb23f9.webp)
+![Regions carrying Megalopolitan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d61f54fb23f9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2554,7 +2554,7 @@ Has no effect in the current version.
 <details id="mesembrian">
 <summary>Mesembrian · 1 region · 1 unit</summary>
 
-![Regions carrying Mesembrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7068925129fa.webp)
+![Regions carrying Mesembrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7068925129fa.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2574,7 +2574,7 @@ Has no effect in the current version.
 <details id="messapian">
 <summary>Messapian · 5 regions · 8 units</summary>
 
-![Regions carrying Messapian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ceb7afd47a0b.webp)
+![Regions carrying Messapian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ceb7afd47a0b.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2599,7 +2599,7 @@ Has no effect in the current version.
 <details id="messenian">
 <summary>Messenian · 1 region · 1 unit</summary>
 
-![Regions carrying Messenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7af8751bf9b1.webp)
+![Regions carrying Messenian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7af8751bf9b1.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2619,7 +2619,7 @@ Has no effect in the current version.
 <details id="milesian">
 <summary>Milesian · 1 region · 2 units</summary>
 
-![Regions carrying Milesian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-00f80bc176cd.webp)
+![Regions carrying Milesian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-00f80bc176cd.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2640,7 +2640,7 @@ Has no effect in the current version.
 <details id="mysian">
 <summary>Mysian · 6 regions · 4 units</summary>
 
-![Regions carrying Mysian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3a7775291040.webp)
+![Regions carrying Mysian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3a7775291040.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2663,7 +2663,7 @@ Has no effect in the current version.
 <details id="northern-illyrian">
 <summary>Northern illyrian · 9 regions · 7 units</summary>
 
-![Regions carrying Northern illyrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2737b4b472ce.webp)
+![Regions carrying Northern illyrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2737b4b472ce.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2687,7 +2687,7 @@ Has no effect in the current version.
 <details id="numidian">
 <summary>Numidian · 31 regions · 7 units</summary>
 
-![Regions carrying Numidian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-91752a952a99.webp)
+![Regions carrying Numidian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-91752a952a99.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2713,7 +2713,7 @@ Has no effect in the current version.
 <details id="olbian">
 <summary>Olbian · 1 region · 0 units</summary>
 
-![Regions carrying Olbian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-43dfd6d80773.webp)
+![Regions carrying Olbian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-43dfd6d80773.webp)
 
 **No unit is recruited through this zone** in the current version.
 
@@ -2729,7 +2729,7 @@ Has no effect in the current version.
 <details id="oscan">
 <summary>Oscan · 12 regions · 7 units</summary>
 
-![Regions carrying Oscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-bdbe2e0ea7e2.webp)
+![Regions carrying Oscan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2753,7 +2753,7 @@ Has no effect in the current version.
 <details id="paelignian">
 <summary>Paelignian · 1 region · 2 units</summary>
 
-![Regions carrying Paelignian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-216e3d121c5c.webp)
+![Regions carrying Paelignian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-216e3d121c5c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2772,7 +2772,7 @@ Has no effect in the current version.
 <details id="paionian">
 <summary>Paionian · 5 regions · 3 units</summary>
 
-![Regions carrying Paionian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-108d4f3b990d.webp)
+![Regions carrying Paionian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-108d4f3b990d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2794,7 +2794,7 @@ Has no effect in the current version.
 <details id="pamphylian">
 <summary>Pamphylian · 3 regions · 3 units</summary>
 
-![Regions carrying Pamphylian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-cf200a5fdddd.webp)
+![Regions carrying Pamphylian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-cf200a5fdddd.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2816,7 +2816,7 @@ Has no effect in the current version.
 <details id="pannonian">
 <summary>Pannonian · 5 regions · 1 unit</summary>
 
-![Regions carrying Pannonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2cdd02b31691.webp)
+![Regions carrying Pannonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2cdd02b31691.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2836,7 +2836,7 @@ Has no effect in the current version.
 <details id="paphlagonian">
 <summary>Paphlagonian · 4 regions · 7 units</summary>
 
-![Regions carrying Paphlagonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4a69aaf19bda.webp)
+![Regions carrying Paphlagonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4a69aaf19bda.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2862,7 +2862,7 @@ Has no effect in the current version.
 <details id="penestan">
 <summary>Penestan · 1 region · 1 unit</summary>
 
-![Regions carrying Penestan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-bd02675a0636.webp)
+![Regions carrying Penestan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd02675a0636.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2882,7 +2882,7 @@ Has no effect in the current version.
 <details id="pergamene">
 <summary>Pergamene · 1 region · 1 unit</summary>
 
-![Regions carrying Pergamene](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-202aaacc0981.webp)
+![Regions carrying Pergamene](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-202aaacc0981.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2902,7 +2902,7 @@ Has no effect in the current version.
 <details id="perrhaibian">
 <summary>Perrhaibian · 1 region · 1 unit</summary>
 
-![Regions carrying Perrhaibian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-57a0852a5076.webp)
+![Regions carrying Perrhaibian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-57a0852a5076.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2920,7 +2920,7 @@ Has no effect in the current version.
 <details id="persian">
 <summary>Persian · 26 regions · 6 units</summary>
 
-![Regions carrying Persian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2fa212c01d97.webp)
+![Regions carrying Persian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2fa212c01d97.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2945,7 +2945,7 @@ Has no effect in the current version.
 <details id="phrygian">
 <summary>Phrygian · 15 regions · 4 units</summary>
 
-![Regions carrying Phrygian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-82f78f7f651c.webp)
+![Regions carrying Phrygian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-82f78f7f651c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2968,7 +2968,7 @@ Has no effect in the current version.
 <details id="picentine">
 <summary>Picentine · 2 regions · 6 units</summary>
 
-![Regions carrying Picentine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-636304b7467f.webp)
+![Regions carrying Picentine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-636304b7467f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -2991,7 +2991,7 @@ Has no effect in the current version.
 <details id="pisidian">
 <summary>Pisidian · 7 regions · 7 units</summary>
 
-![Regions carrying Pisidian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-7baaecb743d8.webp)
+![Regions carrying Pisidian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7baaecb743d8.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3017,7 +3017,7 @@ Has no effect in the current version.
 <details id="praetorian">
 <summary>Praetorian · 1 region · 2 units</summary>
 
-![Regions carrying Praetorian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-de5429d6f4fa.webp)
+![Regions carrying Praetorian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-de5429d6f4fa.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3036,7 +3036,7 @@ Has no effect in the current version.
 <details id="prienian">
 <summary>Prienian · 1 region · 3 units</summary>
 
-![Regions carrying Prienian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5a6208e8b14e.webp)
+![Regions carrying Prienian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5a6208e8b14e.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3058,7 +3058,7 @@ Has no effect in the current version.
 <details id="rhodian">
 <summary>Rhodian · 2 regions · 3 units</summary>
 
-![Regions carrying Rhodian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-14039ee41386.webp)
+![Regions carrying Rhodian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-14039ee41386.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3080,7 +3080,7 @@ Has no effect in the current version.
 <details id="roman">
 <summary>Roman · 1 region · 4 units</summary>
 
-![Regions carrying Roman](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-de5429d6f4fa.webp)
+![Regions carrying Roman](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-de5429d6f4fa.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3101,7 +3101,7 @@ Has no effect in the current version.
 <details id="sabellian">
 <summary>Sabellian · 3 regions · 4 units</summary>
 
-![Regions carrying Sabellian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a432f108d985.webp)
+![Regions carrying Sabellian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a432f108d985.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3122,7 +3122,7 @@ Has no effect in the current version.
 <details id="salluvian">
 <summary>Salluvian · 4 regions · 1 unit</summary>
 
-![Regions carrying Salluvian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-11ad5623c48d.webp)
+![Regions carrying Salluvian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-11ad5623c48d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3142,7 +3142,7 @@ Has no effect in the current version.
 <details id="samnite">
 <summary>Samnite · 4 regions · 3 units</summary>
 
-![Regions carrying Samnite](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-23d7bcb1e552.webp)
+![Regions carrying Samnite](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-23d7bcb1e552.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3164,7 +3164,7 @@ Has no effect in the current version.
 <details id="sardinian">
 <summary>Sardinian · 6 regions · 1 unit</summary>
 
-![Regions carrying Sardinian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-0a35ab51fa42.webp)
+![Regions carrying Sardinian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0a35ab51fa42.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3182,7 +3182,7 @@ Has no effect in the current version.
 <details id="scordiscian">
 <summary>Scordiscian · 2 regions · 3 units</summary>
 
-![Regions carrying Scordiscian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-5aa949e8feba.webp)
+![Regions carrying Scordiscian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5aa949e8feba.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3204,7 +3204,7 @@ Has no effect in the current version.
 <details id="scythian">
 <summary>Scythian · 68 regions · 8 units</summary>
 
-![Regions carrying Scythian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-df957b08edf6.webp)
+![Regions carrying Scythian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-df957b08edf6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3229,7 +3229,7 @@ Has no effect in the current version.
 <details id="scytho-bosporan">
 <summary>Scytho-bosporan · 5 regions · 3 units</summary>
 
-![Regions carrying Scytho-bosporan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ffae3165edda.webp)
+![Regions carrying Scytho-bosporan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ffae3165edda.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3249,7 +3249,7 @@ Has no effect in the current version.
 <details id="selgian">
 <summary>Selgian · 1 region · 1 unit</summary>
 
-![Regions carrying Selgian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-8818ba495b6a.webp)
+![Regions carrying Selgian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8818ba495b6a.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3269,7 +3269,7 @@ Has no effect in the current version.
 <details id="sicel">
 <summary>Sicel · 8 regions · 2 units</summary>
 
-![Regions carrying Sicel](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dd24c6bde1ae.webp)
+![Regions carrying Sicel](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dd24c6bde1ae.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3290,7 +3290,7 @@ Has no effect in the current version.
 <details id="sindian">
 <summary>Sindian · 1 region · 3 units</summary>
 
-![Regions carrying Sindian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-e90e3dd71206.webp)
+![Regions carrying Sindian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-e90e3dd71206.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3310,7 +3310,7 @@ Has no effect in the current version.
 <details id="sinopian">
 <summary>Sinopian · 1 region · 3 units</summary>
 
-![Regions carrying Sinopian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-57a557cb4e0f.webp)
+![Regions carrying Sinopian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-57a557cb4e0f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3332,7 +3332,7 @@ Has no effect in the current version.
 <details id="smyrnaian">
 <summary>Smyrnaian · 1 region · 1 unit</summary>
 
-![Regions carrying Smyrnaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-cac47065d2a6.webp)
+![Regions carrying Smyrnaian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-cac47065d2a6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3350,7 +3350,7 @@ Has no effect in the current version.
 <details id="sogdian">
 <summary>Sogdian · 6 regions · 1 unit</summary>
 
-![Regions carrying Sogdian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-171980d61f04.webp)
+![Regions carrying Sogdian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-171980d61f04.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3368,7 +3368,7 @@ Has no effect in the current version.
 <details id="southern-illyrian">
 <summary>Southern illyrian · 29 regions · 7 units</summary>
 
-![Regions carrying Southern illyrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-1a3f61c22b88.webp)
+![Regions carrying Southern illyrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1a3f61c22b88.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3392,7 +3392,7 @@ Has no effect in the current version.
 <details id="suebian">
 <summary>Suebian · 1 region · 1 unit</summary>
 
-![Regions carrying Suebian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-22347584f1e9.webp)
+![Regions carrying Suebian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-22347584f1e9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3412,7 +3412,7 @@ Has no effect in the current version.
 <details id="sugambrian">
 <summary>Sugambrian · 1 region · 1 unit</summary>
 
-![Regions carrying Sugambrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-97f3db35cfbe.webp)
+![Regions carrying Sugambrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-97f3db35cfbe.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3432,7 +3432,7 @@ Has no effect in the current version.
 <details id="syracusan">
 <summary>Syracusan · 1 region · 2 units</summary>
 
-![Regions carrying Syracusan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-309a3be10599.webp)
+![Regions carrying Syracusan](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-309a3be10599.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3453,7 +3453,7 @@ Has no effect in the current version.
 <details id="syrian">
 <summary>Syrian · 24 regions · 3 units</summary>
 
-![Regions carrying Syrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ae7a10e98373.webp)
+![Regions carrying Syrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ae7a10e98373.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3475,7 +3475,7 @@ Has no effect in the current version.
 <details id="tarentine">
 <summary>Tarentine · 2 regions · 1 unit</summary>
 
-![Regions carrying Tarentine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-9c3fbb09ba2d.webp)
+![Regions carrying Tarentine](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9c3fbb09ba2d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3495,7 +3495,7 @@ Has no effect in the current version.
 <details id="taurian">
 <summary>Taurian · 1 region · 3 units</summary>
 
-![Regions carrying Taurian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-2701ffa7e6e9.webp)
+![Regions carrying Taurian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3515,7 +3515,7 @@ Has no effect in the current version.
 <details id="thessalian">
 <summary>Thessalian · 4 regions · 2 units</summary>
 
-![Regions carrying Thessalian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4f7253989e54.webp)
+![Regions carrying Thessalian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4f7253989e54.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3536,7 +3536,7 @@ Has no effect in the current version.
 <details id="thracian">
 <summary>Thracian · 28 regions · 10 units</summary>
 
-![Regions carrying Thracian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-6f61b7609b68.webp)
+![Regions carrying Thracian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3563,7 +3563,7 @@ Has no effect in the current version.
 <details id="thynian">
 <summary>Thynian · 1 region · 1 unit</summary>
 
-![Regions carrying Thynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-60b5f2a8d839.webp)
+![Regions carrying Thynian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-60b5f2a8d839.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3581,7 +3581,7 @@ Has no effect in the current version.
 <details id="tomian">
 <summary>Tomian · 1 region · 1 unit</summary>
 
-![Regions carrying Tomian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-0d1e8757e5d2.webp)
+![Regions carrying Tomian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0d1e8757e5d2.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3599,7 +3599,7 @@ Has no effect in the current version.
 <details id="tylisian">
 <summary>Tylisian · 1 region · 1 unit</summary>
 
-![Regions carrying Tylisian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-ca771c4bebc6.webp)
+![Regions carrying Tylisian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ca771c4bebc6.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3619,7 +3619,7 @@ Has no effect in the current version.
 <details id="umbrian">
 <summary>Umbrian · 3 regions · 7 units</summary>
 
-![Regions carrying Umbrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-6c1b652a0dac.webp)
+![Regions carrying Umbrian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6c1b652a0dac.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3643,7 +3643,7 @@ Has no effect in the current version.
 <details id="venedic">
 <summary>Venedic · 6 regions · 1 unit</summary>
 
-![Regions carrying Venedic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3b7e6254855d.webp)
+![Regions carrying Venedic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3b7e6254855d.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3661,7 +3661,7 @@ Has no effect in the current version.
 <details id="volcaean">
 <summary>Volcaean · 6 regions · 1 unit</summary>
 
-![Regions carrying Volcaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-d9df21dd6668.webp)
+![Regions carrying Volcaean](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d9df21dd6668.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -3681,7 +3681,7 @@ Has no effect in the current version.
 <details id="yuezhi">
 <summary>Yuezhi · 16 regions · 1 unit</summary>
 
-![Regions carrying Yuezhi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-4d56b98c9e3d.webp)
+![Regions carrying Yuezhi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4d56b98c9e3d.webp)
 
 | Unit | Raised at |
 |---|---|

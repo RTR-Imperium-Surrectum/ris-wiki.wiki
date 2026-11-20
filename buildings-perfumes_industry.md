@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Herb gatherer (Urban) | 1,000 | 2 | large town | Perfume Maker (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Perfume Maker (Urban) | 3,500 | 4 | city | Medicine and Perfume Export (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Medicine and Perfume Export (Urban) | 7,000 | 6 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | Herb gatherer (Urban) | 1,000 | 2 | large town | Perfume Maker (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Perfume Maker (Urban) | 3,500 | 4 | city | Medicine and Perfume Export (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Medicine and Perfume Export (Urban) | 7,000 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 

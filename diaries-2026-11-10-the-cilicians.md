@@ -2,7 +2,7 @@
 
 _2026-11-10 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569709675660968007-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Ambiorix of Lugdunum one of our writers, I am simply posting it. All screens are taken by the wonderful @Vas
 
@@ -38,11 +38,11 @@ The temple of Zeus Olbios, central sanctuary of Olba
 
 Cilicians were well known as light infantry and frequently served as mercenaries in the armies of the Hellenistic kingdoms. Their spearmen carry equipment typical of the region: woollen eastern tunics, shields made of raw oxhide and a variety of helmet types. Armed with a spear and two javelins, they can harass the enemy before closing in for melee combat. The association of Cilicians with spear fighting is explicitly mentioned by Theokritos, while Herodotos describes their characteristic oxhide shields, woollen tunics and javelins (Theokritos, Idyll XVII; Hdt. 7.91).
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569711527353909458-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150081652228362350-image.webp)
 
 Cilician pirates are lightly armed raiders, equipped to swiftly board ships and disembark on vulnerable coastlines (Philip de Souza, Piracy in the Graeco - Roman World (2012)). These seafarers wear woollen tunics, round shields of raw oxhide and Phrygian caps, with some wearing captured Attic helmets. Although armed with fearsome machaira swords, they primarily fight as skirmishers with javelins. Their equipment is based on Herodotus' description of Cilician marines during the Persian invasion of Greece (Hdt. 7.91).
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569711679862734949-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150081470682103930-image.webp)
 
 Renowned pirates were wealthy and influential captains whose reputation attracted loyal followers and impressive retinues. Their bodyguards displayed a varied mix of equipment, including linothoraxes, large aspis shields, Macedonian cloaks and crested Phrygian, Roman or Chalcidian helmets. Armed with javelins and swords such as the gladius, kopis or machaira, they combined an imposing appearance with considerable combat experience. Plutarch notes that the most successful pirates flaunted their wealth through lavish ships and equipment, while even men of noble birth were drawn to piracy for the prestige it offered (Pomp. 24.2–3).
 
@@ -85,6 +85,6 @@ Action Shots!
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1569710170257367182) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569713616783941792-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

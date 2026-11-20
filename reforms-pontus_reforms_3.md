@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Mithridatic Romanized Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pontus_reform_3.png)
+![Mithridatic Romanized Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pontus_reform_3.webp)
 
 </div>
 

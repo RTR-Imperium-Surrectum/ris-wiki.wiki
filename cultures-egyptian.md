@@ -10,7 +10,7 @@
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/egypt.png" alt="" width="24" height="24" style="vertical-align:middle"> [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Egyptian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/egypt.png" alt="" width="24" height="24" style="vertical-align:middle"> [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) | — | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Egyptian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) |
 
 ## What its factions believe
 
@@ -18,7 +18,7 @@ Its faction follows this belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Egyptian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) | 1 | Egyptians |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/egyptian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Egyptian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-egyptian) | 1 | Egyptians |
 
 ## Bonuses for being Egyptian
 

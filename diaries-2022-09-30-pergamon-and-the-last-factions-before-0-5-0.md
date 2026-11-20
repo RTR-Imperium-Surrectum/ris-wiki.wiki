@@ -2,7 +2,7 @@
 
 _2022-09-30 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025338128795439175-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello, everyone!
 
@@ -12,7 +12,7 @@ We have already shown you all the new factions and their positions; we have also
 For now, however, there are three more factions that we still need to talk about in terms of re-mastered units: 
 Pergamon, Pontus and Kyrene.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025338395666436206-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **Pergamon**
 
@@ -100,7 +100,7 @@ When you do decide to support your freedom with arms, *these* will come in handy
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025344045368746044-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025344120794906624-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **Pontus**
 
@@ -160,7 +160,7 @@ With the arrival of Mithridates, and the separation of Greater Cappadocia into C
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025349180769706004-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025349269944811600-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 **Kyrene**
 
@@ -242,7 +242,7 @@ However, you are a small faction, facing one of the strongest ones in game! You 
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025443608238759946-unknown.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025443667768520745-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 So, there it is guys, the final DD before the release of RIS 050. We hope you will enjoy playing it as much as we do. All the team, from the core members, to developers, to beta testers, have really put a lot of work into this patch, and we think it does not just look beautiful, but most importantly – is also lots of fun to play! It truly is a next edition, a new start, and it shows the real potential of Rome Remastered!
 

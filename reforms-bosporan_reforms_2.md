@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military Innovations from the Frontiers](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_2.png)
+![Military Innovations from the Frontiers](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_2.webp)
 
 </div>
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Dardanian Pikemen Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/dardania_pikemen_reform.png)
+![Dardanian Pikemen Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/dardania_pikemen_reform.webp)
 
 </div>
 

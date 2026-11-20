@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__academy.png" alt="" width="56"> | Small School (Civic) | 4,000 | 4 | city | Academy (Civic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__scriptorium.png" alt="" width="56"> | Academy (Civic) | 8,000 | 6 | large city | Great Academy (Civic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="56"> | Great Academy (Civic) | 12,000 | 8 | huge city | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp1.png" alt="" width="56"> | [Mouseion and the Great Library](#mouseion-and-the-great-library) | 14,000 | 5 | city | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp3.png" alt="" width="56"> | Plato's Academy | 10,000 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__academy.webp" alt="" width="56"> | Small School (Civic) | 4,000 | 4 | city | Academy (Civic) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__scriptorium.webp" alt="" width="56"> | Academy (Civic) | 8,000 | 6 | large city | Great Academy (Civic) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ludus_magnus.webp" alt="" width="56"> | Great Academy (Civic) | 12,000 | 8 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp1.webp" alt="" width="56"> | [Mouseion and the Great Library](#mouseion-and-the-great-library) | 14,000 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__scriptorium_sp3.webp" alt="" width="56"> | Plato's Academy | 10,000 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 

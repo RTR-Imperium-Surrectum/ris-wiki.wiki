@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Bosporan Thureos Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_1.png)
+![Bosporan Thureos Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bosporan_reform_1.webp)
 
 </div>
 

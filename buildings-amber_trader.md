@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_1.png" alt="" width="56"> | Amber Collectors (Urban) | 2,000 | 3 | large town | Amber Merchants' Exchange (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_2.png" alt="" width="56"> | Amber Merchants' Exchange (Urban) | 4,000 | 5 | city | Amber Exports (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_supply.png" alt="" width="56"> | Amber Exports (Urban) | 12,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_1.webp" alt="" width="56"> | Amber Collectors (Urban) | 2,000 | 3 | large town | Amber Merchants' Exchange (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_1.webp" alt="" width="56"> | Amber Merchants' Exchange (Urban) | 4,000 | 5 | city | Amber Exports (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__amber_1.webp" alt="" width="56"> | Amber Exports (Urban) | 12,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

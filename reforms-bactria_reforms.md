@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Baktrian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bactria_reform.png)
+![Baktrian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/bactria_reform.webp)
 
 </div>
 

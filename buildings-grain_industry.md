@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mill.png" alt="" width="56"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.png" alt="" width="56"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__bakery.png" alt="" width="56"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__mill.webp" alt="" width="56"> | Milling District (Urban) | 1,500 | 3 | large town | Brewing Quarter (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__brewery.webp" alt="" width="56"> | Brewing Quarter (Urban) | 3,000 | 4 | city | Baking Guild (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__bakery.webp" alt="" width="56"> | Baking Guild (Urban) | 6,000 | 5 | large city | — |
 
 Costs in denarii, build time in turns.
 

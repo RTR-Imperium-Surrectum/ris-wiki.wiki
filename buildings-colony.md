@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 8 | town | Large Colony | Homeland at Homeland or above |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_2.png" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_1.webp" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 8 | town | Large Colony | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__colony_2.webp" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
 
 Costs in denarii, build time in turns.
 

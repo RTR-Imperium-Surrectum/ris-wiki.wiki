@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![A New Man: Gaius Marius](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![A New Man: Gaius Marius](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.webp)
 
 </div>
 

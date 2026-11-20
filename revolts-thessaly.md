@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Thessalian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/thessaly_play.png)
+![The Thessalian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/thessaly_play.webp)
 
 </div>
 

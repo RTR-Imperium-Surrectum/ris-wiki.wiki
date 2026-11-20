@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/syracuse_reform.png)
+![Adoption of the Thureos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/syracuse_reform.webp)
 
 </div>
 

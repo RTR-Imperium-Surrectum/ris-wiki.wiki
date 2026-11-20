@@ -2,7 +2,7 @@
 
 _2026-04-20 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495802295387029725-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italic Developer Diary. Today, we present to you the Messapian faction. The Messapians are one of the few remaining factions that survived Roman expansion until 270 BC, though not for long. After supporting the intervention of Pyrrhos of Epeiros on behalf of the Tarentines, they became isolated in southeastern Italy as Rome wrestled down one Pyrrhic ally after the other. By 272 BC, with the triumphs of Spurius Carvilius Maximus and Lucius Papirius Cursor over the Samnites, Lucanians, Bruttians and Tarentines, all major resistance to Roman hegemony in Italy had been put down, only pockets of Italics outside the Roman “alliance” remaining, among them the Picentes, the Sarsinates and the Messapians (+Sallentinoi). In 267 BC, the Sallentinoi were defeated by Marcus Atilius Regulus and both they and the Messapians as a whole were conquered in 266 BC by the double-consular army of Numerius Fabius Pictor and Decius Junius Pera and added to the Roman “alliance.” So, how did we get here?
 The Messapians were part of a broader population which the Greeks called “Iapyges” located in southeastern Italy adjacent to the “heel” of the peninsula. Besides the Messapians, the other major peoples included in this category were the Apulii, which included the ones who the Greeks called “Daunioi” to the very north and the “Peuketioi” (alternatively also Podiculi) in-between. Strabo says that the “Messapioi”, as the Greeks called them, divided themselves into the Kalabrioi in the northern part of the heel and the Sallentinoi in the south, appropriately called the Sallentine promontory. But all of these terms were often used interchangeably or depending on the context, so the name *Messapioi* sometimes includes and sometimes excludes the Sallentinoi, *Iapyges* may sometimes refer only to those two peoples or used for everyone *but them*. For the following history section, this is important to keep in mind.
@@ -104,6 +104,6 @@ And of course, finally, some action shots:
 
 This concludes our Messapian Dev Diary! Feel free to discuss it in out ⁠a channel as always and see you for the next one!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1495807431031390279-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

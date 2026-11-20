@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aqueducts (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aqueducts (Crops) | 5,400 | 9 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.webp" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_network.webp" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aqueducts (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__expanded_qanats.webp" alt="" width="56"> | Subterranean Aqueducts (Crops) | 5,400 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 

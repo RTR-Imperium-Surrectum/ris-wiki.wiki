@@ -32,7 +32,7 @@ any other recruitment zone.
 
 **7** regions · **1** unit
 
-![Regions carrying Deuteroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-b0ba42eb0c8f.webp)
+![Regions carrying Deuteroi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b0ba42eb0c8f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -49,7 +49,7 @@ any other recruitment zone.
 
 **60** regions · **1** unit
 
-![Regions carrying Euzonoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-bd16850eb850.webp)
+![Regions carrying Euzonoi](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd16850eb850.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -68,7 +68,7 @@ any other recruitment zone.
 
 **5** regions · **2** units
 
-![Regions carrying Oscan southern](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-3ef0eaf16b9c.webp)
+![Regions carrying Oscan southern](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3ef0eaf16b9c.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -88,7 +88,7 @@ any other recruitment zone.
 
 **5** regions · **1** unit
 
-![Regions carrying Thracian hillmen](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-34723d1038bc.webp)
+![Regions carrying Thracian hillmen](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-34723d1038bc.webp)
 
 | Unit | Raised at |
 |---|---|

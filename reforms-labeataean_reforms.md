@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Labeataean Thureophoroi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/labeatae_thureophoroi_reform.png)
+![Labeataean Thureophoroi Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/labeatae_thureophoroi_reform.webp)
 
 </div>
 

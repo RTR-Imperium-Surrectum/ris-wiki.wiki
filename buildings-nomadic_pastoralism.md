@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__nomadic_herding.png" alt="" width="56"> | Nomad Communal Herding (Husbandry) | 750 | 2 | town | Water Covenants (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__collective_draw_rights.png" alt="" width="56"> | Water Covenants (Husbandry) | 1,500 | 3 | large town | Breeding Stock Exchanges (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__communal_grazing_zones.png" alt="" width="56"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__nomadic_herding.webp" alt="" width="56"> | Nomad Communal Herding (Husbandry) | 750 | 2 | town | Water Covenants (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__collective_draw_rights.webp" alt="" width="56"> | Water Covenants (Husbandry) | 1,500 | 3 | large town | Breeding Stock Exchanges (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__communal_grazing_zones.webp" alt="" width="56"> | Breeding Stock Exchanges (Husbandry) | 2,500 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 

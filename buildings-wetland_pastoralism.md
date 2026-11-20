@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Reedland Pasturing (Adaptive husbandry) | 700 | 2 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 3 | large town | Managed Wetland Pastures (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms.webp" alt="" width="56"> | Reedland Pasturing (Adaptive husbandry) | 700 | 2 | town | Seasonal Pasture Rotation (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.webp" alt="" width="56"> | Seasonal Pasture Rotation (Adaptive husbandry) | 1,400 | 3 | large town | Managed Wetland Pastures (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.webp" alt="" width="56"> | Managed Wetland Pastures (Adaptive husbandry) | 2,800 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 

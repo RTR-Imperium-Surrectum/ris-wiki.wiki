@@ -12,23 +12,23 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="56"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple_unique_sp2.png" alt="" width="56"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Stonehenge](#stonehenge) | 1,800 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Carnac Stones](#the-carnac-stones) | 1,400 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 9,500 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Paradise of Daphne](#paradise-of-daphne) | 8,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Pillars of Herakles](#pillars-of-herakles) | 500 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__temple_unique_sp15.png" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 6,000 | 2 | large town | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/greek__temple_unique_sp1.webp" alt="" width="56"> | [Acropolis of Athens](#acropolis-of-athens) | 12,000 | 2 | large town | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple_unique_sp2.webp" alt="" width="56"> | [Capitoline Temple of Jupiter Optimus Maximus](#capitoline-temple-of-jupiter-optimus-maximus) | 10,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.webp" alt="" width="56"> | [Stonehenge](#stonehenge) | 1,800 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [The Carnac Stones](#the-carnac-stones) | 1,400 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [The Oracle of Delphi](#the-oracle-of-delphi) | 9,500 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [The Oracle of Dodona](#the-oracle-of-dodona) | 8,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [Sanctuary of Asklepios](#sanctuary-of-asklepios) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [Karahunj](#karahunj) | 3,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [The Temple of Anahita at Ecbatana](#the-temple-of-anahita-at-ecbatana) | 6,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [Kogaionon](#kogaionon) | 7,500 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__temple.webp" alt="" width="56"> | [Persepolis](#persepolis) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.webp" alt="" width="56"> | [Paradise of Daphne](#paradise-of-daphne) | 8,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [Pillars of Herakles](#pillars-of-herakles) | 500 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.webp" alt="" width="56"> | [The Second Temple of Yahweh at Jerusalem](#the-second-temple-of-yahweh-at-jerusalem) | 9,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__temple_unique_sp15.webp" alt="" width="56"> | [The Tophet of Carthage](#the-tophet-of-carthage) | 13,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.webp" alt="" width="56"> | [The Oracle of Amon at Siwa](#the-oracle-of-amon-at-siwa) | 6,000 | 2 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__awesome_temple.webp" alt="" width="56"> | Temple of Herakles-Melqart at Gades | 11,000 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 

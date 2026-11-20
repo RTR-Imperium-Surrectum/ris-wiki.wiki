@@ -2,7 +2,7 @@
 
 _2026-09-25 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553091386738348163-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italic Developer Diary. Today, we present to you the faction of Capua. Capua is the largest and richest city in Campania surrounded by a plain known to be the most celebrated land in Italy, for both fertility, beauty, and its excellent harbours for trading ports. Campania is protected by the sea from one side, and surrounded by lofty mountains all around, with only three passes leading in and out: one from Latium, one from Samnium and one from Hirpini lands (Polyb. III.91). The prosperity of their land made its citizens so wealthy that it led to the stereotype that living there lets you fall into habits of extravagance and decadence, even surpassing those of Croton and Sybaris (Polyb. Fr. VII.1, in: Ath. Diep. XII. 528 a).
 
@@ -113,6 +113,6 @@ And here are some amazing action shots of the units! Enjoy!
 
 This concludes our Developer Diary for today! Discuss your thoughts and questions in ⁠developer-diary-discussion and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1553094617505861734-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_1.png" alt="" width="56"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_2.png" alt="" width="56"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_3.png" alt="" width="56"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_supply.png" alt="" width="56"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_1.webp" alt="" width="56"> | Olive Grove (Rural) | 1,000 | 3 | town | Olive Press (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_2.webp" alt="" width="56"> | Olive Press (Rural) | 2,000 | 4 | large town | Olive Oil Mill (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_3.webp" alt="" width="56"> | Olive Oil Mill (Rural) | 3,000 | 5 | city | Olive Oil Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__olive_supply.webp" alt="" width="56"> | Olive Oil Exports (Rural) | 8,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

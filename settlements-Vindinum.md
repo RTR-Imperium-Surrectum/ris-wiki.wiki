@@ -20,9 +20,9 @@ The settlement of the region of **[Cenomania-Eburovicia](/RTR-Imperium-Surrectum
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__open_grazing_fields.png" alt="" width="64"> | [Open Field Pasturing (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [**Open Field Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__governors_house.webp" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.webp" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__open_grazing_fields.webp" alt="" width="64"> | [Open Field Pasturing (husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) | [**Open Field Pasturing (Husbandry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-sedentary_animal_husbandry) |
 
 ## What can be recruited here
 

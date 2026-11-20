@@ -19,19 +19,19 @@ Even after Caria had finally gained independence, the Chrysaorian League did not
 
 The Greek theater of Halikarnassos, built by Mausolos in the mid 4th century BC:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241402581909674-1024px-thumbnail.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571878764130869248-image.webp)
 
 House of the temple, Washington, D.C., modelled after how the Mausoleum of Halikarnassos was imagined (it looks like that in RTW):
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241467719463024-1024px-scottish-rite-mason-temple-dc.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571878859312468132-image.webp)
 
 Bellerophon, brother of Chryasor, and Pegasos on a relief from the Sebasteion (temple of Augustus), Aphrodisias:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241525630218322-aphrodx2.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571878947434659910-image.webp)
 
 The sphinx that guarded the temple of Zeus Labraundos, Labraunda:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147241581489967154-800px-castello-di-bodrum252c-labranda252c-sfinge-acroterio25.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571879025675345920-image.webp)
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245446721450084-chrysaoria.webp)
 
@@ -45,7 +45,7 @@ Karian Heavy Infantry:
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245912725389384-1147245911706189935-image.webp)
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147245912725389384-1147245912238870588-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571880585948045353-image.webp)
 
 From Caria, we move eastwards to neighbouring LYCIA and the LYCIAN LEAGUE. Like the Carians, they initially spoke a Luwian language, traced back to the Bronze Age, during which a Lycian kingdom is already attested. As players of Total War: Troy - or avid readers of the Iliad - will doubtlessly know, King Sarpedon of Lycia led a sizeable contingent of his men to the defence of Troy. Sarpedon fought bravely but was eventually killed by Patroklos. Like their Carian relatives, the Lycians were accordingly known as renowned warriors and became famous mercenaries. 
 There were also connections with the Greek world from the earliest times on. Though the Persians conquered Lycia in the late 6th century BC, its local dynasts took advantage of the Greek victory during the Graeco-Persian Wars and became allies of the Athenians. The rulers of Xanthos dominated the region, and their monumental graves can nowadays be seen in the British Museum (surprise, surprise). 
@@ -107,11 +107,11 @@ The Selgians made a truce and agreed to pay 700 talents to Achaios and the Aspen
 
 The theatre of Selge:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250636480585728-1280px-selgetheater.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571150321885909005-image.webp)
 
 Its famous slingers on a coin of Selge, 325-250 BC (two wrestlers left):
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250679669329970-image00312.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571152911273033758-image.webp)
 
 ![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147250849786110056-selge.webp)
 
@@ -127,7 +127,7 @@ Pamphylian Heavy Javelinmen:
 
 Pisidian Thureophoroi:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1147251427606003732-20230831160459-1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1571154162362880010-image.webp)
 
 Etennian Hoplites:
 

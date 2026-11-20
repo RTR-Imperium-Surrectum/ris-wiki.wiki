@@ -141,7 +141,7 @@ Ionian Epibatai
 
 Thus concludes our dev diary today, we have one more to show on our new Minor Greeks, and also, be on the lookout for the interview today between Red Zed @ Mausolos at 4PM BST!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1142465797692858388-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 https://m.youtube.com/watch?v=Tl6sNmRQbvI
 

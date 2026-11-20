@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__centralized_mint.png" alt="" width="56"> | State Mint (Civic) | 10,000 | 5 | city | Great Mint (Civic) | Local Mint (Civic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__scriptorium.png" alt="" width="56"> | Great Mint (Civic) | 17,500 | 10 | huge city | — | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__centralized_mint.webp" alt="" width="56"> | State Mint (Civic) | 10,000 | 5 | city | Great Mint (Civic) | Local Mint (Civic) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__scriptorium.webp" alt="" width="56"> | Great Mint (Civic) | 17,500 | 10 | huge city | — | — |
 
 Costs in denarii, build time in turns.
 

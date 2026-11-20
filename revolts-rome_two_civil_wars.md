@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Roman Civil Wars](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/prebattle_night.png)
+![The Roman Civil Wars](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/prebattle_night.webp)
 
 </div>
 

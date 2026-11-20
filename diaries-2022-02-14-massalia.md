@@ -2,7 +2,7 @@
 
 _2022-02-14 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942903319028973598-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "The government under which the Massaliotes live is aristocratic, and of all aristocracies theirs is the best ordered" – Strabo, *The Geography*, 4.1.5
 
@@ -52,6 +52,6 @@ Until the appearance of the Romans in the Rhône basin, Massalia’s focus had b
 And this is all for today's Dev Diary. Hope you have enjoyed it as much as our historians researching it! 
 Be sure to let us know in the a channel
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942905291169742888-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_1.png" alt="" width="56"> | Silk Trader (Urban) | 2,500 | 2 | large town | Silk Caravan (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_2.png" alt="" width="56"> | Silk Caravan (Urban) | 5,000 | 5 | city | Silk Market (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_3.png" alt="" width="56"> | Silk Market (Urban) | 12,500 | 8 | large city | Silk Trade Route (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_supply.png" alt="" width="56"> | Silk Trade Route (Urban) | 19,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_1.webp" alt="" width="56"> | Silk Trader (Urban) | 2,500 | 2 | large town | Silk Caravan (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_2.webp" alt="" width="56"> | Silk Caravan (Urban) | 5,000 | 5 | city | Silk Market (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__silk_3.webp" alt="" width="56"> | Silk Market (Urban) | 12,500 | 8 | large city | Silk Trade Route (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__incense_3.webp" alt="" width="56"> | Silk Trade Route (Urban) | 19,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 

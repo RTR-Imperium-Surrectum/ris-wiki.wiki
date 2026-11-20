@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Late Republican Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![The Late Republican Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.webp)
 
 </div>
 

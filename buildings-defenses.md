@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="56"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_wall.png" alt="" width="56"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="56"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_stone_wall.png" alt="" width="56"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__epic_stone_wall.png" alt="" width="56"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.webp" alt="" width="56"> | [Wooden Palisade](#wooden-palisade) | 1,800 | 4 | town | Small Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_wall.webp" alt="" width="56"> | [Small Stone Wall](#small-stone-wall) | 3,000 | 6 | large town | Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_wall.webp" alt="" width="56"> | [Stone Wall](#stone-wall) | 8,000 | 8 | city | Large Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_stone_wall.webp" alt="" width="56"> | [Large Stone Wall](#large-stone-wall) | 12,000 | 10 | large city | Epic Stone Wall |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__epic_stone_wall.webp" alt="" width="56"> | [Epic Stone Wall](#epic-stone-wall) | 18,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 

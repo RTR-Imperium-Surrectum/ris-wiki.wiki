@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Selgian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Selgian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.webp)
 
 </div>
 

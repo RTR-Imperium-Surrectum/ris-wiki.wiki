@@ -139,6 +139,6 @@ Thracian Sica Cavalry: A new reform unit, armed with the dangerous Thracian sica
 
 This concludes our previews of the Thracian factions. Discussions can be had in ⁠developer-diary-discussion as always.  🙂
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1206201063019905064-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1206198744060534824-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

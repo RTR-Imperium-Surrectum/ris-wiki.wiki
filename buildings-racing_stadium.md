@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__small_stadium.png" alt="" width="56"> | Racing Course (Leisure) | 3,500 | 4 | large town | Stadion (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stadium.png" alt="" width="56"> | Stadion (Leisure) | 7,000 | 6 | city | Hippodrome (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_stadium.png" alt="" width="56"> | Hippodrome (Leisure) | 10,500 | 8 | large city | Huge Hippodrome (Leisure) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__huge_stadium.png" alt="" width="56"> | Huge Hippodrome (Leisure) | 17,500 | 9 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__small_stadium.webp" alt="" width="56"> | Racing Course (Leisure) | 3,500 | 4 | large town | Stadion (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stadium.webp" alt="" width="56"> | Stadion (Leisure) | 7,000 | 6 | city | Hippodrome (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__large_stadium.webp" alt="" width="56"> | Hippodrome (Leisure) | 10,500 | 8 | large city | Huge Hippodrome (Leisure) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__huge_stadium.webp" alt="" width="56"> | Huge Hippodrome (Leisure) | 17,500 | 9 | huge city | — |
 
 Costs in denarii, build time in turns.
 

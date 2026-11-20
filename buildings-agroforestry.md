@@ -12,8 +12,8 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_1.png" alt="" width="56"> | Orchards (Rural) | 1,000 | 3 | town | Fruit Dryer (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_2.png" alt="" width="56"> | Fruit Dryer (Rural) | 4,500 | 5 | large town | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_1.webp" alt="" width="56"> | Orchards (Rural) | 1,000 | 3 | town | Fruit Dryer (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__agroforestry_2.webp" alt="" width="56"> | Fruit Dryer (Rural) | 4,500 | 5 | large town | — |
 
 Costs in denarii, build time in turns.
 

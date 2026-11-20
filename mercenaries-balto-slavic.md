@@ -4,14 +4,14 @@
 
 Mercenary pool: **2 units** for hire in **16 regions**.
 
-![Regions of the Balto-Slavic mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-58ed053d3fc1.webp)
+![Regions of the Balto-Slavic mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58ed053d3fc1.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_venedic_woodsmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_venedic_woodsmen) | [Mercenary Venedic Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_venedic_woodsmen) | 3,102 | 0 | 0 | 1 | 0.1064–0.2128 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aestian_clubmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_aestian_clubmen) | [Mercenary Aestian Clubmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_aestian_clubmen) | 3,102 | 0 | 0 | 1 | 0.1064–0.2128 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_venedic_woodsmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_venedic_woodsmen) | [Mercenary Venedic Infantry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_venedic_woodsmen) | 3,102 | 0 | 0 | 1 | 0.1064–0.2128 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_aestian_clubmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_aestian_clubmen) | [Mercenary Aestian Clubmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_aestian_clubmen) | 3,102 | 0 | 0 | 1 | 0.1064–0.2128 | Any faction |
 
 ## Regions (16)
 

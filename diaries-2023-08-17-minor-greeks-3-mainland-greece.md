@@ -108,7 +108,7 @@ Statue of the hurt Philopoimen of Megalopolis (ca. 253-183 BC) by David d'Angers
 
 Megalopolitan Chalkaspides:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141828325652832356-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1042862900089454652-image.webp)
 
 Peloponnesian Hoplites, available as AOR in the region:
 
@@ -116,6 +116,6 @@ Peloponnesian Hoplites, available as AOR in the region:
 
 As you all can see, these additions flesh out Greece with plenty of factions and units, making for an entertaining regional campaign in the struggle for Hellenic Hegemony. Tell us about your favourites in a channel!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141831526443651102-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

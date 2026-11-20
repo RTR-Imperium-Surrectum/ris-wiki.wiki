@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Cilician Thureophoroi Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cilician_thureophoroi_reform.png)
+![Cilician Thureophoroi Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cilician_thureophoroi_reform.webp)
 
 </div>
 

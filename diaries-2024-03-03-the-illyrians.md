@@ -2,7 +2,7 @@
 
 _2024-03-03 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213855896296226867-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1216913584844439562-ris.webp)
 
 Welcome to our new RIS dev diary. Today we will present to you the Illyrians that have been redone for the new patch.
 
@@ -294,7 +294,7 @@ A minor tribe that accompanied the Ardiaei on their piratic raids were the Plera
 
 Slightly further north, this brings us to the Daorsoi though, a name some Total War players might recognize. They were a minor Illyrian tribe that settled in the hinterland of the Naro river, on a hillfort turned polis called Daorson. They were among the most Hellenized Illyrians, who imported a great number of Greek wares. Their access to the Naro allowed them to participate in Adriatic trade which was represented by ships on their independent coinage. After the fall of the Ardiaeian hegemony, the Daorsoi sought diplomatic connections to the Romans. It was not just the Issaians that were suffering under the Delmataean attacks, but also the Daorsoi, who subsequently sent a delegation to the Romans to ask for help. Shortly before the end of the Third Illyrian War, the Daorsoi, still allied to the Illyrian Kingdom of the Labeatai, quickly switched sides to the Romans and were thus granted immunity and spared the consequences of the post-war pillaging that the Romans conducted throughout Illyria. In the course of the 2nd or 1st century BC they must have lost that immunity as they were conquered by Augustus in 34-33 BC. Thus, they lost near to all significance during the imperial period.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858889754484778-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213858853599313994-image.webp)
 
 The second to last Illyrian tribe represented by the Illyrians is strictly speaking a Pannonian tribe, called the Breuci. Though not much is known about them, they were probably conquered by the Romans between 12 and 10 BC, but gained notoriety through their participation in the Pannonian revolt of 6-9 AD under Bato and Pinnes. Bato betrayed Pinnes to the Romans and thus got the leadership of the Breuci only to then be murdered by the Daesitatian leader, also called Bato. After the revolt, the Romans recruited heavily from the Breuci and several auxiliary cohorts, the cohorts Breucorum, are epigraphically attested. They were known as brave and strong warriors, which likely made them attractive for conscription in the first place.
 
@@ -352,7 +352,7 @@ We have divided the new Illyrian factions into several new religions, based on t
 
 This concludes our Illyrian preview. Discussions can be had in the a channelas always 🙂
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1213859460099870750-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1216913584844439562-ris.webp)
 
 And here the shots of the images in all their higher resolution detail:
 

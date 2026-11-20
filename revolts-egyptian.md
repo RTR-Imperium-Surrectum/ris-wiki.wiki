@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Great Egyptian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/egypt_play.png)
+![The Great Egyptian Revolt](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/revolt-images/egypt_play.webp)
 
 </div>
 

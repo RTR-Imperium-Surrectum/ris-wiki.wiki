@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Decree of Aratos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/achaea_reform_1.png)
+![The Decree of Aratos](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/achaea_reform_1.webp)
 
 </div>
 

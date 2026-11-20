@@ -7,7 +7,7 @@
 
 ### Quaestor
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
 
 **Effects:** +2 Loyalty, +1 Negotiation, +1 Management
 
@@ -26,7 +26,7 @@ _Granted by events._
 
 ### Quaestor (Quaestor2)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
 
 **Effects:** +2 Loyalty, +1 Negotiation, +1 Management
 
@@ -45,7 +45,7 @@ _Granted by events._
 
 ### Quaestor (Quaestor3)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor4) · never for 18 of the cultures.
 
 **Effects:** +2 Loyalty, +1 Negotiation, +1 Management
 
@@ -64,7 +64,7 @@ _Granted by events._
 
 ### Quaestor (Quaestor4)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/office_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor2), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor-quaestor3), [Quaestor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-q#quaestor) · never for 18 of the cultures.
 
 **Effects:** +2 Loyalty, +1 Negotiation, +1 Management
 
@@ -83,7 +83,7 @@ _Granted by events._
 
 ### Quartermaster
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/beard_officer.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
 
 **Effects:** +3 Movement Points, +5 Looting, +1 Troop Morale
 
@@ -113,7 +113,7 @@ Acquisition is tied to traits: [Army Connections](/RTR-Imperium-Surrectum/ris-wi
 
 ### Quintus Ennius
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/entertainer_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 19 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/entertainer_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -142,7 +142,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/RTR-Imperium-Surrectu
 
 ### Quintus Ennius - Annales
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Titus Maccius Plautus - Commoediae](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus-commoediae).
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/scroll.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Titus Maccius Plautus - Commoediae](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus-commoediae).
 
 **Effects:** +1 Influence
 
@@ -164,7 +164,7 @@ Acquisition is tied to traits: [Curious about Humanities](/RTR-Imperium-Surrectu
 
 ### Quintus Roscius Gallus
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/entertainer_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian) · never for 18 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/entertainer_ancillary.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Actor](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-a#actor), [Comedian](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-c#comedian) · never for 18 of the cultures.
 
 **Effects:** +1 Influence, -2 Unrest
 

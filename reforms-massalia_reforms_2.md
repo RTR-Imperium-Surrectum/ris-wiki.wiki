@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Massalia Thorakitai Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/massalia_reform_2.png)
+![Massalia Thorakitai Reform](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/massalia_reform_2.webp)
 
 </div>
 

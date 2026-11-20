@@ -2,7 +2,7 @@
 
 _2022-02-18 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944314968327733269-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "But the best known of the nomads are those who took away Baktriane from the Greeks, I mean the Asioi, Pasianoi, Tocharoi, and Sakarauloi, who originally came from the country on the other side of the Iaxartes River that adjoins that of the Sakai and the Sogdianoi and was occupied by the Sakai." 
 - Strabo, *The Geography*, 11.8.2
@@ -47,6 +47,6 @@ The Saka are destined to become the rulers of the steppe ... but for those who s
 That's it for today's Dev Diary folks. 
 Hope you have a great weekend ahead, and you'll be hearing from us next week!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944318785291182121-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

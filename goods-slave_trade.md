@@ -2,7 +2,7 @@
 
 [← all trade goods](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) · [all regions](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="28">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/slave_trade.webp" alt="" width="28">
 
 ## What it is
 

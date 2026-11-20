@@ -7,7 +7,7 @@
 
 ### Urban Planner
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Strategist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#strategist), [Tactician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tactician), [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/ancillary-icons/doctor_old.webp" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Strategist](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-s#strategist), [Tactician](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-t#tactician), [Geomancer](/RTR-Imperium-Surrectum/ris-wiki/wiki/ancillaries-g#geomancer) · never for 6 of the cultures.
 
 **Effects:** +1 Health, +1 Unrest
 

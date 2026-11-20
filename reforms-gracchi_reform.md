@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Gracchan Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.png)
+![The Gracchan Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/marian_reform.webp)
 
 </div>
 

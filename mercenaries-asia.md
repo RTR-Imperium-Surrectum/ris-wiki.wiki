@@ -4,16 +4,16 @@
 
 Mercenary pool: **4 units** for hire in **176 regions**.
 
-![Regions of the Asia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-58f04638804a.webp)
+![Regions of the Asia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58f04638804a.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_light_spearmen) | [Mercenary Asian Light Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_light_spearmen) | 3,050 | 0 | 1 | 2 | 0.2165–0.4329 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_slingers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_slingers) | [Mercenary Asian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_slingers) | 3,336 | 0 | 1 | 2 | 0.1979–0.3958 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_skirmishers) | [Mercenary Asian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_skirmishers) | 2,255 | 0 | 1 | 2 | 0.2928–0.5855 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_foot_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_foot_archers) | [Mercenary Asian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_foot_archers) | 3,287 | 0 | 1 | 2 | 0.2009–0.4017 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_light_spearmen) | [Mercenary Asian Light Spearmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_light_spearmen) | 3,050 | 0 | 1 | 2 | 0.2165–0.4329 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_slingers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_slingers) | [Mercenary Asian Slingers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_slingers) | 3,336 | 0 | 1 | 2 | 0.1979–0.3958 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_skirmishers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_skirmishers) | [Mercenary Asian Skirmishers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_asian_skirmishers) | 2,255 | 0 | 1 | 2 | 0.2928–0.5855 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_foot_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_foot_archers) | [Mercenary Asian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_foot_archers) | 3,287 | 0 | 1 | 2 | 0.2009–0.4017 | Any faction |
 
 ## Regions (176)
 

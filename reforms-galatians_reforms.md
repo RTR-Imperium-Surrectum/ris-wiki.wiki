@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Galatian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_barbarian.png)
+![Galatian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_dacian.webp)
 
 </div>
 

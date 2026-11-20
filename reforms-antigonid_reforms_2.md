@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Macedonian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/antigonid_reform_2.png)
+![Macedonian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/antigonid_reform_2.webp)
 
 </div>
 

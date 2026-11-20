@@ -4,14 +4,14 @@
 
 Mercenary pool: **2 units** for hire in **8 regions**.
 
-![Regions of the Hyrkania mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-8cdb36742b74.webp)
+![Regions of the Hyrkania mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8cdb36742b74.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_foot_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_foot_archers) | [Mercenary Hyrkanian Foot Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_foot_archers) | 4,495 | 2 | 1 | 2 | 0.1469–0.2937 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_horsemen.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_horsemen) | [Mercenary Hyrkanian Horsemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_horsemen) | 3,925 | 1 | 1 | 2 | 0.1682–0.3364 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_foot_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_foot_archers) | [Mercenary Hyrkanian Foot Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_foot_archers) | 4,495 | 2 | 1 | 2 | 0.1469–0.2937 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_hyrkanian_horsemen.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_horsemen) | [Mercenary Hyrkanian Horsemen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_hyrkanian_horsemen) | 3,925 | 1 | 1 | 2 | 0.1682–0.3364 | Any faction |
 
 ## Regions (8)
 

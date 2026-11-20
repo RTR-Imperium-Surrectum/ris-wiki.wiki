@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shifting_cultivation_fields.png" alt="" width="56"> | Slash and Burn (Crops) | 1,000 | 2 | town | Assart Clearings (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slash_and_burn.png" alt="" width="56"> | Assart Clearings (Crops) | 2,000 | 3 | large town | Rotational Grove Fields (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__rotational_grove_fields.png" alt="" width="56"> | Rotational Grove Fields (Crops) | 3,000 | 4 | city | Lowland Deforestation (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__deforestation_efforts.png" alt="" width="56"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__reclaimed_estates.png" alt="" width="56"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="56"> | Slash and Burn (Crops) | 1,000 | 2 | town | Assart Clearings (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="56"> | Assart Clearings (Crops) | 2,000 | 3 | large town | Rotational Grove Fields (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="56"> | Rotational Grove Fields (Crops) | 3,000 | 4 | city | Lowland Deforestation (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="56"> | Lowland Deforestation (Crops) | 6,800 | 10 | large city | Reclaimed Woodland Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/barbarian__farms.webp" alt="" width="56"> | Reclaimed Woodland Estates (Crops) | 9,200 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
 

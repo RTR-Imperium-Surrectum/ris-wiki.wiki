@@ -2,7 +2,7 @@
 
 _2022-02-04 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939228994056888380-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "To thy very self, O Sun, did the people of Dorian Rhodes raise high to heaven this colossus, then, when having laid to rest the brazen wave of war, they crowned their country with the spoils of their foes. Not only over the sea, but on the land, too, did they establish the lovely light of unfettered freedom. For to those who spring from the race of Heracles dominion is a heritage both on land and sea." 
 – The Greek Anthology, 6.171
@@ -62,6 +62,6 @@ The Rhodian campaign is also one of the harder ones being introduced, so we advi
 
 That's it for this Dev Diary! Hope you've enjoyed reading about the mythological and political history of Rhodes. Be sure to let us know in the a channel!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/939231278492954634-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 _2022-02-13 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942451143483732039-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "Pyrrhos, like Achilles could not endure idleness, but ate his heart away, remaining there, and pined for war-cry and battle." – Plutarch, Life of Pyrrhos (partially quoting Homer)
 
@@ -40,6 +40,6 @@ Will the kingdom fall to obscurity, or can you lead it to greater glory than eve
 
 This is all we have prepared for today's Dev Diary, hope you have enjoyed it! Stay tuned for more updates in the coming days.
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/942452421618192494-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

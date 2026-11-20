@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_3.png" alt="" width="56"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.webp" alt="" width="56"> | Date Palm Plantation (Rural) | 800 | 3 | town | Palm Wine Maker (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.webp" alt="" width="56"> | Palm Wine Maker (Rural) | 2,200 | 4 | large town | Date & Palm Wine Market (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_3.webp" alt="" width="56"> | Date & Palm Wine Market (Rural) | 3,600 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Parthian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.png)
+![Parthian Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_iranian.webp)
 
 </div>
 

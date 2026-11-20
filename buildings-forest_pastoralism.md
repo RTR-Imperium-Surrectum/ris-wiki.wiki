@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | Mast Pasturing (Adaptive husbandry) | 800 | 2 | town | Forest Gardening (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Forest Gardening (Adaptive husbandry) | 1,600 | 3 | large town | Managed Woodland Pastures (Adaptive husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Managed Woodland Pastures (Adaptive husbandry) | 2,400 | 4 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms.webp" alt="" width="56"> | Mast Pasturing (Adaptive husbandry) | 800 | 2 | town | Forest Gardening (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.webp" alt="" width="56"> | Forest Gardening (Adaptive husbandry) | 1,600 | 3 | large town | Managed Woodland Pastures (Adaptive husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_2.webp" alt="" width="56"> | Managed Woodland Pastures (Adaptive husbandry) | 2,400 | 4 | city | — |
 
 Costs in denarii, build time in turns.
 

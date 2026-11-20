@@ -2,7 +2,7 @@
 
 _2022-11-21 · moscaflaca_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1025443667672047726-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Today we have released our first official beta for 0.6 and encourage anyone interested to join through a channel . 
 
@@ -60,10 +60,10 @@ This faction is known for being considered an unsophisticated and barbaric group
 
 **Elian Hoplites**
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044361545808879746-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1141826789384138762-image.webp)
 
 That covers it for now, thanks for reading and remember to sign up at a channel if you're interested in joining as a beta tester! We need all the feedback we can get 😼
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1044362311969820673-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

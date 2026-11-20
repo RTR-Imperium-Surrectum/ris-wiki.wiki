@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Thracian Sica Cavalry Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/thracian_sica_cavalry_reform.png)
+![Thracian Sica Cavalry Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/thracian_sica_cavalry_reform.webp)
 
 </div>
 

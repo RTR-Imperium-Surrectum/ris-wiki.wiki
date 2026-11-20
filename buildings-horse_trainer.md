@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_1.png" alt="" width="56"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_2.png" alt="" width="56"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_supply.png" alt="" width="56"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_1.webp" alt="" width="56"> | Horse Trainer (Rural) | 2,500 | 3 | town | Horse Breeder (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_2.webp" alt="" width="56"> | Horse Breeder (Rural) | 5,000 | 5 | large town | Fine Horses Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__horse_supply.webp" alt="" width="56"> | Fine Horses Exports (Rural) | 15,000 | 8 | city | — |
 
 Costs in denarii, build time in turns.
 

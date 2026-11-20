@@ -2,7 +2,7 @@
 
 _2022-01-30 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/937449943235457034-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "This, too, I order from you: tread the way that wagons do not trample. Do not drive in the same tracks as others or on a wide road but on an untrodden path, even if yours is more narrow." 
 – Kallimachos, *Aitia*, fr. 1.23-30
@@ -50,6 +50,6 @@ But in the spirit of the late Cyrenaic school of philosophy -- do not worry abou
 
 That is it for today's DD, hope you have enjoyed it. Next one is coming shortly, so be sure to check the announcements!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/937453800594235442-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

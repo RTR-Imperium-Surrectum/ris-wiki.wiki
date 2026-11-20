@@ -20,9 +20,9 @@
 
 | | Trade good | Amount |
 |:-:|---|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silver.png" alt="" width="48"> | [**Silver**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) | 3 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/coal.png" alt="" width="48"> | [**Coal**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-coal) | 1 |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.png" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/silver.webp" alt="" width="48"> | [**Silver**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-silver) | 3 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/coal.webp" alt="" width="48"> | [**Coal**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-coal) | 1 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/resource-icons/salt.webp" alt="" width="48"> | [**Salt**](/RTR-Imperium-Surrectum/ris-wiki/wiki/goods-salt) | 1 |
 
 See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-goods) for what each is worth and what it unlocks.
 
@@ -30,7 +30,7 @@ See the [trade goods reference](/RTR-Imperium-Surrectum/ris-wiki/wiki/trade-good
 
 | | |
 |---|---|
-| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% |
+| People | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/phoenician.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-phoenician) 60%, <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/iberian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-iberian) 40% |
 | Fertility | [**5** / 14](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Small islands and rocky coast](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) |
 | Climate | [Mediterranean](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#mediterranean) |
@@ -59,7 +59,7 @@ Whoever holds Sulky can raise this unit here. A faction with one of them on its 
 
 | | Unit | Requires |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sardinian_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

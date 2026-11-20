@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military Innovations from the East](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/seleucid_reform_2.png)
+![Military Innovations from the East](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/seleucid_reform_2.webp)
 
 </div>
 

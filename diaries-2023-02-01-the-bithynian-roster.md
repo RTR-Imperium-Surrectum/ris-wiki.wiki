@@ -2,7 +2,7 @@
 
 _2023-02-01 · Tarnholm_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1070385343309819934-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Hello!
 
@@ -69,7 +69,7 @@ As you can see Bithynia is a faction that blends units of Thracian style with He
 
 That is all we have to show you for this time, but don't worry, we got plenty more to show ahead 0.6's release!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1070388170098745494-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 Just a few details that I want to pull out from the preview.
 1) Unique bithynian helmets - there are two kinds that are attested to from various steles. First, there's one which comes to a point at the top and has a scrolled visor to it. Second there's a konos style helmet with crimped rim. You can see both on some of the variants of this Royal Peltast unit
@@ -104,6 +104,6 @@ Just a few details that I want to pull out from the preview.
 
 That's all for the moment
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1070429094908526743-unknown.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -221,6 +221,6 @@ And there we have it, the unit creation process from start to end. Watch out for
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1572278717085126746⁠) 
 Discuss your thoughts and questions in https://discord.com/channels/714205632663912498/894286467747172382 ⁠ and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1572285798273912954-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1572278717085126746-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

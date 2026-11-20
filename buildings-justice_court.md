@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__magistrate_court.png" alt="" width="56"> | Magistrates' Court (Civic) | 5,000 | 5 | city | Court of Law (Civic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__law_court.png" alt="" width="56"> | Court of Law (Civic) | 10,000 | 7 | large city | Magnificent Court of Law (Civic) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_law_court.png" alt="" width="56"> | Magnificent Court of Law (Civic) | 15,000 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__magistrate_court.webp" alt="" width="56"> | Magistrates' Court (Civic) | 5,000 | 5 | city | Court of Law (Civic) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__law_court.webp" alt="" width="56"> | Court of Law (Civic) | 10,000 | 7 | large city | Magnificent Court of Law (Civic) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_law_court.webp" alt="" width="56"> | Magnificent Court of Law (Civic) | 15,000 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Numidian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/numidian_reform.png)
+![Numidian Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/numidian_reform.webp)
 
 </div>
 

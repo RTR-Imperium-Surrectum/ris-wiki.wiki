@@ -2,7 +2,7 @@
 
 _2026-07-01 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521900680351322134-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone and welcome back to a new Developer Diary. Since last time we presented the Early Roman roster, it is time to talk about the first reform you will experience when playing the Romans: The Polybian reforms.
 The Roman army of Polybios' time is probably the best understood army system of the Roman Republic. Never before and never again do we get such a clear-cut explanation on how the Roman army is levied, organised and armed. In addition to that, it is from an outsider’s perspective, the Greek hostage turned pro-Roman (or rather pro-Scipio) historian Polybios of Megalopolis (ca. 200–120 BC), trying to explain this special system to his Greek readers in all the depth it deserves. At his time of writing, the 160s-150s BC presumably, the Roman army has crushed the hegemons of Greece and Asia, the Antigonids and Seleucids respectively, in several wars with minimal losses, reordered the political situation of the Eastern Mediterranean and have become the arbiters of Greek foreign politics. Polybios’ work is not just a chronological retelling of Rome’s rise to power, it is an analysis of the Roman state – and thus its army – and how this system led to Roman rule over basically most of the Mediterranean by the middle of the 2nd century BC. 
@@ -101,6 +101,6 @@ And now finally some action shots from the Historical Battle of Kynoskephalai 19
 This concludes our Developer Diary for today! 
 Discuss your thoughts and questions in a channel and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1521904587387441373-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

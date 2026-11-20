@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.png" alt="" width="56"> | Jewellery Crafter (Industry) | 2,500 | 3 | large town | Artisan Jeweller (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.png" alt="" width="56"> | Artisan Jeweller (Industry) | 5,000 | 5 | city | Jewellers Quarter (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Jewellers Quarter (Industry) | 7,500 | 6 | large city | Jewellery Exports (Industry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.png" alt="" width="56"> | Jewellery Exports (Industry) | 12,500 | 9 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__trader.webp" alt="" width="56"> | Jewellery Crafter (Industry) | 2,500 | 3 | large town | Artisan Jeweller (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__market.webp" alt="" width="56"> | Artisan Jeweller (Industry) | 5,000 | 5 | city | Jewellers Quarter (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Jewellers Quarter (Industry) | 7,500 | 6 | large city | Jewellery Exports (Industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__great_forum.webp" alt="" width="56"> | Jewellery Exports (Industry) | 12,500 | 9 | huge city | — |
 
 Costs in denarii, build time in turns.
 

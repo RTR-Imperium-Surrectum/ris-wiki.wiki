@@ -2,7 +2,7 @@
 
 _2026-10-10 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1558443102438424596-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone, and welcome to our new Italian Developer Diary. Today, we present to you the Lucanians and Bruttians, two closely related Oscan peoples who created a polity independent from the Samnites in the 5th - 4th century BC. The Lucanians took over several Italiote cities in Southern Italy like Poseidonia in ca. 410 BC and Laos and Skidros ca. 390 BC. In the middle of the 4th century BC, “Leukania” is still known by Pseudo-Skylax to begin from Samnite land, starting at Poseidonia and reaching down to Rhegion, including the cities Elea, Laos, Pandosia, Klampeteia, Terina, Hipponion and Medma (Scyl. I.12). Though the conquest of these cities was likely generally violent, excavations at Poseidonia point to a peaceful takeover, as no burnt layer was excavated. A joint Lucanian-Poseidonian assault on Elea may additionally reflect a beneficial partnership between Poseidonian Greeks and Lucanians rather than a violent oppression; more akin to Neapolis rather than Capua (Isayev, Inside Ancient Lucania (2007), p. 112-114; Strab. VI.1.1). 
 Their proximity to the Southern Greeks may explain why “Lucanian” has occasionally been used to refer to Samnite peoples overall, as implied in the (Pseudo-)Aristotelean Mirabilia, where the author describes Kyme (Cumae) as being under Lucanian control instead of Campanian (Arist. Mir. 95). They are also mentioned by Isocrates, who uses them to make a point about peoples that don’t “share their ignoble origin” with other peoples (Isoc. 8.50). Lucanian inscriptions during the 4th century BC point to an adoption of Greek script and vocabulary for bureaucratic purposes. Thus, Greek formulas or terms like “archon” (found at Serra di Vaglio) were in use for official purposes, next to known Oscan ones, like “meddix” (at Muro Lucano) (Isayev (2007), p. 127-128). According to Strabo, the Lucanian government was overall democratic, though in times of war, a king (*basileus*) would be elected (Strab. VI.1.3).
@@ -135,6 +135,6 @@ And finally here are some action shots. Enjoy!
 
 This concludes our Developer Diary for today! Discuss your thoughts and questions in ⁠a channel and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1558447613630615592-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

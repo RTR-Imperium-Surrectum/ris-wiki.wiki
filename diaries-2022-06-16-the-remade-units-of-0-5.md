@@ -63,7 +63,7 @@ Higher-tier archer units have more dashing colours and even small shields for th
 
 Leukaspides:
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/987043879641563157-a540f01c-f31f-49a3-a433-ac8bea9fffe1.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/987048111203565610-987048102655586344-unknown.webp)
 
 Chalkaspides:
 

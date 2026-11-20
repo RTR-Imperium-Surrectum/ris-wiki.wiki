@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Kyzikan Aspidophoroi Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cyzicus_reform.png)
+![Kyzikan Aspidophoroi Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/cyzicus_reform.webp)
 
 </div>
 

@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="56"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_2.png" alt="" width="56"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_3.png" alt="" width="56"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_1.webp" alt="" width="56"> | Elephant Hunters (Rural) | 2,500 | 3 | town | Ivory Workshop (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_2.webp" alt="" width="56"> | Ivory Workshop (Rural) | 4,000 | 4 | large town | Ivory Trader (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ivory_3.webp" alt="" width="56"> | Ivory Trader (Rural) | 6,000 | 6 | city | — |
 
 Costs in denarii, build time in turns.
 

@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_trader.png" alt="" width="56"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_market.png" alt="" width="56"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.png" alt="" width="56"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_trader.webp" alt="" width="56"> | Slave Trader (Urban) | 3,500 | 3 | large town | Slave Auction (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__slave_market.webp" alt="" width="56"> | Slave Auction (Urban) | 7,000 | 5 | city | Slave Trading Hub (Urban) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__forum.webp" alt="" width="56"> | Slave Trading Hub (Urban) | 15,000 | 8 | large city | — |
 
 Costs in denarii, build time in turns.
 

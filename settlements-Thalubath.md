@@ -20,10 +20,10 @@ The settlement of the region of **[Melanogaetulia](/RTR-Imperium-Surrectum/ris-w
 
 | | Building chain | Level |
 |:-:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="64"> | [Qanat Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) | [**Qanat Well (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__farms_1.png" alt="" width="64"> | [Dates Cultivation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_house.webp" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/arab__region_base.webp" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.webp" alt="" width="64"> | [Qanat Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) | [**Qanat Well (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__farms_1.webp" alt="" width="64"> | [Dates Cultivation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) | [**Date Palm Plantation (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) |
 
 ## What can be recruited here
 

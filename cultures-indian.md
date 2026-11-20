@@ -10,8 +10,8 @@
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 15 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 6 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> [Indians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-indians) | 15 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/symbols/mauryan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Maurya Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-mauryan) | 6 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) |
 
 ## What its factions believe
 
@@ -19,7 +19,7 @@ All 2 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) | 2 | Indians, Maurya Empire |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/belief-icons/indian.webp" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Indian**](/RTR-Imperium-Surrectum/ris-wiki/wiki/religions-indian) | 2 | Indians, Maurya Empire |
 
 ## Buildings Indian factions cannot build
 

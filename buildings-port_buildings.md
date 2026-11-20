@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__port.png" alt="" width="56"> | [Trade Port](#trade-port) | 2,500 | 4 | town | Shipwright |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shipwright.png" alt="" width="56"> | [Shipwright](#shipwright) | 6,000 | 6 | city | Dockyard |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dockyard.png" alt="" width="56"> | [Dockyard](#dockyard) | 12,500 | 10 | large city | — |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__dockyard_sp1.png" alt="" width="56"> | [The Cothon of Carthage](#the-cothon-of-carthage) | 15,000 | 12 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__port.webp" alt="" width="56"> | [Trade Port](#trade-port) | 2,500 | 4 | town | Shipwright |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shipwright.webp" alt="" width="56"> | [Shipwright](#shipwright) | 6,000 | 6 | city | Dockyard |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__dockyard.webp" alt="" width="56"> | [Dockyard](#dockyard) | 12,500 | 10 | large city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__dockyard_sp1.webp" alt="" width="56"> | [The Cothon of Carthage](#the-cothon-of-carthage) | 15,000 | 12 | large city | — |
 
 Costs in denarii, build time in turns.
 

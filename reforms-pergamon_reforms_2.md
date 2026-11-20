@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Pergamene Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_2.png)
+![Pergamene Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/pergamon_reform_2.webp)
 
 </div>
 

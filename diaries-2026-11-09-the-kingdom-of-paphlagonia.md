@@ -2,7 +2,7 @@
 
 _2026-11-09 · ahowl11_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569355506743640217-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 **Disclaimer** - This Dev diary was written by @Mausolos of Mylasa  our lead historian, I am simply posting it. All screens are taken by the wonderful @Vas
 
@@ -50,7 +50,7 @@ Paphlagonian Light Infantry is a melee variant of the skirmishers.
 
 Xenophon (Hell. 4.1.13) mentions that King Otys of Paphlagonia supported Agesilaos of Sparta with "a thousand horsemen and two thousand peltasts" during his campaigns in western Asia Minor in the early 4th century BC
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569357512401100850-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1150082583766519929-image.webp)
 
 Paphlagonian slingers are based on the lead bullets found near Yozgat and now in the Yozgat Museum, which lies on the border of ancient Paphlagonia and Cappadocia. The clothes are typically Paphlagonian. They are a great unit, believe me, really great.
 
@@ -87,6 +87,6 @@ Now for some action shots!
 This concludes our Developer Diary for today! (Start here: https://discord.com/channels/714205632663912498/894286297802362931/1569355773518282936) 
 Discuss your thoughts and questions in a channel  and see you next time!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1569359383949869198-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -12,9 +12,9 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_1.png" alt="" width="56"> | Hemp Farm (Rural) | 600 | 2 | town | Hemp Plantation and Ropemaker (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_2.png" alt="" width="56"> | Hemp Plantation and Ropemaker (Rural) | 1,800 | 3 | large town | Cordage Exports (Rural) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_supply.png" alt="" width="56"> | Cordage Exports (Rural) | 5,400 | 5 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_1.webp" alt="" width="56"> | Hemp Farm (Rural) | 600 | 2 | town | Hemp Plantation and Ropemaker (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_2.webp" alt="" width="56"> | Hemp Plantation and Ropemaker (Rural) | 1,800 | 3 | large town | Cordage Exports (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__hemp_supply.webp" alt="" width="56"> | Cordage Exports (Rural) | 5,400 | 5 | city | — |
 
 Costs in denarii, build time in turns.
 

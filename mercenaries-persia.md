@@ -4,16 +4,16 @@
 
 Mercenary pool: **4 units** for hire in **31 regions**.
 
-![Regions of the Persia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/merc-maps/area-0dbabbadb6ed.webp)
+![Regions of the Persia mercenary pool](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0dbabbadb6ed.webp)
 
 ## Mercenaries
 
 | | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
 |:-:|---|---:|---:|---:|---:|---|---|
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_sparabara.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_sparabara) | [Mercenary Persian Sparabara](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_sparabara) | 3,406 | 0 | 1 | 2 | 0.1938–0.3877 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_takabara.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_takabara) | [Mercenary Persian Takabara](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_takabara) | 3,297 | 0 | 1 | 2 | 0.2002–0.4005 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_arian_spearmen_archers.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_arian_spearmen_archers) | [Mercenary Persian Spearmen-Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_arian_spearmen_archers) | 4,776 | 2 | 1 | 2 | 0.1037–0.2073 | Any faction |
-| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_noble_cavalry) | [Mercenary Persian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_noble_cavalry) | 7,098 | 3 | 1 | 2 | 0.075–0.15 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_sparabara.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_sparabara) | [Mercenary Persian Sparabara](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_sparabara) | 3,406 | 0 | 1 | 2 | 0.1938–0.3877 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_takabara.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_takabara) | [Mercenary Persian Takabara](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_takabara) | 3,297 | 0 | 1 | 2 | 0.2002–0.4005 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_arian_spearmen_archers.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_arian_spearmen_archers) | [Mercenary Persian Spearmen-Archers](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_arian_spearmen_archers) | 4,776 | 2 | 1 | 2 | 0.1037–0.2073 | Any faction |
+| [<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_persian_noble_cavalry.webp" alt="" width="41" height="56" loading="lazy">](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_noble_cavalry) | [Mercenary Persian Noble Cavalry](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-merc_persian_noble_cavalry) | 7,098 | 3 | 1 | 2 | 0.075–0.15 | Any faction |
 
 ## Regions (31)
 

@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__open_grazing_fields.png" alt="" width="56"> | Open Field Pasturing (Husbandry) | 700 | 2 | town | Enclosures (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__enclosures.png" alt="" width="56"> | Enclosures (Husbandry) | 2,100 | 4 | large town | Breeding Farms (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__livestock_drive.png" alt="" width="56"> | Breeding Farms (Husbandry) | 4,200 | 6 | city | Great Droveways (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stockbreeding_estate.png" alt="" width="56"> | Great Droveways (Husbandry) | 6,400 | 8 | large city | Livestock Estates (Husbandry) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highborn_ranches.png" alt="" width="56"> | Livestock Estates (Husbandry) | 8,500 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__open_grazing_fields.webp" alt="" width="56"> | Open Field Pasturing (Husbandry) | 700 | 2 | town | Enclosures (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__enclosures.webp" alt="" width="56"> | Enclosures (Husbandry) | 2,100 | 4 | large town | Breeding Farms (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__livestock_drive.webp" alt="" width="56"> | Breeding Farms (Husbandry) | 4,200 | 6 | city | Great Droveways (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stockbreeding_estate.webp" alt="" width="56"> | Great Droveways (Husbandry) | 6,400 | 8 | large city | Livestock Estates (Husbandry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__highborn_ranches.webp" alt="" width="56"> | Livestock Estates (Husbandry) | 8,500 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

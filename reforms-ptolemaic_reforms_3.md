@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Ptolemaic Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_3.png)
+![Ptolemaic Military Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/ptolemaic_reforms_3.webp)
 
 </div>
 

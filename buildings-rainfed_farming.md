@@ -12,11 +12,11 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__land_clearance.png" alt="" width="56"> | Land Clearance (Crops) | 1,200 | 3 | town | Contour Furrows (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="56"> | Contour Furrows (Crops) | 2,400 | 4 | large town | Runoff Water Collection (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__terraces.png" alt="" width="56"> | Runoff Water Collection (Crops) | 4,200 | 6 | city | Crop Rotation (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__runoff_harvesting.png" alt="" width="56"> | Crop Rotation (Crops) | 6,400 | 8 | large city | Great Estates (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__rainwater_cisterns.png" alt="" width="56"> | Great Estates (Crops) | 8,600 | 10 | huge city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__land_clearance.webp" alt="" width="56"> | Land Clearance (Crops) | 1,200 | 3 | town | Contour Furrows (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__farms_1.webp" alt="" width="56"> | Contour Furrows (Crops) | 2,400 | 4 | large town | Runoff Water Collection (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__terraces.webp" alt="" width="56"> | Runoff Water Collection (Crops) | 4,200 | 6 | city | Crop Rotation (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__runoff_harvesting.webp" alt="" width="56"> | Crop Rotation (Crops) | 6,400 | 8 | large city | Great Estates (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__rainwater_cisterns.webp" alt="" width="56"> | Great Estates (Crops) | 8,600 | 10 | huge city | — |
 
 Costs in denarii, build time in turns.
 

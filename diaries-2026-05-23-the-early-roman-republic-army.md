@@ -2,7 +2,7 @@
 
 _2026-05-23 · jottel_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1507779602129358869-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 Hello everyone and welcome to a new Developer Diary. We know, you are all very excited to see an update on the Romans, and today we’re going to deliver you a showcase of the early Republican units. 
 So, like in our faction Dev Diaries, let’s start out with a little history:
@@ -76,6 +76,6 @@ Further detailing their equipment, he characterizes their lances as insufficient
 
 This concludes our Developer Diary for the Early Roman units! Of course, this won't be the last one, so stay tuned 😉
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1507781315926167652-image.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1436414960941928488-image.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,7 +2,7 @@
 
 _2022-02-19 · Rex Basiliscus_
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944680582611337317-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 "In all recorded history, the Aitolians never became the subject of any other people, but throughout all time remained undevastated, both because of the ruggedness of their country and their training in warfare." 
 – Ephoros of Kyme
@@ -44,6 +44,6 @@ We are the Aitolians. We don't fear no one and will carry war to the enemy. To t
 This is it folks - only one faction left to be revealed! 
 I hope you have enjoyed this Dev Diary and that you are prepared for the next couple of them, as we still have some things we want to show you before the upcoming release of the 0.4.0 patch!
 
-![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/944684373985357844-rtris-small-separator-small-wide.webp)
+![Developer diary image](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/diary-images/1020413641247424654-unknown.webp)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
