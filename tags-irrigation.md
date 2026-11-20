@@ -20,7 +20,7 @@ rainfed farming chain out.
 
 On **35** regions.
 
-- **Lets you build:** 3 building levels: [Qanat Well (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Qanat Network (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming)
+- **Lets you build:** 3 building levels: [Qanat Well (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Qanat Network (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming)
 - **Blocks:** 5 building levels: [Land Clearance (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Runoff Water Collection (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming)
 
 <details>

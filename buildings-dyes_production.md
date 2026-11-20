@@ -28,7 +28,7 @@ In a world where clothing whispers power and colours proclaim rank, the dye indu
 
 The sources of dyes are as varied as the resulting colours.
 
-In the mines where metal is mined wonderous red cinnabar can sometimes be found, while in the western deserts of Egypt as well as a few lucky islands alum is gathered, needed to better fix dye to fabric. From plants like woad and weld, yielding cool blues and bright yellows, to kermes bugs crushed for rich reds, collectors need to traverse wild lands to pluck out nature’s brightest hues. Each ingredient is precious, though none quite so revered as the infamous murex snail, which leaves behind an aroma as powerful as the dye itself.
+In the mines where metal is mined wondrous red cinnabar can sometimes be found, while in the western deserts of Egypt as well as a few lucky islands alum is gathered, needed to better fix dye to fabric. From plants like woad and weld, yielding cool blues and bright yellows, to kermes bugs crushed for rich reds, collectors need to traverse wild lands to pluck out nature’s brightest hues. Each ingredient is precious, though none quite so revered as the infamous murex snail, which leaves behind an aroma as powerful as the dye itself.
 
 Every hue tells a tale: madder red for the battle-tested, saffron yellow for the affluent, and deep indigo for the mysterious. Some colours are so rare that only the noblest can wear them without fearing a swift rebuke!
 

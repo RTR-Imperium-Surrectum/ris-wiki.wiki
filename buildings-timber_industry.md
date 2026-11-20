@@ -34,7 +34,7 @@ Boat and ship building developed throughout the ages and timber supplies were cr
 
 Strategy
 
-The construction bonus to walls only applies to tier 1 wooden pallisades.
+The construction bonus to walls only applies to tier 1 wooden palisades.
 
 | | |
 |---|---|
@@ -80,7 +80,7 @@ Whether it’s a fine home for a noble or a sturdy deck for a war galley, the sa
 
 Strategy
 
-The construction bonus to walls only applies to tier 1 wooden pallisades.
+The construction bonus to walls only applies to tier 1 wooden palisades.
 
 | | |
 |---|---|
@@ -124,7 +124,7 @@ It’s here that forests bow to the needs of civilization, and each fallen tree 
 
 Strategy
 
-The construction bonus to walls only applies to tier 1 wooden pallisades.
+The construction bonus to walls only applies to tier 1 wooden palisades.
 
 | | |
 |---|---|

@@ -4,7 +4,7 @@
 
 4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Beekepers (Rural) → Mead Brewer (Rural) → Wax Workshop (Rural) → Honey and Wax Exports (Rural)**
+**Beekeepers (Rural) → Mead Brewer (Rural) → Wax Workshop (Rural) → Honey and Wax Exports (Rural)**
 
 
 
@@ -12,16 +12,16 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="56"> | Beekeepers (Rural) | 1,100 | 2 | town | Mead Brewer (Rural) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_2.png" alt="" width="56"> | Mead Brewer (Rural) | 2,200 | 3 | large town | Wax Workshop (Rural) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_3.png" alt="" width="56"> | Wax Workshop (Rural) | 4,400 | 4 | city | Honey and Wax Exports (Rural) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_supply.png" alt="" width="56"> | Honey and Wax Exports (Rural) | 9,900 | 6 | large city | — |
 
 Costs in denarii, build time in turns.
 
-## Beekepers (Rural)
+## Beekeepers (Rural)
 
-![Beekepers (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_1.png)
+![Beekeepers (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__honey_1.png)
 
 **A hive of activity that sweetens life, despite the occasional sting. this modest honey-gathering operation, providing sweetness to the region.**
 
@@ -92,7 +92,7 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 
 A kingdom built on honey? Stranger things have happened.
 
-What’s better than honey? Beeswax, of course. Here, it's molded, shaped, and transformed into everything from candles that won’t burn down your house to writing tablets (because who wants to write on scrolls that crumble?).
+What’s better than honey? Beeswax, of course. Here, it's moulded, shaped, and transformed into everything from candles that won’t burn down your house to writing tablets (because who wants to write on scrolls that crumble?).
 
 This honey industry in this region has reached massive proportions, with vast numbers of hives buzzing in harmony (mostly). The sheer volume of honey being produced is staggering, and merchants from far and wide flock to this land to acquire this liquid gold.
 
@@ -160,8 +160,8 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
-| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Beekepers (Rural) or above | +1 | 80–100% |
-| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Beekepers (Rural) or above | +1 | 80% |
+| [Administrator](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#administrator) | Beekeepers (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/RTR-Imperium-Surrectum/ris-wiki/wiki/traits-a#apprentice-trader) | Beekeepers (Rural) or above | +1 | 80% |
 
 ### Retinue
 

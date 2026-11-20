@@ -254,9 +254,9 @@ The Greeks have admittedly brought the world many things, not least of which is 
 
 ![Great Theatre (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/greek__theatre.png)
 
-**Greek wit and drama, enhanced by Roman sensibilty, are performed here to an adoring crowd.**
+**Greek wit and drama, enhanced by Roman sensibility, are performed here to an adoring crowd.**
 
-The artform of drama and music have long since stopped to be the sole province of the Greeks now that Rome has take over the torch of driving back barbarism. What use is building an empire if it does not also shine with a glorious cultural life. This massive Theatre stretches high above the city streets as a marvel to any yet unfamiliar with what our people can do, and to build one for the people is an excellent way for the most powerfull patricians to have their names forever tied to the eternal city.
+The art form of drama and music have long since stopped to be the sole province of the Greeks now that Rome has take over the torch of driving back barbarism. What use is building an empire if it does not also shine with a glorious cultural life. This massive Theatre stretches high above the city streets as a marvel to any yet unfamiliar with what our people can do, and to build one for the people is an excellent way for the most powerful patricians to have their names forever tied to the eternal city.
 
 | | |
 |---|---|

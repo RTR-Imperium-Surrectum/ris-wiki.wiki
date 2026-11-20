@@ -118,7 +118,7 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 
 The gift of papyrus is the gift of civilization itself.
 
-Your papyrus are now being exported far and wide, its uses for education and burocracy give a law bonus in all your regions, supporting the writing needs of cities, libraries, and courts across the known world.
+Your papyrus is now being exported far and wide, its uses for education and bureaucracy give a law bonus in all your regions, supporting the writing needs of cities, libraries, and courts across the known world.
 
 In every scroll, there’s a bit of your empire, and with every shipment, wealth flows back to the homeland. Paper may be light, but its impact is heavy, and with this, we are shipping the seeds of knowledge far and wide, one scroll at a time.
 

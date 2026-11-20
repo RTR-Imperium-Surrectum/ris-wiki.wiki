@@ -85,7 +85,7 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 
 **A trading house of rare wonders, where ivory is weighed by tusk, price, and ego alike.**
 
-A shop of treasures that glows like an Mida’s treasury.
+A shop of treasures that glows like a Midas’ treasury.
 
 The ivory trader’s establishment is a haven of elegance, with gleaming ivory on display, tusks sculpted into gods, creatures, and emblems of wealth. It’s a place where the well-to-do and the envious alike come to gawk at these rare items from distant lands, each piece a small fortune on its own.
 

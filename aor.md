@@ -4,7 +4,7 @@
 
 An area of recruitment is a group of regions with troops of their own. Any faction that holds a
 region in the area can raise them there, alongside its own faction units. RIS has
-**166** areas and **465** AOR units.
+**166** areas and **463** AOR units.
 
 ## Governments and AoR
 
@@ -76,7 +76,6 @@ that also belong to a more specific one, so the local speciality is raised there
 | [Issaian](#issaian) | 3 | 4 |
 | [Kyzikan](#kyzikan) | 3 | 1 |
 | [Liburnian](#liburnian) | 3 | 5 |
-| [Lykaonian](#lykaonian) | 3 | 2 |
 | [Paionian](#paionian) | 3 | 5 |
 | [Pamphylian](#pamphylian) | 3 | 3 |
 | [Prienian](#prienian) | 3 | 1 |
@@ -163,6 +162,7 @@ that also belong to a more specific one, so the local speciality is raised there
 | [Kydonian](#kydonian) | 1 | 1 |
 | [Kyrenaean](#kyrenaean) | 1 | 6 |
 | [Lucanian](#lucanian) | 1 | 3 |
+| [Lykaonian](#lykaonian) | 1 | 2 |
 | [Macedonian](#macedonian) | 1 | 12 |
 | [Macian](#macian) | 1 | 4 |
 | [Mariandynian](#mariandynian) | 1 | 2 |
@@ -2335,15 +2335,13 @@ Has no effect in the current version.
 </details>
 
 <details id="lykaonian">
-<summary>Lykaonian · 2 regions · 3 units</summary>
+<summary>Lykaonian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Lykaonian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-a6b5e4ccceb3.webp)
 
 | Unit | Raised at |
 |---|---|
 | [**Lykaonian Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_peltasts) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
-| [**Lykaonian Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_swordsmen) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
-| [**Lykaonian Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_warriors) | [Region Information Scroll](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 
 <details>
 <summary>Regions in this zone (2)</summary>

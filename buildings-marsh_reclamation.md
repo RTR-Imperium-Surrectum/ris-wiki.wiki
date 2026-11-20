@@ -28,7 +28,7 @@ Costs in denarii, build time in turns.
 
 Our people have long endured living next to these stinking and unhealthy marshes, but some have also seen the opportunity that these wetlands represent. If only the water could be drained a little, then fertile land could be uncovered, its soil enriched with centuries worth of deposited silt and plant life. By digging ditches similar to those used for irrigation, we can begin the work of draining these marshes. Such a work is lengthy and expensive, but as the philosophers say, a mountain can be levelled one stone at a time, so surely a swamp can be emptied one spadeful at a time.
 
-Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
+Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological know-how to drain it.
 
 Note on the effects
 
@@ -74,7 +74,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 In these marshes, the state has smelled the opportunity to greatly increase revenues and to gain new lands to hand out to loyal settlers, all without the risks of military conquest. By intersecting the waterlogged land with stout embankments, we have gained greater control over the water levels that were previously so fickle. Some fields can be drained completely, while others may be intentionally flooded occasionally to act like irrigation basins. By doing so, we are changing a swampy wasteland into a new fertile land that supports our growing civilization.
 
-Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
+Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological know-how to drain it.
 
 Note on the effects
 
@@ -120,9 +120,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **An organized system of dikes and pumps to reclaim large areas of land**
 
-In the low areas, where the water seems determined to gather and stay, the wiles of man may yet coax it away. With the labour of man and beast, wheels are turned to pump it all out. Some of these pumps are great waterwheels with buckets scooping the water up, while others employ an ingenious screw some mathematician from Syracuse claims to have invented, yet we know our people were already using it before he was even born. With such technologies, far more marshland can be drained and be brought under the plow.
+In the low areas, where the water seems determined to gather and stay, the wiles of man may yet coax it away. With the labour of man and beast, wheels are turned to pump it all out. Some of these pumps are great waterwheels with buckets scooping the water up, while others employ an ingenious screw some mathematician from Syracuse claims to have invented, yet we know our people were already using it before he was even born. With such technologies, far more marshland can be drained and be brought under the plough.
 
-Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
+Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological know-how to drain it.
 
 Note on the effects
 
@@ -165,11 +165,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 ![River Diversion Dyke (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__imperial_drainage.png)
 
-**Dams rerout rivers to limit the inflow of water**
+**Dams reroute rivers to limit the inflow of water**
 
 The next, admittedly expensive, step in draining this marshland is limiting the inflow of water. By strategically placing strong dams in the surrounding streams and, where necessary, by wholly redirecting stretches of river, we can get the water away from these wetlands and towards areas that can better use it. This equalizing effort does not extend to the ownership of the reclaimed lands, however, as the most wealthy tradesmen and the military elite have acquired the rights to it.
 
-Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
+Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological know-how to drain it.
 
 Note on the effects
 
@@ -219,7 +219,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 As it has now been practically drained, this land is no longer a literal swamp, though perhaps in figurative sense it still is as the nobility has been drawn to it as were the flies before. The elite has profited greatly from speculating in the reclamation projects and have bought up the land to set up new Latifundia worked by contract farmers and slaves. From what was previously a useless and dangerous morass, a bounty of goods now flows. Though without careful attention to the drainage works it could all sink back into a mire.
 
-Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological knowhow to drain it.
+Marshland reclamation farming is available here because this is a wetlands region, and your faction has the technological know-how to drain it.
 
 Note on the effects
 

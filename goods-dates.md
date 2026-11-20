@@ -16,7 +16,7 @@
 
 
 - **Lets you build:** 3 building levels: [Date Palm Plantation (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation), [Palm Wine Maker (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation), [Date & Palm Wine Market (Rural)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation)
-- **Bonuses where it is present:** trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops))
+- **Bonuses where it is present:** trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aqueducts (Crops))
 
 ## Where it is found
 

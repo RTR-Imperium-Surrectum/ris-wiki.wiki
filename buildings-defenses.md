@@ -49,7 +49,7 @@ A wall of logs around a settlement gives a comforting sense of security, but it 
 
 **A rough wooden wall is a better defence than a crude palisade, but it is not likely to present much of a problem to attackers.**
 
-Relatively easy to construct with a skilled workforce, this minor stone wall offers a modest but reliable protection, combining mortared stonework with timber reinforcements. While not as imposing as true stone fortifications, these defenses will slow down all but the most determined attackers. Raiders and opportunistic forces will find them a serious obstacle, but a well-equipped army with siege equipment will, however, break the wall down sooner rather than later.
+Relatively easy to construct with a skilled workforce, this minor stone wall offers a modest but reliable protection, combining mortared stonework with timber reinforcements. While not as imposing as true stone fortifications, these defences will slow down all but the most determined attackers. Raiders and opportunistic forces will find them a serious obstacle, but a well-equipped army with siege equipment will, however, break the wall down sooner rather than later.
 
 These walls represent a settlement's growing prosperity, a step beyond simple wooden barriers toward proper fortifications. The stonework, though basic, keeps locals and their livestock safe at night and gives a sense of permanence to a town. Improving the walls also adds grain stores to extend the time a settlement can resist a siege.
 

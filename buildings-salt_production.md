@@ -26,9 +26,9 @@ Costs in denarii, build time in turns.
 
 Without salt, by Jupiter, one cannot have a civilized life - Well, Pliny the Elder wasn’t wrong about that...
 
-A dedicated saltwork exploitation industry has been established here, providing the region with this precious minerale, which some call "white gold".
+A dedicated saltwork exploitation industry has been established here, providing the region with this precious mineral, which some call "white gold".
 
-Well, it may not be gold, but its value is in every kitchen and at every table. The workers here sweat and toil, gathering the mineral by allowing solar evaporation in coastal salt pans (salinae). To achieve this, seawater is channeled into shallow clay basins, where the sun evaporates the water, leaving behind crystallized sea salt. In salt marshes, this delicate, meticulous process relies on the natural evaporation of saltwater from the Ocean in successive basins. The ocean water is conveyed to large basins where it is clarified. This salt water is then directed into several smaller settling basins, where it concentrates its salt content under the effect of the sun and wind. Finally, the high salt concentration allows crystallization and the birth of salt.
+Well, it may not be gold, but its value is in every kitchen and at every table. The workers here sweat and toil, gathering the mineral by allowing solar evaporation in coastal salt pans (salinae). To achieve this, seawater is channelled into shallow clay basins, where the sun evaporates the water, leaving behind crystallized sea salt. In salt marshes, this delicate, meticulous process relies on the natural evaporation of saltwater from the Ocean in successive basins. The ocean water is conveyed to large basins where it is clarified. This salt water is then directed into several smaller settling basins, where it concentrates its salt content under the effect of the sun and wind. Finally, the high salt concentration allows crystallization and the birth of salt.
 
 Gold may shine, but salt preserves food and life.
 
@@ -62,7 +62,7 @@ Gold may shine, but salt preserves food and life.
 
 ![Salt Refiner (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__salt_2.png)
 
-**A significant salt extraction center has been established, supplying the region and beyond.**
+**A significant salt extraction centre has been established, supplying the region and beyond.**
 
 As increasingly amounts of salt are extracted, more profits reach the treasury in Rome! Truth be said, much of the prosperity in this region now depends on these precious crystals.
 

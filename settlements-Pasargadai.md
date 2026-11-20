@@ -35,7 +35,7 @@ The settlement of the region of **[Pasargadaia-Kyrtia](/RTR-Imperium-Surrectum/r
 
 _Nothing can be raised here at the campaign start._
 
-**7 more units once the building is up**, greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
@@ -47,6 +47,7 @@ _Nothing can be raised here at the campaign start._
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-asian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 940 | 340 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/mardian_horse_archers.png" alt="" width="41" height="56"> | [**Median Horse Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-mardian_horse_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,670 | 640 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,400 | 560 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/persian_sparabara.png" alt="" width="41" height="56"> | [**Persian Sparabara**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-persian_sparabara) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,630 | 600 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-persian_takabara) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,580 | 580 |
 
 </div>

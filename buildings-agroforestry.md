@@ -54,7 +54,7 @@ In good years, surplus fruit is sold, turning nature’s bounty into jingly coin
 
 Here, the fruit dryer extends the lifespan of figs, dates, and other fruity treats, ensuring the taste of summer lasts long after the harvest.
 
-These dried fruits serve soldiers, travelers, and winter hoarders who find joy in a touch of sweetness during the colder months, or when the bread starts tasting like straw.
+These dried fruits serve soldiers, travellers, and winter hoarders who find joy in a touch of sweetness during the colder months, or when the bread starts tasting like straw.
 
 | | |
 |---|---|

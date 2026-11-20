@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![The Kleomenean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_greek.png)
+![The Kleomenean Reforms](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/sparta_reform_1.png)
 
 </div>
 

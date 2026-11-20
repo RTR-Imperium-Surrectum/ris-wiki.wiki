@@ -26,7 +26,7 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | Morale | 15 | `█████████·` 91% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,950 dn | `█████·····` 48% |
+| Recruitment cost | 1,950 dn | `█████·····` 47% |
 | Upkeep per turn | 680 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
 

@@ -39,7 +39,7 @@ The settlement of the region of **[Peri Thebas-Pathyrites Nomos](/RTR-Imperium-S
 
 _Nothing can be raised here at the campaign start._
 
-**8 more units once the building is up**, greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
@@ -47,6 +47,7 @@ _Nothing can be raised here at the campaign start._
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-psiloi) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 810 | 300 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56"> | [**Egyptian Longspearmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_longspearmen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,550 | 570 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/egyptian_skirmishers.png" alt="" width="41" height="56"> | [**Egyptian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-egyptian_skirmishers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 790 | 290 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_archers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,080 | 400 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56"> | [**Greek Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_peltasts) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,050 | 390 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-greek_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 940 | 340 |

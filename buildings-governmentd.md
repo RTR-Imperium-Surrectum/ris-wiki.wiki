@@ -17,7 +17,7 @@ Strategy
 
 Homeland represents the core territories of our state and our peoples ancestral homeland. As such you will enjoy a tax bonus, faster construction, your own culture entrenched, and increased morale for troops recruited here.
 
-You will also have acces to all buildings such as grain imports, resource exports, colonies, garrisons and law courts. Your full factional roster is available with no colonies required and at earlier tiers.
+You will also have access to all buildings such as grain imports, resource exports, colonies, garrisons and law courts. Your full factional roster is available with no colonies required and at earlier tiers.
 
 This form of government is only available in specific regions per factions, other forms of government are not available in these regions.
 
@@ -486,8 +486,6 @@ This form of government is only available in specific regions per factions, othe
 - Legio IIII 1st Cohort
 - Legio IIII Macedonica
 - Legio IIII Macedonica 1st Cohort
-- Legio IX
-- Legio IX 1st Cohort
 - Legio V
 - Legio V 1st Cohort
 - Legio V Alaudae
@@ -499,6 +497,8 @@ This form of government is only available in specific regions per factions, othe
 - Legio VII Paterna Macedonica 1st Cohort
 - Legio VIII Gallica
 - Legio VIII Gallica 1st Cohort
+- Legio VIIII
+- Legio VIIII 1st Cohort
 - Legio X Equestris
 - Legio X Equestris 1st Cohort
 - Legio X Fretensis

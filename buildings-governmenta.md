@@ -15,7 +15,7 @@ These lucky people are allies and friends of the Roman people. The title of Amic
 
 Strategy
 
-Dependency or incorporated ally is the most loose way of governing a region, allowing local business, culture and powerstructures to continue on. As such local elites will take half of the tax and trade revenues, and enforce their own culture.
+Dependency or incorporated ally is the loosest way of governing a region, allowing local business, culture and power structures to continue on. As such local elites will take half of the tax and trade revenues, and enforce their own culture.
 
 You will also be limited in your building options. Colonies, grain imports, and resource exports are unavailable. Garrisons and law courts will be limited. You cannot recruit your factional troops unless the same unit is available locally as AoR.
 

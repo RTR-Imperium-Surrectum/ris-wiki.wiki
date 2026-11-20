@@ -26,7 +26,7 @@ Costs in denarii, build time in turns.
 
 The Milling District spans entire quarters of the city, where countless grinding wheels work day and night. This industrial heartland draws grain caravans from across the realm, funnelling harvests through an intricate network of warehouses, water channels, and stone mills that never sleep. Here, master millers oversee armies of workers who sort, clean, and grind endless streams of grain into the flour that feeds tens of thousands. The district's maze of workshops, storage vaults, and transport canals forms the system that feeds its people, transforming seasonal harvests into year-round abundance. From the main mills powered by diverted rivers to the smaller neighbourhood operations serving local bakers, this milling district ensures no citizen goes without bread.
 
-In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is savoured by the grateful populace.
+In a world fuelled by grain, the mill is a quiet hero, ensuring every crumb is savoured by the grateful populace.
 
 | | |
 |---|---|
@@ -102,7 +102,7 @@ It's the step between the fields and the bread people eat every day.
 
 **Bread so fresh and soft, it’ll make your legions weep.**
 
-The Baking Guild District represents a vast confederation of ovens, workshops, and distribution centers that ensures fresh bread reaches every neighborhood before dawn breaks. Master bakers coordinate enormous operations where hundreds of workers press, shape, and bake these goods in carefully timed shifts. Massive communal ovens, some large enough to bake for entire districts, dominate the skyline with their tall chimneys. Networks of apprentices and delivery carts spread out like arteries from these centres, carrying warm loaves to markets, homes, and temples across the region.
+The Baking Guild District represents a vast confederation of ovens, workshops, and distribution centres that ensures fresh bread reaches every neighbourhood before dawn breaks. Master bakers coordinate enormous operations where hundreds of workers press, shape, and bake these goods in carefully timed shifts. Massive communal ovens, some large enough to bake for entire districts, dominate the skyline with their tall chimneys. Networks of apprentices and delivery carts spread out like arteries from these centres, carrying warm loaves to markets, homes, and temples across the region.
 
 History:
 

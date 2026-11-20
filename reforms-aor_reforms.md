@@ -2,7 +2,7 @@
 
 <div class="reform-banner">
 
-![Military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/player_faction_strongest_anatolian.png)
+![Military innovations have arrived!](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/reform-images/aor_reform_1.png)
 
 </div>
 

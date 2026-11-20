@@ -59,7 +59,7 @@ _The game ships no picture of its own for this level and shows another building'
 
 **A place where the nectar of the deserts is made.**
 
-As the demand for dates grows, so too does this plantation. Expanded fields and better irrigation allow for a more substantial harvest, feeding both the local populace and trade caravans passing through. But where there is sweetness there is also the potential to make a good strong drink. This workshop turns the sap of the palm tries or the date fruit into a delightfull refreshment.
+As the demand for dates grows, so too does this plantation. Expanded fields and better irrigation allow for a more substantial harvest, feeding both the local populace and trade caravans passing through. But where there is sweetness there is also the potential to make a good strong drink. This workshop turns the sap of the palm tries or the date fruit into a delightful refreshment.
 
 With alcohol now in the offering, expect more caravans to stop by and perhaps linger in the town.
 
@@ -99,7 +99,7 @@ _The game ships no picture of its own for this level and shows another building'
 
 The more dates, the sweeter the deal. Who knew a fruit could be worth its weight in gold?"
 
-This massive dates plantation has turned the region into a center of sweet abundance.
+This massive dates plantation has turned the region into a centre of sweet abundance.
 
 With vast fields of palm trees bearing fruit, the region is renowned for its dates, date wine and palm wine exports, drawing merchants from across the Mediterranean.
 

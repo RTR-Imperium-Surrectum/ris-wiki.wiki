@@ -28,7 +28,7 @@ Even the gods need new tunics!
 
 A modest beginning for textile production, where local spinners and weavers are hard at work, weaving dreams into every bolt of cloth. Simple tunics, cloaks, and linens emerge, one thread at a time, with the occasional fancy pattern thrown in for a bit of pride.
 
-The locals imagine a future where even the wealthy and powerful might drape themselves in fabrics made right here. It's a small start, but a hopeful one, and already the air is thick with the promise of cozy cloaks, sturdy tunics, and perhaps a daring attempt at a toga.
+The locals imagine a future where even the wealthy and powerful might drape themselves in fabrics made right here. It's a small start, but a hopeful one, and already the air is thick with the promise of cosy cloaks, sturdy tunics, and perhaps a daring attempt at a toga.
 
 Who knows? Someday, these humble weavers may cloth kings!
 
@@ -60,7 +60,7 @@ With more looms and more hands at work, our textile production in the region is 
 
 At one time, the creation of fine goods was the work of individual craftsmen, most operating alone or with a small group of family helpers.
 
-Now, textile production has grown to a bustling operation, with slaves, craftsmen, and the occasional overseer ensuring the fabric flows without end. Cloth in every color and pattern rolls out, ready to clothe soldiers, citizens, and perhaps the odd noble.
+Now, textile production has grown to a bustling operation, with slaves, craftsmen, and the occasional overseer ensuring the fabric flows without end. Cloth in every colour and pattern rolls out, ready to clothe soldiers, citizens, and perhaps the odd noble.
 
 With each bolt of cloth, we gain not only warmth but reputation, and every thread we weave strengthens our ties to the world beyond.
 

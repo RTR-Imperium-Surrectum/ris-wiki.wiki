@@ -25,7 +25,7 @@ The settlement of the region of **[Hylaia](/RTR-Imperium-Surrectum/ris-wiki/wiki
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__irrigation_ditches.png" alt="" width="64"> | [Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) | [**Irrigation Ditches (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__port.png" alt="" width="64"> | [Ports](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) | [**Trade Port**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-port_buildings) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekeepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

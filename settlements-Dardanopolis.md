@@ -33,7 +33,7 @@ The settlement of the region of **[Dardania](/RTR-Imperium-Surrectum/ris-wiki/wi
 
 _Nothing can be raised here at the campaign start._
 
-**8 more units once the building is up**, greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 <div class="nodeal wide">
 
@@ -46,6 +46,7 @@ _Nothing can be raised here at the campaign start._
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 940 | 340 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/southern_illyrian_axemen.png" alt="" width="41" height="56"> | [**Southern Illyrian Axemen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-southern_illyrian_axemen) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,740 | 640 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_warlords_bodyguard.png" alt="" width="41" height="56"> | [**Southern Illyrian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_warlords_bodyguard) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 4,110 | 60 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/southern_illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Levy**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-southern_illyrian_warband) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,550 | 570 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-illyrian_warband) | [Homeland](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) | 1,040 | 380 |
 
 </div>

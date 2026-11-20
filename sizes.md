@@ -15,7 +15,7 @@ overcrowding starts. Both are the same for all 23 cultures.
 
 | | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 807 | 719 |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 805 | 719 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 79 | — | 480 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 73 | 2 | 89 |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/RTR-Imperium-Surrectum/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 45 | 1 | 15 |

@@ -70,7 +70,7 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 |---|---|
 | Hit points | 1 |
 | Modifier against mounts | horse +3 · chariot +3 · camel +3 |
-| Ground: scrub / sand / forest / snow | 8 / -1 / 6 / -1 |
+| Ground: scrub / sand / forest / snow | 3 / 0 / 6 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

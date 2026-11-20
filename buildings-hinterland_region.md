@@ -11,7 +11,7 @@ A single-level building: there is nothing to upgrade it into.
 
 **A comprehensive record of regional characteristics and available local troops based on government type.**
 
-This comprehensive administrative document catalogs all regional particularities, scripted mechanics and available Area of Recruitment units within the province.
+This comprehensive administrative document catalogues all regional particularities, scripted mechanics and available Area of Recruitment units within the province.
 
 Carefully maintained by your skilled scribes, the region information scroll is an essential reference for governors to understand local resources, special conditions, and military recruitment possibilities.
 
@@ -253,7 +253,7 @@ However, access to pure AOR units varies according to administrative structure: 
 - Climate: Temperate, only when the region's climate is [Temperate](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#temperate)
 - Climate: Monsoon, only when the region's climate is [Monsoon](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#monsoon)
 - Climate: Alpine (buildings disabled in winter, +20% constr. time), only when the region's climate is [Alpine](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#alpine)
-- Climate: Sub-artic (buildings disabled in winter, +20% constr. time), only when the region's climate is [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic)
+- Climate: Sub-arctic (buildings disabled in winter, +20% constr. time), only when the region's climate is [Sub artic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-climate#sub-artic)
 - Natural harbour level: Shipwright (tier 2), only when the region has [natural harbour up to Shipwright](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 - Natural harbour level: Trade Port (tier 1), only when the region has [natural harbour up to Trade Port](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
 - Natural harbour level: Dockyard (tier 3), only when the region has [natural harbour up to Dockyard](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard)
@@ -353,10 +353,10 @@ However, access to pure AOR units varies according to administrative structure: 
 
 </details>
 
-**Recruitment:** unlocks 472 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 470 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
-<summary>Show the 472 units</summary>
+<summary>Show the 470 units</summary>
 
 - Achaian Hoplites
 - Achaian Peltasts
@@ -630,8 +630,6 @@ However, access to pure AOR units varies according to administrative structure: 
 - Lydian Akontistai
 - Lydian Hippakontistai
 - Lykaonian Peltasts
-- Lykaonian Swordsmen
-- Lykaonian Warriors
 - Lyttian Archers
 - Lyttian Hetairoi
 - Macedonian Hoplites

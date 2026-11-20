@@ -26,7 +26,7 @@ _The game ships no picture of its own for this level and shows another building'
 
 **Allowing livestock to graze freely within the forest**
 
-Forests naturally support much animal life so it is no surprise that some domesticed animals can pretty much take care of themselves when let loose in the woods. Pigs especially do very well feeding on acorns and other nuts which gives their meat an excellent quality. As these herds require little supervision apart from guarding against predators the herdsmen may spend part of their time hunting and gathering the bounty of the forest. With the hunting of predators for their pelts truly killing two birds with one stone.
+Forests naturally support much animal life so it is no surprise that some domesticated animals can pretty much take care of themselves when let loose in the woods. Pigs especially do very well feeding on acorns and other nuts which gives their meat an excellent quality. As these herds require little supervision apart from guarding against predators the herdsmen may spend part of their time hunting and gathering the bounty of the forest. With the hunting of predators for their pelts truly killing two birds with one stone.
 
 Forest pastoralism is available here because this is a forest region.
 
@@ -122,7 +122,7 @@ _The game ships no picture of its own for this level and shows another building'
 
 **The most advanced form of adaptive, forest-based animal husbandry**
 
-Walking these woods it may not at first become apparent that this green landscape is in fact a product of agriculture and of an imense and sustained effort. This effort has not only the aim of feeding the local towns but also of maintaining the forest itself so that it can provide for generations to come. Resources are allowed to recover before they are harvested again and various different fruits, nuts, honey, vegetables and grains are collected from small plots that form part of the woodland fabric. The herds are moved around regularly while harmfull plants and animals are carefully removed.
+Walking these woods it may not at first become apparent that this green landscape is in fact a product of agriculture and of an immense and sustained effort. This effort has not only the aim of feeding the local towns but also of maintaining the forest itself so that it can provide for generations to come. Resources are allowed to recover before they are harvested again and various different fruits, nuts, honey, vegetables and grains are collected from small plots that form part of the woodland fabric. The herds are moved around regularly while harmful plants and animals are carefully removed.
 
 Forest pastoralism is available here because this is a forest region.
 

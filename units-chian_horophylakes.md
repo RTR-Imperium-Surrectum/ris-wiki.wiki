@@ -76,7 +76,7 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 |---|---|
 | Hit points | 1 |
 | Modifier against mounts | horse +3 · chariot +3 · camel +3 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
+| Ground: scrub / sand / forest / snow | 3 / 1 / 6 / 1 |
 | Charge distance | 30 |
 | Formations | Square |
 

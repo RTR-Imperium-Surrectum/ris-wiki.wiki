@@ -78,7 +78,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_asian_light_spearmen_info.png" alt="" width="34"> | 1,236 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All units**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_athamanian_peltasts_info.png" alt="" width="34"> | 1,236 | Stats, cards, who can recruit each one and what they need to build first |
 | [**Buildings**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__blacksmith.png" alt="" width="26"> | 81 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team

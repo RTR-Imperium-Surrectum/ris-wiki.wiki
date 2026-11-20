@@ -4,7 +4,7 @@
 
 3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Qanat Well (Crops) → Qanat Network (Crops) → Subterranean Aquaducts (Crops)**
+**Qanat Well (Crops) → Qanat Network (Crops) → Subterranean Aqueducts (Crops)**
 
 
 
@@ -13,8 +13,8 @@
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_well.png" alt="" width="56"> | Qanat Well (Crops) | 1,800 | 5 | town | Qanat Network (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aquaducts (Crops) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aquaducts (Crops) | 5,400 | 9 | city | — |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__qanat_network.png" alt="" width="56"> | Qanat Network (Crops) | 3,200 | 7 | large town | Subterranean Aqueducts (Crops) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__expanded_qanats.png" alt="" width="56"> | Subterranean Aqueducts (Crops) | 5,400 | 9 | city | — |
 
 Costs in denarii, build time in turns.
 
@@ -99,7 +99,7 @@ Tier 2: mountains
 | Cost | 3,200 denarii |
 | Build time | 7 turns |
 | Minimum settlement | large town |
-| Upgrades to | Subterranean Aquaducts (Crops) |
+| Upgrades to | Subterranean Aqueducts (Crops) |
 
 **Requirements:** all of these must hold before this level can be built.
 
@@ -123,9 +123,9 @@ Tier 2: mountains
 
 </details>
 
-## Subterranean Aquaducts (Crops)
+## Subterranean Aqueducts (Crops)
 
-![Subterranean Aquaducts (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__expanded_qanats.png)
+![Subterranean Aqueducts (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__expanded_qanats.png)
 
 **The pinnacle of qanat engineering, creating large, fertile oases.**
 

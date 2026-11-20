@@ -11,7 +11,7 @@ A single-level building: there is nothing to upgrade it into.
 
 **This building allows constructing one level above the max natural port level.**
 
-Sometimes nature does not provide what we need, and in such cases the ingenuity of man must make up the difference. Safe harbours near places of production are essential for our commerce, as secure naval bases are to our projection of power. So, for coastlines that lack good, or any, natural harbours we need to help nature by constructing artifical moles and breakwaters jutting out to carve out a safe refuge from the hostile sea. Of course this will be costly, but the trade profits should hopefully make it worthwhile.
+Sometimes nature does not provide what we need, and in such cases the ingenuity of man must make up the difference. Safe harbours near places of production are essential for our commerce, as secure naval bases are to our projection of power. So, for coastlines that lack good, or any, natural harbours we need to help nature by constructing artificial moles and breakwaters jutting out to carve out a safe refuge from the hostile sea. Of course this will be costly, but the trade profits should hopefully make it worthwhile.
 
 Strategy
 

@@ -27,7 +27,7 @@ The settlement of the region of **[Portikania](/RTR-Imperium-Surrectum/ris-wiki/
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__roads.png" alt="" width="64"> | [Roads](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) | [**Roads**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_roads) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__basin_irrigation.png" alt="" width="64"> | [Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) | [**Basin Irrigation (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/carthaginian__market.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Market**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekeepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

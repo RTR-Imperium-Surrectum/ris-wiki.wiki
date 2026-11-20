@@ -50,7 +50,7 @@ What this region counts as for recruitment, homelands and building.
 
 ## Units raised here
 
-Whoever holds Lykaonia can raise these 7 units here. A faction with one of them on its own roster raises it that way instead.
+Whoever holds Lykaonia can raise these 5 units here. A faction with one of them on its own roster raises it that way instead.
 
 **[Phrygian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian)** (4 units)
 
@@ -65,15 +65,13 @@ Whoever holds Lykaonia can raise these 7 units here. A faction with one of them 
 
 </div>
 
-**[Lykaonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lykaonian)** (3 units)
+**[Lykaonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lykaonian)** (1 unit)
 
 <div class="rtab nodeal">
 
 | | Unit | Requires |
 |---|---|---|
 |  | [Lykaonian Peltasts](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_peltasts) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-|  | [Lykaonian Swordsmen](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_swordsmen) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-|  | [Lykaonian Warriors](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_warriors) | [Garrison Building](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
 
 </div>
 

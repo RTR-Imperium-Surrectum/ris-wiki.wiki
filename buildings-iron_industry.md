@@ -13,9 +13,9 @@ A single-level building: there is nothing to upgrade it into.
 
 At the foundry, molten iron flows like fine wine at a victory feast, only it's less drinkable and more deadly.
 
-Here, everything gets the iron treatment: from weapons that will cleave through shields to plows that will turn your fields into lunch.
+Here, everything gets the iron treatment: from weapons that will cleave through shields to ploughs that will turn your fields into lunch.
 
-This place is where iron gets beaten into submission, shaped into anything from armor to the occasional badly made frying pan. If it’s made of iron, it came from here.
+This place is where iron gets beaten into submission, shaped into anything from armour to the occasional badly made frying pan. If it’s made of iron, it came from here.
 
 | | |
 |---|---|

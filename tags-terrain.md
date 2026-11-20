@@ -28,7 +28,7 @@ pastoralism chains, qanats, marsh reclamation), and several of them carry a stan
 
 On **87** regions.
 
-- **Lets you build:** 4 building levels: [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism)
+- **Lets you build:** 4 building levels: [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism)
 - **Blocks:** 9 building levels: [Large Colony](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony), [Canal Network (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Land Clearance (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Contour Furrows (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Runoff Water Collection (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming)
 - **Numeric effects where it is present:** public order (law) -4 (Region Information Scroll); military construction time -20% (Region Information Scroll); religious construction time -20% (Region Information Scroll); defensive construction time -20% (Region Information Scroll); other construction time -20% (Region Information Scroll)
 
@@ -92,7 +92,7 @@ On **116** regions.
 
 On **176** regions.
 
-- **Lets you build:** 5 building levels: [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
+- **Lets you build:** 5 building levels: [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
 - **Blocks:** 3 building levels: [Irrigation Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming)
 - **Numeric effects where it is present:** public order (law) -1 (Region Information Scroll); public order (law) +5 (Waystations and Garrisons); public order (law) +7 (Permanent Military Garrisons)
 - **Numeric effects it withholds** (granted only where it is absent): public order (law) +4 (Waystations and Garrisons); public order (law) +6 (Permanent Military Garrisons)
@@ -127,7 +127,7 @@ On **47** regions.
 
 On **186** regions.
 
-- **Lets you build:** 5 building levels: [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
+- **Lets you build:** 5 building levels: [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
 - **Blocks:** 1 building level: [Irrigated Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming)
 - **Numeric effects where it is present:** public order (law) -1 (Region Information Scroll); public order (law) +5 (Waystations and Garrisons); public order (law) +7 (Permanent Military Garrisons)
 - **Numeric effects it withholds** (granted only where it is absent): public order (law) +4 (Waystations and Garrisons); public order (law) +6 (Permanent Military Garrisons)
@@ -163,7 +163,7 @@ On **122** regions.
 
 On **91** regions.
 
-- **Lets you build:** 5 building levels: [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
+- **Lets you build:** 5 building levels: [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-highland_pastoralism)
 - **Blocks:** 1 building level: [Irrigated Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming)
 
 <details>
@@ -210,7 +210,7 @@ On **66** regions.
 
 On **62** regions.
 
-- **Lets you build:** 4 building levels: [Subterranean Aquaducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism)
+- **Lets you build:** 4 building levels: [Subterranean Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-nomadic_pastoralism)
 - **Blocks:** 6 building levels: [Canal Network (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-irrigated_farming), [Runoff Water Collection (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Crop Rotation (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming), [Great Estates (Crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming)
 - **Numeric effects where it is present:** public order (law) -2 (Region Information Scroll)
 

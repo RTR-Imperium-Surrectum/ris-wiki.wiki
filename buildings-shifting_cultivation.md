@@ -178,7 +178,7 @@ Limited to: Tier 5: forest
 
 ![Lowland Deforestation (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__deforestation_efforts.png)
 
-**Organized, large-scale clearing of forests to create permanent farmland in the lowlying areas.**
+**Organized, large-scale clearing of forests to create permanent farmland in the low-lying areas.**
 
 As the population has grown, the extensive forests have outlived their usefulness. The separate clearings have been connected so all fertile lowland is now cleared and dedicated to growing food the civilized way. While barbarians may lament the loss of the deep forest they could hide in, the townsfolk and settled farmers rejoice in efforts that will secure their livelihoods for generations.
 

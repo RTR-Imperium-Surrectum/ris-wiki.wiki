@@ -23,7 +23,7 @@ The settlement of the region of **[Igyllionia](/RTR-Imperium-Surrectum/ris-wiki/
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__governors_house.png" alt="" width="64"> | [Government (governor)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) | [**Governor's House**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-core_building) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/libyan__region_base.png" alt="" width="64"> | [Region Information](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__trader.png" alt="" width="64"> | [Traders](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) | [**Local Barter**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-market) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekeepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

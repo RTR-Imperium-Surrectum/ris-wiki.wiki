@@ -69,7 +69,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 _The game ships no picture of its own for this level and shows another building's picture instead._
 
-**Seasonally rotating between grazing areas taking adavantage of natural resources along the way**
+**Seasonally rotating between grazing areas taking advantage of natural resources along the way**
 
 The shepherds living in these vast wetlands have come to understand a great deal of its seasonal patterns. They see that it is best to not overgraze areas and to regularly move their flocks to other areas, with feeding on diverse foliage also producing healthier animals. Understanding the patterns of past flood events helps these people from going where they shouldn't and grazing their animals on risky wetland pastures, reducing losses to the herds.
 

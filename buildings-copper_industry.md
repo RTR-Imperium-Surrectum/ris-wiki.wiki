@@ -13,7 +13,7 @@ A single-level building: there is nothing to upgrade it into.
 
 The copper market is where wealth flows as freely as the molten metal itself.
 
-Traders swap ingots, crafted goods, and, let’s be honest, a fair amount of gossip. Copper may not be the flashiest metal, but it’s the one that keeps everything ticking: from armor for your soldiers to the cups in your kitchen.
+Traders swap ingots, crafted goods, and, let’s be honest, a fair amount of gossip. Copper may not be the flashiest metal, but it’s the one that keeps everything ticking: from armour for your soldiers to the cups in your kitchen.
 
 It’s a bustling hub of industry, commerce, and endless haggling for that extra shiny trinket.
 

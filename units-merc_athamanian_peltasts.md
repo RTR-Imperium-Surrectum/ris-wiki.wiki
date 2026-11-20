@@ -67,7 +67,7 @@ While it is unclear in what style the Athamanian infantry fought, the military t
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
+| Ground: scrub / sand / forest / snow | 3 / 0 / 8 / 0 |
 | Charge distance | 30 |
 | Formations | Square |
 

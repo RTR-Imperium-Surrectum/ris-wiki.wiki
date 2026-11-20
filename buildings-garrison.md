@@ -92,7 +92,7 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 
 - +4 public order (law), only when the region's terrain is not [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 - +5 public order (law), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
-- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defences: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -114,7 +114,7 @@ A well-fortified camp is a legion’s second home and a rebel’s worst nightmar
 
 With Rome’s relentless expansion, temporary marching camps have given way to grander, more permanent fortifications. These Castra (military camp or fort) serve as the backbone of provincial security, imposing the rule of law upon conquered lands with all the subtlety of a catapult to the face. More than mere barracks, they are miniature cities, complete with granaries, forges, and temples to keep both Mars and Jupiter suitably appeased. Housing a full complement of legionaries, cavalry detachments, and engineers, these garrisons project the might of Rome across the land. Here, legionaries train ceaselessly within the walls, their disciplined drills a constant reminder to the locals that Rome is here to stay. Cavalry patrols ensure that neither brigands nor rebellious thoughts grow too bold, while engineers strengthen roads and fortifications, turning the province into an unbreakable cog in the great Roman machine. While the conquered might dream of throwing off their shackles, they had best dream softly, for the sentries hear everything, and Rome does not take kindly to insubordination.
 
-More than simple defenses, these camps impose order upon the local populace. Watchful sentries patrol roads and countryside, ever vigilant for signs of rebellion or unrest. To the conquered, these fortresses are an unwelcome sign of subjugation, but to Rome, they are the foundation of stability and prosperity.
+More than simple defences, these camps impose order upon the local populace. Watchful sentries patrol roads and countryside, ever vigilant for signs of rebellion or unrest. To the conquered, these fortresses are an unwelcome sign of subjugation, but to Rome, they are the foundation of stability and prosperity.
 
 | | |
 |---|---|
@@ -138,7 +138,7 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 
 - +6 public order (law), only when the region's terrain is not [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 - +7 public order (law), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
-- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defences: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 

@@ -26,7 +26,7 @@ Costs in denarii, build time in turns.
 
 This sturdy herd of camels provides a lifeline to those navigating the arid lands, their ability to carry goods and endure sandy treks unmatched.
 
-The herd is a priceless resource to traders and travelers alike, while also providing milk for those who prefer their drinks… chewy.
+The herd is a priceless resource to traders and travellers alike, while also providing milk for those who prefer their drinks… chewy.
 
 | | |
 |---|---|
@@ -51,7 +51,7 @@ The herd is a priceless resource to traders and travelers alike, while also prov
 
 **Raising camels, the desert’s true champions and milk givers.**
 
-This large camel herd raises and breeds camels, essential for those traveling the unforgiving desert.
+This large camel herd raises and breeds camels, essential for those travelling the unforgiving desert.
 
 These resilient creatures offer transport, milk, and wool, ensuring the region’s trade routes stay well-stocked and secure.
 
@@ -88,7 +88,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 **Raising camels, the desert’s true champions and milk givers.**
 
-This large camel herd raises and breeds camels, essential for those traveling the unforgiving desert.
+This large camel herd raises and breeds camels, essential for those travelling the unforgiving desert.
 
 These resilient creatures offer transport, milk, and wool, ensuring the region’s trade routes stay well-stocked and secure.
 

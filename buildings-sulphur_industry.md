@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Sulphur Mine (Industry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__sulphur_1.png)
 
-**Smells horrible, but very usefull.**
+**Smells horrible, but very useful.**
 
 Sulphur, the smelly rock of the gods. It stinks, it burns, and it can be a little too “mystical” for comfort.
 
@@ -65,7 +65,7 @@ _The game ships no picture of its own for this level and shows the Local Market 
 
 **Sulphur: Deep Sulphur mine, hell itself for slaves.**
 
-Sulphur: the stinky savior of health and crops. It’s great for keeping pests away, purifying your skin, and ensuring your fields don’t turn into a sad pile of wilted plants.
+Sulphur: the stinky saviour of health and crops. It’s great for keeping pests away, purifying your skin, and ensuring your fields don’t turn into a sad pile of wilted plants.
 
 Scrapping the volcanic vents has long since exhausted all the surface deposits and the miners now have to go down into the hot underworld itself to get to the magical rock.”
 
@@ -106,7 +106,7 @@ _The game ships no picture of its own for this level and shows the Forum picture
 
 **A site that supplies the empire with Sulphur for its crops.**
 
-This region is the sulphur supplier of the empire, making sure everyone who can afford it can benefit from its magic. On the great estates and on the farms of the more learned farmers the use of fumigants to protoct the crops from pests is rapidly catching on and experiments are being run on using sulphur to enrich the soil itself.
+This region is the sulphur supplier of the empire, making sure everyone who can afford it can benefit from its magic. On the great estates and on the farms of the more learned farmers the use of fumigants to protect the crops from pests is rapidly catching on and experiments are being run on using sulphur to enrich the soil itself.
 
 Meanwhile the miners here, many of them children and the enslaved, breathe poisonous fumes and dig into active volcanoes to make this all possible. Still, the land prospers, and that’s what matters, right?
 

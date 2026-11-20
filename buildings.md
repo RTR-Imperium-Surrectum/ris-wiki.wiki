@@ -51,7 +51,7 @@ Besides increased defences in sieges, walls provide a bit of law and are require
 
 | | Chain | Levels | Excl. | What it is |
 |---|---|---:|---:|---|
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="48"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | 5 |  | Improves your settlements defenses, so the citizens stay safe and keep paying their taxes |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__wooden_pallisade.png" alt="" width="48"> | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | 5 |  | Improves your settlements defences, so the citizens stay safe and keep paying their taxes |
 
 </div>
 
@@ -210,7 +210,7 @@ What each export gives: [Economy](/RTR-Imperium-Surrectum/ris-wiki/wiki/economy)
 |---|---|---:|---:|---|
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__tin_supply.png" alt="" width="48"> | [Tin Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-tin_industry) | 1 |  | Dug from rocky hills and used to make bronze when alloyed with copper |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__copper_supply.png" alt="" width="48"> | [Copper Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-copper_industry) | 1 |  | Copper is extracted from the earth and smelted for tools, weapons, and bronze-making |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__lead_supply.png" alt="" width="48"> | [Lead Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-lead_industry) | 1 |  | Lead is mined in heavy veins and used for pipes, weights, and casting molds |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__lead_supply.png" alt="" width="48"> | [Lead Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-lead_industry) | 1 |  | Lead is mined in heavy veins and used for pipes, weights, and casting moulds |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__iron_supply.png" alt="" width="48"> | [Iron Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-iron_industry) | 1 |  | Extracts iron ores to forge the tools of conquest |
 
 </div>

@@ -26,7 +26,7 @@ _The game ships no picture of its own for this level and shows the Local Barter 
 
 **A site for gathering pitch.**
 
-At this remote site workers gather the mysterious and usefull substances that can make any surface waterproof, especially handy for ships, which you generally want to be watertight. In Mesopotamia and at the dead sea liquid naptha and bitumen naturally bubble up from depths unknown. While in the forests of the mediterranean and the north resinous woods like pine are gathered and burned in clay pits to produce tar. No matter the source the work is dirty, smelly and difficult.
+At this remote site workers gather the mysterious and useful substances that can make any surface waterproof, especially handy for ships, which you generally want to be watertight. In Mesopotamia and at the Dead Sea liquid naphtha and bitumen naturally bubble up from depths unknown. While in the forests of the Mediterranean and the north resinous woods like pine are gathered and burned in clay pits to produce tar. No matter the source the work is dirty, smelly and difficult.
 
 | | |
 |---|---|
@@ -53,7 +53,7 @@ _The game ships no picture of its own for this level and shows the Local Market 
 
 **Pitch processing kilns further refine the gathered pitch.**
 
-The pitch that is gathered here was previously directly brought to town, but now that we have build up the kilns necessary to further refine the pitch we can create a more valuable product.
+The pitch that is gathered here was previously directly brought to town, but now that we have built up the kilns necessary to further refine the pitch we can create a more valuable product.
 
 | | |
 |---|---|

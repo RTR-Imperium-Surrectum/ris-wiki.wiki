@@ -1,6 +1,6 @@
 # RIS 0.6.7
 
-[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.6.6](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.6)
+[← changelog](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog) · older: [0.6.6](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.6) · newer: [0.7.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.7.0)
 
 ## What's changed (v. 0.6.7)
 

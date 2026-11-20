@@ -74,7 +74,7 @@ This quarry has grown in size, expanding into a thriving quarry, with more worke
 
 Sculptors and architects flock to the site, eager to get their hands on the region’s finest stone. Marble blocks are cut and shaped to meet the lofty demands of those who believe beauty can be built.
 
-This quarry may look rugged, but it produces a beauty rivaled only by the gods.
+This quarry may look rugged, but it produces a beauty rivalled only by the gods.
 
 | | |
 |---|---|
@@ -116,7 +116,7 @@ Why settle for mere bricks when you can build with the finest marble in the worl
 
 This region has become a famed exporter of fine quality marble, the stone that makes an empire glorious!"
 
-Marble cut here is destined for statues that stand tall, palaces that gleam, and temples that withstand the ages. Rich and poor alike gaze upon these monuments in awe. From towering obelisks to statues honoring long-forgotten heroes, the blocks quarried here build legacies that will echo through the halls of time. Each marble slab shipped from this quarry carries with it the weight of history and the promise of greatness. Traders and craftsmen come from far and wide to purchase these pristine stones, eager to craft statues and palaces worthy of legend.
+Marble cut here is destined for statues that stand tall, palaces that gleam, and temples that withstand the ages. Rich and poor alike gaze upon these monuments in awe. From towering obelisks to statues honouring long-forgotten heroes, the blocks quarried here build legacies that will echo through the halls of time. Each marble slab shipped from this quarry carries with it the weight of history and the promise of greatness. Traders and craftsmen come from far and wide to purchase these pristine stones, eager to craft statues and palaces worthy of legend.
 
 Marble from here brings not only beauty to distant cities but wealth to the region, as even the humblest townsfolk find their coffers heavy with coin.
 

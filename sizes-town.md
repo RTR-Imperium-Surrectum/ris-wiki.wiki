@@ -32,7 +32,7 @@ These numbers are the same for every culture.
 | | Level | Chain |
 |:-:|---|---|
 |  | [**Abandon Settlement**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-abandon) | [abandon](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-abandon) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [**Beekepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [**Beekeepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__camels_1.png" alt="" width="64"> | [**Camel Herd (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) | [Camel Herd](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-camels_trade) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__cisterns.png" alt="" width="64"> | [**Cisterns (Sanitation)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) | [Sanitation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-health) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/e_hellenistic__farms_1.png" alt="" width="64"> | [**Date Palm Plantation (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) | [Dates Cultivation](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-dates_cultivation) |
@@ -81,12 +81,12 @@ These numbers are the same for every culture.
 
 </details>
 
-### Units first raisable here (807)
+### Units first raisable here (805)
 
-**807** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **807** units are raisable at this size.
+**805** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **805** units are raisable at this size.
 
 <details>
-<summary>The 807 units</summary>
+<summary>The 805 units</summary>
 
 | Unit | Raised at |
 |---|---|
@@ -510,8 +510,6 @@ These numbers are the same for every culture.
 | [**Legio IIII 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_iiii_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio IIII Macedonica**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_iiii_macedonica_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio IIII Macedonica 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_iiii_macedonica_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
-| [**Legio IX**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viiii_hispaniensis_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
-| [**Legio IX 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viiii_hispaniensis_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio V**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio V 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio V Alaudae**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_v_alaudae_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
@@ -523,6 +521,8 @@ These numbers are the same for every culture.
 | [**Legio VII Paterna Macedonica 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_vii_paterna_macedonica_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio VIII Gallica**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viii_gallica_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio VIII Gallica 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viii_gallica_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
+| [**Legio VIIII**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viiii_hispaniensis_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
+| [**Legio VIIII 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_viiii_hispaniensis_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio X Equestris**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_x_equestris_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio X Equestris 1st Cohort**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_x_equestris_early_first) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
 | [**Legio X Fretensis**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-legio_x_fretensis_early) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |
@@ -561,8 +561,6 @@ These numbers are the same for every culture.
 | [**Lydian Akontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lydian_akontistai) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Lydian Hippakontistai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lydian_hippakontistai) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Lykaonian Peltasts**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_peltasts) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
-| [**Lykaonian Swordsmen**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_swordsmen) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
-| [**Lykaonian Warriors**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lykaonian_warriors) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Lyttian Agelai**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lyttian_erastai) | [**Indirect Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb), [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Lyttian Archers**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lyttian_archers) | [**Region Information Scroll**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region), [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd), [**Training Grounds**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex), [**Local Garrisons**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-garrison) |
 | [**Lyttian General's Bodyguard**](/RTR-Imperium-Surrectum/ris-wiki/wiki/units-lyttian_general) | [**Direct Rule**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentc), [**Homeland**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentd) |

@@ -81,7 +81,7 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 
 ![Olive Oil Mill (Rural)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__olive_3.png)
 
-**Olive oil production has become an industry of epic proportions, fueling trade and tales alike.**
+**Olive oil production has become an industry of epic proportions, fuelling trade and tales alike.**
 
 Production here has grown to such a scale that even the gods are rumoured to envy our success.
 

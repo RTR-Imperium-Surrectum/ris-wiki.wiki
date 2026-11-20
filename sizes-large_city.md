@@ -81,7 +81,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (1)
 
-**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **810** units are raisable at this size.
+**1** unit cannot be raised in a smaller settlement: the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **808** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|

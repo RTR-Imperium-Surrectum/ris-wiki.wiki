@@ -138,7 +138,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 ![Breeding Farms (Husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__livestock_drive.png)
 
-**Decicated breeding farms for producing high-quality livestock**
+**Dedicated breeding farms for producing high-quality livestock**
 
 As most animal products are luxuries the best way for this region to increase its exports is to gain a reputation for the highest quality meats, cheeses, wool and riding horses. This requires dedicated breeding farms where the breeding stock with the most desirable traits is preserved from the annual slaughter and where new, ever better, generations of animals are sired.
 
@@ -198,7 +198,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Annual drive of cattle and other livestock to the cities for consumption**
 
-As this region has come to produce great quantities of meat, an offical route has developed to bring the livestock to the slaughterhouses near the great cities so that the rich can have their meat fresh. Anually great herds of cattle, pigs and even poultry such as geese, are marched down this road like a great hooved and feathered army. An army sent not to conquer but to grace the tables of our urban elites.
+As this region has come to produce great quantities of meat, an official route has developed to bring the livestock to the slaughterhouses near the great cities so that the rich can have their meat fresh. Annually great herds of cattle, pigs and even poultry such as geese, are marched down this road like a great hooved and feathered army. An army sent not to conquer but to grace the tables of our urban elites.
 
 Livestock farms are available here because it is a grassland, small island/rocky coast, river valley or floodplain region. Note that nomadic factions prefer nomadic pastoralism in grassland region instead.
 
@@ -258,7 +258,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Elite ranches that produce luxury animal goods for significant profit.**
 
-Where once the Saltus was a word to describe the rough land of herdsmen it has now come to mean the greatest ranches of our most refined nobles. Our noblity no longer just feed from the trough, they have monopolized it as their great livestock estates now dot the once wild countryside. Pigs are raised in great numbers and are brought either live or cured into the cities. Cattle are in ever greater demand as well and this region has risen to meet it. Other estates breed cavalry horses for our armies and some estates even specialize in farming wild game such as boar, deer, rabbits and fowl for the most gourmet banquets.
+Where once the Saltus was a word to describe the rough land of herdsmen it has now come to mean the greatest ranches of our most refined nobles. Our nobility no longer just feed from the trough, they have monopolized it as their great livestock estates now dot the once wild countryside. Pigs are raised in great numbers and are brought either live or cured into the cities. Cattle are in ever greater demand as well and this region has risen to meet it. Other estates breed cavalry horses for our armies and some estates even specialize in farming wild game such as boar, deer, rabbits and fowl for the most gourmet banquets.
 
 Livestock farms are available here because it is a grassland, small island/rocky coast, river valley or floodplain region. Note that nomadic factions prefer nomadic pastoralism in grassland region instead.
 

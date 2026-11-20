@@ -24,9 +24,9 @@ Costs in denarii, build time in turns.
 
 **Where people come cheaper than a good pair of sandals and twice as useful.**
 
-As the regional economy develops the demand for slave labour increases as well. While before the occcasional traders might have stopped by with their chattel incidentely, this region is so well suited to the flesh trade that a dedicated slave trader has opened a business here.
+As the regional economy develops the demand for slave labour increases as well. While before the occasional traders might have stopped by with their chattel incidentally, this region is so well suited to the flesh trade that a dedicated slave trader has opened a business here.
 
-This trader mostly catters to the farms, mines and quarries in the wider area but also offers house servants and occasionally the skilled artisan.
+This trader mostly caters to the farms, mines and quarries in the wider area but also offers house servants and occasionally the skilled artisan.
 
 | | |
 |---|---|

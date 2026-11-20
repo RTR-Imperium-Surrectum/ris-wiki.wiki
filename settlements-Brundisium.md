@@ -30,7 +30,7 @@ The settlement of the region of **[Calabria](/RTR-Imperium-Surrectum/ris-wiki/wi
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__contour_furrows.png" alt="" width="64"> | [Rainfed Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming) | [**Contour Furrows (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-rainfed_farming) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__shrine.png" alt="" width="64"> | [Temples](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) | [**Shrine**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_1.png" alt="" width="64"> | [Textile Production](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) | [**Weavery (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) |
-| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
+| <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__honey_1.png" alt="" width="64"> | [Beekeepers](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) | [**Beekeepers (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-honey_industry) |
 
 ## What can be recruited here
 

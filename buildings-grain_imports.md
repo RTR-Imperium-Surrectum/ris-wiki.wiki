@@ -23,7 +23,7 @@ Costs in denarii, build time in turns.
 
 ![Grain Imports (Grain trade)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__grain.png)
 
-**Grain imports boost population growth, though the extra mouths don’t do trade any favors.**
+**Grain imports boost population growth, though the extra mouths don’t do trade any favours.**
 
 To fill their bellies, we must first empty our coffers.
 
@@ -105,7 +105,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 
 Nothing says great nation like importing food from a thousand miles away!
 
-This city’s appetite has gotten even greater, and only a vast network of foreign farms can keep it from the specter of hunger. Now, entire fleets are dedicated to importing grain, an impressive logistical might that would make even a Greek philosopher scratch his head in admiration. From Alexandria’s wheat fields to the shores of Sicily, the bounty flows, nourishing every citizen, artisan, and soldier.
+This city’s appetite has gotten even greater, and only a vast network of foreign farms can keep it from the spectre of hunger. Now, entire fleets are dedicated to importing grain, an impressive logistical might that would make even a Greek philosopher scratch his head in admiration. From Alexandria’s wheat fields to the shores of Sicily, the bounty flows, nourishing every citizen, artisan, and soldier.
 
 It’s almost enough to make one forget the astronomical costs. The coffers may be emptied and trade profits exhausted, but for a city this big, what’s a little expense if it means keeping the peace? Let the merchants smirk, for as long as the ever-hungry masses are fed, our people endures.
 
@@ -138,7 +138,7 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 
 **Grain imports increase growth and happiness at the cost of considerable lost income.**
 
-As Rome grows the great numbers of the urban poor threaten to become a tool that in the wrong hands could overthrow the republic. Better therefore to keep them happy, and for a poor man nothing produces tranquility as much as a sure and cheap supply of bread. For this reason we, the noble conscript fathers, have instituted the Frumentatio, the grain dole. Grain is shipped in from Sardinia, Sicily, Africa and most of all Egypt to be distributed to all citizens at an extremely low price. The cost is great but better to pay for stability in bread than in blood.
+As Rome grows the great numbers of the urban poor threaten to become a tool that in the wrong hands could overthrow the republic. Better therefore to keep them happy, and for a poor man nothing produces tranquillity as much as a sure and cheap supply of bread. For this reason we, the noble conscript fathers, have instituted the Frumentatio, the grain dole. Grain is shipped in from Sardinia, Sicily, Africa and most of all Egypt to be distributed to all citizens at an extremely low price. The cost is great but better to pay for stability in bread than in blood.
 
 | | |
 |---|---|

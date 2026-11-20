@@ -59,7 +59,7 @@ Bigger is always better when it comes to storing grain, unless you like hungry m
 
 These larger silos can store a substantial amount of grain, enough to feed a small army or an entire city through a harsh winter. If the gods are kind and the harvest is good, your people will be well-fed. If not, well... the silos will empty fast. Better pray to Ceres.
 
-As the urbs grows, more people flock to it. They bring their families, their dependents, their slaves: more mouths to feed and no food to keep them. The mob develops, becomes stronger as the proletarii increase. More grain is required. The merchants provide it, at their price, and as is their wont.
+As the urbs grows, more people flock to it. They bring their families, their dependants, their slaves: more mouths to feed and no food to keep them. The mob develops, becomes stronger as the proletarii increase. More grain is required. The merchants provide it, at their price, and as is their wont.
 
 Then, sudden as a summer storm, the rumour breaks upon the city: there shall be a smaller harvest, a tiny one, or none at all. The panic spreads, the anger rises. Hunger weakens the bonds of moral behaviour. Discontent leads to violence and a subtle malevolence is directed at the best men: who are they to lead, they who do not truly know the primal fear of starvation.
 

@@ -56,7 +56,7 @@ This is where hides lose their former life and gain new purpose.
 
 **Armour so flexible, you might forget you’re at war.**
 
-In the Leatherworkers shop the leather produced by the tannery gets made into usefull goods, like clothing, boots, and the sturdy straps that tie everything in ancient life together.
+In the Leatherworkers shop the leather produced by the tannery gets made into useful goods, like clothing, boots, and the sturdy straps that tie everything in ancient life together.
 
 Here, artisans balance strength and flexibility, fashioning armour that can withstand a blow but still allow a warrior to dash, dodge, or (ideally) parade in victory.
 

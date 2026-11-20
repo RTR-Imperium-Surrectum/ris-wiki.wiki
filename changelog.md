@@ -8,6 +8,7 @@ The mod team's release notes for every version of RIS, newest first.
 
 | Version | Entries |
 |---|---:|
+| [0.7.0](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.7.0) | 16 |
 | [0.6.7](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.7) | 12 |
 | [0.6.6](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.6) | 7 |
 | [0.6.5](/RTR-Imperium-Surrectum/ris-wiki/wiki/changelog-0.6.5) | 1 |

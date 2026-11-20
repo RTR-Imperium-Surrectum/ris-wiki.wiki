@@ -93,7 +93,7 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 
 They say wealth smells sweet, but this is absurd.
 
-The incense trade has exploded in this region, with a vast network of traders and suppliers now funneling the finest fragrances from distant lands into every corner of the city. Nobles and priests alike clamor for the best, while traders revel in the wealth that flows as steadily as the incense smoke.
+The incense trade has exploded in this region, with a vast network of traders and suppliers now funnelling the finest fragrances from distant lands into every corner of the city. Nobles and priests alike clamour for the best, while traders revel in the wealth that flows as steadily as the incense smoke.
 
 The sheer scale of this operation may turn heads, just try not to sneeze.
 

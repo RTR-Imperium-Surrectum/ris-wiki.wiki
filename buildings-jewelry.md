@@ -29,7 +29,7 @@ _The game ships no picture of its own for this level and shows the Local Barter 
 
 Deep in the earth, nature has hidden treasures that make emperors giddy and merchants rub their hands together in greedy anticipation. Even more so when they are turned into the fashion of status.
 
-Whether precious metals or fiery ruby or mysterious emerald, they all promise untold wealth, power, and maybe even some magical protection (or at least a good excuse to flaunt them at dinner parties). These deposits are the starting point for the region's jewelry industry, where raw rocks are pulled from the earth and then handed over to artisans with a keen eye for turning them into glittering symbols of fortune and favor.
+Whether precious metals or fiery ruby or mysterious emerald, they all promise untold wealth, power, and maybe even some magical protection (or at least a good excuse to flaunt them at dinner parties). These deposits are the starting point for the region's jewellery industry, where raw rocks are pulled from the earth and then handed over to artisans with a keen eye for turning them into glittering symbols of fortune and favour.
 
 Jewellers provided the ancient world with one of the most potent methods of displaying wealth and status. The art of smithing precious metals was re-introduced to the western Mediterranean from the east, which also acted as the source for most of the raw ingredients.
 
@@ -76,7 +76,7 @@ Once plucked from the earth, these humble stones ans shiny metals are ready to b
 
 Enter the gem cutters, goldsmiths, artists, and precision fanatics who can turn a dull rock into a shiny bauble worthy of the gods. These workshops hum with the sound of chisels and files as each gem is sliced and polished to perfection.
 
-Whether it's a crown for the Basileus or a ring for his favorite champion, each gem is given the royal treatment, making the once ordinary stone as brilliant as its new owner’s ego. The jeweller will have even greater opportunities to create items of opulence if they can get their hands on exotic fine materials like ivory, amber, coloured glass or the gems of the distant east.
+Whether it's a crown for the Basileus or a ring for his favourite champion, each gem is given the royal treatment, making the once ordinary stone as brilliant as its new owner’s ego. The jeweller will have even greater opportunities to create items of opulence if they can get their hands on exotic fine materials like ivory, amber, coloured glass or the gems of the distant east.
 
 | | |
 |---|---|
@@ -116,9 +116,9 @@ _The game ships no picture of its own for this level and shows the Forum picture
 
 In the jeweller's hands, gold is more than a shiny metal or a coin to be traded about, it's the stuff of dreams (and sometimes nightmares if you don’t get your proportions right).
 
-Here, gold and silver are meticulously crafted into more than just jewellry; they are symbols of status, power, and probably a little bit of divine favor.
+Here, gold and silver are meticulously crafted into more than just jewellery; they are symbols of status, power, and probably a little bit of divine favour.
 
-Whether it's a ring that shows you're richer than your neighbor, or a brooch that says you're one of the wealthiest, this is where your nation’s elite comes to adorn themselves.
+Whether it's a ring that shows you're richer than your neighbour, or a brooch that says you're one of the wealthiest, this is where your nation’s elite comes to adorn themselves.
 
 The jeweller isn’t just making baubles; they’re making statements.
 
@@ -160,11 +160,11 @@ _The game ships no picture of its own for this level and shows the Large Forum p
 
 The sparkle of this land isn't just in the gems, gold and silver themselves, but in the hands of skilled artisans who turn these shiny rocks into the most sought-after treasures in the empire.
 
-Whether it’s a flashy necklace or a crown fit for a conqueror, jewellry from this region is traded far and wide, ensuring the land’s prominence in the marketplace of luxury.
+Whether it’s a flashy necklace or a crown fit for a conqueror, jewellery from this region is traded far and wide, ensuring the land’s prominence in the marketplace of luxury.
 
 These jewels might not make you immortal, but they will certainly make you look like you’re trying.
 
-This region now supplies your capital with the most elaborated pieces of jewellry, generating additional income for its trade.
+This region now supplies your capital with the most elaborated pieces of jewellery, generating additional income for its trade.
 
 | | |
 |---|---|

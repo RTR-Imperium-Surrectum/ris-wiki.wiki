@@ -58,7 +58,7 @@ River Ports played an important role in the economy of the ancient world. Most o
 
 **A Merchants' District is the commercial hub of many provinces. Anything imaginable is available to a man with gold in his purse. Artisans, carpenters, wheelmakers, and innkeepers all ply their trades here. Workshops employed both citizens and slaves. Artisans formed guilds and collectively improved their area.**
 
-The growth of fluvial trade led the Romans to improve their infrastructure. The inlands ports became very elaborated and were included in some oppida. Centred on a great jetty, the most important were place under the blessing of the divinities, who were later symbolized with big statues, like in Geneva. Moreover, this development also led to the establishment of a complete customs system all along the rivers.
+The growth of fluvial trade led the Romans to improve their infrastructure. The inland ports became very elaborate and were included in some oppida. Centred on a great jetty, the most important were placed under the blessing of the divinities, who were later symbolized with big statues, like in Geneva. Moreover, this development also led to the establishment of a complete customs system all along the rivers.
 
 | | |
 |---|---|

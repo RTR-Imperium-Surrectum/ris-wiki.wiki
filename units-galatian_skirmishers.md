@@ -60,7 +60,7 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 |---|---|
 | Hit points | 1 |
 | Modifier against mounts | horse +3 · chariot +3 · camel +3 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 6 / 0 |
+| Ground: scrub / sand / forest / snow | 3 / 1 / 6 / 1 |
 | Charge distance | 30 |
 | Formations | Square |
 
@@ -83,9 +83,9 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 ## Who can recruit it
 
-A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
+A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) · [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis)
+[Galatians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-galatians) · [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-non-playable) · [Scordisci](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-scordisci) · [Tylis](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-tylis)
 
 Any faction holding one of the provinces below can field it.
 

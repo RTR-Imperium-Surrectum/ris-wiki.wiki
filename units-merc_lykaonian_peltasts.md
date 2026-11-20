@@ -2,6 +2,8 @@
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lykaonian_peltasts_info.png" alt="Mercenary Lykaonian Peltasts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/merc_lykaonian_peltasts.png" alt="Mercenary Lykaonian Peltasts unit card" width="164" height="224" align="right">
+
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
@@ -59,7 +61,7 @@ All who live fear them.
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Ground: scrub / sand / forest / snow | 3 / 1 / 8 / 1 |
 | Charge distance | 30 |
 | Formations | Square |
 

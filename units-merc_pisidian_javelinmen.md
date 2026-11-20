@@ -73,7 +73,7 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
+| Ground: scrub / sand / forest / snow | 3 / 1 / 8 / 1 |
 | Charge distance | 30 |
 | Formations | Square |
 

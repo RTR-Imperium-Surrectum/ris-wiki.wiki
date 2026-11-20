@@ -95,7 +95,7 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__ludus_magnus.png" alt="" width="64"> | [**State Mint (Civic)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-centralized_mint) | [Centralized Mint](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-centralized_mint) |
 |  | [**Stone Exports (Industry)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) | [Stone Quarry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-stone_quarry) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__stone_wall.png" alt="" width="64"> | [**Stone Wall**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) | [Walls](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-defenses) |
-|  | [**Subterranean Aquaducts (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) | [Qanat Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) |
+|  | [**Subterranean Aqueducts (Crops)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) | [Qanat Irrigated Farming (crops)](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-qanat_farming) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/eastern__awesome_temple.png" alt="" width="64"> | [**Temple of Herakles-Melqart at Gades**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_unique) |
 | <img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/icons/roman__textiles_2.png" alt="" width="64"> | [**Textile Factory (Urban)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) | [Textile Production](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-textiles_production) |
 |  | [**Timber Exports (Rural)**](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) | [Lumber Industry](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-timber_industry) |
@@ -109,7 +109,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (2)
 
-**2** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **809** units are raisable at this size.
+**2** units cannot be raised in a smaller settlement: the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **807** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|

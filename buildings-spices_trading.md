@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Spice Stall (Urban)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__spices_1.png)
 
-**A modest spice trading operation, adding flavor to both food and economy.**
+**A modest spice trading operation, adding flavour to both food and economy.**
 
 Spice up your life, or at least your food.
 
@@ -57,11 +57,11 @@ While the supply may be modest, the impact on the local cuisine (and the trader�
 
 The more exotic the spice, the higher the price.
 
-This bustling centre of scents and flavors, where spices are traded like gold, has expanded its reach, importing spices from across the known world.
+This bustling centre of scents and flavours, where spices are traded like gold, has expanded its reach, importing spices from across the known world.
 
 From pepper to cinnamon, these goods bring an air of sophistication and wealth to the region.
 
-The traders are all too happy to benefit from the ever-growing hunger for rare flavors.
+The traders are all too happy to benefit from the ever-growing hunger for rare flavours.
 
 | | |
 |---|---|
@@ -89,9 +89,9 @@ The traders are all too happy to benefit from the ever-growing hunger for rare f
 
 Spices aren’t just for food, they’re for fortune.
 
-With spices now in high demand across the Mediterranean, this region has turned into a centre of spice exportation, sending the wealth of exotic lands to foreign ports, one spice jar at a time. It also supplies your capital with large quantities of spice, thu improving its trade income.
+With spices now in high demand across the Mediterranean, this region has turned into a centre of spice exportation, sending the wealth of exotic lands to foreign ports, one spice jar at a time. It also supplies your capital with large quantities of spice, thus improving its trade income.
 
-The merchants’ coffers grow heavier with each shipment sent abroad, and the region’s wealth is spiced with opportunity. The exotic flavors of the East are not just on the plates, they’re in the pockets.
+The merchants’ coffers grow heavier with each shipment sent abroad, and the region’s wealth is spiced with opportunity. The exotic flavours of the East are not just on the plates, they’re in the pockets.
 
 | | |
 |---|---|

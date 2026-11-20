@@ -115,7 +115,7 @@ These numbers are the same for every culture.
 
 ### Units first raisable here (0)
 
-_No unit first becomes raisable at this size. 807 units are raisable at this size, every one of them from lower down the ladder._
+_No unit first becomes raisable at this size. 805 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 

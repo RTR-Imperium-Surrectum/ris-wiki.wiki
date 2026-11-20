@@ -61,7 +61,7 @@ Gold or amber? One can be spent, the other flaunted. You choose.
 
 With expanded trade routes and connections deep into the amber-rich lands of the north, this trader is now handling larger quantities of the prized resin.
 
-Amber amulets, jewelry, and carvings find their way into the homes of the wealthy, and the traders themselves grow richer with each deal.
+Amber amulets, jewellery, and carvings find their way into the homes of the wealthy, and the traders themselves grow richer with each deal.
 
 The gods may weep, but the traders certainly won't.
 

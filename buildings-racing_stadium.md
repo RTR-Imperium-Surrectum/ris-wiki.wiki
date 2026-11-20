@@ -25,7 +25,7 @@ Costs in denarii, build time in turns.
 
 **Where the most fit show their skills.**
 
-This racing course is not much more than a leveled field with a length of several hundred meters, prepared for occasional chariot races. Often such courses are laid out at the ground of narrow valleys, so that the surrounding hillsides can be used as provisional stands. Real races on these courses are rare but very entertaining events, that bring some diversion to the daily life. When not used for races ordinary people can use it for informal sporting competitions.
+This racing course is not much more than a levelled field with a length of several hundred meters, prepared for occasional chariot races. Often such courses are laid out at the ground of narrow valleys, so that the surrounding hillsides can be used as provisional stands. Real races on these courses are rare but very entertaining events, that bring some diversion to the daily life. When not used for races ordinary people can use it for informal sporting competitions.
 
 | | |
 |---|---|
@@ -289,7 +289,7 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 
 **The greatest arena for the greatest races!**
 
-The Circus Maximus is a prestige building, used to stage highly popular races. These are fast, dramatic and dangerous. Situated in the valley between the Aventine and Palatine hills, it's the first and largest stadium of Rome, and can accommodate over 150.000 spectators. Individual teams attract fanatical followings, and race days can provoke powerful loyalties in the plebian mob. Deaths among the crowd are not unknown as rival supporters fight after particularly exciting or close-run events - not to mention those where there has been a lot of cheating! Victorious teams and athletes can also earn huge amounts of money, turning this event something extremely popular in Rome!
+The Circus Maximus is a prestige building, used to stage highly popular races. These are fast, dramatic and dangerous. Situated in the valley between the Aventine and Palatine hills, it's the first and largest stadium of Rome, and can accommodate over 150.000 spectators. Individual teams attract fanatical followings, and race days can provoke powerful loyalties in the plebeian mob. Deaths among the crowd are not unknown as rival supporters fight after particularly exciting or close-run events - not to mention those where there has been a lot of cheating! Victorious teams and athletes can also earn huge amounts of money, turning this event something extremely popular in Rome!
 
 | | |
 |---|---|

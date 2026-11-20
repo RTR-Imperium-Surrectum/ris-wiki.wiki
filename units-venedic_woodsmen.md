@@ -56,7 +56,7 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | | |
 |---|---|
 | Hit points | 1 |
-| Ground: scrub / sand / forest / snow | 7 / 0 / 6 / 0 |
+| Ground: scrub / sand / forest / snow | 2 / 1 / 6 / 1 |
 | Charge distance | 30 |
 | Formations | Horde |
 

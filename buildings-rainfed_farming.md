@@ -207,7 +207,7 @@ Tier 1: mountains
 
 ![Crop Rotation (Crops)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__runoff_harvesting.png)
 
-**Rotating crops replenishes the soil and ensures the most efficient landuse**
+**Rotating crops replenishes the soil and ensures the most efficient land use**
 
 Beyond managing water resources, the soil itself also requires management. Over generations, farmers have discovered that yields improve when they alternate crops and allow fields to rest occasionally. While a field lies fallow, animals may be grazed there, giving even better results. Many wealthier landowners have started employing slave labour significantly, increasing profits but displacing free farmers.
 

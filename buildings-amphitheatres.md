@@ -62,7 +62,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 
 ![Arena (Leisure)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__stone_amphitheatre.png)
 
-This provincial arena allows small-scale Games to be staged for the entertainment and satisfaction of all true Romans. What was once a small wooden Arena has been improved and fitted with elevated stone seatings, to serve as a venue were the people go to watch all sorts of entertainment, including, of course, gladiatoral fights! The Games are part of what makes Romans properly 'Roman', and everyone feels part of the community and forgets their problems on days when there are Games to go to! Everyone feels even happier knowing that the Games are free and that a wealthy man, keen to increase his popularity, is paying.
+This provincial arena allows small-scale Games to be staged for the entertainment and satisfaction of all true Romans. What was once a small wooden Arena has been improved and fitted with elevated stone seatings, to serve as a venue were the people go to watch all sorts of entertainment, including, of course, gladiatorial fights! The Games are part of what makes Romans properly 'Roman', and everyone feels part of the community and forgets their problems on days when there are Games to go to! Everyone feels even happier knowing that the Games are free and that a wealthy man, keen to increase his popularity, is paying.
 
 The Arena also bolsters Romans' happiness to know that they are a superior people: when even the condemned and slaves die with courage, can a true Roman do any less in the face of death?
 

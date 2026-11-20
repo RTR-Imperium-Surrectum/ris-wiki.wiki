@@ -48,7 +48,7 @@ If a human is playing the [Ptolemaic Empire](/RTR-Imperium-Surrectum/ris-wiki/wi
 >
 > HISTORICAL BACKGROUND
 >
-> The native Egyptians regularly rose up in rebellion against their Ptolemaic overlords. The most significant rebellion was the so called Great Revolt (205-186 BC), during which the Ptolemaic kings lost large parts of Upper Egypt in a gruelling guerilla war. Under the reign of pharaoh Hyrgonaphor (Haronnophris) and, later on, his successor Chaonnophris, the Egyptians aimed at establishing a new native dynasty that would end foreign rule, which had largely prevailed since the arrival of the Persians under Kambyses in the late 6th century BC. In the event, the Egyptians would eventually be overcome, but in RIS it is in your hands to change the course of history.
+> The native Egyptians regularly rose up in rebellion against their Ptolemaic overlords. The most significant rebellion was the so called Great Revolt (205-186 BC), during which the Ptolemaic kings lost large parts of Upper Egypt in a gruelling guerrilla war. Under the reign of pharaoh Hyrgonaphor (Haronnophris) and, later on, his successor Chaonnophris, the Egyptians aimed at establishing a new native dynasty that would end foreign rule, which had largely prevailed since the arrival of the Persians under Kambyses in the late 6th century BC. In the event, the Egyptians would eventually be overcome, but in RIS it is in your hands to change the course of history.
 >
 > Do you want to discontinue your campaign and play as the newly emerged Egypt faction?
 >

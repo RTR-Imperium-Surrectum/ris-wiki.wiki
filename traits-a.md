@@ -464,8 +464,8 @@ Retinue whose arrival is tied to this trait: [Accountant](/RTR-Imperium-Surrectu
 | when a building completes in the governed city | +1 | 80% | the building completed is Date Palm Plantation (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 100% | the building completed is Small Papyrus Plantation (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Small Papyrus Plantation (Rural) or a higher level |
-| when a building completes in the governed city | +1 | 100% | the building completed is Beekepers (Rural) or a higher level |
-| when a building completes in the governed city | +1 | 80% | the building completed is Beekepers (Rural) or a higher level |
+| when a building completes in the governed city | +1 | 100% | the building completed is Beekeepers (Rural) or a higher level |
+| when a building completes in the governed city | +1 | 80% | the building completed is Beekeepers (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 100% | the building completed is Camel Herd (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Camel Herd (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 100% | the building completed is Lumber Camp (Rural) or a higher level |
@@ -2457,7 +2457,7 @@ Retinue whose arrival is tied to this trait: [Dye Merchant](/RTR-Imperium-Surrec
 | when a building completes in the governed city | +1 | 80% | the building completed is Olive Grove (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Date Palm Plantation (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Small Papyrus Plantation (Rural) or a higher level |
-| when a building completes in the governed city | +1 | 80% | the building completed is Beekepers (Rural) or a higher level |
+| when a building completes in the governed city | +1 | 80% | the building completed is Beekeepers (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Camel Herd (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Lumber Camp (Rural) or a higher level |
 | when a building completes in the governed city | +1 | 80% | the building completed is Saltworks (Industry) or a higher level |

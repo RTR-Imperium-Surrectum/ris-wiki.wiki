@@ -92,7 +92,7 @@ _The game ships no picture of its own for this level and shows the Forum picture
 
 **The source of good health and good smells.**
 
-In this extensive workshop both medicines and perfumes are produced from the herbs that are gathered from the hills as well as those that grown withing the courtyards. The scents that enrich this place will soon be available near you, at an extravangant price. While the most exclusive medicines using Silphium, Mastic, Hellebore, and Asafoetida are carefully prepared to be sold to the most expert healers of the empire.
+In this extensive workshop both medicines and perfumes are produced from the herbs that are gathered from the hills as well as those that grown withing the courtyards. The scents that enrich this place will soon be available near you, at an extravagant price. While the most exclusive medicines using Silphium, Mastic, Hellebore, and Asafoetida are carefully prepared to be sold to the most expert healers of the empire.
 
 | | |
 |---|---|

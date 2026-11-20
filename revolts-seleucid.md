@@ -23,7 +23,7 @@ _It can happen in any campaign, whether the [Seleucid Empire](/RTR-Imperium-Surr
 
 ## Playing as the rebels
 
-No offer to take over the rebels is made when the revolt breaks out. The Seleucid Rebels who hold Asia Minor from the start can be chosen as a playable faction; the second Seleucid Rebels faction, which takes the Upper Satrapies, cannot be played.
+No offer to take over the rebels is made when the revolt breaks out. Neither Seleucid Rebels faction can be played.
 
 **Comes after:** [The Hellenistic Rebellions](/RTR-Imperium-Surrectum/ris-wiki/wiki/revolts-hellenistic_rebellions).
 

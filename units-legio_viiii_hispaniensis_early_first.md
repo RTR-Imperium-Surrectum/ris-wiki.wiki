@@ -1,8 +1,8 @@
-# Legio IX 1st Cohort
+# Legio VIIII 1st Cohort
 
 [← all units](/RTR-Imperium-Surrectum/ris-wiki/wiki/units) · [wiki index](/RTR-Imperium-Surrectum/ris-wiki/wiki/README)
 
-<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_viiii_hispaniensis_early_first_info.png" alt="Legio IX 1st Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_viiii_hispaniensis_early_first.png" alt="Legio IX 1st Cohort unit card" width="164" height="224" align="right">
+<img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_viiii_hispaniensis_early_first_info.png" alt="Legio VIIII 1st Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/cards/legio_viiii_hispaniensis_early_first.png" alt="Legio VIIII 1st Cohort unit card" width="164" height="224" align="right">
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 60
 
@@ -96,7 +96,7 @@ A further 4 factions can raise it in the provinces below.
 
 ### Areas of recruitment
 
-![Where Legio IX 1st Cohort can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b3f5dc061c6.webp)
+![Where Legio VIIII 1st Cohort can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b3f5dc061c6.webp)
 
 | Zone | Provinces |
 |---|---:|

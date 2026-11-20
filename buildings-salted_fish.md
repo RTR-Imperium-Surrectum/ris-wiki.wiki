@@ -100,7 +100,7 @@ What would otherwise be an expensive meal becomes affordable and a great stream 
 
 Garum is the finishing touch on any good meal, and it is produced right here in the great vats of this factory.
 
-The scale of this facility speaks to the demand for garum, as merchants transport amphorae upon amphora of the precious sauc to distant lands, destined to delight taste buds from Alexandria to Rome.
+The scale of this facility speaks to the demand for garum, as merchants transport amphorae upon amphora of the precious sauce to distant lands, destined to delight taste buds from Alexandria to Rome.
 
 This factory is the pride of the local industry, drawing labourers, artisans, and traders to the area, for where there is garum, there is profit and prestige.
 

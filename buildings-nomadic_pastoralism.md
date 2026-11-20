@@ -75,7 +75,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **An agreement between tribes over water rights, ensuring access along migration routes**
 
-On both the steppes and in the deserts the scarity of water is a significant limiter on the size of herds and on human habitation. Though nomadic tribes are not tied to any one location they need the surety that whenever they migrate there will be adequate water along the route for both man and beast. This problem can be resolved by making treaties with other tribes and sometimes even lowly sedentary farmers to share water resources, or rotate control over them. In the driest areas these groups might cooperate in building and maintaining wells, cisterns and marker cairns. Strict customs and social norms around the usage of this infrastructure evolved, such as prohibitions against denying water to travellers and against the misuse of the wells.
+On both the steppes and in the deserts the scarcity of water is a significant limiter on the size of herds and on human habitation. Though nomadic tribes are not tied to any one location they need the surety that whenever they migrate there will be adequate water along the route for both man and beast. This problem can be resolved by making treaties with other tribes and sometimes even lowly sedentary farmers to share water resources, or rotate control over them. In the driest areas these groups might cooperate in building and maintaining wells, cisterns and marker cairns. Strict customs and social norms around the usage of this infrastructure evolved, such as prohibitions against denying water to travellers and against the misuse of the wells.
 
 Nomadic pastoralism is available here because this is either a steppes or a desert region. For nomadic factions it is also available in grassland regions. In deserts without sources of irrigation it may be the only farming option.
 
@@ -120,9 +120,9 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 ![Breeding Stock Exchanges (Husbandry)](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/art/roman__communal_grazing_zones.png)
 
-**Regular echanges of breeding stock with other tribes to improve our herds**
+**Regular exchanges of breeding stock with other tribes to improve our herds**
 
-One advantage of moving all over the place is the ability to take in the best from all over. This applies to the livestock of the tribe above all. As we move across the steppes and deserts we meet with other tribes who often have animals to trade, to loan out or to put to stud. As such the animals with the very best properties can quickly have descendents in every herd across the wide breath of the plains. Along well travelled routes of trade and migration like the northern silk road there may even by designated points where livestock markets would regularly spring up before disbanding again. Such exchanges with other tribes often form the basis for actual alliances and perhaps even the formation of a tribal confederation to make the world tremble.
+One advantage of moving all over the place is the ability to take in the best from all over. This applies to the livestock of the tribe above all. As we move across the steppes and deserts we meet with other tribes who often have animals to trade, to loan out or to put to stud. As such the animals with the very best properties can quickly have descendants in every herd across the wide breadth of the plains. Along well travelled routes of trade and migration like the northern silk road there may even by designated points where livestock markets would regularly spring up before disbanding again. Such exchanges with other tribes often form the basis for actual alliances and perhaps even the formation of a tribal confederation to make the world tremble.
 
 Nomadic pastoralism is available here because this is either a steppes or a desert region. For nomadic factions it is also available in grassland regions. In deserts without sources of irrigation it may be the only farming option.
 

@@ -65,11 +65,11 @@ _The game ships no picture of its own for this level and shows the Local Market 
 
 The city of Rome wants purple? The city gets purple. Time to expand!
 
-As the demand for Tyrian purple grows across the Roman Republic, so too does the scale of this peculiar industry, filling the air with the unmistakable odor of murex snail dye.
+As the demand for Tyrian purple grows across the Roman Republic, so too does the scale of this peculiar industry, filling the air with the unmistakable odour of murex snail dye.
 
 More snails, more dye, more purple cloth, just what every aristocrat dreams of.
 
-Phoenician myth tells the tale of a beautiful sea nymph, Tyrus, and the god Melqart, who sought to win her heart, proving that even gods had to get creative to win over a lover. Melqart dispatched his faithful hound to scour the beaches of modern-day Lebanon in search of a gift for her. When the dog returned, his muzzle was stained violet. When Melqart looked closer, he found in the dog’s teeth a crushed sea snail, oozing and purple. The god’s dog had certainly stumbled on a treasure, and Melqart showed it to Tyrus. Immediately smitten with the color, Tyrus agreed to marry Melqart if he could fashion her a robe in the same vibrant hue. Determined and resourceful, Melqart collected enough sea snails to fulfill the wish of his beloved, and thus “Tyrian purple” was born.
+Phoenician myth tells the tale of a beautiful sea nymph, Tyrus, and the god Melqart, who sought to win her heart, proving that even gods had to get creative to win over a lover. Melqart dispatched his faithful hound to scour the beaches of modern-day Lebanon in search of a gift for her. When the dog returned, his muzzle was stained violet. When Melqart looked closer, he found in the dog’s teeth a crushed sea snail, oozing and purple. The god’s dog had certainly stumbled on a treasure, and Melqart showed it to Tyrus. Immediately smitten with the colour, Tyrus agreed to marry Melqart if he could fashion her a robe in the same vibrant hue. Determined and resourceful, Melqart collected enough sea snails to fulfil the wish of his beloved, and thus “Tyrian purple” was born.
 
 Today, it's not love but wealth that drives the dye industry, so bring on the snails, the dye, and the riches. Just remember to not breathe too deeply.
 
@@ -139,7 +139,7 @@ Sure, some may question your wisdom for entering this line of work, but your cof
 
 _The game ships no picture of its own for this level and shows the Large Forum picture instead._
 
-**Purple dye is being exported far and wide, making the region renowned for this rare and coveted color, bringing in a tidal wave of wealth, and a reputation as the source of aristocratic luxury.**
+**Purple dye is being exported far and wide, making the region renowned for this rare and coveted colour, bringing in a tidal wave of wealth, and a reputation as the source of aristocratic luxury.**
 
 Even Roman emperors know where to get the finest purple!
 

@@ -17,7 +17,7 @@ Strategy
 
 Direct Rule represents our state exerting direct control on this region through the appointment of state officials. As such you will enjoy full tax and trade revenues, while offering a good chance of converting the local culture given further investment.
 
-You will also have acces to all relevant buildings such as grain imports, resource exports, colonies, garrisons and law courts. Temples will spread your own culture when upgraded. Your full factional roster is available when colonies are built.
+You will also have access to all relevant buildings such as grain imports, resource exports, colonies, garrisons and law courts. Temples will spread your own culture when upgraded. Your full factional roster is available when colonies are built.
 
 The advantages are the unlocking the full economic potential of the region and reducing corruption with garrisons and law courts. But at a higher cost and with unhappiness from reduced autonomy that increases with settlement size.
 
@@ -497,8 +497,6 @@ The advantages are the unlocking the full economic potential of the region and r
 - Legio IIII 1st Cohort
 - Legio IIII Macedonica
 - Legio IIII Macedonica 1st Cohort
-- Legio IX
-- Legio IX 1st Cohort
 - Legio V
 - Legio V 1st Cohort
 - Legio V Alaudae
@@ -510,6 +508,8 @@ The advantages are the unlocking the full economic potential of the region and r
 - Legio VII Paterna Macedonica 1st Cohort
 - Legio VIII Gallica
 - Legio VIII Gallica 1st Cohort
+- Legio VIIII
+- Legio VIIII 1st Cohort
 - Legio X Equestris
 - Legio X Equestris 1st Cohort
 - Legio X Fretensis

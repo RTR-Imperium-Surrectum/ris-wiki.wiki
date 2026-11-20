@@ -26,7 +26,7 @@ _The game ships no picture of its own for this level and shows the Local Barter 
 
 **For the basic tools that makes the world work.**
 
-This workshop allows artisans to create tools for local use. Our artisans excel at creating household utensils, practical tools, and sometimes evene decorative items, that improve our daily life. This workshop generates modest wealth through commerce and provides employment for citizens who might otherwise turn to less productive pursuits.
+This workshop allows artisans to create tools for local use. Our artisans excel at creating household utensils, practical tools, and sometimes even decorative items, that improve our daily life. This workshop generates modest wealth through commerce and provides employment for citizens who might otherwise turn to less productive pursuits.
 
 The workers here have even developed the unique skill of looking extremely busy whenever tax collectors visit, while simultaneously producing just enough metal tools to keep the governor from turning the workshop into a public lavatory.
 
@@ -74,7 +74,7 @@ _The game ships no picture of its own for this level and shows the Local Market 
 
 While philosophers debate whether a bronze pot exists when nobody's looking at it, our craftsmen are too busy making them to care!
 
-Our expanded metalworks now employ dozens of skilled craftsmen creating everything from wine cups to jewelry, oil lamps to measuring weights. While nobles prefer precious metals for their adornments, these more accessible materials allow even common citizens to own metal goods. The workshop's increasingly sophisticated techniques require specialized tools and training, creating a class of master craftsmen whose skills are passed from generation to generation.
+Our expanded metalworks now employ dozens of skilled craftsmen creating everything from wine cups to jewellery, oil lamps to measuring weights. While nobles prefer precious metals for their adornments, these more accessible materials allow even common citizens to own metal goods. The workshop's increasingly sophisticated techniques require specialized tools and training, creating a class of master craftsmen whose skills are passed from generation to generation.
 
 Our master craftsmen can transform a lump of imported copper into objects so beautiful that clients often ask, "Are you sure this isn't gold?" to which we reply, "Yes, absolutely certain, but we'll charge you as if it were anyway!"
 
@@ -121,9 +121,9 @@ _The game ships no picture of its own for this level and shows the Forum picture
 
 **Extensive metal work here sustains advanced iron, bronze, tin, copper and lead production.**
 
-An entire disctrict of the city forever covered in soot and ringing with the clanking of hammers. While other regions brag about what comes out of their mines, we take pride over what comes out of our workshops! Our master craftsmen are now so skilled they can fashion a bronze eagle so realistic that actual eagles have attempted to mate with it (an embarrassing incident we no longer discuss in public)
+An entire district of the city forever covered in soot and ringing with the clanking of hammers. While other regions brag about what comes out of their mines, we take pride over what comes out of our workshops! Our master craftsmen are now so skilled they can fashion a bronze eagle so realistic that actual eagles have attempted to mate with it (an embarrassing incident we no longer discuss in public)
 
-Merchant ships now prioritize our harbor for their valuable cargoes of tin, copper, and other metals, feeding our sophisticated foundry operations. Master artisans, having perfected techniques through generations of knowledge, produce bronze work of such quality that distant rulers commission pieces regardless of the cost. Beyond simple tarde, this industry has transformed the identity and its international standing, attracting talented craftsmen from abroad who further enrich the metalworking traditions in the settlement. The tax revenue generated supports public works and civic improvements throughout the region, bringing benefits to all.
+Merchant ships now prioritize our harbour for their valuable cargoes of tin, copper, and other metals, feeding our sophisticated foundry operations. Master artisans, having perfected techniques through generations of knowledge, produce bronze work of such quality that distant rulers commission pieces regardless of the cost. Beyond simple trade, this industry has transformed the identity and its international standing, attracting talented craftsmen from abroad who further enrich the metalworking traditions in the settlement. The tax revenue generated supports public works and civic improvements throughout the region, bringing benefits to all.
 
 The regional governor recently attempted to tax our profits at a higher rate but mysteriously received a gift of a beautifully crafted bronze statue with suspiciously sharp edges and a note reading "accidents happen."
 

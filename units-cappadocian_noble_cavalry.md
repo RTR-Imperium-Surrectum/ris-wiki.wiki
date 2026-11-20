@@ -15,7 +15,7 @@
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
-| Attack | 12 | `█████·····` 47% |
+| Attack | 13 | `██████····` 58% |
 | Charge bonus | 37 | `██████████` 97% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 15 | `█████████·` 90% |
@@ -24,19 +24,19 @@
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,920 dn | `████████··` 82% |
-| Upkeep per turn | 1,180 dn | `██████████` 95% |
+| Recruitment cost | 2,980 dn | `████████··` 84% |
+| Upkeep per turn | 1,200 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 </div>
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one: 13 against 12.
+> Its **secondary** attack is the stronger one: 15 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 12 | 13 |
+| Attack | 13 | 15 |
 | Charge bonus | 37 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
@@ -74,7 +74,7 @@
 </details>
 
 
-**In battle:** Good stamina · Powerful charge
+**In battle:** Very good stamina · Powerful charge
 
 
 ## Who can recruit it

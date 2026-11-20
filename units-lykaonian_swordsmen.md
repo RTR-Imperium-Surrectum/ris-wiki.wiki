@@ -80,25 +80,6 @@ All who live fear them.
 
 ## Who can recruit it
 
-No faction has this on its core roster: it can be raised only in the provinces below.
-
-Any faction holding one of the provinces below can field it.
-
-<details>
-<summary>Exactly what a settlement must have, route by route (1)</summary>
-
-| For | Building | Also requires |
-|---|---|---|
-| Every faction | [Any settlement](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-military_industrial_complex) · [Lykaonian area of recruitment](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lykaonian) · [Dependency](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-colony) |
-
-</details>
-
-### Areas of recruitment
-
-![Where Lykaonian Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-a6b5e4ccceb3.webp)
-
-| Zone | Provinces |
-|---|---:|
-| [Lykaonian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#lykaonian) | 2 |
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
