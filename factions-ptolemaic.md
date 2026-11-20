@@ -446,9 +446,9 @@ The Ptolemaic Kingdom has mercenary centres in [Alexandria](/RTR-Imperium-Surrec
 
 ### World wonders
 
-- The Great Pyramid and Sphinx of Giza ([Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis)): increases the loyalty of [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) to the owning faction.
-- [Pharos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Pharos) at [Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandria) (Alexandria): halves the chance of nearby ships sinking and increases naval movement.
-- Mausoleum at Halicarnassus ([Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Halikarnassos)): building construction 20% faster (5+ turn buildings).
+- [The Great Pyramid and Sphinx of Giza](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#the-great-pyramid-and-sphinx-of-giza) ([Memphis](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Memphis)): increases the loyalty of [Egyptians](/RTR-Imperium-Surrectum/ris-wiki/wiki/factions-egypt) to the owning faction.
+- [Pharos at Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#pharos-at-alexandria) ([Alexandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Alexandria)): halves the chance of nearby ships sinking and increases naval movement.
+- [Mausoleum at Halicarnassus](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#mausoleum-at-halicarnassus) ([Halikarnassos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Halikarnassos)): building construction 20% faster (5+ turn buildings).
 
 ### Unique events
 

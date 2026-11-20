@@ -86,7 +86,7 @@ Elis has a mercenary centre in Elis, offering a wide selection of mercenaries fo
 
 ### World wonders
 
-- Statue of Zeus at [Olympia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olympia) (Olympia): +4 loyalty in all settlements.
+- [Statue of Zeus at Olympia](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#statue-of-zeus-at-olympia) ([Olympia](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Olympia)): +4 loyalty in all settlements.
 
 ## Reforms
 

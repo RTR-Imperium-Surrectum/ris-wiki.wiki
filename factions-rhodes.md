@@ -123,7 +123,7 @@ Rhodes has a mercenary centre in Rhodes, offering a wide selection of mercenarie
 
 ### World wonders
 
-- Colossus of Rhodes (Rhodes): increases naval trade by 40%.
+- [Colossus of Rhodes](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#colossus-of-rhodes) (Rhodes): increases naval trade by 40%.
 
 ## Reforms
 

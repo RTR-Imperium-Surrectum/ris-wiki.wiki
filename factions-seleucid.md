@@ -563,8 +563,8 @@ The Seleucid Empire has mercenary centres in [Seleucia](/RTR-Imperium-Surrectum/
 
 ### World wonders
 
-- [Temple](/RTR-Imperium-Surrectum/ris-wiki/wiki/buildings-temples_standard#temple) of Artemis at Ephesus ([Ephesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ephesos)): reduces the cost of religious buildings by 30%.
-- Hanging Gardens of [Babylon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Babylon) (Babylon): +20% farming income in all settlements.
+- [Temple of Artemis at Ephesus](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#temple-of-artemis-at-ephesus) ([Ephesos](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Ephesos)): reduces the cost of religious buildings by 30%.
+- [Hanging Gardens of Babylon](/RTR-Imperium-Surrectum/ris-wiki/wiki/wonders#hanging-gardens-of-babylon) ([Babylon](/RTR-Imperium-Surrectum/ris-wiki/wiki/settlements-Babylon)): +20% farming income in all settlements.
 
 ### Unique events
 
