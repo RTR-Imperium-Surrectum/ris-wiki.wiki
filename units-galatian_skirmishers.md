@@ -104,10 +104,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Galatian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-13d84be6c406.webp)
+![Where Galatian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7a36867b80c3.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
+
+Not recruitable through the zone above in these 2 provinces: [Boreia Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skordiskia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

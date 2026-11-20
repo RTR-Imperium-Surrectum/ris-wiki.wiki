@@ -104,10 +104,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Iberian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
+![Where Iberian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f95d77855f2d.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
+
+Not recruitable through the zone above in these 2 provinces: [Ay-Bushim](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ay-Bushim) · [Baliares Maiores](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Baliares_Maiores)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

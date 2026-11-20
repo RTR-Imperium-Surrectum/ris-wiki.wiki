@@ -97,10 +97,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Oscan Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
+![Where Oscan Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-aa6243232a08.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) | 12 |
+
+Not recruitable through the zone above in these 4 provinces: [Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania) · [Frentania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frentania) · [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina) · [Parthenope](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthenope)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

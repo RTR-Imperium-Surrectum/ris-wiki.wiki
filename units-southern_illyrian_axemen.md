@@ -111,10 +111,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Southern Illyrian Axemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1a3f61c22b88.webp)
+![Where Southern Illyrian Axemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7902fe339141.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+
+Not recruitable through the zone above in this province: [Penestia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Penestia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

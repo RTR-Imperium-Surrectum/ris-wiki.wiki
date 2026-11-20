@@ -102,10 +102,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Arab Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7b876aee93cf.webp)
+![Where Arab Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-eb6e925f57b0.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Arab](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#arab) | 73 |
+
+Not recruitable through the zone above in this province: [Aidaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aidaia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

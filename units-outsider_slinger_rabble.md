@@ -108,10 +108,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
+![Where Outsider Slinger Rabble can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-47a3d3b9ff16.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
+
+Not recruitable through the zone above in these 8 provinces: [Chamavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chamavia) · [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) · [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus) · [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) · [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vangionia_Vetus)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

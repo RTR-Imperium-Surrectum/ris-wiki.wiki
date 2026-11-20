@@ -105,10 +105,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Steppe Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-df957b08edf6.webp)
+![Where Steppe Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-681e0341d414.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
+
+Not recruitable through the zone above in these 7 provinces: [Apasiakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apasiakaia) · [Boreia Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Nisaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nisaia) · [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) · [Xandia-Paria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xandia-Paria)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

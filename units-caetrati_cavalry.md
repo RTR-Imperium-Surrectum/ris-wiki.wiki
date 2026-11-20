@@ -105,10 +105,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Caetrati Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
+![Where Caetrati Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-85f8399438b5.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Iberian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |
+
+Not recruitable through the zone above in these 2 provinces: [Cantabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cantabria_Meridionalis)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

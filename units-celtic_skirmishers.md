@@ -106,10 +106,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
+![Where Celtic Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b33cf89b65f2.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
+
+Not recruitable through the zone above in these 6 provinces: [Boia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boihaemum_Orientale)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

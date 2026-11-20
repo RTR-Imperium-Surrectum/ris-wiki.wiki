@@ -104,10 +104,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Noble Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
+![Where Celtic Noble Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-fefde23aab3b.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
+
+Not recruitable through the zone above in these 2 provinces: [Aeduia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aeduia_Occidentalis)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

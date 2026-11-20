@@ -109,10 +109,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Asian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+![Where Asian Skirmishers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c0863375f261.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
+
+<details>
+<summary>Not recruitable through the zone above in 32 of its provinces</summary>
+
+[Anaouon](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anaouon) · [Anatolike Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Anatolike Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Ano Persia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Persia) · [Apauarktikene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apauarktikene) · [Arachosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Arachosia) · [Aspasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Assakenia) · [Boreia Baktriane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Baktriane) · [Darapsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Darapsia) · [Derbikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Derbikia) · [Eoritia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eoritia) · [Gedrosia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gedrosia) · [Gordyene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gordyene) · [Gouraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gouraia) · [Hesperos Ariane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Ariane) · [Hesperos Assakenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Karmania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Karmania) · [Komisene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Komisene) · [Koraxia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koraxia) · [Kossaia-Mardia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kossaia-Mardia) · [Megas Pityous](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megas_Pityous) · [Notia Gordyene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Gordyene) · [Notia Karmania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Karmania) · [Ouxia-Paraitakene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ouxia-Paraitakene) · [Oxeiane](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oxos) · [Paropamisadai](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paropamisadai) · [Pasargadaia-Kyrtia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Persia) · [Phasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phasis) · [Tapyria-Kyrtia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tapyria-Kyrtia)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -107,10 +107,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Brittonic Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
+![Where Brittonic Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-068b0143bdc7.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Brittonic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#brittonic) | 55 |
+
+<details>
+<summary>Not recruitable through the zone above in 12 of its provinces</summary>
+
+[Caledonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caledonia) · [Carnonacaea-Ceronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Carnonacaea-Ceronia) · [Cornavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cornavia) · [Damnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Damnonia) · [Epidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Epidia) · [Haemodae](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Haemodae) · [Hebudes](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hebudes) · [Lugia-Decantaea](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lugia-Decantaea) · [Orcades](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Orcades) · [Smertaea-Caerenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Smertaea-Caerenia) · [Taexalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taexalia) · [Vacomagia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vacomagia)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

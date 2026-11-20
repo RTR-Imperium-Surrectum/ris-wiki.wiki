@@ -105,10 +105,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Freemen Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
+![Where Freemen Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d6421bdf3982.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
+
+<details>
+<summary>Not recruitable through the zone above in 9 of its provinces</summary>
+
+[Chamavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chamavia) · [Semnonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Semnonia) · [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) · [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus) · [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) · [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vangionia_Vetus)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -101,10 +101,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Scythian Horse Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-df957b08edf6.webp)
+![Where Scythian Horse Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9aa32ddec19a.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Scythian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#scythian) | 68 |
+
+<details>
+<summary>Not recruitable through the zone above in 11 of its provinces</summary>
+
+[Ano Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aorsia) · [Apasiakaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Apasiakaia) · [Boreia Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Isondaia-Olondaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Nisaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nisaia) · [Oudia-Orgasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Oudia-Orgasia) · [Parnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parnia) · [Xandia-Paria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Xandia-Paria)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

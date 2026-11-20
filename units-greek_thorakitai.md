@@ -115,10 +115,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Greek Thorakitai can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-b0102000a3e1.webp)
+![Where Greek Thorakitai can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ffb5d8aa2a50.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Greek](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#greek) | 263 |
+
+Not recruitable through the zone above in these 8 provinces: [Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Achaia) · [Aitolia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Aitolia) · [Anatolike Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Achaia) · [Hellenike Arekomikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Hesperos Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Achaia) · [Segobrigia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Segobrigia) · [Trinakria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Trinakria)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

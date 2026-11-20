@@ -126,10 +126,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Karian Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-0babf1b11b57.webp)
+![Where Karian Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-698df73bfa04.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Karian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#karian) | 6 |
+
+Not recruitable through the zone above in this province: [Kalbia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kalbia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -115,11 +115,11 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Illyrian Thureophoroi Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5cfa2a1dc48b.webp)
-
 | Zone | Provinces |
 |---|---:|
 | [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) | 9 |
 | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+
+No province carries every zone above together, so it cannot be recruited through them anywhere.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

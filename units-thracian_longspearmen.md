@@ -110,10 +110,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Thracian Longspearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
+![Where Thracian Longspearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-946981b46efc.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
+
+Not recruitable through the zone above in these 5 provinces: [Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Bessike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bessike) · [Denthelentike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Denthelentike) · [Eumolpia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eumolpia) · [Maidia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maidia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

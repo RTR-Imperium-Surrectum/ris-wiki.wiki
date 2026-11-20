@@ -113,12 +113,14 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Celtic Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7f3a92eb46e3.webp)
+![Where Celtic Swordsmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d76f450b9fcb.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Belgic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |
 | [Galatian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#galatian) | 26 |
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
+
+Not recruitable through the zones above in these 2 provinces: [Boreia Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Boreia_Skordiskia) · [Skordiskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skordiskia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

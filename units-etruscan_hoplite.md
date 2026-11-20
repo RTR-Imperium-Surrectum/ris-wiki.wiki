@@ -115,10 +115,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Etruscan Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-02fe55c9c3ce.webp)
+![Where Etruscan Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-71efed4d49ca.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Etruscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#etruscan) | 8 |
+
+Not recruitable through the zone above in this province: [Faliscia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Faliscia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

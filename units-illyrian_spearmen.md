@@ -104,10 +104,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Illyrian Epilektoi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1a3f61c22b88.webp)
+![Where Illyrian Epilektoi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-1f6fa3dd6ca5.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Southern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |
+
+Not recruitable through the zone above in these 3 provinces: [Anatolike Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Dardania) · [Galabria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Galabria)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

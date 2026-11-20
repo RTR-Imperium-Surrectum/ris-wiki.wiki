@@ -97,10 +97,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Oscan Thureophoroi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
+![Where Oscan Thureophoroi can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-3ef0eaf16b9c.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) | 12 |
+
+Not recruitable through the zone above in these 7 provinces: [Campania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Campania) · [Frentania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frentania) · [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) · [Mamertina](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mamertina) · [Parthenope](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) · [Samnium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samnium)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -108,10 +108,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Thracian Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
+![Where Thracian Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-20642706ea51.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Thracian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |
+
+Not recruitable through the zone above in these 5 provinces: [Agriania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Agriania) · [Axios](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Axios) · [Deuriopos-Pelagonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Erigonia) · [Paionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Paionia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

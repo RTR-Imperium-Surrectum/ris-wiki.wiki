@@ -111,10 +111,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Illyrian Axe Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2737b4b472ce.webp)
+![Where Illyrian Axe Cavalry can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-ceba2218f3dc.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Northern illyrian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) | 9 |
+
+Not recruitable through the zone above in these 7 provinces: [Amantinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Amantinia) · [Andizetia-Azalia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Andizetia-Azalia) · [Breucia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Breucia) · [Histria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histria) · [Histria Septentrionalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Histria_Septentrionalis) · [Maezaeia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Maezaeia) · [Savia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Savia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

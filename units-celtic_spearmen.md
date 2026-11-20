@@ -102,10 +102,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Spear Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f940335756d9.webp)
+![Where Spear Warband can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-5c873b6d8fdf.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |
+
+<details>
+<summary>Not recruitable through the zone above in 28 of its provinces</summary>
+
+[Ambiana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ambiana) · [Atrebatia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Atrebatia) · [Bellovacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bellovacia) · [Betasia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Betasia) · [Caeracatia-Triboccia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caeracatia-Triboccia) · [Caerosia-Paemania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Caerosia-Paemania) · [Ceutronia-Levacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ceutronia-Levacia) · [Condrusia-Segnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Condrusia-Segnia) · [Cugernia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Cugernia_Vetus) · [Eburonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Eburonia_Orientalis) · [Geidumnia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Geidumnia) · [Marsia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marsia_Vetus) · [Menapia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Menapia) · [Menapia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Menapia_Orientalis) · [Morinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Morinia) · [Nemetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nemetia_Vetus) · [Nervia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Nervia) · [Pleumoxia-Grudia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pleumoxia-Grudia) · [Remia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Remia) · [Sturia-Marsacia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sturia-Marsacia) · [Suessionia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Suessionia) · [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) · [Sunicia-Texandria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sunicia-Texandria) · [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) · [Tubantia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tubantia) · [Viromandua](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Viromandua)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

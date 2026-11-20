@@ -112,10 +112,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Oscan Spearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
+![Where Oscan Spearmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7c9ec042955f.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) | 12 |
+
+Not recruitable through the zone above in these 5 provinces: [Bruttium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bruttium) · [Chonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chonia) · [Lucania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lucania_Vetus) · [Poseidonia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Poseidonia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -547,7 +547,7 @@ that also belong to a more specific one, so the local speciality is raised there
 <details id="asian">
 <summary>Asian · 111 regions · 6 units</summary>
 
-![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dfe0e7408f86.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1542,7 +1542,7 @@ Has no effect in the current version.
 <details id="germanic">
 <summary>Germanic · 63 regions · 4 units</summary>
 
-![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
+![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-58cb4cc0555a.webp)
 
 | Unit | Raised at |
 |---|---|

@@ -103,10 +103,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Getic Peltasts can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-c1add9938cf4.webp)
+![Where Getic Peltasts can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-8755a1d8884c.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Getic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#getic) | 31 |
+
+Not recruitable through the zone above in these 2 provinces: [Biessia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Biessia) · [Coisstobocia Transmontana](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Coisstobocia_Transmontana)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

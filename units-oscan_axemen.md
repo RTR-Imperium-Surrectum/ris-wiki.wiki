@@ -97,10 +97,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Oscan Axemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
+![Where Oscan Axemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-4ae200df992f.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Oscan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#oscan) | 12 |
+
+Not recruitable through the zone above in these 4 provinces: [Frentania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Frentania) · [Hirpinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hirpinia) · [Pentria-Carricinia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Pentria-Carricinia) · [Samnium](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Samnium)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

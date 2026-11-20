@@ -519,7 +519,7 @@ where there is no local speciality and the local speciality appears where there 
 
 **111** regions · **6** units
 
-![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+![Regions carrying Asian](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-dfe0e7408f86.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -1467,7 +1467,7 @@ Has no effect in the current version.
 
 **63** regions · **4** units
 
-![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
+![Regions carrying Germanic](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/zone-maps/area-58cb4cc0555a.webp)
 
 | Unit | Raised at |
 |---|---|

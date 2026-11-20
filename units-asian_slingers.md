@@ -108,10 +108,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Asian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+![Where Asian Slingers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-d6854608f422.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Asian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |
+
+<details>
+<summary>Not recruitable through the zone above in 29 of its provinces</summary>
+
+[Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Anatolike_Albania) · [Chaldaia-Pontos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaldaia-Pontos) · [Chalybia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chalybia) · [Chorzene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chorzene) · [Didouria-Touskia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Didouria-Touskia) · [Drilaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Drilaia) · [Egritike](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Egritike) · [Heniochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Heniochia) · [Hesperos Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Kerketaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kerketaia) · [Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kolchis) · [Koraxia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Koraxia) · [Lazia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lazia) · [Legaia-Gelaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Legaia-Gelaia) · [Makronia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Makronia) · [Megas Pityous](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Megas_Pityous) · [Moschia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Moschia) · [Mossynoikia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mossynoikia) · [Notia Kolchis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Notia_Kolchis) · [Phasis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Phasis) · [Sanaraia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sanaraia) · [Skythenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Skythenia) · [Soanaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Soanaia) · [Taochia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Taochia) · [Tibarenia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tibarenia) · [Zygia-Achaia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Zygia-Achaia)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

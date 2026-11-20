@@ -112,10 +112,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Phrygian Javelinmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-82f78f7f651c.webp)
+![Where Phrygian Javelinmen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-2aef56a2835b.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Phrygian](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#phrygian) | 15 |
+
+Not recruitable through the zone above in this province: [Mysia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Mysia)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

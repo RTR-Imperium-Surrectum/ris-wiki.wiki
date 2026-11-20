@@ -114,10 +114,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Cretan Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
+![Where Cretan Hoplites can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-9b48e42a1c8d.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Cretan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cretan) | 11 |
+
+Not recruitable through the zone above in these 2 provinces: [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

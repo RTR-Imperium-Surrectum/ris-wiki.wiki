@@ -108,10 +108,12 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Cretan Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
+![Where Cretan Archers can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-f564251fd986.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Cretan](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#cretan) | 11 |
+
+Not recruitable through the zone above in these 4 provinces: [Gortynia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gortynia) · [Kydoniatis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Kydoniatis) · [Lyttos](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Lyttos) · [Minoa](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Minoa)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

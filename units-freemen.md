@@ -108,10 +108,17 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
-![Where Freemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-58cb4cc0555a.webp)
+![Where Freemen can be recruited](https://raw.githubusercontent.com/RTR-Imperium-Surrectum/ris-wiki/main/area-maps/area-7e641dd77e66.webp)
 
 | Zone | Provinces |
 |---|---:|
 | [Germanic](/RTR-Imperium-Surrectum/ris-wiki/wiki/tags-recruitment-zones#germanic) | 63 |
+
+<details>
+<summary>Not recruitable through the zone above in 17 of its provinces</summary>
+
+[Bastarnia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Canninefatia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chamavia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chamavia) · [Chattia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chattia) · [Chaucia Maior](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Chaucia_Minor) · [Gutia](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Gutia_Orientalis) · [Marvingia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Marvingia_Vetus) · [Sciria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sciria) · [Sugambria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Sugambria) · [Tencteria Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Tencteria_Vetus) · [Treveria](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Treveria_Orientalis) · [Ubia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/RTR-Imperium-Surrectum/ris-wiki/wiki/regions-Vangionia_Vetus)
+
+</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
